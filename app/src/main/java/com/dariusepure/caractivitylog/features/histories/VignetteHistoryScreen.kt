@@ -93,7 +93,7 @@ fun VignetteHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            VignetteHistoryUiState.Loading -> LoadingState()
+            VignetteHistoryUiState.Loading -> HistoryListSkeleton(showStats = true)
             is VignetteHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is VignetteHistoryUiState.Success -> {
                 val carAccentColor = Color(0xFF1A73E8)

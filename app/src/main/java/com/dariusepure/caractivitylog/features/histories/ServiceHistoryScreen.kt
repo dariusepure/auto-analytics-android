@@ -89,7 +89,7 @@ fun ServiceHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            ServiceHistoryUiState.Loading -> LoadingState()
+            ServiceHistoryUiState.Loading -> HistoryListSkeleton(showStats = false)
             is ServiceHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is ServiceHistoryUiState.Success -> {
                 val usesMiles = s.unitSystem == com.dariusepure.caractivitylog.core.domain.UnitSystem.IMPERIAL

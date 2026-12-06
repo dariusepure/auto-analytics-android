@@ -81,7 +81,7 @@ fun FuelHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            FuelHistoryUiState.Loading -> LoadingState()
+            FuelHistoryUiState.Loading -> HistoryListSkeleton(showStats = true)
             is FuelHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is FuelHistoryUiState.Success -> {
                 val usesMiles = s.unitSystem == com.dariusepure.caractivitylog.core.domain.UnitSystem.IMPERIAL

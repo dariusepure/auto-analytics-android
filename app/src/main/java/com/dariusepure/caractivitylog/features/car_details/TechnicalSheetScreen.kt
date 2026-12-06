@@ -45,7 +45,7 @@ import com.dariusepure.caractivitylog.ui.components.DrivetrainChassisIcon
 import com.dariusepure.caractivitylog.ui.components.CarFormatters
 import com.dariusepure.caractivitylog.ui.components.CarTranslations
 import com.dariusepure.caractivitylog.ui.components.ErrorState
-import com.dariusepure.caractivitylog.ui.components.LoadingState
+import com.dariusepure.caractivitylog.ui.components.TechnicalSheetSkeleton
 import com.dariusepure.caractivitylog.ui.components.SpecItem
 import com.dariusepure.caractivitylog.ui.components.SpecificationCard
 import java.util.Locale
@@ -82,7 +82,7 @@ fun TechnicalSheetScreen(
         }
     ) { padding ->
         when (val s = state) {
-            CarDetailsUiState.Loading -> LoadingState()
+            CarDetailsUiState.Loading -> TechnicalSheetSkeleton()
             is CarDetailsUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadCarData(carId) })
             is CarDetailsUiState.Success -> {
                 val car = s.car

@@ -93,7 +93,7 @@ fun TireHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            TireHistoryUiState.Loading -> LoadingState()
+            TireHistoryUiState.Loading -> HistoryListSkeleton(showStats = false)
             is TireHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is TireHistoryUiState.Success -> {
                 val carAccentColor = Color(0xFF1A73E8)

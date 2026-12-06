@@ -87,7 +87,7 @@ fun InsuranceHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            InsuranceHistoryUiState.Loading -> LoadingState()
+            InsuranceHistoryUiState.Loading -> HistoryListSkeleton(showStats = true)
             is InsuranceHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is InsuranceHistoryUiState.Success -> {
                 val carAccentColor = Color(0xFF1A73E8)

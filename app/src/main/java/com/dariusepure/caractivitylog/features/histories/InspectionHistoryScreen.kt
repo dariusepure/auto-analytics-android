@@ -105,7 +105,7 @@ fun InspectionHistoryScreen(
         }
     ) { padding ->
         when (val s = state) {
-            InspectionHistoryUiState.Loading -> LoadingState()
+            InspectionHistoryUiState.Loading -> HistoryListSkeleton(showStats = true)
             is InspectionHistoryUiState.Error -> ErrorState(message = s.message, onRetry = { viewModel.loadData(carId) })
             is InspectionHistoryUiState.Success -> {
                 val usesMiles = s.unitSystem == com.dariusepure.caractivitylog.core.domain.UnitSystem.IMPERIAL
