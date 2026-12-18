@@ -24,4 +24,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Auto Analytics"
 include(":app")
-include(":releasehub")
