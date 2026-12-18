@@ -1,0 +1,64 @@
+name: Android CI & Release
+
+on:
+  push:
+    branches: [ "main", "master", "staging" ]
+    tags: [ "v*" ]
+  pull_request:
+    branches: [ "main", "master", "staging" ]
+
+jobs:
+  build:
+    name: Build, Test & Sign Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Cache Gradle packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      - name: Run Unit Tests
+        run: ./gradlew testDebugUnitTest
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Decode Keystore & Configure local.properties
+        if: env.RELEASE_KEYSTORE_BASE64 != ''
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          RELEASE_KEYSTORE_ALIAS: ${{ secrets.RELEASE_KEYSTORE_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -n "$RELEASE_KEYSTORE_BASE64" ]; then
+            echo "$RELEASE_KEYSTORE_BASE64" | base64 --decode > app/release.jks
+            echo "RELEASE_KEYSTORE_PATH=app/release.jks" >> local.properties
+            echo "RELEASE_KEYSTORE_PASSWORD=$RELEASE_KEYSTORE_PASSWORD" >> local.properties
+            echo "RELEASE_KEYSTORE_ALIAS=$RELEASE_KEYSTORE_ALIAS" >> local.properties
+            echo "RELEASE_ALIAS_PASSWORD=$RELEASE_KEY_PASSWORD" >> local.properties
+            echo "Configured release signing successfully."
+          else
+            echo "No release keystore secret provided. Skipping release signing."
+          fi
+
+      - name: Build Release Bundle (.aab) & APK
+        run: ./gradlew bundleRelease assembleRelease
