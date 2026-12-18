@@ -1,5 +1,6 @@
 package com.dariusepure.caractivitylog.ui.common
 
+import com.dariusepure.caractivitylog.ui.components.CarFormatters
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
