@@ -1,0 +1,26 @@
+default_platform(:android)
+
+platform :android do
+  desc "Run unit tests"
+  lane :test do
+    gradle(task: "testDebugUnitTest")
+  end
+
+  desc "Build Staging / Debug APK"
+  lane :staging do
+    gradle(task: "assembleDebug")
+    UI.success("Staging APK built successfully!")
+  end
+
+  desc "Build Beta Release Bundle (.aab)"
+  lane :beta do
+    gradle(task: "bundleRelease")
+    UI.success("Beta release bundle built successfully!")
+  end
+
+  desc "Build Production Release Bundle (.aab)"
+  lane :production do
+    gradle(task: "bundleRelease")
+    UI.success("Production release bundle (.aab) built successfully!")
+  end
+end
