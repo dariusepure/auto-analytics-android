@@ -18,9 +18,23 @@ platform :android do
     UI.success("Beta release bundle built successfully!")
   end
 
-  desc "Build Production Release Bundle (.aab)"
+  desc "Build signed APK & AAB and upload AAB to Google Play Production"
   lane :production do
-    gradle(task: "bundleRelease")
-    UI.success("Production release bundle (.aab) built successfully!")
+    gradle(tasks: ["bundleRelease", "assembleRelease"])
+
+    json_key_path = ENV["PLAY_STORE_JSON_KEY_PATH"] || "play-store-key.json"
+    aab_path = File.expand_path("../app/build/outputs/bundle/release/app-release.aab", __dir__)
+
+    upload_to_play_store(
+      track: "production",
+      aab: aab_path,
+      json_key: json_key_path,
+      skip_upload_apk: true,
+      skip_upload_metadata: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true
+    )
+
+    UI.success("Uploaded production release (.aab) to Google Play successfully!")
   end
 end
