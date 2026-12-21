@@ -1,1 +1,2 @@
-app_identifier("com.dariusepure.caractivitylog") # The package name of your Android app
+json_key_file("car-activity-log-a0bd23289327.json")
+package_name("com.dariusepure.caractivitylog")
