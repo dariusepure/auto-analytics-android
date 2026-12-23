@@ -260,7 +260,6 @@ val unspecified_scheme = ColorFamily(
 @Composable
 fun CarActivityLogTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Set dynamicColor to false to preserve branding
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
@@ -269,7 +268,6 @@ fun CarActivityLogTheme(
           val context = LocalContext.current
           if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
       }
-      
       darkTheme -> darkScheme
       else -> lightScheme
   }

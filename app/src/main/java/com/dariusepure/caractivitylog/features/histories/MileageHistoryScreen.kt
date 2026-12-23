@@ -39,6 +39,7 @@ fun MileageHistoryScreen(
     viewModel: MileageHistoryViewModel = hiltViewModel()
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     
     var showAddMileageDialog by remember { mutableStateOf(false) }
     var showLogImportDialog by remember { mutableStateOf(false) }
@@ -70,6 +71,7 @@ fun MileageHistoryScreen(
     if (logToDelete != null) {
         DeleteConfirmationDialog(
             onConfirm = {
+                haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
                 viewModel.deleteMileage(carId, logToDelete!!.id)
                 logToDelete = null
             },

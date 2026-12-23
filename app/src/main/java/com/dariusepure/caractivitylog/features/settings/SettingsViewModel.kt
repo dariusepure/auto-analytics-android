@@ -79,6 +79,14 @@ class SettingsViewModel @Inject constructor(
         preferenceRepository.setDarkMode(enabled)
     }
 
+    fun setDynamicColor(enabled: Boolean) {
+        preferenceRepository.setDynamicColor(enabled)
+    }
+
+    fun setHapticEnabled(enabled: Boolean) {
+        preferenceRepository.setHapticEnabled(enabled)
+    }
+
     fun setUnitSystem(system: UnitSystem) {
         preferenceRepository.setUnitSystem(system)
     }

@@ -1,10 +1,10 @@
 package com.dariusepure.caractivitylog.ui.theme
 import androidx.compose.ui.graphics.Color
 
-val primaryLight = Color(0xFF415F91)
+val primaryLight = Color(0xFF1D4ED8)
 val onPrimaryLight = Color(0xFFFFFFFF)
-val primaryContainerLight = Color(0xFFD6E3FF)
-val onPrimaryContainerLight = Color(0xFF284777)
+val primaryContainerLight = Color(0xFFDBEAFE)
+val onPrimaryContainerLight = Color(0xFF1E3A8A)
 val secondaryLight = Color(0xFF565F71)
 val onSecondaryLight = Color(0xFFFFFFFF)
 val secondaryContainerLight = Color(0xFFDAE2F9)
@@ -109,10 +109,10 @@ val surfaceContainerLightHighContrast = Color(0xFFE2E2E9)
 val surfaceContainerHighLightHighContrast = Color(0xFFD3D4DB)
 val surfaceContainerHighestLightHighContrast = Color(0xFFC5C6CD)
 
-val primaryDark = Color(0xFFAAC7FF)
-val onPrimaryDark = Color(0xFF0A305F)
-val primaryContainerDark = Color(0xFF284777)
-val onPrimaryContainerDark = Color(0xFFD6E3FF)
+val primaryDark = Color(0xFF3B82F6)
+val onPrimaryDark = Color(0xFFFFFFFF)
+val primaryContainerDark = Color(0xFF1E3A8A)
+val onPrimaryContainerDark = Color(0xFFDBEAFE)
 val secondaryDark = Color(0xFFBEC6DC)
 val onSecondaryDark = Color(0xFF283141)
 val secondaryContainerDark = Color(0xFF3E4759)

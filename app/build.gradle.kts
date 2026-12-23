@@ -31,8 +31,8 @@ android {
         applicationId = "com.dariusepure.caractivitylog"
         minSdk = 29
         targetSdk = 37
-        versionCode = 59
-        versionName = "1.3.6"
+        versionCode = 62
+        versionName = "1.3.9"
 
         multiDexEnabled = true
 
@@ -91,6 +91,13 @@ android {
                 artifactType = "APK"
                 groups = "internal-testers"
                 releaseNotes = "Auto Analytics"
+                val firebaseKey = rootProject.file("firebase-key.json")
+                val playKey = rootProject.file("play-store-key.json")
+                if (firebaseKey.exists()) {
+                    serviceCredentialsFile = firebaseKey.absolutePath
+                } else if (playKey.exists()) {
+                    serviceCredentialsFile = playKey.absolutePath
+                }
             }
             configure<com.google.firebase.crashlytics.buildtools.gradle.CrashlyticsExtension> {
                 mappingFileUploadEnabled = false
