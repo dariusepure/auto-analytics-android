@@ -64,4 +64,11 @@ platform :android do
   lane :deploy_production do
     production
   end
+
+  desc "Build release APK and upload to Firebase App Distribution"
+  lane :firebase do
+    gradle(task: "assembleRelease")
+    gradle(task: "appDistributionUploadRelease")
+    UI.success("Uploaded to Firebase App Distribution successfully!")
+  end
 end
