@@ -19,13 +19,14 @@ def bump_version(bump_type):
         sys.exit(1)
 
     major, minor, patch = map(int, match_name.groups())
+    old_version_name = f"{major}.{minor}.{patch}"
 
     match_code = re.search(r'versionCode\s*=\s*([0-9]+)', content)
     if not match_code:
         print("Error: Could not find versionCode in build.gradle.kts", file=sys.stderr)
         sys.exit(1)
 
-    version_code = int(match_code.group(1))
+    old_version_code = int(match_code.group(1))
 
     if bump_type == "major":
         major += 1
@@ -41,7 +42,7 @@ def bump_version(bump_type):
         sys.exit(1)
 
     new_version_name = f"{major}.{minor}.{patch}"
-    new_version_code = version_code + 1
+    new_version_code = old_version_code + 1
 
     new_content = re.sub(
         r'versionName\s*=\s*"[0-9]+\.[0-9]+\.[0-9]+"',
@@ -58,25 +59,20 @@ def bump_version(bump_type):
         f.write(new_content)
 
     print("Version updated successfully!")
-    print(f"  - Version Name: {new_version_name}")
-    print(f"  - Version Code: {new_version_code}")
+    print(f"  - Old Version: {old_version_name} (code {old_version_code})")
+    print(f"  - New Version: {new_version_name} (code {new_version_code})")
 
-    # Automate Git: add, commit & tag
+    # Automate Git: add & commit
     try:
         subprocess.run(["git", "add", gradle_path], check=True)
         commit_message = f"chore(release): bump version to {new_version_name} (code {new_version_code})"
         subprocess.run(["git", "commit", "-m", commit_message], check=True)
 
-        tag_name = f"v{new_version_name}"
-        tag_message = f"Release {tag_name}"
-        subprocess.run(["git", "tag", "-a", tag_name, "-m", tag_message], check=True)
-
-        print("  - Git: Commit and Tag created automatically successfully! 🚀")
-        print(f"  - Created tag: {tag_name}")
+        print("  - Git: Commit created automatically successfully! 🚀")
         print("\nTo push everything to GitHub, run:")
-        print("  git push origin && git push origin --tags")
+        print("  git push origin")
     except subprocess.CalledProcessError as e:
-        print(f"  - Note: Version updated in file, but some Git commands failed ({e})")
+        print(f"  - Note: Version updated in file, but Git commit failed ({e})")
     except FileNotFoundError:
         print("  - Note: Git executable not found in PATH.")
 
