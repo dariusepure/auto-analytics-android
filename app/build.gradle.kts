@@ -91,7 +91,13 @@ android {
                 artifactType = "APK"
                 groups = "internal-testers"
                 releaseNotes = "Auto Analytics"
-                serviceCredentialsFile = rootProject.file("play-store-key.json").absolutePath
+                val firebaseKey = rootProject.file("firebase-key.json")
+                val playKey = rootProject.file("play-store-key.json")
+                if (firebaseKey.exists()) {
+                    serviceCredentialsFile = firebaseKey.absolutePath
+                } else if (playKey.exists()) {
+                    serviceCredentialsFile = playKey.absolutePath
+                }
             }
             configure<com.google.firebase.crashlytics.buildtools.gradle.CrashlyticsExtension> {
                 mappingFileUploadEnabled = false

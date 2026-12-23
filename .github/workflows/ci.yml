@@ -92,11 +92,15 @@ jobs:
             echo "RELEASE_ALIAS_PASSWORD=$RELEASE_KEY_PASSWORD"
           } >> local.properties
 
-      - name: Decode Google Play Service Account JSON
+      - name: Decode Google Play & Firebase Service Account JSON
         env:
           PLAY_STORE_JSON_KEY: ${{ secrets.PLAY_STORE_JSON_KEY }}
+          FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
         run: |
           printf '%s' "$PLAY_STORE_JSON_KEY" > play-store-key.json
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT_KEY" ]; then
+            printf '%s' "$FIREBASE_SERVICE_ACCOUNT_KEY" > firebase-key.json
+          fi
 
       - name: Set up Ruby & Fastlane
         uses: ruby/setup-ruby@v1
@@ -115,7 +119,7 @@ jobs:
 
       - name: Clean up sensitive files
         if: always()
-        run: rm -f app/release.jks play-store-key.json
+        run: rm -f app/release.jks play-store-key.json firebase-key.json
 
   release-production:
     name: Release to Production (Main)
@@ -181,11 +185,15 @@ jobs:
             echo "RELEASE_ALIAS_PASSWORD=$RELEASE_KEY_PASSWORD"
           } >> local.properties
 
-      - name: Decode Google Play Service Account JSON
+      - name: Decode Google Play & Firebase Service Account JSON
         env:
           PLAY_STORE_JSON_KEY: ${{ secrets.PLAY_STORE_JSON_KEY }}
+          FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
         run: |
           printf '%s' "$PLAY_STORE_JSON_KEY" > play-store-key.json
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT_KEY" ]; then
+            printf '%s' "$FIREBASE_SERVICE_ACCOUNT_KEY" > firebase-key.json
+          fi
 
       - name: Set up Ruby & Fastlane
         uses: ruby/setup-ruby@v1
