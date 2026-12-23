@@ -15,6 +15,8 @@ import android.os.Build
 import android.provider.MediaStore
 import android.util.Log
 import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.CameraAlt
+import androidx.compose.material.icons.filled.InsertDriveFile
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.material3.TextButton
@@ -38,8 +40,10 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.InsertDriveFile
 import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material3.Button
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -721,13 +725,15 @@ fun AddCarScreen(
                         onClick = { photoPicker.launch("image/*") },
                         modifier = Modifier.weight(1f),
                         state = state,
-                        label = stringResource(R.string.car_scan_photo)
+                        label = stringResource(R.string.car_scan_photo),
+                        icon = Icons.Default.CameraAlt
                     )
                     ScanButton(
                         onClick = { pdfPicker.launch("application/pdf") },
                         modifier = Modifier.weight(1f),
                         state = state,
-                        label = stringResource(R.string.car_scan_pdf)
+                        label = stringResource(R.string.car_scan_pdf),
+                        icon = Icons.AutoMirrored.Filled.InsertDriveFile
                     )
                 }
             }
@@ -2486,29 +2492,41 @@ private fun ScanButton(
     modifier: Modifier = Modifier,
     state: AddCarState,
     label: String,
+    icon: androidx.compose.ui.graphics.vector.ImageVector? = null,
     loadingLabel: String? = null,
     enabled: Boolean = true
 ) {
-    Button(
+    FilledTonalButton(
         onClick = onClick,
-        modifier = modifier,
+        modifier = modifier.height(44.dp),
         enabled = enabled && state !is AddCarState.Pending && state !is AddCarState.Scanning,
-        contentPadding = PaddingValues(horizontal = 8.dp)
+        shape = RoundedCornerShape(12.dp),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
     ) {
         if (state is AddCarState.Scanning) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                CircularProgressIndicator(
-                    modifier = Modifier.size(20.dp),
-                    strokeWidth = 2.dp,
-                    color = MaterialTheme.colorScheme.onPrimary
-                )
-                if (loadingLabel != null) {
-                    Spacer(Modifier.width(8.dp))
-                    Text(loadingLabel, style = MaterialTheme.typography.labelSmall)
-                }
+            CircularProgressIndicator(
+                modifier = Modifier.size(18.dp),
+                strokeWidth = 2.dp,
+                color = MaterialTheme.colorScheme.primary
+            )
+            if (loadingLabel != null) {
+                Spacer(Modifier.width(8.dp))
+                Text(loadingLabel, style = MaterialTheme.typography.labelSmall)
             }
         } else {
-            Text(label, textAlign = TextAlign.Center)
+            if (icon != null) {
+                Icon(
+                    imageVector = icon,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(Modifier.width(8.dp))
+            }
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                textAlign = TextAlign.Center
+            )
         }
     }
 }

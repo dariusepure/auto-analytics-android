@@ -54,6 +54,9 @@ import androidx.compose.material.icons.filled.Sync
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.outlined.DirectionsCar
 import com.dariusepure.caractivitylog.ui.components.CheckEngineIcon
+import androidx.compose.material.icons.filled.LightMode
+import androidx.compose.material.icons.filled.DarkMode
+import com.dariusepure.caractivitylog.features.settings.SettingsViewModel
 import androidx.compose.material3.*
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.*
@@ -338,12 +341,16 @@ fun CarListScreen(
     onSettingsClick: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: CarListViewModel = hiltViewModel(),
+    settingsViewModel: SettingsViewModel = hiltViewModel()
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val sortOrder by viewModel.sortOrder.collectAsStateWithLifecycle()
     val searchQuery by viewModel.searchQuery.collectAsStateWithLifecycle()
     val isRefreshing by viewModel.isRefreshing.collectAsStateWithLifecycle()
     val isGuestMode by viewModel.isGuestMode.collectAsStateWithLifecycle()
+    val isDarkMode by settingsViewModel.isDarkMode.collectAsStateWithLifecycle()
+    val systemDark = androidx.compose.foundation.isSystemInDarkTheme()
+    val currentDark = isDarkMode ?: systemDark
     val haptic = LocalHapticFeedback.current
 
     val onDeleteCarLambda = remember(viewModel, haptic) {
@@ -375,6 +382,8 @@ fun CarListScreen(
         isRefreshing = isRefreshing,
         onRefresh = { viewModel.refresh() },
         isGuestMode = isGuestMode,
+        currentDark = currentDark,
+        onThemeToggle = { settingsViewModel.toggleTheme(currentDark) },
         modifier = modifier
     )
 }
@@ -395,6 +404,8 @@ private fun InnerCarListScreen(
     isRefreshing: Boolean,
     onRefresh: () -> Unit,
     isGuestMode: Boolean,
+    currentDark: Boolean,
+    onThemeToggle: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     var sortMenuExpanded by remember { mutableStateOf(false) }
@@ -489,6 +500,23 @@ private fun InnerCarListScreen(
                                     }
                                 )
                             }
+                        }
+                    }
+
+                    TooltipBox(
+                        positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider(),
+                        tooltip = { PlainTooltip { Text(if (currentDark) "Light Mode" else "Dark Mode") } },
+                        state = rememberTooltipState()
+                    ) {
+                        IconButton(
+                            onClick = onThemeToggle,
+                            modifier = Modifier.size(40.dp)
+                        ) {
+                            Icon(
+                                imageVector = if (currentDark) Icons.Default.LightMode else Icons.Default.DarkMode,
+                                contentDescription = if (currentDark) "Light Mode" else "Dark Mode",
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
                         }
                     }
 

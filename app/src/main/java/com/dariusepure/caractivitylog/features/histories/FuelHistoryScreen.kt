@@ -41,6 +41,7 @@ fun FuelHistoryScreen(
     viewModel: FuelHistoryViewModel = hiltViewModel()
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     var showAddDialog by remember { mutableStateOf(false) }
     var editingLog by remember { mutableStateOf<com.dariusepure.caractivitylog.core.domain.FuelLog?>(null) }
     var logToDelete by remember { mutableStateOf<com.dariusepure.caractivitylog.core.domain.FuelLog?>(null) }
@@ -52,6 +53,7 @@ fun FuelHistoryScreen(
     if (logToDelete != null) {
         DeleteConfirmationDialog(
             onConfirm = {
+                haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
                 viewModel.deleteFuelLog(carId, logToDelete!!)
                 logToDelete = null
             },

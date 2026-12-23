@@ -42,6 +42,12 @@ class PreferenceRepository @Inject constructor(
     private val _appLanguage = MutableStateFlow(prefs.getString("app_language", "en") ?: "en")
     val appLanguage = _appLanguage.asStateFlow()
 
+    private val _isDynamicColor = MutableStateFlow(prefs.getBoolean("is_dynamic_color", true))
+    val isDynamicColor = _isDynamicColor.asStateFlow()
+
+    private val _isHapticEnabled = MutableStateFlow(prefs.getBoolean("is_haptic_enabled", true))
+    val isHapticEnabled = _isHapticEnabled.asStateFlow()
+
     fun setAppLanguage(languageCode: String) {
         _appLanguage.value = languageCode
         prefs.edit().putString("app_language", languageCode).apply()
@@ -57,6 +63,16 @@ class PreferenceRepository @Inject constructor(
         } else {
             prefs.edit().putBoolean("is_dark_mode", enabled).apply()
         }
+    }
+
+    fun setDynamicColor(enabled: Boolean) {
+        _isDynamicColor.value = enabled
+        prefs.edit().putBoolean("is_dynamic_color", enabled).apply()
+    }
+
+    fun setHapticEnabled(enabled: Boolean) {
+        _isHapticEnabled.value = enabled
+        prefs.edit().putBoolean("is_haptic_enabled", enabled).apply()
     }
 
     fun setUnitSystem(system: UnitSystem) {
