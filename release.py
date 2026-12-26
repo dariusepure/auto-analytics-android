@@ -4,81 +4,51 @@ import re
 import os
 import subprocess
 
-def bump_version(bump_type):
-    gradle_path = os.path.join("app", "build.gradle.kts")
-    if not os.path.exists(gradle_path):
-        print(f"Error: File {gradle_path} not found.", file=sys.stderr)
-        sys.exit(1)
+def bump(bump_type="patch"):
+    path = os.path.join("app", "build.gradle.kts")
+    if not os.path.exists(path):
+        sys.exit(f"Error: File {path} not found.")
 
-    with open(gradle_path, "r", encoding="utf-8") as f:
-        content = f.read()
+    with open(path, "r", encoding="utf-8") as f:
+        text = f.read()
 
-    match_name = re.search(r'versionName\s*=\s*"([0-9]+)\.([0-9]+)\.([0-9]+)"', content)
-    if not match_name:
-        print("Error: Could not find versionName in X.Y.Z format in build.gradle.kts", file=sys.stderr)
-        sys.exit(1)
+    m_name = re.search(r'versionName\s*=\s*"([0-9]+)\.([0-9]+)\.([0-9]+)"', text)
+    m_code = re.search(r'versionCode\s*=\s*([0-9]+)', text)
+    if not m_name or not m_code:
+        sys.exit("Error: Could not find versionName or versionCode in build.gradle.kts")
 
-    major, minor, patch = map(int, match_name.groups())
-    old_version_name = f"{major}.{minor}.{patch}"
-
-    match_code = re.search(r'versionCode\s*=\s*([0-9]+)', content)
-    if not match_code:
-        print("Error: Could not find versionCode in build.gradle.kts", file=sys.stderr)
-        sys.exit(1)
-
-    old_version_code = int(match_code.group(1))
+    major, minor, patch = map(int, m_name.groups())
+    old_ver, old_code = f"{major}.{minor}.{patch}", int(m_code.group(1))
 
     if bump_type == "major":
         major += 1
-        minor = 0
-        patch = 0
+        minor = patch = 0
     elif bump_type == "minor":
         minor += 1
         patch = 0
     elif bump_type == "patch":
         patch += 1
-    else:
-        print(f"Error: Unknown bump type '{bump_type}'. Use: major, minor, or patch", file=sys.stderr)
-        sys.exit(1)
 
-    new_version_name = f"{major}.{minor}.{patch}"
-    new_version_code = old_version_code + 1
+    new_ver, new_code = f"{major}.{minor}.{patch}", old_code + 1
 
-    new_content = re.sub(
-        r'versionName\s*=\s*"[0-9]+\.[0-9]+\.[0-9]+"',
-        f'versionName = "{new_version_name}"',
-        content
-    )
-    new_content = re.sub(
-        r'versionCode\s*=\s*[0-9]+',
-        f'versionCode = {new_version_code}',
-        new_content
-    )
+    text = re.sub(r'versionName\s*=\s*"[^"]+"', f'versionName = "{new_ver}"', text)
+    text = re.sub(r'versionCode\s*=\s*[0-9]+', f'versionCode = {new_code}', text)
 
-    with open(gradle_path, "w", encoding="utf-8") as f:
-        f.write(new_content)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
 
-    print("Version updated successfully!")
-    print(f"  - Old Version: {old_version_name} (code {old_version_code})")
-    print(f"  - New Version: {new_version_name} (code {new_version_code})")
+    print(f"Updated: {old_ver} ({old_code}) -> {new_ver} ({new_code})")
 
-    # Automate Git: add & commit
     try:
-        subprocess.run(["git", "add", gradle_path], check=True)
-        commit_message = f"chore(release): bump version to {new_version_name} (code {new_version_code})"
-        subprocess.run(["git", "commit", "-m", commit_message], check=True)
-
-        print("  - Git: Commit created automatically successfully! 🚀")
-        print("\nTo push everything to GitHub, run:")
-        print("  git push origin")
-    except subprocess.CalledProcessError as e:
-        print(f"  - Note: Version updated in file, but Git commit failed ({e})")
-    except FileNotFoundError:
-        print("  - Note: Git executable not found in PATH.")
+        subprocess.run(["git", "add", path], check=True)
+        subprocess.run(["git", "commit", "-m", f"chore(release): bump version to {new_ver} ({new_code})"], check=True)
+        print("Git commit created successfully! Run 'git push origin' to publish.")
+    except Exception as e:
+        print(f"Note: File updated, but Git commit failed ({e})")
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ["major", "minor", "patch"]:
-        print("Usage: python release.py [major|minor|patch]")
-        sys.exit(1)
-
-    bump_version(sys.argv[1])
+    arg = sys.argv[1] if len(sys.argv) > 1 else "patch"
+    if arg in ["major", "minor", "patch"]:
+        bump(arg)
+    else:
+        sys.exit("Usage: python release.py [patch|minor|major]")

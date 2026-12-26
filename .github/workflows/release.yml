@@ -1,0 +1,130 @@
+name: Production Release & Play Store
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test_and_build:
+    name: Test & Verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+      - run: chmod +x gradlew
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: ${{ runner.os }}-gradle-
+
+      - name: Run Unit Tests
+        run: ./gradlew testDebugUnitTest
+
+  deploy_production:
+    name: Release to Google Play Store
+    needs: test_and_build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - run: chmod +x gradlew
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: ${{ runner.os }}-gradle-
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Auto-Bump Version from Commit Message
+        run: |
+          COMMIT_MSG="${{ github.event.head_commit.message }}"
+          echo "Commit message: $COMMIT_MSG"
+          if [[ "$COMMIT_MSG" == *"#major"* ]] || [[ "$COMMIT_MSG" == *"[major]"* ]]; then
+            python release.py major
+          elif [[ "$COMMIT_MSG" == *"#minor"* ]] || [[ "$COMMIT_MSG" == *"[minor]"* ]]; then
+            python release.py minor
+          else
+            python release.py patch
+          fi
+          
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git push origin HEAD:main || true
+
+      - name: Configure Credentials
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          RELEASE_KEYSTORE_ALIAS: ${{ secrets.RELEASE_KEYSTORE_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+          PLAY_STORE_JSON_KEY: ${{ secrets.PLAY_STORE_JSON_KEY }}
+          FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
+        run: |
+          echo "$RELEASE_KEYSTORE_BASE64" | base64 --decode > app/release.jks
+          {
+            echo "RELEASE_KEYSTORE_PATH=${{ github.workspace }}/app/release.jks"
+            echo "RELEASE_KEYSTORE_PASSWORD=$RELEASE_KEYSTORE_PASSWORD"
+            echo "RELEASE_KEYSTORE_ALIAS=$RELEASE_KEYSTORE_ALIAS"
+            echo "RELEASE_ALIAS_PASSWORD=$RELEASE_KEY_PASSWORD"
+          } >> local.properties
+          printf '%s' "$PLAY_STORE_JSON_KEY" > play-store-key.json
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT_KEY" ]; then
+            printf '%s' "$FIREBASE_SERVICE_ACCOUNT_KEY" > firebase-key.json
+          fi
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install Fastlane
+        run: gem install fastlane --no-document
+
+      - name: Deploy to Play Store Production
+        env:
+          PLAY_STORE_JSON_KEY_PATH: ${{ github.workspace }}/play-store-key.json
+        run: fastlane production
+
+      - name: Prepare Release Artifacts
+        run: |
+          VERSION_NAME=$(grep -E '^\s*versionName\s*=' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')
+          cp app/build/outputs/apk/release/app-release.apk "auto-analytics-v${VERSION_NAME}.apk"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "v$(grep -E '^\s*versionName\s*=' app/build.gradle.kts | sed -E 's/.*\"([^\"]+)\".*/\1/')"
+          generate_release_notes: true
+          files: |
+            auto-analytics-v*.apk
+            app/build/outputs/bundle/release/app-release.aab
+
+      - name: Cleanup
+        if: always()
+        run: rm -f app/release.jks play-store-key.json firebase-key.json
