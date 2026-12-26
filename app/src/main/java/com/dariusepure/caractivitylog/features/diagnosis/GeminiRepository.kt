@@ -46,9 +46,6 @@ class GeminiRepository @Inject constructor(
     private val systemPrompt: String
         get() = remoteConfig.getString("gemini_prompt")
 
-    private val geminiApiKey: String
-        get() = remoteConfig.getString("gemini_api_key")
-
     private val json = Json {
         ignoreUnknownKeys = true
         coerceInputValues = true
@@ -67,10 +64,15 @@ class GeminiRepository @Inject constructor(
         val sha1 = DiagnosticUtils.getAppSignatureSha1(context, withColons = true)
         val packageName = context.packageName
 
+        val workerUrl = remoteConfig.getString("cloudflare_worker_url")
+        if (workerUrl.isBlank()) {
+            throw Exception("Serviciul AI nu este configurat (lipsește cloudflare_worker_url).")
+        }
         var lastException: Exception? = null
 
         for (model in candidateModels) {
-            val url = "https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=$geminiApiKey"
+            val separator = if (workerUrl.contains("?")) "&" else "?"
+            val url = "$workerUrl${separator}model=$model"
             Log.d(tag, "Attempting Gemini request with model: $model")
 
             for (attempt in 1..2) {

@@ -74,6 +74,7 @@ object AppModule {
         }
         remoteConfig.setConfigSettingsAsync(configSettings)
         remoteConfig.setDefaultsAsync(mapOf(
+            "cloudflare_worker_url" to "",
             "gemini_model_name" to "gemini-2.0-flash",
             "gemini_timeout_seconds" to 30L,
             "gemini_temperature" to 0.7f,
