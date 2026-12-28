@@ -38,7 +38,7 @@ class GeminiRepository @Inject constructor(
     }
 
     private val modelName: String
-        get() = remoteConfig.getString("gemini_model_name").ifBlank { "gemini-2.0-flash" }
+        get() = remoteConfig.getString("gemini_model_name").ifBlank { "gemini-3.5-flash-lite" }
 
     private val temperature: Float
         get() = remoteConfig.getDouble("gemini_temperature").toFloat()
@@ -57,7 +57,12 @@ class GeminiRepository @Inject constructor(
     private val responseCache = java.util.concurrent.ConcurrentHashMap<String, GeminiResponse>()
 
     private suspend fun postGemini(request: GeminiRequest): GeminiResponse {
-        val candidateModels = listOf(modelName, "gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-flash-8b")
+        val candidateModels = listOf(
+            modelName,
+            "gemini-3.5-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-2.5-flash-lite"
+        )
             .filter { it.isNotBlank() }
             .distinct()
 
@@ -65,9 +70,7 @@ class GeminiRepository @Inject constructor(
         val packageName = context.packageName
 
         val workerUrl = remoteConfig.getString("cloudflare_worker_url")
-        if (workerUrl.isBlank()) {
-            throw Exception("Serviciul AI nu este configurat (lipsește cloudflare_worker_url).")
-        }
+            .ifBlank { "https://auto-analytics-virtual-mechanic.dariusepure1.workers.dev/" }
         var lastException: Exception? = null
 
         for (model in candidateModels) {
@@ -289,7 +292,11 @@ class GeminiRepository @Inject constructor(
         val formattingInstruction = "STRICTLY PROHIBIT the use of markdown bold (**text**) or italics (_text_). Respond using ONLY plain text. Use simple paragraphs or plain lists with dashes (-) if needed."
         val languageInstruction = "IMPORTANT: Please respond in $language."
         
-        val finalizedPrompt = systemPrompt.replace("{{context}}", carContext)
+        val finalizedPrompt = if (systemPrompt.isNotBlank()) {
+            systemPrompt.replace("{{context}}", carContext)
+        } else {
+            carContext
+        }
         val fullPrompt = "$finalizedPrompt\n\nINSTRUCTIONS:\n- $personaInstruction\n- $formattingInstruction\n- $languageInstruction\n\nUser: $prompt"
 
         val userContent = Content(
