@@ -245,6 +245,46 @@
       ]
     }
   },
+  "240SX": {
+    "S14 (1994-1998)": {
+      "2.4L": [
+        {
+          "name": "2.4L (155 HP)",
+          "fuel": "Gasoline",
+          "cc": "2389",
+          "hp": "155",
+          "kw": "114",
+          "tq": "217",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1994",
+          "y1": "1998",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "280ZX": {
+    "S130 (1978-1983)": {
+      "2.8L": [
+        {
+          "name": "2.8L (145 HP)",
+          "fuel": "Gasoline",
+          "cc": "2753",
+          "hp": "145",
+          "kw": "107",
+          "tq": "221",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1978",
+          "y1": "1983",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "300ZX": {
     "Mk2 (1990-1996)": {
       "3.0 V6": [
@@ -1973,6 +2013,25 @@
       ]
     }
   },
+  "Interstar": {
+    "Mk2 (2021+)": {
+      "2.3 dCi": [
+        {
+          "name": "2.3 dCi (135 HP)",
+          "fuel": "Diesel",
+          "cc": "2299",
+          "hp": "135",
+          "kw": "99",
+          "tq": "360",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "Juke": {
     "Mk2 (2019+)": {
       "1.0 DIG-T": [
@@ -2597,7 +2656,8 @@
           "top": "230",
           "acc": "8.2",
           "fsys": "Multipoint Injection",
-          "name": "3.5L V6 4AT FWD (255 HP)"
+          "name": "3.5L V6 4AT FWD (255 HP)",
+          "cc": "3498"
         },
         {
           "hp": "255",
@@ -2616,7 +2676,8 @@
           "top": "230",
           "acc": "8.2",
           "fsys": "Multipoint Injection",
-          "name": "3.5L V6 5MT FWD (255 HP)"
+          "name": "3.5L V6 5MT FWD (255 HP)",
+          "cc": "3498"
         }
       ]
     },
@@ -4037,7 +4098,8 @@
           "drv": "All Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.0L VC-Turbo 9AT i-AWD (244 HP)"
+          "name": "2.0L VC-Turbo 9AT i-AWD (244 HP)",
+          "cc": "2000"
         },
         {
           "hp": "244.3",
@@ -4049,7 +4111,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.0L VC-Turbo 9AT FWD (244 HP)"
+          "name": "2.0L VC-Turbo 9AT FWD (244 HP)",
+          "cc": "2000"
         }
       ]
     },
@@ -4806,7 +4869,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "3.5L V6 9AT (284 HP)"
+          "name": "3.5L V6 9AT (284 HP)",
+          "cc": "3498"
         }
       ]
     },
@@ -4823,7 +4887,8 @@
           "y0": "2016",
           "y1": "2021",
           "euro": "Euro 6",
-          "name": "3.5L V6 CVT AWD (284 HP)"
+          "name": "3.5L V6 CVT AWD (284 HP)",
+          "fuel": "Gasoline"
         },
         {
           "hp": "287.9",
@@ -4836,7 +4901,8 @@
           "y0": "2016",
           "y1": "2021",
           "euro": "Euro 6",
-          "name": "3.5L V6 CVT FWD (284 HP)"
+          "name": "3.5L V6 CVT FWD (284 HP)",
+          "fuel": "Gasoline"
         }
       ]
     },
@@ -5105,7 +5171,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.5L V6 9AT AWD (425 HP)"
+          "name": "3.5L V6 9AT AWD (425 HP)",
+          "cc": "3500"
         }
       ],
       "3.8 V6": [
@@ -5120,7 +5187,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Direct Injection Naturally Aspirated",
-          "name": "3.8L V6 9AT AWD (316 HP)"
+          "name": "3.8L V6 9AT AWD (316 HP)",
+          "cc": "3800"
         }
       ]
     },
@@ -5527,6 +5595,26 @@
           "acc": "16.4",
           "fsys": "Direct Injection",
           "name": "2.8 TD"
+        }
+      ]
+    }
+  },
+  "Pick Up": {
+    "D22 (1998-2005)": {
+      "2.5 Di": [
+        {
+          "name": "2.5 Di (133 HP)",
+          "fuel": "Diesel",
+          "cc": "2488",
+          "hp": "133",
+          "kw": "98",
+          "tq": "304",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1998",
+          "y1": "2005",
+          "euro": "Euro 2"
         }
       ]
     }
@@ -8573,6 +8661,282 @@
       ]
     }
   },
+  "Tiida": {
+    "Mk1 (2022+)": {
+      "S 1.6L": [
+        {
+          "name": "S 1.6L 5MT (122 HP)",
+          "hp": "122",
+          "cc": "1598",
+          "tq": "155",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "comb": "7.8"
+        }
+      ],
+      "SR 1.6L": [
+        {
+          "name": "SR 1.6L CVT Xtronic (122 HP)",
+          "hp": "122",
+          "cc": "1598",
+          "tq": "155",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "CVT Xtronic",
+          "drv": "Front Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "comb": "6.7"
+        }
+      ],
+      "SV 1.6L": [
+        {
+          "name": "SV 1.6L CVT Xtronic (122 HP)",
+          "hp": "122",
+          "cc": "1598",
+          "tq": "155",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "CVT Xtronic",
+          "drv": "Front Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "comb": "7.8"
+        }
+      ]
+    },
+    "Mk2 (2019-2022)": {
+      "1.6L": [
+        {
+          "name": "1.6L 5MT FWD (122 HP)",
+          "hp": "122",
+          "cc": "1598",
+          "tq": "155",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "y1": "2022",
+          "euro": "Euro 6",
+          "comb": "7.8"
+        },
+        {
+          "name": "1.6L CVT FWD (122 HP)",
+          "hp": "122",
+          "cc": "1598",
+          "tq": "155",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "CTV Xtronic",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "y1": "2022",
+          "euro": "Euro 6",
+          "comb": "6.7"
+        }
+      ]
+    },
+    "Mk3 (2011-2019)": {
+      "1.6 MT": [
+        {
+          "name": "1.6L MT FWD (109 HP)",
+          "hp": "109",
+          "cc": "1598",
+          "tq": "145",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2011",
+          "y1": "2019",
+          "euro": "Euro 5",
+          "comb": "7.8"
+        }
+      ],
+      "1.6L": [
+        {
+          "name": "1.6L 4AT FWD (109 HP)",
+          "hp": "109",
+          "cc": "1598",
+          "tq": "145",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2011",
+          "y1": "2019",
+          "euro": "Euro 5",
+          "comb": "7.8"
+        },
+        {
+          "name": "1.6L CVT FWD (109 HP)",
+          "hp": "109",
+          "cc": "1598",
+          "tq": "145",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2011",
+          "y1": "2019",
+          "euro": "Euro 5",
+          "comb": "6.7"
+        }
+      ]
+    },
+    "Mk4 (2006-2011)": {
+      "1.5 16V": [
+        {
+          "name": "1.5L 16V 4AT FWD (108 HP)",
+          "hp": "109",
+          "cc": "1498",
+          "tq": "148",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "6",
+          "top": "187",
+          "acc": "10.5"
+        }
+      ],
+      "1.5 dCi": [
+        {
+          "name": "1.5L dCi 6MT FWD (105 HP)",
+          "hp": "106",
+          "cc": "1461",
+          "tq": "240",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "6-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "5.2",
+          "top": "186",
+          "acc": "11.3"
+        }
+      ],
+      "1.6 16V": [
+        {
+          "name": "1.6L 16V 5MT FWD (112 HP)",
+          "hp": "111",
+          "cc": "1598",
+          "tq": "152",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "top": "185",
+          "acc": "10.4"
+        }
+      ],
+      "1.8 16V": [
+        {
+          "name": "1.8L 16V 6MT FWD (125 HP)",
+          "hp": "128",
+          "cc": "1798",
+          "tq": "168",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "7.8",
+          "top": "195",
+          "acc": "10.4"
+        }
+      ]
+    },
+    "Mk5 (2006-2018)": {
+      "1.5 16V": [
+        {
+          "name": "1.5L 16V 4AT FWD (108 HP)",
+          "hp": "109",
+          "cc": "1598",
+          "tq": "148",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "6",
+          "top": "190"
+        }
+      ],
+      "1.5 dCi": [
+        {
+          "name": "1.5L dCi 6MT FWD (105 HP)",
+          "hp": "106",
+          "cc": "1461",
+          "tq": "240",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "6-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "5.2",
+          "top": "185",
+          "acc": "11.3"
+        }
+      ],
+      "1.6 16V": [
+        {
+          "name": "1.6L 16V 5MT FWD (112 HP)",
+          "hp": "111",
+          "cc": "1598",
+          "tq": "152",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "top": "185",
+          "acc": "10.4"
+        }
+      ],
+      "1.8 16V": [
+        {
+          "name": "1.8L 16V 5MT FWD (112 HP)",
+          "hp": "128",
+          "cc": "1798",
+          "tq": "168",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2006",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "7.8",
+          "top": "190",
+          "acc": "10.4"
+        }
+      ]
+    }
+  },
   "X-Trail": {
     "Mk4 (2022+)": {
       "1.5 VC-T": [
@@ -9250,7 +9614,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 6MT (400 HP)"
+          "name": "3.0L V6 6MT (400 HP)",
+          "cc": "3000"
         },
         {
           "hp": "400",
@@ -9263,7 +9628,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 9AT (400 HP)"
+          "name": "3.0L V6 9AT (400 HP)",
+          "cc": "3000"
         }
       ]
     }

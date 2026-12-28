@@ -3152,7 +3152,8 @@
           "y1": "1990",
           "euro": "Non-Euro",
           "fsys": "Carburetor",
-          "name": "2.2L 5MT FWD (98 HP)"
+          "name": "2.2L 5MT FWD (98 HP)",
+          "cc": "2200"
         }
       ],
       "2.6L": [
@@ -3168,7 +3169,8 @@
           "y1": "1990",
           "euro": "Non-Euro",
           "fsys": "Carburetor",
-          "name": "2.6L 5MT FWD (114 HP)"
+          "name": "2.6L 5MT FWD (114 HP)",
+          "cc": "2600"
         }
       ]
     }
@@ -4231,6 +4233,26 @@
           "tank": "113.9",
           "fsys": "Electronic Injection",
           "name": "8.0L V10 5MT AWD (300 HP)"
+        }
+      ]
+    }
+  },
+  "Stealth": {
+    "Mk1 (1991-1996)": {
+      "3.0 V6 Twin Turbo": [
+        {
+          "name": "3.0 V6 Twin Turbo (320 HP)",
+          "fuel": "Gasoline",
+          "cc": "2972",
+          "hp": "320",
+          "kw": "239",
+          "tq": "427",
+          "cyl": "V6",
+          "gb": "6-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1991",
+          "y1": "1996",
+          "euro": "Non-Euro"
         }
       ]
     }

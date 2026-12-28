@@ -14,7 +14,8 @@
           "top": "380",
           "acc": "2.4",
           "fsys": "Turbocharged Direct Injection",
-          "name": "8.0L W16 7AT (1600 HP)"
+          "name": "8.0L W16 7AT (1600 HP)",
+          "cc": "8000"
         }
       ]
     }
@@ -79,6 +80,64 @@
           "acc": "2.3",
           "fsys": "Turbocharged Direct Injection",
           "name": "8.0L W16 AWD (1500 HP)"
+        }
+      ]
+    }
+  },
+  "EB110": {
+    "Mk1 (1992-1995)": {
+      "3.5L": [
+        {
+          "name": "3.5L 6MT (600 HP)",
+          "hp": "600",
+          "cc": "3498",
+          "tq": "637",
+          "fuel": "Gasoline",
+          "cyl": "L12",
+          "gb": "6-Speed manual",
+          "drv": "All Wheel Drive",
+          "y0": "1992",
+          "y1": "1995",
+          "euro": "Euro 1",
+          "top": "349",
+          "acc": "3.3"
+        }
+      ]
+    },
+    "Mk2 (1991-1995)": {
+      "3.5 V12": [
+        {
+          "name": "3.5L V12 6MT AWD (560 HP)",
+          "hp": "560",
+          "cc": "3500",
+          "tq": "611",
+          "fuel": "Gasoline",
+          "cyl": "L12",
+          "gb": "6-Speed manual",
+          "drv": "All Wheel Drive",
+          "y0": "1991",
+          "y1": "1995",
+          "euro": "Non-Euro",
+          "comb": "9",
+          "top": "343",
+          "acc": "3.6"
+        }
+      ]
+    }
+  },
+  "Mistral": {
+    "Mk1 (2022+)": {
+      "8.0 W16": [
+        {
+          "name": "8.0L W16 (1600 HP)",
+          "hp": "1600",
+          "tq": "1600",
+          "cyl": "L16",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "top": "420",
+          "fuel": "Gasoline",
+          "cc": "8000"
         }
       ]
     }

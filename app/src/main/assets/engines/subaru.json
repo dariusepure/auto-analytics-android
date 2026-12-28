@@ -768,7 +768,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L CVT AWD (152 HP)"
+          "name": "2.0L CVT AWD (152 HP)",
+          "cc": "1995"
         }
       ],
       "RS 2.5L": [
@@ -783,7 +784,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "RS 2.5L CVT AWD (182 HP)"
+          "name": "RS 2.5L CVT AWD (182 HP)",
+          "cc": "2500"
         }
       ]
     },
@@ -1927,7 +1929,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.4L CVT AWD (260 HP)"
+          "name": "2.4L CVT AWD (260 HP)",
+          "cc": "2400"
         },
         {
           "hp": "260",
@@ -1942,7 +1945,8 @@
           "euro": "Euro 6",
           "acc": "6.1",
           "fsys": "Turbocharge Direct Injection",
-          "name": "2.4L CVT AWD (260 HP)"
+          "name": "2.4L CVT AWD (260 HP)",
+          "cc": "2400"
         }
       ],
       "2.5i": [
@@ -1979,7 +1983,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection Naturally Aspirated",
-          "name": "2.5L CVT AWD (182 HP)"
+          "name": "2.5L CVT AWD (182 HP)",
+          "cc": "2457"
         }
       ]
     },
@@ -3056,7 +3061,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.5L CVT AWD (185 HP)"
+          "name": "2.5L CVT AWD (185 HP)",
+          "cc": "2498"
         }
       ],
       "Wilderness 2.4L": [

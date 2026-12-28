@@ -278,7 +278,8 @@
           "acc": "2.8",
           "tank": "71.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.0L V8 7AT RWD (750 HP)"
+          "name": "4.0L V8 7AT RWD (750 HP)",
+          "cc": "4000"
         }
       ]
     }

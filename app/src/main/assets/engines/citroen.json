@@ -423,7 +423,8 @@
           "y0": "2018",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2 PureTech 6MT FWD (110 HP)"
+          "name": "1.2 PureTech 6MT FWD (110 HP)",
+          "cc": "1199"
         },
         {
           "hp": "130",
@@ -435,7 +436,8 @@
           "y0": "2018",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2 PureTech 8AT FWD (130 HP)"
+          "name": "1.2 PureTech 8AT FWD (130 HP)",
+          "cc": "1199"
         }
       ],
       "1.5 BlueHDi": [
@@ -512,7 +514,8 @@
           "y0": "2018",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "1.5 BlueHDi 8AT FWD (130 HP)"
+          "name": "1.5 BlueHDi 8AT FWD (130 HP)",
+          "cc": "1499"
         }
       ]
     },
@@ -3217,7 +3220,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "BlueHDi 110 6MT"
+          "name": "BlueHDi 110 6MT",
+          "cc": "1499"
         }
       ],
       "BlueHDi 120": [
@@ -3228,7 +3232,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "BlueHDi 120 6AT"
+          "name": "BlueHDi 120 6AT",
+          "cc": "1499"
         }
       ],
       "PureTech 110": [
@@ -3239,7 +3244,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "PureTech 110 6MT"
+          "name": "PureTech 110 6MT",
+          "cc": "1199"
         }
       ],
       "Puretech 130": [
@@ -3250,7 +3256,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "Puretech 130 6AT"
+          "name": "Puretech 130 6AT",
+          "cc": "1199"
         }
       ]
     },
@@ -4457,7 +4464,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "BlueHDI 6MT Start&Stop (110 HP)"
+          "name": "BlueHDI 6MT Start&Stop (110 HP)",
+          "cc": "1499"
         }
       ],
       "BlueHDi 130": [
@@ -4465,7 +4473,8 @@
           "fuel": "Diesel",
           "y0": "2023",
           "euro": "Euro 6",
-          "name": "BlueHDi 130 Start & Stop 8AT"
+          "name": "BlueHDi 130 Start & Stop 8AT",
+          "cc": "1499"
         }
       ],
       "PureTech": [
@@ -4478,7 +4487,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "PureTech 6MT Start&Stop (100 HP)"
+          "name": "PureTech 6MT Start&Stop (100 HP)",
+          "cc": "1199"
         },
         {
           "hp": "130",
@@ -4489,7 +4499,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "PureTech 6MT Start&Stop (130 HP)"
+          "name": "PureTech 6MT Start&Stop (130 HP)",
+          "cc": "1199"
         },
         {
           "hp": "130",
@@ -4500,7 +4511,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "PureTech 8AT Start&Stop (130 HP)"
+          "name": "PureTech 8AT Start&Stop (130 HP)",
+          "cc": "1199"
         },
         {
           "hp": "130",
@@ -4511,7 +4523,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "PureTech 8AT Start&Stop (130 HP)"
+          "name": "PureTech 8AT Start&Stop (130 HP)",
+          "cc": "1199"
         },
         {
           "hp": "155",
@@ -4522,7 +4535,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "PureTech 8AT Start&Stop (155 HP)"
+          "name": "PureTech 8AT Start&Stop (155 HP)",
+          "cc": "1199"
         }
       ],
       "PureTech 100": [
@@ -4530,7 +4544,8 @@
           "fuel": "Gasoline",
           "y0": "2023",
           "euro": "Euro 6",
-          "name": "PureTech 100 Start & Stop 6MT"
+          "name": "PureTech 100 Start & Stop 6MT",
+          "cc": "1199"
         }
       ],
       "PureTech 130": [
@@ -4538,7 +4553,8 @@
           "fuel": "Gasoline",
           "y0": "2023",
           "euro": "Euro 6",
-          "name": "PureTech 130 8AT"
+          "name": "PureTech 130 8AT",
+          "cc": "1199"
         }
       ]
     },
@@ -9312,6 +9328,186 @@
       ]
     }
   },
+  "DS": {
+    "Mk1 (1974-1976)": {
+      "2.3L": [
+        {
+          "name": "2.3 (117 HP)",
+          "hp": "117",
+          "cc": "2347",
+          "tq": "183",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Manual, 5 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1974",
+          "y1": "1976",
+          "euro": "Non-Euro",
+          "top": "179"
+        },
+        {
+          "name": "2.3 (132 HP)",
+          "hp": "132",
+          "cc": "2347",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Manual, 5 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1974",
+          "y1": "1976",
+          "euro": "Non-Euro",
+          "top": "188"
+        }
+      ]
+    },
+    "Mk2 (1973-1975)": {
+      "2.3L": [
+        {
+          "name": "2.3L 5MT (117 HP)",
+          "hp": "117",
+          "cc": "2347",
+          "tq": "183",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1973",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "179"
+        },
+        {
+          "name": "2.3L 5MT (132 HP)",
+          "hp": "132",
+          "cc": "2347",
+          "tq": "195",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1973",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "188"
+        }
+      ]
+    },
+    "Mk3 (1968-1971)": {
+      "2.2L": [
+        {
+          "name": "2.2L 4AT (106 HP)",
+          "hp": "106",
+          "cc": "2175",
+          "tq": "167",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1971",
+          "euro": "Non-Euro",
+          "comb": "12.6",
+          "top": "161",
+          "acc": "14"
+        },
+        {
+          "name": "2.2L 4MT (106 HP)",
+          "hp": "106",
+          "cc": "2175",
+          "tq": "167",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1971",
+          "euro": "Non-Euro",
+          "comb": "11.7",
+          "top": "177",
+          "acc": "13.3"
+        }
+      ]
+    },
+    "Mk4 (1968-1975)": {
+      "2.2L": [
+        {
+          "name": "2.2 (101 HP)",
+          "hp": "101",
+          "cc": "2175",
+          "tq": "164",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Manual, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "175"
+        },
+        {
+          "name": "2.2 (107 HP)",
+          "hp": "107",
+          "cc": "2175",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "178"
+        },
+        {
+          "name": "2.2 (127 HP)",
+          "hp": "127",
+          "cc": "2175",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Manual, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "188",
+          "acc": "11.2"
+        }
+      ]
+    },
+    "Mk5 (1958-1973)": {
+      "1.9L": [
+        {
+          "name": "1.9",
+          "hp": "71",
+          "cc": "1911",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Sequential, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1958",
+          "y1": "1973",
+          "euro": "Non-Euro",
+          "top": "140"
+        }
+      ]
+    },
+    "Mk6 (1955-1975)": {
+      "1.9L": [
+        {
+          "name": "1.9",
+          "hp": "71",
+          "cc": "1911",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Sequential, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1955",
+          "y1": "1975",
+          "euro": "Non-Euro",
+          "top": "140",
+          "acc": "21.2"
+        }
+      ]
+    }
+  },
   "DS3": {
     "Mk1 (2009-2014)": {
       "1.2 VTi": [
@@ -10218,6 +10414,124 @@
       ]
     }
   },
+  "GS": {
+    "Mk1 (1970-1986)": {
+      "1.2L": [
+        {
+          "name": "1.2L (60 HP)",
+          "fuel": "Gasoline",
+          "cc": "1220",
+          "hp": "60",
+          "kw": "44",
+          "tq": "87",
+          "cyl": "H4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1970",
+          "y1": "1986",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "GSA": {
+    "Mk1 (1979-1986)": {
+      "1.1L": [
+        {
+          "name": "1.1L 4MT FWD (56 HP)",
+          "hp": "56",
+          "cc": "1129",
+          "tq": "79",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1979",
+          "y1": "1986",
+          "euro": "Non-Euro",
+          "comb": "7.8",
+          "top": "148",
+          "acc": "17.9"
+        }
+      ],
+      "1.3L": [
+        {
+          "name": "1.3L 4MT FWD (65 HP)",
+          "hp": "65",
+          "cc": "1299",
+          "tq": "94",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1979",
+          "y1": "1986",
+          "euro": "Non-Euro",
+          "comb": "7.7",
+          "top": "160",
+          "acc": "14.2"
+        }
+      ]
+    }
+  },
+  "Jumper": {
+    "Mk3 (2014+)": {
+      "2.2 BlueHDi": [
+        {
+          "name": "2.2 BlueHDi (140 HP)",
+          "fuel": "Diesel",
+          "cc": "2179",
+          "hp": "140",
+          "kw": "103",
+          "tq": "340",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2014",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
+  "Jumpy": {
+    "Mk3 (2016+)": {
+      "2.0 BlueHDi": [
+        {
+          "name": "2.0 BlueHDi (150 HP)",
+          "fuel": "Diesel",
+          "cc": "1997",
+          "hp": "150",
+          "kw": "110",
+          "tq": "370",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
+  "Mehari": {
+    "Mk1 (1968-1988)": {
+      "0.6L": [
+        {
+          "name": "0.6L (29 HP)",
+          "fuel": "Gasoline",
+          "cc": "602",
+          "hp": "29",
+          "kw": "21",
+          "tq": "39",
+          "cyl": "H2",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1968",
+          "y1": "1988",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Nemo": {
     "Mk1 (2008-2015)": {
       "1.4 HDi": [
@@ -10557,6 +10871,25 @@
           "tank": "45.0",
           "fsys": "Multipoint Injection",
           "name": "1.6i 5MT FWD (120 HP)"
+        }
+      ]
+    }
+  },
+  "SpaceTourer": {
+    "Mk1 (2016+)": {
+      "2.0 BlueHDi": [
+        {
+          "name": "2.0 BlueHDi (150 HP)",
+          "fuel": "Diesel",
+          "cc": "1997",
+          "hp": "150",
+          "kw": "110",
+          "tq": "370",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "euro": "Euro 6"
         }
       ]
     }

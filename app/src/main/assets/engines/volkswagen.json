@@ -601,7 +601,8 @@
           "euro": "Euro 6",
           "top": "209",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 4MOTION 8AT AWD (268 HP)"
+          "name": "2.0L TSI 4MOTION 8AT AWD (268 HP)",
+          "cc": "1984"
         },
         {
           "hp": "268",
@@ -671,7 +672,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "tank": "65.9",
-          "name": "2.0L TSI 7AT AWD (304 HP)"
+          "name": "2.0L TSI 7AT AWD (304 HP)",
+          "cc": "1984"
         }
       ],
       "2.0L": [
@@ -685,7 +687,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (218 HP)"
+          "name": "2.0L 8AT AWD (218 HP)",
+          "cc": "2000"
         }
       ]
     }
@@ -3073,7 +3076,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "TDI (74 HP)"
+          "name": "TDI (74 HP)",
+          "cc": "1968"
         },
         {
           "hp": "120",
@@ -3082,7 +3086,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "TDI (120 HP)"
+          "name": "TDI (120 HP)",
+          "cc": "1968"
         }
       ],
       "TSI": [
@@ -3093,7 +3098,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "TSI (114 HP)"
+          "name": "TSI (114 HP)",
+          "cc": "1498"
         }
       ]
     },
@@ -3941,6 +3947,25 @@
       ]
     }
   },
+  "Crafter": {
+    "Mk2 (2017+)": {
+      "2.0 TDI": [
+        {
+          "name": "2.0 TDI (140 HP)",
+          "fuel": "Diesel",
+          "cc": "1968",
+          "hp": "140",
+          "kw": "103",
+          "tq": "340",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "Derby": {
     "Mk1 (1977-1981)": {
       "1.1L": [
@@ -4530,7 +4555,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI SCR 7AT (200 HP)"
+          "name": "2.0L TDI SCR 7AT (200 HP)",
+          "cc": "1968"
         }
       ],
       "2.0 TSI": [
@@ -4660,7 +4686,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "eTSI 7AT"
+          "name": "eTSI 7AT",
+          "cc": "1498"
         }
       ]
     },
@@ -11798,6 +11825,26 @@
       ]
     }
   },
+  "Iltis": {
+    "Mk1 (1978-1988)": {
+      "1.7L": [
+        {
+          "name": "1.7L (75 HP)",
+          "fuel": "Gasoline",
+          "cc": "1714",
+          "hp": "75",
+          "kw": "55",
+          "tq": "135",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1978",
+          "y1": "1988",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Jetta": {
     "Mk7 (2018+)": {
       "1.4L": [
@@ -11869,7 +11916,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "1.5L 8AT FWD (160 HP)"
+          "name": "1.5L 8AT FWD (160 HP)",
+          "cc": "1498"
         }
       ],
       "1.8L": [
@@ -11961,7 +12009,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.0L 8AT FWD (231 hp)"
+          "name": "2.0L 8AT FWD (231 hp)",
+          "cc": "1984"
         }
       ]
     },
@@ -12668,6 +12717,26 @@
           "tank": "54.9",
           "fsys": "Direct Injection",
           "name": "2.0L TFSI 6MT FWD (200 HP)"
+        }
+      ]
+    }
+  },
+  "Karmann Ghia": {
+    "Mk1 (1955-1974)": {
+      "1.6L": [
+        {
+          "name": "1.6L (50 HP)",
+          "fuel": "Gasoline",
+          "cc": "1584",
+          "hp": "50",
+          "kw": "37",
+          "tq": "106",
+          "cyl": "H4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1955",
+          "y1": "1974",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -13815,12 +13884,13 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L eTSI MHEV 48V (150 HP)"
+          "name": "1.5L eTSI MHEV 48V (150 HP)",
+          "cc": "1500"
         }
       ],
       "19.7 KWh PHEV": [
         {
-          "fuel": "Plug-In Hybrid",
+          "fuel": "Electric",
           "y0": "2024",
           "euro": "Euro 6",
           "tank": "45.0",
@@ -13838,7 +13908,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI FWD (122 HP)"
+          "name": "2.0L TDI FWD (122 HP)",
+          "cc": "1968"
         },
         {
           "hp": "150",
@@ -13849,7 +13920,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI FWD (150 HP)"
+          "name": "2.0L TDI FWD (150 HP)",
+          "cc": "1968"
         },
         {
           "hp": "193",
@@ -13860,7 +13932,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 4MOTION AWD (193 HP)"
+          "name": "2.0L TDI 4MOTION AWD (193 HP)",
+          "cc": "1968"
         }
       ],
       "2.0 TSI": [
@@ -13873,7 +13946,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI FWD (204 HP)"
+          "name": "2.0L TSI FWD (204 HP)",
+          "cc": "1984"
         },
         {
           "hp": "265",
@@ -13884,7 +13958,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 4MOTION AWD (265 HP)"
+          "name": "2.0L TSI 4MOTION AWD (265 HP)",
+          "cc": "1984"
         }
       ]
     },
@@ -14677,7 +14752,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L TSI 6AT FWD (174 HP)"
+          "name": "2.0L TSI 6AT FWD (174 HP)",
+          "cc": "1984"
         },
         {
           "hp": "220",
@@ -22996,7 +23072,8 @@
           "co2": "135",
           "top": "209",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 4MOTION 8AT"
+          "name": "2.0L TDI 4MOTION 8AT",
+          "cc": "1968"
         },
         {
           "hp": "190",
@@ -23053,7 +23130,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 8AT (184 HP)"
+          "name": "2.0L TSI 8AT (184 HP)",
+          "cc": "1984"
         },
         {
           "hp": "320",
@@ -23062,7 +23140,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 8AT (320 HP)"
+          "name": "2.0L TSI 8AT (320 HP)",
+          "cc": "1984"
         }
       ]
     },

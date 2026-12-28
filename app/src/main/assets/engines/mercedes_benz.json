@@ -1312,6 +1312,26 @@
       ]
     }
   },
+  "AMG GT": {
+    "C190 (2015-2023)": {
+      "4.0 V8 Biturbo": [
+        {
+          "name": "4.0 V8 Biturbo (510 HP)",
+          "fuel": "Gasoline",
+          "cc": "3982",
+          "hp": "510",
+          "kw": "375",
+          "tq": "650",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "y1": "2023",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "B-Class": {
     "W247 (2018+)": {
       "B 180": [
@@ -1328,7 +1348,8 @@
           "comb": "5.6",
           "co2": "128",
           "fsys": "Direct Injection",
-          "name": "B 180 7AT FWD (136 HP)"
+          "name": "B 180 7AT FWD (136 HP)",
+          "cc": "1598"
         }
       ],
       "B 180d": [
@@ -1399,7 +1420,8 @@
           "comb": "5.6",
           "co2": "129",
           "fsys": "Direct Injection",
-          "name": "B 200 7AT FWD (163 HP)"
+          "name": "B 200 7AT FWD (163 HP)",
+          "cc": "1332"
         }
       ],
       "B 200 d": [
@@ -1497,7 +1519,8 @@
           "top": "233",
           "acc": "7.2",
           "fsys": "Common Rail",
-          "name": "B 220d 8AT FWD (190 HP)"
+          "name": "B 220d 8AT FWD (190 HP)",
+          "cc": "1998"
         }
       ],
       "B 250": [
@@ -13396,7 +13419,7 @@
     "Mk1 (2021+)": {
       "350": [
         {
-          "fuel": "Plug-In Hybrid",
+          "fuel": "Electric",
           "drv": "All Wheel Drive",
           "y0": "2022",
           "euro": "Euro 6",
@@ -13416,7 +13439,7 @@
       ],
       "350+": [
         {
-          "fuel": "Plug-In Hybrid",
+          "fuel": "Electric",
           "drv": "Rear Wheel Drive",
           "y0": "2022",
           "euro": "Euro 6",
@@ -13426,7 +13449,7 @@
       ],
       "500": [
         {
-          "fuel": "Plug-In Hybrid",
+          "fuel": "Electric",
           "drv": "All Wheel Drive",
           "y0": "2022",
           "euro": "Euro 6",
@@ -13550,7 +13573,8 @@
           "co2": "253",
           "tank": "96.1",
           "fsys": "Turbocharged Common Rail Direct Injection",
-          "name": "G 400 d 9AT (330 HP)"
+          "name": "G 400 d 9AT (330 HP)",
+          "cc": "2998"
         }
       ],
       "G 450d": [
@@ -18055,7 +18079,8 @@
           "acc": "5.4",
           "tank": "90.1",
           "fsys": "Direct Injection",
-          "name": "580 V8 4MATIC 9AT AWD (489 HP)"
+          "name": "580 V8 4MATIC 9AT AWD (489 HP)",
+          "cc": "3996"
         }
       ],
       "600 4.0L": [
@@ -18070,7 +18095,8 @@
           "euro": "Euro 6",
           "top": "249",
           "acc": "4.9",
-          "name": "600 4.0L V8 AWD (550 HP)"
+          "name": "600 4.0L V8 AWD (550 HP)",
+          "fuel": "Gasoline"
         }
       ]
     },
@@ -18142,6 +18168,26 @@
           "acc": "5.3",
           "fsys": "Turbocharged Direct Injection",
           "name": "500 4MATIC 9AT AWD (455 HP)"
+        }
+      ]
+    }
+  },
+  "M-Class": {
+    "W164 (2005-2011)": {
+      "ML 320 CDI": [
+        {
+          "name": "ML 320 CDI (224 HP)",
+          "fuel": "Diesel",
+          "cc": "2987",
+          "hp": "224",
+          "kw": "165",
+          "tq": "510",
+          "cyl": "V6",
+          "gb": "7-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2005",
+          "y1": "2011",
+          "euro": "Euro 4"
         }
       ]
     }
@@ -22413,7 +22459,8 @@
           "euro": "Euro 6",
           "tank": "73.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "200 6MT RWD (166 HP)"
+          "name": "200 6MT RWD (166 HP)",
+          "cc": "1598"
         }
       ],
       "220d": [

@@ -14,6 +14,34 @@
       ]
     }
   },
+  "#3": {
+    "Mk1 (2023+)": {
+      "66 KWh": [
+        {
+          "name": "66 KWh AWD (428 HP)",
+          "hp": "428",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "top": "180",
+          "acc": "3.7"
+        },
+        {
+          "name": "66 KWh RWD (272 HP)",
+          "hp": "272",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "top": "180",
+          "acc": "5.8"
+        }
+      ]
+    }
+  },
   "Forfour": {
     "Mk2 (2014+)": {
       "0.9L": [

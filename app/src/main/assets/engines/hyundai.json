@@ -1392,7 +1392,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.6L GDI 6AT (139 HP)"
+          "name": "1.6L GDI 6AT (139 HP)",
+          "cc": "1600"
         }
       ],
       "1.6 Turbo": [
@@ -1403,7 +1404,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection Naturally Aspirated",
-          "name": "1.6L Turbo"
+          "name": "1.6L Turbo",
+          "cc": "1600"
         }
       ],
       "1.6L": [
@@ -1414,7 +1416,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection Naturally Aspirated",
-          "name": "1.6L"
+          "name": "1.6L",
+          "cc": "1591"
         }
       ],
       "2.0 MPI": [
@@ -1479,7 +1482,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L"
+          "name": "2.0L",
+          "cc": "1975"
         }
       ]
     },
@@ -2394,6 +2398,26 @@
       ]
     }
   },
+  "Galloper": {
+    "Mk2 (1998-2003)": {
+      "2.5 TD": [
+        {
+          "name": "2.5 TD (99 HP)",
+          "fuel": "Diesel",
+          "cc": "2476",
+          "hp": "99",
+          "kw": "73",
+          "tq": "235",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1998",
+          "y1": "2003",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "Genesis": {
     "Mk2 (2013-2016)": {
       "2.0L": [
@@ -3074,6 +3098,46 @@
           "acc": "7.8",
           "fsys": "Electronic Injection",
           "name": "3.3L V6 5AT FWD (235 HP)"
+        }
+      ]
+    }
+  },
+  "H-1": {
+    "TQ (2008-2021)": {
+      "2.5 CRDi": [
+        {
+          "name": "2.5 CRDi (170 HP)",
+          "fuel": "Diesel",
+          "cc": "2497",
+          "hp": "170",
+          "kw": "125",
+          "tq": "441",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2021",
+          "euro": "Euro 4"
+        }
+      ]
+    }
+  },
+  "H-100": {
+    "Mk1 (1993-2004)": {
+      "2.5 D": [
+        {
+          "name": "2.5 D (80 HP)",
+          "fuel": "Diesel",
+          "cc": "2476",
+          "hp": "80",
+          "kw": "59",
+          "tq": "168",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1993",
+          "y1": "2004",
+          "euro": "Euro 1"
         }
       ]
     }
@@ -3948,7 +4012,8 @@
           "y0": "2018",
           "y1": "2020",
           "euro": "Euro 6",
-          "name": "1.2L 5MT FWD (75 HP)"
+          "name": "1.2L 5MT FWD (75 HP)",
+          "cc": "1248"
         }
       ],
       "1.4 CRDi": [
@@ -4122,7 +4187,8 @@
           "top": "230",
           "acc": "6.7",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.6L T-GDi 6MT (204 HP)"
+          "name": "1.6L T-GDi 6MT (204 HP)",
+          "cc": "1600"
         }
       ]
     },
@@ -5250,7 +5316,8 @@
           "top": "200",
           "acc": "10.4",
           "fsys": "Common Rail",
-          "name": "1.6L Smartstream 7AT FWD (136 HP)"
+          "name": "1.6L Smartstream 7AT FWD (136 HP)",
+          "cc": "1598"
         }
       ],
       "2.0 T-GDI": [
@@ -5266,7 +5333,8 @@
           "euro": "Euro 6",
           "top": "249",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L T-GDI 6MT (250 HP)"
+          "name": "2.0L T-GDI 6MT (250 HP)",
+          "cc": "1995"
         },
         {
           "hp": "250",
@@ -5327,7 +5395,8 @@
           "top": "249",
           "acc": "5.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "Performance 2.0L T-GDI 6MT (280 HP)"
+          "name": "Performance 2.0L T-GDI 6MT (280 HP)",
+          "cc": "2000"
         },
         {
           "hp": "280",
@@ -5342,7 +5411,8 @@
           "top": "249",
           "acc": "5.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "Performance 2.0L T-GDI 8AT (280 HP)"
+          "name": "Performance 2.0L T-GDI 8AT (280 HP)",
+          "cc": "2000"
         }
       ]
     },
@@ -7657,7 +7727,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.6L 8AT FWD (192 HP)"
+          "name": "1.6L 8AT FWD (192 HP)",
+          "cc": "1591"
         }
       ],
       "2.0 Atkinson": [
@@ -7672,7 +7743,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L Atkinson IVT AWD (149 HP)"
+          "name": "2.0L Atkinson IVT AWD (149 HP)",
+          "cc": "2000"
         }
       ],
       "2.0 T-GDi": [
@@ -7706,7 +7778,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L CVT (147 HP)"
+          "name": "2.0L CVT (147 HP)",
+          "cc": "2000"
         }
       ],
       "39.2 kWh": [
@@ -7785,7 +7858,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "N Line 1.6L 7AT (195 HP)"
+          "name": "N Line 1.6L 7AT (195 HP)",
+          "cc": "1600"
         }
       ],
       "Performance 48.6-kWh": [
@@ -8586,7 +8660,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Turbocharge Common Rail",
-          "name": "2.2L CRDi 8AT AWD (190 HP)"
+          "name": "2.2L CRDi 8AT AWD (190 HP)",
+          "cc": "2199"
         },
         {
           "hp": "200",
@@ -9593,6 +9668,26 @@
           "tank": "65.1",
           "fsys": "Multipoint Injection",
           "name": "2.7i 4AT AWD (179 HP)"
+        }
+      ]
+    }
+  },
+  "Santamo": {
+    "Mk1 (1998-2002)": {
+      "2.0 16V": [
+        {
+          "name": "2.0 16V (139 HP)",
+          "fuel": "Gasoline",
+          "cc": "1997",
+          "hp": "139",
+          "kw": "102",
+          "tq": "180",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2002",
+          "euro": "Euro 2"
         }
       ]
     }
@@ -10863,6 +10958,104 @@
       ]
     }
   },
+  "Staria": {
+    "Mk1 (2021+)": {
+      "1.6 T-GDI FHEV": [
+        {
+          "name": "1.6L T-GDI FHEV 6AT FWD (225 HP) 7 Seat",
+          "hp": "160",
+          "cc": "1598",
+          "tq": "265",
+          "fuel": "Hybrid Gasoline",
+          "cyl": "L4",
+          "gb": "6-automatic speed",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.6",
+          "top": "167",
+          "acc": "10.2"
+        },
+        {
+          "name": "1.6L T-GDI FHEV 6AT FWD (225 HP) 9 Seat",
+          "hp": "160",
+          "cc": "1598",
+          "tq": "265",
+          "fuel": "Hybrid Gasoline",
+          "cyl": "L4",
+          "gb": "6-automatic speed",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.6",
+          "top": "167",
+          "acc": "10.2"
+        }
+      ],
+      "2.2 CRDi": [
+        {
+          "name": "2.2L CRDi 8AT AWD (177 HP) 7 Seat",
+          "hp": "177",
+          "cc": "2199",
+          "tq": "430",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-automatic speed",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "8.9",
+          "top": "185",
+          "acc": "13.5"
+        },
+        {
+          "name": "2.2L CRDi 8AT FWD (177 HP) 7 Seat",
+          "hp": "177",
+          "cc": "2199",
+          "tq": "430",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-automatic speed",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "8.5",
+          "top": "185",
+          "acc": "12.4"
+        }
+      ],
+      "2.2 CRDi VGT": [
+        {
+          "name": "2.2L CRDi VGT 8AT AWD (177 HP) 8 Seat",
+          "hp": "177",
+          "cc": "2199",
+          "tq": "430",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-automatic speed",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "8.2"
+        }
+      ],
+      "3.5 V6 Smartstream": [
+        {
+          "name": "3.5L V6 Smartstream MPi 8AT FWD (272 HP)",
+          "hp": "272",
+          "cc": "3470",
+          "tq": "331",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "8-automatic speed",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "10.5"
+        }
+      ]
+    }
+  },
   "Terracan": {
     "Mk1 (2001-2007)": {
       "2.9 CRDi": [
@@ -11383,7 +11576,7 @@
           "hp": "134",
           "kw": "98.6",
           "tq": "300",
-          "fuel": "Ethanol",
+          "fuel": "Electric",
           "gb": "1-Speed Automatic",
           "drv": "Front Wheel Drive",
           "y0": "2016",

@@ -641,7 +641,8 @@
           "top": "323",
           "acc": "3.9",
           "fsys": "Direct Injection",
-          "name": "5.2L V10 6AT AWD (570 HP)"
+          "name": "5.2L V10 6AT AWD (570 HP)",
+          "fuel": "Gasoline"
         },
         {
           "hp": "570",

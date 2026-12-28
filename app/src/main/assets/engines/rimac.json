@@ -1,4 +1,22 @@
 {
+  "Concept One": {
+    "Mk1 (2013-2016)": {
+      "EV AWD": [
+        {
+          "name": "Electric Quad-Motor 90 kWh (1224 HP)",
+          "fuel": "Electric",
+          "hp": "1224",
+          "kw": "900",
+          "tq": "1600",
+          "gb": "Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2013",
+          "y1": "2016",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Nevera": {
     "Mk1 (2021+)": {
       "120 KWh": [

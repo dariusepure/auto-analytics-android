@@ -784,6 +784,46 @@
       ]
     }
   },
+  "Arena": {
+    "Mk1 (1997-2001)": {
+      "1.9 D": [
+        {
+          "name": "1.9 D (60 HP)",
+          "fuel": "Diesel",
+          "cc": "1870",
+          "hp": "60",
+          "kw": "44",
+          "tq": "118",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1997",
+          "y1": "2001",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "Ascona": {
+    "C (1981-1988)": {
+      "1.6L": [
+        {
+          "name": "1.6L (75 HP)",
+          "fuel": "Gasoline",
+          "cc": "1598",
+          "hp": "75",
+          "kw": "55",
+          "tq": "123",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1981",
+          "y1": "1988",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Astra": {
     "L (2021+)": {
       "1.2 Turbo": [
@@ -913,7 +953,8 @@
           "fuel": "Diesel",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "165 KW (225 HP)"
+          "name": "165 KW (225 HP)",
+          "cc": "1998"
         }
       ],
       "54 KWh": [
@@ -934,7 +975,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "6MT (110 HP)"
+          "name": "6MT (110 HP)",
+          "cc": "1398"
         },
         {
           "hp": "130",
@@ -944,7 +986,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "6MT (130 HP)"
+          "name": "6MT (130 HP)",
+          "cc": "1598"
         },
         {
           "hp": "225",
@@ -955,7 +998,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6MT (225 HP)"
+          "name": "6MT (225 HP)",
+          "cc": "1998"
         }
       ]
     },
@@ -7491,7 +7535,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "48V (100 HP)"
+          "name": "48V (100 HP)",
+          "cc": "1398"
         }
       ]
     },
@@ -9559,7 +9604,8 @@
           "hwy": "4.2",
           "co2": "109",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L Turbo 6MT (110 HP)"
+          "name": "1.2L Turbo 6MT (110 HP)",
+          "cc": "1200"
         },
         {
           "hp": "130",
@@ -9576,7 +9622,8 @@
           "hwy": "4.5",
           "co2": "113",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L Turbo 6AT (130 HP)"
+          "name": "1.2L Turbo 6AT (130 HP)",
+          "cc": "1200"
         },
         {
           "hp": "130",
@@ -9593,7 +9640,8 @@
           "hwy": "4.2",
           "co2": "109",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L Turbo 6MT (130 HP)"
+          "name": "1.2L Turbo 6MT (130 HP)",
+          "cc": "1200"
         }
       ],
       "1.2L": [
@@ -9633,7 +9681,8 @@
           "hwy": "4.2",
           "co2": "107",
           "fsys": "Direct Injection",
-          "name": "1.2L 5MT (83 HP)"
+          "name": "1.2L 5MT (83 HP)",
+          "cc": "1199"
         },
         {
           "hp": "110",
@@ -9694,7 +9743,8 @@
           "hwy": "3.7",
           "co2": "94",
           "fsys": "Common Rail",
-          "name": "1.5L 6MT (110 HP)"
+          "name": "1.5L 6MT (110 HP)",
+          "cc": "1500"
         },
         {
           "hp": "120",
@@ -9711,7 +9761,8 @@
           "hwy": "3.8",
           "co2": "103",
           "fsys": "Common Rail",
-          "name": "1.5L 6AT (120 HP)"
+          "name": "1.5L 6AT (120 HP)",
+          "cc": "1500"
         }
       ],
       "1.6 ECOTEC": [
@@ -9795,7 +9846,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L MHEV 6AT (100 HP)"
+          "name": "1.2L MHEV 6AT (100 HP)",
+          "cc": "1200"
         }
       ],
       "1.2 Turbo": [
@@ -9807,7 +9859,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L Turbo Hybrid (136 HP)"
+          "name": "1.2L Turbo Hybrid (136 HP)",
+          "cc": "1200"
         }
       ]
     },
@@ -10187,7 +10240,8 @@
           "top": "235",
           "acc": "6.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "GSe 1.6L AWD (300 HP)"
+          "name": "GSe 1.6L AWD (300 HP)",
+          "cc": "1600"
         }
       ]
     },
@@ -14932,6 +14986,26 @@
       ]
     }
   },
+  "Movano": {
+    "B (2010-2021)": {
+      "2.3 CDTI": [
+        {
+          "name": "2.3 CDTI (135 HP)",
+          "fuel": "Diesel",
+          "cc": "2299",
+          "hp": "135",
+          "kw": "99",
+          "tq": "360",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2021",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
   "Omega": {
     "B (1994-2003)": {
       "2.0 16V": [
@@ -19145,6 +19219,25 @@
           "tank": "60.9",
           "fsys": "Multipoint Injection",
           "name": "2.5i V6 5MT FWD (170 HP)"
+        }
+      ]
+    }
+  },
+  "Vivaro": {
+    "C (2019+)": {
+      "2.0 Diesel": [
+        {
+          "name": "2.0 Diesel (145 HP)",
+          "fuel": "Diesel",
+          "cc": "1997",
+          "hp": "145",
+          "kw": "107",
+          "tq": "340",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6"
         }
       ]
     }

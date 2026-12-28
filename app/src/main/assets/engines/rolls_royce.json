@@ -140,7 +140,8 @@
           "top": "249",
           "acc": "4.8",
           "fsys": "Direct Injection",
-          "name": "6.75L V12 8AT AWD (571 HP)"
+          "name": "6.75L V12 8AT AWD (571 HP)",
+          "cc": "3996"
         }
       ],
       "Black Badge": [
@@ -159,7 +160,8 @@
           "top": "249",
           "acc": "4.7",
           "fsys": "Direct Injection",
-          "name": "Black Badge 6.75L V12 8AT (600 HP)"
+          "name": "Black Badge 6.75L V12 8AT (600 HP)",
+          "cc": "3996"
         }
       ]
     },

@@ -295,7 +295,8 @@
           "y0": "2023",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L VTEC CVT (200 HP)"
+          "name": "1.5L VTEC CVT (200 HP)",
+          "cc": "1500"
         }
       ],
       "2.0 VTEC": [
@@ -310,7 +311,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L VTEC 6MT FWD (324 HP)"
+          "name": "2.0L VTEC 6MT FWD (324 HP)",
+          "cc": "2000"
         }
       ]
     },
@@ -711,7 +713,8 @@
           "hwy": "9",
           "tank": "70.0",
           "fsys": "Direct Injection",
-          "name": "3.5L V6 10AT (290 HP)"
+          "name": "3.5L V6 10AT (290 HP)",
+          "cc": "3500"
         },
         {
           "hp": "290",
@@ -728,7 +731,8 @@
           "hwy": "9.4",
           "tank": "70.0",
           "fsys": "Direct Injection",
-          "name": "3.5L V6 10AT AWD (290 HP)"
+          "name": "3.5L V6 10AT AWD (290 HP)",
+          "cc": "3500"
         }
       ]
     },
@@ -1862,7 +1866,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 10AT (272 HP)"
+          "name": "2.0L 10AT (272 HP)",
+          "cc": "2000"
         }
       ],
       "2.4L": [
@@ -1876,7 +1881,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.4L 8AT (206 HP)"
+          "name": "2.4L 8AT (206 HP)",
+          "cc": "2400"
         }
       ],
       "3.0L": [
@@ -1888,7 +1894,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L 10AT"
+          "name": "3.0L 10AT",
+          "cc": "3000"
         }
       ],
       "3.5 V6": [
@@ -1902,7 +1909,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.5L V6 9AT AWD (290 HP)"
+          "name": "3.5L V6 9AT AWD (290 HP)",
+          "cc": "3500"
         }
       ]
     }
@@ -2033,6 +2041,26 @@
           "tank": "65.1",
           "fsys": "Multipoint Injection Naturally Aspirated",
           "name": "2.4L 16V 6MT FWD (203 HP)"
+        }
+      ]
+    }
+  },
+  "Vigor": {
+    "Mk1 (1991-1994)": {
+      "2.5L": [
+        {
+          "name": "2.5L (176 HP)",
+          "fuel": "Gasoline",
+          "cc": "2451",
+          "hp": "176",
+          "kw": "131",
+          "tq": "231",
+          "cyl": "L5",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1991",
+          "y1": "1994",
+          "euro": "Non-Euro"
         }
       ]
     }

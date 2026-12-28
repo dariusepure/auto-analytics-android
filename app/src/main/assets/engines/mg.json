@@ -110,6 +110,175 @@
       ]
     }
   },
+  "MG3": {
+    "Mk1 (2024+)": {
+      "1.5 Atkinson": [
+        {
+          "name": "1.5L Atkinson 3AT FWD (194 HP)",
+          "hp": "102",
+          "tq": "128",
+          "fuel": "Hybrid Gasoline",
+          "gb": "3-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2024",
+          "euro": "Euro 6",
+          "top": "171",
+          "acc": "8",
+          "cc": "1500"
+        }
+      ]
+    },
+    "Mk2 (2013-2018)": {
+      "1.3L": [
+        {
+          "name": "1.3L 5AT FWD (92 HP)",
+          "hp": "92",
+          "cc": "1343",
+          "tq": "118",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed semi-automatic (e-shift)",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "6.1",
+          "top": "172"
+        },
+        {
+          "name": "1.3L 5MT FWD (92 HP)",
+          "hp": "92",
+          "cc": "1343",
+          "tq": "118",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5 speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "5.9",
+          "top": "179"
+        }
+      ],
+      "1.5 VTi-TECH": [
+        {
+          "name": "1.5L VTi-TECH 5MT FWD (105 HP)",
+          "hp": "106",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5 speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "5.8",
+          "top": "174",
+          "acc": "10.9"
+        }
+      ],
+      "1.5L": [
+        {
+          "name": "1.5L 5AT FWD (106 HP)",
+          "hp": "106",
+          "cc": "1498",
+          "tq": "136",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed semi-automatic (e-shift)",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "6.2",
+          "top": "180"
+        },
+        {
+          "name": "1.5L 5MT FWD (106 HP)",
+          "hp": "106",
+          "cc": "1498",
+          "tq": "136",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5 speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "6",
+          "top": "182"
+        }
+      ]
+    }
+  },
+  "MG4": {
+    "Mk1 (2023+)": {
+      "435 HP": [
+        {
+          "name": "435 HP",
+          "hp": "435",
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "acc": "3.8"
+        }
+      ]
+    },
+    "Mk2 (2022+)": {
+      "51 KWh": [
+        {
+          "name": "51 KWh RWD (170 HP)",
+          "hp": "170",
+          "fuel": "Electric",
+          "gb": "1-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "top": "161",
+          "acc": "7.8"
+        }
+      ],
+      "64 KWh": [
+        {
+          "name": "64 KWh RWD (204 HP)",
+          "hp": "204",
+          "fuel": "Electric",
+          "gb": "1-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "top": "161",
+          "acc": "8"
+        }
+      ]
+    }
+  },
+  "MG5": {
+    "Mk1 (2021+)": {
+      "50.3 KWh": [
+        {
+          "name": "50.3 KWh",
+          "fuel": "Electric",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro"
+        }
+      ],
+      "61.1 KWh": [
+        {
+          "name": "61.1 KWh (154 HP)",
+          "hp": "154",
+          "fuel": "Electric",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "MG6": {
     "Mk1 (2011+)": {
       "1.8 TCI": [

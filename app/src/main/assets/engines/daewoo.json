@@ -1,4 +1,180 @@
 {
+  "Cielo": {
+    "Mk1 (1994-1997)": {
+      "1.5 CNG": [
+        {
+          "name": "1.5L CNG 5MT (71 HP)",
+          "hp": "71",
+          "cc": "1498",
+          "tq": "110",
+          "fuel": "Hybrid",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "8",
+          "top": "145",
+          "acc": "13"
+        }
+      ],
+      "1.5L": [
+        {
+          "name": "1.5L 4AT (90 HP)",
+          "hp": "90",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "7.7",
+          "top": "171",
+          "acc": "14.5"
+        },
+        {
+          "name": "1.5L 5MT (75 HP)",
+          "hp": "75",
+          "cc": "1498",
+          "tq": "124",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.3",
+          "top": "163",
+          "acc": "12.5"
+        },
+        {
+          "name": "1.5L 5MT (90 HP)",
+          "hp": "90",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.5",
+          "top": "170",
+          "acc": "12.2"
+        }
+      ]
+    },
+    "Mk2 (1994-1997)": {
+      "1.5L": [
+        {
+          "name": "1.5L 4AT (90 HP)",
+          "hp": "75",
+          "cc": "1498",
+          "tq": "124",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "7.9",
+          "top": "163",
+          "acc": "16"
+        },
+        {
+          "name": "1.5L 5MT (75 HP)",
+          "hp": "75",
+          "cc": "1498",
+          "tq": "124",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.3",
+          "top": "163",
+          "acc": "12.5"
+        },
+        {
+          "name": "1.5L 5MT (90 HP)",
+          "hp": "90",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.5",
+          "top": "170",
+          "acc": "12.2"
+        }
+      ]
+    },
+    "Mk3 (1994-1997)": {
+      "1.5L": [
+        {
+          "name": "1.5L 4AT (90 HP)",
+          "hp": "90",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "7.7",
+          "top": "171",
+          "acc": "14.5"
+        },
+        {
+          "name": "1.5L 5MT (75 HP)",
+          "hp": "75",
+          "cc": "1498",
+          "tq": "123",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.3",
+          "top": "163",
+          "acc": "12.5"
+        },
+        {
+          "name": "1.5L 5MT (90 HP)",
+          "hp": "90",
+          "cc": "1498",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "6.5",
+          "top": "171",
+          "acc": "12.2"
+        }
+      ]
+    }
+  },
   "Damas": {
     "Mk1 (2003-2011)": {
       "0.8 LPG": [
@@ -90,6 +266,129 @@
           "tank": "50.0",
           "fsys": "Multipoint Injection",
           "name": "2.0L 5MT FWD (105 HP)"
+        }
+      ]
+    }
+  },
+  "Evanda": {
+    "Mk1 (2004-2006)": {
+      "2.0L": [
+        {
+          "hp": "116",
+          "kw": "85",
+          "cc": "1998",
+          "tq": "178",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "city": "13",
+          "hwy": "7",
+          "top": "190",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "2.0L 5MT FWD (116 HP)"
+        },
+        {
+          "hp": "131",
+          "kw": "96",
+          "cc": "1998",
+          "tq": "181",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "comb": "8.8",
+          "city": "12.3",
+          "hwy": "6.8",
+          "top": "200",
+          "acc": "9.8",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "2.0L 5MT FWD (131 HP)"
+        },
+        {
+          "hp": "148",
+          "kw": "109",
+          "cc": "1998",
+          "tq": "192",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "city": "13",
+          "hwy": "8",
+          "top": "206",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "2.0L 5MT FWD (148 HP)"
+        }
+      ],
+      "2.5L": [
+        {
+          "hp": "155",
+          "kw": "114",
+          "cc": "2492",
+          "tq": "240",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "2.5L 4AT FWD (155 HP)"
+        }
+      ]
+    }
+  },
+  "Kalos": {
+    "T200 (2002-2005)": {
+      "1.4 16V": [
+        {
+          "name": "1.4 16V (94 HP)",
+          "fuel": "Gasoline",
+          "cc": "1399",
+          "hp": "94",
+          "kw": "69",
+          "tq": "130",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2002",
+          "y1": "2005",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
+  "Korando": {
+    "Mk2 (1999-2002)": {
+      "2.9 TD": [
+        {
+          "name": "2.9 TD (120 HP)",
+          "fuel": "Diesel",
+          "cc": "2874",
+          "hp": "120",
+          "kw": "88",
+          "tq": "250",
+          "cyl": "L5",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1999",
+          "y1": "2002",
+          "euro": "Euro 2"
         }
       ]
     }
@@ -593,6 +892,26 @@
       ]
     }
   },
+  "Lublin": {
+    "Mk3 (1999-2004)": {
+      "2.4 TD": [
+        {
+          "name": "2.4 TD (90 HP)",
+          "fuel": "Diesel",
+          "cc": "2417",
+          "hp": "90",
+          "kw": "66",
+          "tq": "195",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1999",
+          "y1": "2004",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "Magnus": {
     "Mk1 (2002-2006)": {
       "2.0L": [
@@ -870,6 +1189,46 @@
       ]
     }
   },
+  "Musso": {
+    "Mk1 (1999-2002)": {
+      "2.9 TD": [
+        {
+          "name": "2.9 TD (120 HP)",
+          "fuel": "Diesel",
+          "cc": "2874",
+          "hp": "120",
+          "kw": "88",
+          "tq": "250",
+          "cyl": "L5",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1999",
+          "y1": "2002",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "Nexia": {
+    "Mk1 (1995-1998)": {
+      "1.5 16V": [
+        {
+          "name": "1.5 16V (90 HP)",
+          "fuel": "Gasoline",
+          "cc": "1498",
+          "hp": "90",
+          "kw": "66",
+          "tq": "137",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "1998",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
   "Nubira": {
     "Mk1 (1997+)": {
       "1.6 16V": [
@@ -1066,6 +1425,172 @@
           "acc": "9",
           "fsys": "Electronic Injection",
           "name": "2.0L 5MT (133 HP)"
+        }
+      ]
+    }
+  },
+  "Rezzo": {
+    "Mk1 (2000-2005)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (105 HP)",
+          "fuel": "Gasoline",
+          "cc": "1598",
+          "hp": "105",
+          "kw": "77",
+          "tq": "142",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2000",
+          "y1": "2005",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
+  "Tacuma": {
+    "Mk1 (2004-2008)": {
+      "1.6L": [
+        {
+          "name": "1.6L 5MT FWD (107 HP)",
+          "hp": "107",
+          "cc": "1598",
+          "tq": "145",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "8",
+          "top": "167",
+          "acc": "12.2"
+        }
+      ],
+      "1.8L": [
+        {
+          "name": "1.8L 4AT FWD (101 HP)",
+          "hp": "101",
+          "cc": "1761",
+          "tq": "146",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "9.7",
+          "top": "159",
+          "acc": "15"
+        },
+        {
+          "name": "1.8L 5MT FWD (101 HP)",
+          "hp": "101",
+          "cc": "1761",
+          "tq": "146",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "9",
+          "top": "170",
+          "acc": "12"
+        }
+      ],
+      "2.0L": [
+        {
+          "name": "2.0L 4AT FWD (122 HP)",
+          "hp": "122",
+          "cc": "1998",
+          "tq": "178",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "9.7",
+          "top": "167",
+          "acc": "12"
+        },
+        {
+          "name": "2.0L 5MT FWD (122 HP)",
+          "hp": "122",
+          "cc": "1998",
+          "tq": "178",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "8.6",
+          "top": "180",
+          "acc": "10.3"
+        }
+      ]
+    },
+    "Mk2 (2000-2004)": {
+      "1.6L": [
+        {
+          "name": "1.6L 5MT FWD (105 HP)",
+          "hp": "105",
+          "cc": "1598",
+          "tq": "142",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "8.3",
+          "top": "167",
+          "acc": "11.8"
+        }
+      ],
+      "1.8L": [
+        {
+          "name": "1.8L 5MT FWD (101 HP)",
+          "hp": "101",
+          "cc": "1761",
+          "tq": "152",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "21.9",
+          "top": "180",
+          "acc": "12"
+        }
+      ],
+      "2.0L": [
+        {
+          "name": "2.0L 5MT FWD (127 HP)",
+          "hp": "128",
+          "cc": "1998",
+          "tq": "176",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "9",
+          "top": "180",
+          "acc": "10.5"
         }
       ]
     }

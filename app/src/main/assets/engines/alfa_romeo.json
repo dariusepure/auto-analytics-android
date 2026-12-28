@@ -3715,6 +3715,26 @@
       ]
     }
   },
+  "90": {
+    "Mk1 (1984-1987)": {
+      "2.0L": [
+        {
+          "name": "2.0L (128 HP)",
+          "fuel": "Gasoline",
+          "cc": "1962",
+          "hp": "128",
+          "kw": "94",
+          "tq": "175",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1984",
+          "y1": "1987",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Alfasud": {
     "Mk1 (1972+)": {
       "1.2L": [
@@ -6734,7 +6754,8 @@
           "top": "190",
           "acc": "10.4",
           "fsys": "Carburetor",
-          "name": "2.0L 5MT FWD (126 HP)"
+          "name": "2.0L 5MT FWD (126 HP)",
+          "cc": "1962"
         }
       ]
     }
@@ -6902,6 +6923,26 @@
       ]
     }
   },
+  "SZ": {
+    "Mk1 (1989-1991)": {
+      "3.0 V6": [
+        {
+          "name": "3.0 V6 (210 HP)",
+          "fuel": "Gasoline",
+          "cc": "2959",
+          "hp": "210",
+          "kw": "154",
+          "tq": "245",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1989",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Tonale": {
     "Mk1 (2022+)": {
       "1.5L": [
@@ -6914,7 +6955,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L 7AT (130 HP)"
+          "name": "1.5L 7AT (130 HP)",
+          "cc": "1500"
         }
       ]
     }

@@ -974,7 +974,8 @@
           "co2": "132",
           "top": "206",
           "acc": "8.8",
-          "name": "Cooper 1.5L 6MT (136 HP)"
+          "name": "Cooper 1.5L 6MT (136 HP)",
+          "cc": "1499"
         }
       ],
       "Cooper S": [
@@ -991,7 +992,8 @@
           "co2": "153",
           "top": "230",
           "acc": "7.1",
-          "name": "Cooper S 2.0L 6MT (178 HP)"
+          "name": "Cooper S 2.0L 6MT (178 HP)",
+          "cc": "1998"
         }
       ],
       "John Cooper": [
@@ -1008,7 +1010,8 @@
           "co2": "167",
           "acc": "6.6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "John Cooper Works 8AT (102 HP)"
+          "name": "John Cooper Works 8AT (102 HP)",
+          "cc": "1998"
         },
         {
           "hp": "178",
@@ -1023,7 +1026,8 @@
           "co2": "167",
           "acc": "6.6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "John Cooper Works 8AT (178 HP)"
+          "name": "John Cooper Works 8AT (178 HP)",
+          "cc": "1998"
         },
         {
           "hp": "231",
@@ -1038,7 +1042,8 @@
           "co2": "167",
           "acc": "6.6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "John Cooper Works 8AT (231 HP)"
+          "name": "John Cooper Works 8AT (231 HP)",
+          "cc": "1998"
         }
       ]
     },
@@ -4567,6 +4572,26 @@
           "acc": "13.8",
           "fsys": "Multipoint Injection",
           "name": "Cooper S 1.3L 4MT FWD (63 HP)"
+        }
+      ]
+    }
+  },
+  "One": {
+    "F56 (2014+)": {
+      "1.2 Turbo": [
+        {
+          "name": "1.2 Turbo (102 HP)",
+          "fuel": "Gasoline",
+          "cc": "1198",
+          "hp": "102",
+          "kw": "75",
+          "tq": "180",
+          "cyl": "L3",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2014",
+          "y1": "2021",
+          "euro": "Euro 5"
         }
       ]
     }

@@ -811,7 +811,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.0L 5MT"
+          "name": "1.0L 5MT",
+          "cc": "1000"
         },
         {
           "fuel": "Gasoline",
@@ -821,7 +822,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.0L 6MT"
+          "name": "1.0L 6MT",
+          "cc": "1000"
         }
       ],
       "1.6L": [
@@ -831,7 +833,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.6L Hybrid"
+          "name": "1.6L Hybrid",
+          "cc": "1597"
         }
       ]
     },
@@ -2064,7 +2067,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L MIVEC CVT"
+          "name": "1.5L MIVEC CVT",
+          "cc": "1500"
         }
       ]
     },
@@ -2087,7 +2091,8 @@
           "co2": "151",
           "tank": "62.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L T-MIVEC 6MT FWD (163 HP)"
+          "name": "1.5L T-MIVEC 6MT FWD (163 HP)",
+          "cc": "1500"
         },
         {
           "hp": "163",
@@ -2106,7 +2111,8 @@
           "co2": "159",
           "tank": "62.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L T-MIVEC CVT AWD (163 HP)"
+          "name": "1.5L T-MIVEC CVT AWD (163 HP)",
+          "cc": "1500"
         },
         {
           "hp": "163",
@@ -2125,7 +2131,8 @@
           "co2": "154",
           "tank": "62.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L T-MIVEC CVT FWD (163 HP)"
+          "name": "1.5L T-MIVEC CVT FWD (163 HP)",
+          "cc": "1500"
         }
       ]
     }
@@ -5273,6 +5280,26 @@
       ]
     }
   },
+  "Santamo": {
+    "Mk1 (1998-2002)": {
+      "2.0 16V": [
+        {
+          "name": "2.0 16V (139 HP)",
+          "fuel": "Gasoline",
+          "cc": "1997",
+          "hp": "139",
+          "kw": "102",
+          "tq": "180",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2002",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "Sigma": {
     "Mk1 (1991-1996)": {
       "3.0 V6": [
@@ -5545,6 +5572,26 @@
           "tank": "54.9",
           "fsys": "Direct Injection",
           "name": "1.9L DI-D 5MT FWD (102 HP)"
+        }
+      ]
+    }
+  },
+  "Space Wagon": {
+    "Mk3 (1998-2004)": {
+      "2.4 GDI": [
+        {
+          "name": "2.4 GDI (150 HP)",
+          "fuel": "Gasoline",
+          "cc": "2351",
+          "hp": "150",
+          "kw": "110",
+          "tq": "225",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2004",
+          "euro": "Euro 2"
         }
       ]
     }

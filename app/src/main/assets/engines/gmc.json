@@ -863,7 +863,8 @@
           "drv": "All Wheel Drive",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "Three-motor e4WD (1000 HP)"
+          "name": "Three-motor e4WD (1000 HP)",
+          "cc": "1398"
         }
       ]
     }
@@ -1173,7 +1174,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.7L V8 8AT (310 HP)"
+          "name": "2.7L V8 8AT (310 HP)",
+          "cc": "2700"
         }
       ],
       "5.3 V8": [
@@ -1208,7 +1210,8 @@
           "hwy": "10.7",
           "tank": "90.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "5.3L V8 VVT 8AT 2WD (355 HP) (5’ 8” box)"
+          "name": "5.3L V8 VVT 8AT 2WD (355 HP) (5’ 8” box)",
+          "cc": "5238"
         },
         {
           "hp": "420",
@@ -1225,7 +1228,8 @@
           "hwy": "11.8",
           "tank": "90.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "5.3L V8 VVT 8AT 4WD (355 HP) (6’ 6” box)"
+          "name": "5.3L V8 VVT 8AT 4WD (355 HP) (6’ 6” box)",
+          "cc": "5238"
         }
       ],
       "6.2 V8": [
@@ -1261,7 +1265,8 @@
           "hwy": "11.8",
           "tank": "90.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6.2L V8 VVT 10AT $4WD (420 HP) (6’ 6” box)"
+          "name": "6.2L V8 VVT 10AT $4WD (420 HP) (6’ 6” box)",
+          "cc": "6162"
         },
         {
           "hp": "420",
@@ -1277,7 +1282,8 @@
           "hwy": "11.2",
           "tank": "90.8",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6.2L V8 VVT 10AT 2WD (420 HP) (5’ 8” box)"
+          "name": "6.2L V8 VVT 10AT 2WD (420 HP) (5’ 8” box)",
+          "cc": "6162"
         },
         {
           "hp": "426",
@@ -1291,7 +1297,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Direct High-Pressure Fuel Injection With Dynamic Fuel Management",
-          "name": "6.2L V8 VVT DI 10 AT 2WD (426 HP) Short Box"
+          "name": "6.2L V8 VVT DI 10 AT 2WD (426 HP) Short Box",
+          "cc": "6162"
         },
         {
           "hp": "426",
@@ -1305,7 +1312,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Direct High-Pressure Fuel Injection With Dynamic Fuel Management",
-          "name": "6.2L V8 VVT DI 10 AT AWD (426 HP) Short Box"
+          "name": "6.2L V8 VVT DI 10 AT AWD (426 HP) Short Box",
+          "cc": "6162"
         },
         {
           "hp": "426",
@@ -1318,7 +1326,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Direct Injection",
-          "name": "6.2L V8 10AT RWD (426 HP)"
+          "name": "6.2L V8 10AT RWD (426 HP)",
+          "cc": "6162"
         }
       ],
       "6.6L": [
@@ -1327,7 +1336,9 @@
           "kw": "327.3",
           "y0": "2019",
           "euro": "Euro 6",
-          "name": "6.6L 10AT (445 HP)"
+          "name": "6.6L 10AT (445 HP)",
+          "fuel": "Gasoline",
+          "cc": "6600"
         }
       ],
       "755": [
@@ -1355,7 +1366,8 @@
           "euro": "Euro 6",
           "tank": "135.9",
           "fsys": "Direct Injection",
-          "name": "AT4X 6.6L V8 10AT AWD (406 HP)"
+          "name": "AT4X 6.6L V8 10AT AWD (406 HP)",
+          "cc": "6600"
         },
         {
           "hp": "476.5",
@@ -1369,7 +1381,8 @@
           "euro": "Euro 6",
           "tank": "135.9",
           "fsys": "Turbocharged Common Rail",
-          "name": "AT4X 6.6L Duramax V8 10AT AWD (476 HP)"
+          "name": "AT4X 6.6L Duramax V8 10AT AWD (476 HP)",
+          "cc": "6600"
         }
       ],
       "AT4X AEV": [
@@ -1385,7 +1398,8 @@
           "euro": "Euro 6",
           "tank": "135.9",
           "fsys": "Direct Injection",
-          "name": "AT4X AEV Edition 6.6L V8 10AT AWD (406 HP)"
+          "name": "AT4X AEV Edition 6.6L V8 10AT AWD (406 HP)",
+          "cc": "6600"
         },
         {
           "hp": "477",
@@ -1399,7 +1413,8 @@
           "euro": "Euro 6",
           "tank": "135.9",
           "fsys": "Turbocharged Common Rail",
-          "name": "AT4X AEV Edition 6.6L Duramax V8 10AT AWD (476 HP)"
+          "name": "AT4X AEV Edition 6.6L Duramax V8 10AT AWD (476 HP)",
+          "cc": "6600"
         }
       ]
     },
@@ -2041,6 +2056,46 @@
       ]
     }
   },
+  "Sonoma": {
+    "Mk2 (1994-2004)": {
+      "4.3 V6": [
+        {
+          "name": "4.3 V6 (190 HP)",
+          "fuel": "Gasoline",
+          "cc": "4300",
+          "hp": "190",
+          "kw": "142",
+          "tq": "339",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "1994",
+          "y1": "2004",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "Syclone": {
+    "Mk1 (1991)": {
+      "4.3 V6 Turbo": [
+        {
+          "name": "4.3 V6 Turbo (280 HP)",
+          "fuel": "Gasoline",
+          "cc": "4300",
+          "hp": "280",
+          "kw": "209",
+          "tq": "475",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "1991",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Terrain": {
     "Mk3 (2022+)": {
       "1.5L": [
@@ -2053,7 +2108,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L 9AT (170 HP)"
+          "name": "1.5L 9AT (170 HP)",
+          "cc": "1490"
         },
         {
           "hp": "175",
@@ -2372,6 +2428,26 @@
           "tank": "79.1",
           "fsys": "Direct Injection",
           "name": "3.6L V6 DOHC 6AT FWD (301 HP)"
+        }
+      ]
+    }
+  },
+  "Typhoon": {
+    "Mk1 (1992-1993)": {
+      "4.3i V6": [
+        {
+          "name": "4.3i V6 4AT AWD (283 HP)",
+          "hp": "289",
+          "cc": "4500",
+          "tq": "475",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "1992",
+          "y1": "1993",
+          "euro": "Euro 1",
+          "acc": "5.4"
         }
       ]
     }

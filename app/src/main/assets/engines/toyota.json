@@ -10,7 +10,8 @@
           "cyl": "L4",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.4L (282 HP)"
+          "name": "2.4L (282 HP)",
+          "cc": "2400"
         }
       ]
     },
@@ -3527,7 +3528,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.5L CVT AWD (232 HP)"
+          "name": "2.5L CVT AWD (232 HP)",
+          "cc": "2494"
         },
         {
           "fuel": "Hybrid Gasoline",
@@ -3536,7 +3538,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.5L CVT FWD (225 HP)"
+          "name": "2.5L CVT FWD (225 HP)",
+          "cc": "2494"
         }
       ]
     },
@@ -3708,7 +3711,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Toyota Direct Ignition (Tdi)",
-          "name": "2.5L 8AT (218 HP)"
+          "name": "2.5L 8AT (218 HP)",
+          "cc": "2494"
         }
       ],
       "3.5 V6": [
@@ -4343,6 +4347,26 @@
       ]
     }
   },
+  "Carina": {
+    "E (1992-1997)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (107 HP)",
+          "fuel": "Gasoline",
+          "cc": "1587",
+          "hp": "107",
+          "kw": "79",
+          "tq": "137",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1992",
+          "y1": "1997",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
   "Celica": {
     "Mk2 (2000+)": {
       "1.8 VVT-i": [
@@ -4828,7 +4852,8 @@
           "euro": "Euro 6",
           "acc": "9.2",
           "fsys": "Multipoint Injection Naturally Aspirated",
-          "name": "1.8L CVT FWD (140 HP)"
+          "name": "1.8L CVT FWD (140 HP)",
+          "cc": "1798"
         }
       ],
       "2.0 16V": [
@@ -5084,7 +5109,8 @@
           "euro": "Euro 6",
           "acc": "7.5",
           "fsys": "Multipoint Injection Naturally Aspirated",
-          "name": "2.0L CVT FWD (196 HP)"
+          "name": "2.0L CVT FWD (196 HP)",
+          "cc": "1987"
         }
       ],
       "CVT AWD": [
@@ -5097,7 +5123,8 @@
           "y0": "2023",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "CVT AWD (199 HP)"
+          "name": "CVT AWD (199 HP)",
+          "cc": "1998"
         }
       ]
     },
@@ -7509,7 +7536,8 @@
           "euro": "Euro 6",
           "comb": "6.5",
           "fsys": "Direct Injection",
-          "name": "2.5L DOHC CVT AWD (243 HP)"
+          "name": "2.5L DOHC CVT AWD (243 HP)",
+          "cc": "2500"
         }
       ],
       "2.5 e-CVT": [
@@ -7697,6 +7725,26 @@
           "tank": "50.0",
           "fsys": "D-4S (Direct And Sequential Port Injection)",
           "name": "2.4L DOHC 6MT (234 HP)"
+        }
+      ]
+    }
+  },
+  "Hiace": {
+    "Mk5 (2004-2019)": {
+      "2.5 D-4D": [
+        {
+          "name": "2.5 D-4D (117 HP)",
+          "fuel": "Diesel",
+          "cc": "2494",
+          "hp": "117",
+          "kw": "86",
+          "tq": "294",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "y1": "2019",
+          "euro": "Euro 3"
         }
       ]
     }
@@ -8897,7 +8945,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.4L 8AT AWD (330 HP)"
+          "name": "2.4L 8AT AWD (330 HP)",
+          "cc": "2400"
         }
       ],
       "2.8 MHEV": [
@@ -9674,7 +9723,8 @@
           "top": "175",
           "acc": "9.2",
           "tank": "142.0",
-          "name": "134 KW (174 HP)"
+          "name": "134 KW (174 HP)",
+          "cc": "1598"
         }
       ]
     },
@@ -10505,6 +10555,25 @@
           "tank": "50.0",
           "fsys": "Multipoint Injection",
           "name": "1.5L 16V 1AT (72 HP)"
+        }
+      ]
+    }
+  },
+  "Proace": {
+    "Mk2 (2016+)": {
+      "2.0 D-4D": [
+        {
+          "name": "2.0 D-4D (150 HP)",
+          "fuel": "Diesel",
+          "cc": "1997",
+          "hp": "150",
+          "kw": "110",
+          "tq": "370",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "euro": "Euro 6"
         }
       ]
     }
@@ -11950,6 +12019,26 @@
           "tank": "70.0",
           "fsys": "Multipoint Injection",
           "name": "3.0L 5MT RWD (220 HP)"
+        }
+      ]
+    }
+  },
+  "Tercel": {
+    "Mk4 (1990-1994)": {
+      "1.5L": [
+        {
+          "name": "1.5L (82 HP)",
+          "fuel": "Gasoline",
+          "cc": "1456",
+          "hp": "82",
+          "kw": "60",
+          "tq": "121",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1990",
+          "y1": "1994",
+          "euro": "Non-Euro"
         }
       ]
     }

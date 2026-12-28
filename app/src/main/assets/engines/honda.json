@@ -26,7 +26,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L CVT (192 HP)"
+          "name": "1.5L CVT (192 HP)",
+          "cc": "1498"
         }
       ],
       "2.0 Atkinson": [
@@ -49,7 +50,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L i-VTEC (212 HP)"
+          "name": "2.0L i-VTEC (212 HP)",
+          "cc": "1997"
         }
       ],
       "2.0L": [
@@ -64,7 +66,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 10AT (252 HP)"
+          "name": "2.0L 10AT (252 HP)",
+          "cc": "1993"
         }
       ]
     },
@@ -2893,6 +2896,25 @@
       ]
     }
   },
+  "City": {
+    "Mk7 (2019+)": {
+      "1.5 i-VTEC": [
+        {
+          "name": "1.5 i-VTEC (121 HP)",
+          "fuel": "Gasoline",
+          "cc": "1498",
+          "hp": "121",
+          "kw": "89",
+          "tq": "145",
+          "cyl": "L4",
+          "gb": "CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "Civic": {
     "Mk11 (FL/FE) (2021+)": {
       "1.5 16V VTEC": [
@@ -2955,7 +2977,8 @@
           "city": "8.7",
           "hwy": "6.4",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L VTEC 6MT FWD (203 HP)"
+          "name": "1.5L VTEC 6MT FWD (203 HP)",
+          "cc": "1498"
         }
       ],
       "2.0 16V i-VTEC": [
@@ -3678,7 +3701,8 @@
           "acc": "10.9",
           "tank": "50.0",
           "fsys": "Direct Injection",
-          "name": "1.8L i-VTEC 6AT FWD (142 HP)"
+          "name": "1.8L i-VTEC 6AT FWD (142 HP)",
+          "fuel": "Gasoline"
         },
         {
           "hp": "141",
@@ -3721,7 +3745,8 @@
           "acc": "9.2",
           "tank": "50.0",
           "fsys": "Direct Injection",
-          "name": "1.8L i-VTEC 6MT FWD (142 HP)"
+          "name": "1.8L i-VTEC 6MT FWD (142 HP)",
+          "fuel": "Gasoline"
         },
         {
           "hp": "141",
@@ -4282,7 +4307,8 @@
           "top": "185",
           "acc": "12.4",
           "fsys": "Natural Gas",
-          "name": "1.8L LPG 5AT FWD (113 HP)"
+          "name": "1.8L LPG 5AT FWD (113 HP)",
+          "fuel": "LPG"
         },
         {
           "hp": "114",
@@ -4792,7 +4818,8 @@
           "comb": "7.5",
           "tank": "50.0",
           "fsys": "Multipoint Injection",
-          "name": "1.7L CVT (130 HP)"
+          "name": "1.7L CVT (130 HP)",
+          "cc": "1668"
         },
         {
           "hp": "131",
@@ -6945,6 +6972,26 @@
       ]
     }
   },
+  "CR-X": {
+    "Mk2 (1987-1991)": {
+      "1.6 i-VT": [
+        {
+          "name": "1.6 i-VT (150 HP)",
+          "fuel": "Gasoline",
+          "cc": "1595",
+          "hp": "150",
+          "kw": "110",
+          "tq": "144",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1990",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "CR-Z": {
     "Mk1 (2010-2016)": {
       "1.5 i-VTEC": [
@@ -7274,7 +7321,8 @@
           "y1": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L i-VTEC (132 HP)"
+          "name": "1.5L i-VTEC (132 HP)",
+          "cc": "1498"
         }
       ],
       "1.6 i-DTEC": [
@@ -7827,6 +7875,26 @@
       ]
     }
   },
+  "Integra": {
+    "DC2 (1995-2001)": {
+      "1.8 Type R": [
+        {
+          "name": "1.8 Type R (190 HP)",
+          "fuel": "Gasoline",
+          "cc": "1797",
+          "hp": "190",
+          "kw": "140",
+          "tq": "178",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2001",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "Jazz": {
     "Mk1 (2017+)": {
       "1.3 i-VTEC": [
@@ -8241,6 +8309,54 @@
       ]
     }
   },
+  "Logo": {
+    "Mk1 (1996-2001)": {
+      "1.3L": [
+        {
+          "name": "1.3L 3AT FWD (65 HP)",
+          "hp": "65",
+          "cc": "1343",
+          "tq": "108",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "3-Speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1996",
+          "y1": "2001",
+          "euro": "Euro 2"
+        },
+        {
+          "name": "1.3L 5MT FWD (65 HP)",
+          "hp": "65",
+          "cc": "1343",
+          "tq": "108",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1996",
+          "y1": "2001",
+          "euro": "Euro 2",
+          "comb": "6.3",
+          "top": "152",
+          "acc": "14.5"
+        },
+        {
+          "name": "1.3L CVT AWD (65 HP)",
+          "hp": "65",
+          "cc": "1343",
+          "tq": "108",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "CVT",
+          "drv": "All Wheel Drive",
+          "y0": "1996",
+          "y1": "2001",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "NSX": {
     "Mk4 (2016+)": {
       "3.5 V6": [
@@ -8435,7 +8551,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "V6 10AT FWD (284 HP)"
+          "name": "V6 10AT FWD (284 HP)",
+          "cc": "2998"
         }
       ]
     },

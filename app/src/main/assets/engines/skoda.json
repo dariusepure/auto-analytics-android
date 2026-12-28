@@ -1,4 +1,44 @@
 {
+  "105": {
+    "Mk1 (1976-1989)": {
+      "1.05L": [
+        {
+          "name": "1.05L (46 HP)",
+          "fuel": "Gasoline",
+          "cc": "1046",
+          "hp": "46",
+          "kw": "34",
+          "tq": "74",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1976",
+          "y1": "1989",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "120": {
+    "Mk1 (1976-1990)": {
+      "1.2L": [
+        {
+          "name": "1.2L (52 HP)",
+          "fuel": "Gasoline",
+          "cc": "1174",
+          "hp": "52",
+          "kw": "38",
+          "tq": "85",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1976",
+          "y1": "1990",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Citigo": {
     "Mk2 (2017+)": {
       "1.0L": [
@@ -443,7 +483,8 @@
           "acc": "7.9",
           "tank": "40.1",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI EVO 7AT (150 HP)"
+          "name": "1.5L TSI EVO 7AT (150 HP)",
+          "cc": "1500"
         }
       ]
     },
@@ -2081,7 +2122,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2020",
           "euro": "Euro 6",
-          "name": "1.0L G-TEC 6MT FWD (90 HP)"
+          "name": "1.0L G-TEC 6MT FWD (90 HP)",
+          "cc": "1000"
         }
       ],
       "1.0 TSI": [
@@ -2233,7 +2275,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI EVO 6MT (150 HP)"
+          "name": "1.5L TSI EVO 6MT (150 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -2246,7 +2289,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI EVO 7AT (150 HP)"
+          "name": "1.5L TSI EVO 7AT (150 HP)",
+          "cc": "1498"
         }
       ],
       "2.0 TDI": [
@@ -2316,7 +2360,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI EVO 7AT AWD (150 HP)"
+          "name": "2.0L TDI EVO 7AT AWD (150 HP)",
+          "cc": "1968"
         }
       ],
       "2.0 TSI": [
@@ -2331,7 +2376,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI EVO 7AT AWD (190 HP)"
+          "name": "2.0L TSI EVO 7AT AWD (190 HP)",
+          "cc": "1984"
         }
       ]
     },
@@ -2590,7 +2636,9 @@
           "gb": "6-Speed Automatic Dsg",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.5L TSI PHEV (204 HP)"
+          "name": "1.5L TSI PHEV (204 HP)",
+          "fuel": "Hybrid",
+          "cc": "1500"
         }
       ]
     },
@@ -2839,7 +2887,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 7AT (150 HP)"
+          "name": "2.0L TDI 7AT (150 HP)",
+          "cc": "1968"
         },
         {
           "hp": "177",
@@ -2891,7 +2940,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 7AT AWD (200 HP)"
+          "name": "2.0L TDI 7AT AWD (200 HP)",
+          "cc": "1968"
         },
         {
           "hp": "200",
@@ -2946,7 +2996,8 @@
           "drv": "All Wheel Drive",
           "y0": "2018",
           "euro": "Euro 6",
-          "name": "2.0 TSI 7AT AWD (186 HP)"
+          "name": "2.0 TSI 7AT AWD (186 HP)",
+          "cc": "1984"
         },
         {
           "hp": "220",
@@ -2956,7 +3007,8 @@
           "drv": "All Wheel Drive",
           "y0": "2018",
           "euro": "Euro 6",
-          "name": "2.0 TSI 7AT AWD (220 HP)"
+          "name": "2.0 TSI 7AT AWD (220 HP)",
+          "cc": "1984"
         }
       ]
     }
@@ -3010,7 +3062,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.0L TSI e-Tec 7AT (110 HP)"
+          "name": "1.0L TSI e-Tec 7AT (110 HP)",
+          "cc": "999"
         }
       ],
       "1.4 TSI": [
@@ -3043,7 +3096,8 @@
           "top": "225",
           "tank": "40.1",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (204 HP)"
+          "name": "1.4L TSI 6AT (204 HP)",
+          "cc": "1396"
         },
         {
           "hp": "245",
@@ -3058,7 +3112,8 @@
           "acc": "7.3",
           "tank": "40.1",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (245 HP)"
+          "name": "1.4L TSI 6AT (245 HP)",
+          "cc": "1396"
         }
       ],
       "1.5 TSI": [
@@ -3120,7 +3175,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI 6MT (150 HP)"
+          "name": "1.5L TSI 6MT (150 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -3149,7 +3205,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI e-TEC 7AT (150 HP)"
+          "name": "1.5L TSI e-TEC 7AT (150 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -3178,7 +3235,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI e-Tec 7AT (150 HP)"
+          "name": "1.5L TSI e-Tec 7AT (150 HP)",
+          "cc": "1498"
         },
         {
           "fuel": "Gasoline",
@@ -3188,7 +3246,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI 6MT FWD (116 HP)"
+          "name": "1.5L TSI 6MT FWD (116 HP)",
+          "cc": "1498"
         },
         {
           "fuel": "Mild Hybrid",
@@ -3198,7 +3257,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI MHEV 7AT FWD (150 HP)"
+          "name": "1.5L TSI MHEV 7AT FWD (150 HP)",
+          "cc": "1498"
         }
       ],
       "1.5 TSi": [
@@ -3210,7 +3270,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSi MHEV 7AT FWD (116 HP)"
+          "name": "1.5L TSi MHEV 7AT FWD (116 HP)",
+          "cc": "1500"
         }
       ],
       "2.0 TDI": [
@@ -3224,7 +3285,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 6MT (115 HP)"
+          "name": "2.0L TDI 6MT (115 HP)",
+          "cc": "1998"
         },
         {
           "hp": "116",
@@ -3291,7 +3353,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 7AT AWD (150 HP)"
+          "name": "2.0L TDI 7AT AWD (150 HP)",
+          "cc": "1998"
         },
         {
           "hp": "150",
@@ -3356,7 +3419,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 7AT AWD (200 HP)"
+          "name": "2.0L TDI 7AT AWD (200 HP)",
+          "cc": "1998"
         },
         {
           "hp": "200",
@@ -3383,7 +3447,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "2.0L TDI 6MT FWD (116 HP)"
+          "name": "2.0L TDI 6MT FWD (116 HP)",
+          "cc": "1998"
         },
         {
           "fuel": "Diesel",
@@ -3393,7 +3458,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "2.0L TDI 6MT FWD (116 HP)"
+          "name": "2.0L TDI 6MT FWD (116 HP)",
+          "cc": "1998"
         }
       ],
       "2.0 TSI": [
@@ -3407,7 +3473,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 7AT (190 HP)"
+          "name": "2.0L TSI 7AT (190 HP)",
+          "cc": "1998"
         },
         {
           "hp": "190",
@@ -3434,7 +3501,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L TSI 7AT AWD (204 HP)"
+          "name": "2.0L TSI 7AT AWD (204 HP)",
+          "cc": "1998"
         }
       ]
     },
@@ -5812,7 +5880,8 @@
           "gb": "7-Speed Automatic Dsg",
           "drv": "All Wheel Drive",
           "fsys": "Direct Injection",
-          "name": "1.0L TSI e-Tec 7AT (110 HP)"
+          "name": "1.0L TSI e-Tec 7AT (110 HP)",
+          "cc": "999"
         }
       ],
       "1.4 TSI": [
@@ -5824,7 +5893,8 @@
           "drv": "All Wheel Drive",
           "top": "225",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (204 HP)"
+          "name": "1.4L TSI 6AT (204 HP)",
+          "cc": "1396"
         },
         {
           "hp": "245",
@@ -5835,7 +5905,8 @@
           "drv": "All Wheel Drive",
           "top": "225",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (245 HP)"
+          "name": "1.4L TSI 6AT (245 HP)",
+          "cc": "1396"
         }
       ],
       "1.4L": [
@@ -5893,7 +5964,8 @@
           "gb": "7-Speed Automatic Dsg",
           "drv": "All Wheel Drive",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI e-Tec 7AT (150 HP)"
+          "name": "1.5L TSI e-Tec 7AT (150 HP)",
+          "cc": "1498"
         }
       ],
       "1.6L": [

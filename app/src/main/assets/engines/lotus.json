@@ -1,4 +1,24 @@
 {
+  "Eclat": {
+    "S1 (1975-1982)": {
+      "2.0L": [
+        {
+          "name": "2.0L (160 HP)",
+          "fuel": "Gasoline",
+          "cc": "1973",
+          "hp": "160",
+          "kw": "119",
+          "tq": "190",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1975",
+          "y1": "1982",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Elan": {
     "Mk2 (1989-1994)": {
       "1.6i 16V": [
@@ -81,6 +101,23 @@
           "tank": "45.0",
           "fsys": "Carburetor",
           "name": "1.6L 4MT (106 HP)"
+        }
+      ]
+    }
+  },
+  "Electre": {
+    "Mk1 (2023+)": {
+      "EV AWD": [
+        {
+          "name": "Electric 112 kWh AWD (603 HP)",
+          "fuel": "Electric",
+          "hp": "603",
+          "kw": "450",
+          "tq": "710",
+          "gb": "Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro"
         }
       ]
     }

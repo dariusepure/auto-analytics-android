@@ -339,6 +339,25 @@
       ]
     }
   },
+  "3": {
+    "BP (2019+)": {
+      "2.0 Skyactiv-G": [
+        {
+          "name": "2.0 Skyactiv-G (122 HP)",
+          "fuel": "Gasoline",
+          "cc": "1998",
+          "hp": "122",
+          "kw": "90",
+          "tq": "213",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "323": {
     "Mk2 (1994-1998)": {
       "1.4L": [
@@ -805,6 +824,45 @@
       ]
     }
   },
+  "5": {
+    "CW (2010-2015)": {
+      "2.0L": [
+        {
+          "name": "2.0L (150 HP)",
+          "fuel": "Gasoline",
+          "cc": "1999",
+          "hp": "150",
+          "kw": "110",
+          "tq": "191",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2015",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
+  "6": {
+    "GJ/GL (2012+)": {
+      "2.0 Skyactiv-G": [
+        {
+          "name": "2.0 Skyactiv-G (145 HP)",
+          "fuel": "Gasoline",
+          "cc": "1998",
+          "hp": "145",
+          "kw": "107",
+          "tq": "213",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
   "626": {
     "Mk2 (1997-2002)": {
       "1.8L": [
@@ -1176,6 +1234,46 @@
           "acc": "8.5",
           "fsys": "Multipoint Injection",
           "name": "2.5i V6 5MT FWD (165 HP)"
+        }
+      ]
+    }
+  },
+  "929": {
+    "HC (1986-1991)": {
+      "3.0 V6": [
+        {
+          "name": "3.0 V6 (170 HP)",
+          "fuel": "Gasoline",
+          "cc": "2954",
+          "hp": "170",
+          "kw": "125",
+          "tq": "228",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1986",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "B-Series": {
+    "B2500 (1999-2006)": {
+      "2.5 TD": [
+        {
+          "name": "2.5 TD (109 HP)",
+          "fuel": "Diesel",
+          "cc": "2499",
+          "hp": "109",
+          "kw": "80",
+          "tq": "266",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1999",
+          "y1": "2006",
+          "euro": "Euro 2"
         }
       ]
     }
@@ -2875,6 +2973,46 @@
       ]
     }
   },
+  "Demio": {
+    "DW (1996-2002)": {
+      "1.3L": [
+        {
+          "name": "1.3L (63 HP)",
+          "fuel": "Gasoline",
+          "cc": "1324",
+          "hp": "63",
+          "kw": "46",
+          "tq": "103",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1996",
+          "y1": "2002",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "MPV": {
+    "LW (1999-2006)": {
+      "2.0 DITD": [
+        {
+          "name": "2.0 DITD (136 HP)",
+          "fuel": "Diesel",
+          "cc": "1998",
+          "hp": "136",
+          "kw": "100",
+          "tq": "310",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2002",
+          "y1": "2006",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
   "MX-3": {
     "Mk1 (1991-1998)": {
       "1.6i": [
@@ -3489,6 +3627,26 @@
           "acc": "8.1",
           "fsys": "Multipoint Injection",
           "name": "2.5i V6"
+        }
+      ]
+    }
+  },
+  "Premacy": {
+    "CP (1999-2005)": {
+      "1.8L": [
+        {
+          "name": "1.8L (100 HP)",
+          "fuel": "Gasoline",
+          "cc": "1840",
+          "hp": "100",
+          "kw": "74",
+          "tq": "152",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2"
         }
       ]
     }

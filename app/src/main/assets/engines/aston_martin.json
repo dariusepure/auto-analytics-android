@@ -726,7 +726,8 @@
           "top": "322",
           "acc": "3.5",
           "fsys": "Turbocharged Direct Injection",
-          "name": "5.2L V12 8AT (690 HP)"
+          "name": "5.2L V12 8AT (690 HP)",
+          "cc": "5204"
         },
         {
           "hp": "700",
@@ -1124,7 +1125,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "5.2L V12 RWD (835 HP)"
+          "name": "5.2L V12 RWD (835 HP)",
+          "cc": "5200"
         }
       ]
     },

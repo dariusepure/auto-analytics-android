@@ -791,7 +791,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "E-TENSE 4x4 300"
+          "name": "E-TENSE 4x4 300",
+          "cc": "1398"
         }
       ],
       "E-TENSE 225": [
@@ -804,7 +805,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "E-TENSE 225 PureTech 180 8AT (110 HP)"
+          "name": "E-TENSE 225 PureTech 180 8AT (110 HP)",
+          "cc": "1199"
         }
       ]
     },
@@ -1029,7 +1031,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "E-TENSE PureTech 8AT (250 HP)"
+          "name": "E-TENSE PureTech 8AT (250 HP)",
+          "cc": "1598"
         },
         {
           "fuel": "Hybrid",
@@ -1038,7 +1041,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "E-TENSE PureTech 8AT (225 HP)"
+          "name": "E-TENSE PureTech 8AT (225 HP)",
+          "cc": "1598"
         }
       ],
       "PureTech": [
@@ -1051,7 +1055,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "PureTech 8AT (225 HP)"
+          "name": "PureTech 8AT (225 HP)",
+          "cc": "1199"
         }
       ]
     }

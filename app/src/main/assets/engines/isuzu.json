@@ -72,6 +72,25 @@
       ]
     }
   },
+  "MU-X": {
+    "Mk2 (2020+)": {
+      "3.0 TD": [
+        {
+          "name": "3.0 TD (190 HP)",
+          "fuel": "Diesel",
+          "cc": "2999",
+          "hp": "190",
+          "kw": "140",
+          "tq": "450",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "Trooper": {
     "Mk1 (1998+)": {
       "2.6L": [

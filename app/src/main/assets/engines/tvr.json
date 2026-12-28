@@ -443,6 +443,26 @@
       ]
     }
   },
+  "Tamar": {
+    "Taimar (1976-1979)": {
+      "3.0 V6": [
+        {
+          "name": "3.0 V6 (138 HP)",
+          "fuel": "Gasoline",
+          "cc": "2994",
+          "hp": "138",
+          "kw": "101",
+          "tq": "233",
+          "cyl": "V6",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1976",
+          "y1": "1979",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Tuscan": {
     "Mk2 (2005-2006)": {
       "4": [

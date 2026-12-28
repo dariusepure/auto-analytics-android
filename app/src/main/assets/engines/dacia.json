@@ -69,6 +69,126 @@
       ]
     }
   },
+  "1301": {
+    "Mk1 (1970-1974)": {
+      "1.3L": [
+        {
+          "name": "1.3L (54 HP)",
+          "fuel": "Gasoline",
+          "cc": "1289",
+          "hp": "54",
+          "kw": "40",
+          "tq": "96",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1970",
+          "y1": "1974",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "1302": {
+    "Mk1 (1975-1983)": {
+      "1.3L": [
+        {
+          "name": "1.3L (54 HP)",
+          "fuel": "Gasoline",
+          "cc": "1289",
+          "hp": "54",
+          "kw": "40",
+          "tq": "96",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1975",
+          "y1": "1983",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "1304": {
+    "Mk1 (1983-2006)": {
+      "1.6L": [
+        {
+          "name": "1.6L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1557",
+          "hp": "72",
+          "kw": "53",
+          "tq": "122",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1983",
+          "y1": "2006",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "1305": {
+    "Mk1 (1985-2006)": {
+      "1.6L": [
+        {
+          "name": "1.6L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1557",
+          "hp": "72",
+          "kw": "53",
+          "tq": "122",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1985",
+          "y1": "2006",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "1307": {
+    "Mk1 (1992-2006)": {
+      "1.6L": [
+        {
+          "name": "1.6L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1557",
+          "hp": "72",
+          "kw": "53",
+          "tq": "122",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2006",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "1309": {
+    "Mk1 (1992-1998)": {
+      "1.4L": [
+        {
+          "name": "1.4L (62 HP)",
+          "fuel": "Gasoline",
+          "cc": "1397",
+          "hp": "62",
+          "kw": "46",
+          "tq": "102",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1992",
+          "y1": "1998",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
   "1310": {
     "Mk4 (1999-2005)": {
       "1.4L": [
@@ -398,6 +518,26 @@
       ]
     }
   },
+  "2000": {
+    "Mk1 (1979-1985)": {
+      "1.6L": [
+        {
+          "name": "1.6L (90 HP)",
+          "fuel": "Gasoline",
+          "cc": "1565",
+          "hp": "90",
+          "kw": "66",
+          "tq": "125",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1979",
+          "y1": "1985",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "500 Lăstun": {
     "Mk1 (1985+)": {
       "0.5L": [
@@ -568,7 +708,8 @@
           "drv": "All Wheel Drive",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.2L TCe 130 AWD"
+          "name": "1.2L TCe 130 AWD",
+          "cc": "1197"
         },
         {
           "hp": "94",
@@ -578,7 +719,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.2L TCe 130 FWD"
+          "name": "1.2L TCe 130 FWD",
+          "cc": "1197"
         }
       ],
       "1.6L": [
@@ -589,7 +731,8 @@
           "cyl": "L4",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.6L Hybrid 140"
+          "name": "1.6L Hybrid 140",
+          "cc": "1598"
         }
       ],
       "ECO-G 100": [
@@ -600,7 +743,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "tank": "50.0",
-          "name": "ECO-G 100"
+          "name": "ECO-G 100",
+          "cc": "999"
         }
       ]
     },
@@ -845,7 +989,8 @@
           "comb": "4.9",
           "city": "5",
           "fsys": "Common Rail",
-          "name": "Blue dCi (115 HP)"
+          "name": "Blue dCi (115 HP)",
+          "cc": "1499"
         }
       ],
       "dCi 115": [
@@ -859,7 +1004,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "dCi 115 6MT (115 HP)"
+          "name": "dCi 115 6MT (115 HP)",
+          "cc": "1461"
         },
         {
           "hp": "115",
@@ -871,7 +1017,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "dCi 115 6MT AWD (115 HP)"
+          "name": "dCi 115 6MT AWD (115 HP)",
+          "cc": "1461"
         }
       ],
       "ECO-G 100": [
@@ -884,7 +1031,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "ECO-G 100 6MT (100 HP)"
+          "name": "ECO-G 100 6MT (100 HP)",
+          "cc": "999"
         }
       ],
       "TCe 130": [
@@ -898,7 +1046,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "TCe 130 (6MT (130 HP)"
+          "name": "TCe 130 (6MT (130 HP)",
+          "cc": "1332"
         }
       ],
       "TCe 150": [
@@ -912,7 +1061,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "TCe 150 6AT (150 HP)"
+          "name": "TCe 150 6AT (150 HP)",
+          "cc": "1332"
         },
         {
           "hp": "150",
@@ -924,7 +1074,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "TCe 150 6MT AWD (150 HP)"
+          "name": "TCe 150 6MT AWD (150 HP)",
+          "cc": "1332"
         }
       ],
       "TCe 90": [
@@ -934,7 +1085,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2021",
           "euro": "Euro 6",
-          "name": "TCe 90 6MT (90 HP)"
+          "name": "TCe 90 6MT (90 HP)",
+          "cc": "999"
         }
       ]
     },
@@ -1451,7 +1603,8 @@
           "euro": "Euro 6",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.0L TCe 100 ECO-G 6MT"
+          "name": "1.0L TCe 100 ECO-G 6MT",
+          "fuel": "LPG"
         },
         {
           "cc": "999",

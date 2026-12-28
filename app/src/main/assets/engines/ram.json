@@ -130,7 +130,8 @@
           "top": "190",
           "acc": "4.6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6.2L HEMI V8 8AT (702 HP)"
+          "name": "6.2L HEMI V8 8AT (702 HP)",
+          "cc": "6200"
         }
       ]
     },

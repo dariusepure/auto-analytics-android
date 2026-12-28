@@ -14,7 +14,8 @@
           "euro": "Euro 6",
           "acc": "3.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.4L V8 MHEV 8AT AWD (635 HP)"
+          "name": "4.4L V8 MHEV 8AT AWD (635 HP)",
+          "cc": "4400"
         }
       ]
     },
@@ -1611,7 +1612,9 @@
         {
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "P400e (404 HP)"
+          "name": "P400e (404 HP)",
+          "fuel": "Gasoline",
+          "cc": "1997"
         }
       ],
       "P550e 3.0L": [
@@ -1628,7 +1631,8 @@
           "top": "290",
           "acc": "4.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "P550e 3.0L 8AT AWD (550 HP)"
+          "name": "P550e 3.0L 8AT AWD (550 HP)",
+          "cc": "3000"
         }
       ]
     },

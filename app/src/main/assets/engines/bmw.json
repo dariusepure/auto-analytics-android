@@ -3035,6 +3035,46 @@
       ]
     }
   },
+  "1602": {
+    "E10 (1966-1975)": {
+      "1.6L": [
+        {
+          "name": "1.6L (85 HP)",
+          "fuel": "Gasoline",
+          "cc": "1573",
+          "hp": "85",
+          "kw": "63",
+          "tq": "124",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1966",
+          "y1": "1975",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "1800": {
+    "Neue Klasse (1963-1972)": {
+      "1.8L": [
+        {
+          "name": "1.8L (90 HP)",
+          "fuel": "Gasoline",
+          "cc": "1773",
+          "hp": "90",
+          "kw": "66",
+          "tq": "143",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1963",
+          "y1": "1972",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "2 Series": {
     "G42/U06 (2021+)": {
       "218d": [
@@ -5012,6 +5052,26 @@
           "tank": "50.0",
           "fsys": "Carburetor",
           "name": "2.0L 4MT RWD (100 HP)"
+        }
+      ]
+    }
+  },
+  "2500": {
+    "E3 (1968-1977)": {
+      "2.5L": [
+        {
+          "name": "2.5L (150 HP)",
+          "fuel": "Gasoline",
+          "cc": "2494",
+          "hp": "150",
+          "kw": "110",
+          "tq": "211",
+          "cyl": "L6",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1968",
+          "y1": "1977",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -16685,7 +16745,8 @@
           "top": "249",
           "acc": "6.4",
           "fsys": "Turbocharged Direct Injection",
-          "name": "550e xDrive PHEV 8AT AWD (489 HP)"
+          "name": "550e xDrive PHEV 8AT AWD (489 HP)",
+          "cc": "2998"
         }
       ]
     },
@@ -17213,7 +17274,8 @@
           "acc": "4.7",
           "tank": "46.2",
           "fsys": "Turbocharged Direct Injection",
-          "name": "545e xDrive 290 KW (394 HP)"
+          "name": "545e xDrive 290 KW (394 HP)",
+          "cc": "2998"
         }
       ],
       "M550i": [
@@ -28426,7 +28488,8 @@
           "fuel": "Diesel",
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "840d xDrive"
+          "name": "840d xDrive",
+          "cc": "2993"
         }
       ],
       "840i": [
@@ -28437,7 +28500,8 @@
           "cyl": "L6",
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "840i xDrive (333 HP)"
+          "name": "840i xDrive (333 HP)",
+          "cc": "2998"
         },
         {
           "hp": "340",
@@ -28507,7 +28571,8 @@
           "fuel": "Gasoline",
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "840i xDrive"
+          "name": "840i xDrive",
+          "cc": "2998"
         }
       ],
       "M850i": [
@@ -33987,7 +34052,8 @@
           "euro": "Euro 6",
           "tank": "79.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "30Li xDrive 8AT AWD (China)"
+          "name": "30Li xDrive 8AT AWD (China)",
+          "cc": "1998"
         }
       ],
       "4.4 V8": [
@@ -34046,7 +34112,8 @@
           "euro": "Euro 6",
           "tank": "79.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "40Li xDrive 8AT AWD China)"
+          "name": "40Li xDrive 8AT AWD China)",
+          "cc": "2998"
         }
       ],
       "Competition 4.4L": [
@@ -34131,7 +34198,8 @@
           "co2": "243",
           "acc": "4.3",
           "fsys": "Bmw Twinpower Turbo Technology",
-          "name": "M50i xDrive 8AT AWD (530 HP)"
+          "name": "M50i xDrive 8AT AWD (530 HP)",
+          "cc": "4395"
         }
       ],
       "M60i": [
@@ -35862,7 +35930,8 @@
           "acc": "4.7",
           "tank": "82.9",
           "fsys": "Bmw Twinpower Turbo Technology",
-          "name": "M50i V8 xDrive 8AT AWD (530 HP)"
+          "name": "M50i V8 xDrive 8AT AWD (530 HP)",
+          "cc": "4395"
         }
       ],
       "M60i": [

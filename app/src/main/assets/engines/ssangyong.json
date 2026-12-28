@@ -1153,7 +1153,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.2L 8AT AWD (202 HP)"
+          "name": "2.2L 8AT AWD (202 HP)",
+          "cc": "2157"
         }
       ]
     },
@@ -1604,6 +1605,26 @@
           "tank": "46.9",
           "fsys": "Common Rail",
           "name": "1.6L 6AT (136 HP)"
+        }
+      ]
+    }
+  },
+  "XLV": {
+    "Mk1 (2016-2020)": {
+      "1.6 e-XDi": [
+        {
+          "name": "1.6 e-XDi (115 HP)",
+          "fuel": "Diesel",
+          "cc": "1597",
+          "hp": "115",
+          "kw": "85",
+          "tq": "300",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "y1": "2020",
+          "euro": "Euro 6"
         }
       ]
     }

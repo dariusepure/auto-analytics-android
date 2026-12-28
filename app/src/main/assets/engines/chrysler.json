@@ -1238,6 +1238,46 @@
       ]
     }
   },
+  "LHS": {
+    "Mk2 (1999-2001)": {
+      "3.5 V6": [
+        {
+          "name": "3.5 V6 (253 HP)",
+          "fuel": "Gasoline",
+          "cc": "3518",
+          "hp": "253",
+          "kw": "189",
+          "tq": "346",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2001",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "Neon": {
+    "Mk2 (1999-2005)": {
+      "2.0L": [
+        {
+          "name": "2.0L (133 HP)",
+          "fuel": "Gasoline",
+          "cc": "1996",
+          "hp": "133",
+          "kw": "98",
+          "tq": "177",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
   "New Yorker": {
     "Mk2 (1995-1997)": {
       "3.5L": [
@@ -1337,7 +1377,8 @@
           "city": "13.1",
           "hwy": "8.4",
           "fsys": "Multipoint Injection",
-          "name": "3.6L V6 9AT FWD (287 HP)"
+          "name": "3.6L V6 9AT FWD (287 HP)",
+          "cc": "3605"
         }
       ]
     },
@@ -2369,6 +2410,66 @@
           "tank": "65.1",
           "fsys": "Electronic Injection",
           "name": "3.0L V6 5MT FWD (203 HP)"
+        }
+      ]
+    }
+  },
+  "Stratus": {
+    "Mk1 (1995-2000)": {
+      "2.0L": [
+        {
+          "name": "2.0L (133 HP)",
+          "fuel": "Gasoline",
+          "cc": "1996",
+          "hp": "133",
+          "kw": "98",
+          "tq": "176",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "2000",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "Viper": {
+    "Mk2 (1996-2002)": {
+      "8.0 V10": [
+        {
+          "name": "8.0 V10 (450 HP)",
+          "fuel": "Gasoline",
+          "cc": "7990",
+          "hp": "450",
+          "kw": "336",
+          "tq": "664",
+          "cyl": "V10",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2002",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "Vision": {
+    "Mk1 (1993-1997)": {
+      "3.5 V6": [
+        {
+          "name": "3.5 V6 (211 HP)",
+          "fuel": "Gasoline",
+          "cc": "3518",
+          "hp": "211",
+          "kw": "155",
+          "tq": "299",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1993",
+          "y1": "1997",
+          "euro": "Euro 1"
         }
       ]
     }

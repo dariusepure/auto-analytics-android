@@ -132,7 +132,8 @@
           "drv": "All Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.5L Turbo 8AT AWD (333 HP)"
+          "name": "2.5L Turbo 8AT AWD (333 HP)",
+          "cc": "2500"
         },
         {
           "hp": "333",
@@ -144,7 +145,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "2.5L Turbo 8AT FWD (333 HP)"
+          "name": "2.5L Turbo 8AT FWD (333 HP)",
+          "cc": "2500"
         }
       ],
       "3.6 V6": [
@@ -156,7 +158,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.6L V6 9AT (310 HP)"
+          "name": "3.6L V6 9AT (310 HP)",
+          "cc": "3649"
         }
       ]
     },
@@ -296,7 +299,8 @@
           "hwy": "7.8",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L Ecotec CVT (139 HP)"
+          "name": "1.2L Ecotec CVT (139 HP)",
+          "cc": "1200"
         }
       ],
       "1.3 Ecotec": [
@@ -314,7 +318,8 @@
           "hwy": "8.4",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L Ecotec 9AT AWD (157 HP)"
+          "name": "1.3L Ecotec 9AT AWD (157 HP)",
+          "cc": "1300"
         },
         {
           "hp": "157",
@@ -330,7 +335,8 @@
           "hwy": "7.6",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L Ecotec CVT (157 HP)"
+          "name": "1.3L Ecotec CVT (157 HP)",
+          "cc": "1300"
         }
       ]
     },
@@ -350,7 +356,8 @@
           "hwy": "7.8",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.2L ECOTEC CVT (137 HP)"
+          "name": "1.2L ECOTEC CVT (137 HP)",
+          "cc": "1200"
         }
       ],
       "1.3 ECOTEC": [
@@ -368,7 +375,8 @@
           "hwy": "7.4",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L ECOTEC 9AT (155 HP)"
+          "name": "1.3L ECOTEC 9AT (155 HP)",
+          "cc": "1300"
         },
         {
           "hp": "155",
@@ -384,7 +392,8 @@
           "hwy": "8.1",
           "tank": "50.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L ECOTEC 9AT AWD (155 HP)"
+          "name": "1.3L ECOTEC 9AT AWD (155 HP)",
+          "cc": "1300"
         }
       ]
     },
@@ -565,7 +574,8 @@
           "hwy": "9.4",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 9AT AWD (252 HP)"
+          "name": "2.0L 9AT AWD (252 HP)",
+          "cc": "1998"
         }
       ],
       "2.0T": [
@@ -644,7 +654,8 @@
           "hwy": "8.7",
           "tank": "64.0",
           "fsys": "Direct Injection",
-          "name": "2.5L 6AT AWD (197 HP)"
+          "name": "2.5L 6AT AWD (197 HP)",
+          "cc": "2457"
         },
         {
           "hp": "197",
@@ -662,7 +673,8 @@
           "hwy": "8.1",
           "tank": "64.0",
           "fsys": "Direct Injection",
-          "name": "2.5L 6AT FWD (197 HP)"
+          "name": "2.5L 6AT FWD (197 HP)",
+          "cc": "2457"
         }
       ],
       "Plus 552T": [
@@ -682,7 +694,8 @@
           "acc": "8.6",
           "tank": "68.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "Plus 552T MHEV 9AT FWD (214 HP)"
+          "name": "Plus 552T MHEV 9AT FWD (214 HP)",
+          "cc": "1499"
         }
       ],
       "Plus 652T": [
@@ -1278,7 +1291,8 @@
           "hwy": "8.1",
           "tank": "62.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L VVT 8AT AWD (250 HP)"
+          "name": "2.0L VVT 8AT AWD (250 HP)",
+          "cc": "2000"
         },
         {
           "hp": "250",
@@ -1294,7 +1308,8 @@
           "hwy": "7.4",
           "tank": "62.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L VVT 9AT (250 HP)"
+          "name": "2.0L VVT 9AT (250 HP)",
+          "cc": "2000"
         }
       ],
       "3.6 V6": [
@@ -1312,7 +1327,8 @@
           "hwy": "8.7",
           "tank": "62.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.6L V6 8AT AWD (310 HP)"
+          "name": "3.6L V6 8AT AWD (310 HP)",
+          "cc": "3556"
         },
         {
           "hp": "314",
@@ -1353,7 +1369,8 @@
           "acc": "13.5",
           "tank": "70.0",
           "fsys": "Multipoint Injection Naturally Aspirated",
-          "name": "1.6L LPG 6MT (112 HP)"
+          "name": "1.6L LPG 6MT (112 HP)",
+          "fuel": "LPG"
         }
       ],
       "2.0 Turbo": [

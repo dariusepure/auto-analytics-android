@@ -124,7 +124,8 @@
           "fuel": "Gasoline",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "250 8AT AWD (203 HP)"
+          "name": "250 8AT AWD (203 HP)",
+          "cc": "2487"
         }
       ],
       "300h e-CVT": [
@@ -152,7 +153,8 @@
           "fuel": "Hybrid Gasoline",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "300h e-CVT FWD (215 HP)"
+          "name": "300h e-CVT FWD (215 HP)",
+          "cc": "2487"
         }
       ],
       "350 V6": [
@@ -1028,7 +1030,8 @@
           "drv": "All Wheel Drive",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "3.5L V6 10AT (354 HP)"
+          "name": "3.5L V6 10AT (354 HP)",
+          "cc": "3500"
         }
       ]
     },
@@ -1043,7 +1046,8 @@
           "drv": "All Wheel Drive",
           "y0": "2020",
           "euro": "Euro 6",
-          "name": "4.6L V8 (301 HP)"
+          "name": "4.6L V8 (301 HP)",
+          "cc": "4600"
         }
       ]
     },
@@ -1160,7 +1164,8 @@
           "acc": "7.1",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT (241 HP)"
+          "name": "2.0L 8AT (241 HP)",
+          "cc": "2000"
         }
       ],
       "3.5 V6": [
@@ -1226,7 +1231,8 @@
           "acc": "6.3",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "F Sport 5.0L V8 8AT (472 HP)"
+          "name": "F Sport 5.0L V8 8AT (472 HP)",
+          "cc": "5000"
         }
       ]
     },
@@ -2437,7 +2443,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.3L V6 10AT (295 HP)"
+          "name": "3.3L V6 10AT (295 HP)",
+          "cc": "3300"
         }
       ],
       "3.5 V6": [
@@ -2451,7 +2458,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.5L V6 10AT (409 HP)"
+          "name": "3.5L V6 10AT (409 HP)",
+          "cc": "3500"
         }
       ]
     },
@@ -2632,7 +2640,8 @@
           "euro": "Euro 6",
           "acc": "8.5",
           "fsys": "Naturally Aspirated Direct Injection",
-          "name": "250 2.5L 8AT (203 HP)"
+          "name": "250 2.5L 8AT (203 HP)",
+          "cc": "2500"
         },
         {
           "hp": "203",
@@ -2646,7 +2655,8 @@
           "euro": "Euro 6",
           "acc": "8.9",
           "fsys": "Naturally Aspirated Direct Injection",
-          "name": "250 2.5L 8AT AWD (203 HP)"
+          "name": "250 2.5L 8AT AWD (203 HP)",
+          "cc": "2500"
         }
       ],
       "350 2.4L": [
@@ -2662,7 +2672,8 @@
           "euro": "Euro 6",
           "acc": "7",
           "fsys": "Turbocharged Direct Injection",
-          "name": "350 2.4L 8AT AWD (275 HP)"
+          "name": "350 2.4L 8AT AWD (275 HP)",
+          "cc": "2400"
         }
       ],
       "350h 2.5L": [
@@ -2676,7 +2687,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "acc": "7.4",
-          "name": "350h 2.5L CVT (239 HP)"
+          "name": "350h 2.5L CVT (239 HP)",
+          "cc": "2500"
         }
       ],
       "450h+ 2.5L": [
@@ -2690,7 +2702,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "acc": "6.2",
-          "name": "450h+ 2.5L CVT (302 HP)"
+          "name": "450h+ 2.5L CVT (302 HP)",
+          "cc": "2500"
         }
       ]
     },
@@ -3057,7 +3070,8 @@
           "co2": "197",
           "acc": "7.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "350 2.4L 8AT AWD (279 HP)"
+          "name": "350 2.4L 8AT AWD (279 HP)",
+          "cc": "2400"
         }
       ],
       "350h 2.5L": [
@@ -3072,7 +3086,8 @@
           "co2": "143",
           "acc": "8",
           "fsys": "Direct Injection",
-          "name": "350h 2.5L CVT AWD (245 HP)"
+          "name": "350h 2.5L CVT AWD (245 HP)",
+          "cc": "2500"
         }
       ],
       "450h+ 2.5L": [
@@ -3087,7 +3102,8 @@
           "co2": "26",
           "acc": "7",
           "fsys": "Direct Injection",
-          "name": "450h+ 2.5L PHEV CVT AWD (306 HP)"
+          "name": "450h+ 2.5L PHEV CVT AWD (306 HP)",
+          "cc": "2500"
         }
       ],
       "500h 2.4L": [
@@ -3102,7 +3118,8 @@
           "co2": "182",
           "acc": "6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "500h 2.4L 6AT AWD (371 HP)"
+          "name": "500h 2.4L 6AT AWD (371 HP)",
+          "cc": "2400"
         }
       ]
     },

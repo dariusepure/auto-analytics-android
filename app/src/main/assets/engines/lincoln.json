@@ -14,7 +14,8 @@
           "euro": "Euro 6",
           "tank": "76.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 10AT AWD (400 HP)"
+          "name": "3.0L V6 10AT AWD (400 HP)",
+          "cc": "3000"
         },
         {
           "hp": "400",
@@ -28,7 +29,8 @@
           "euro": "Euro 6",
           "tank": "76.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 10AT RWD (400 HP)"
+          "name": "3.0L V6 10AT RWD (400 HP)",
+          "cc": "3000"
         }
       ],
       "3.0 V6 PHEV": [
@@ -44,7 +46,8 @@
           "euro": "Euro 6",
           "tank": "68.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 PHEV 10 AT AWD (494 HP)"
+          "name": "3.0L V6 PHEV 10 AT AWD (494 HP)",
+          "cc": "3000"
         }
       ]
     },
@@ -689,7 +692,8 @@
           "hwy": "8.1",
           "tank": "60.9",
           "fsys": "Direct Injection",
-          "name": "2.0L 8AT FWD (250 HP)"
+          "name": "2.0L 8AT FWD (250 HP)",
+          "cc": "2000"
         },
         {
           "hp": "250",
@@ -703,7 +707,8 @@
           "euro": "Euro 6",
           "tank": "61.3",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (250 HP)"
+          "name": "2.0L 8AT AWD (250 HP)",
+          "cc": "2000"
         },
         {
           "hp": "250",
@@ -717,7 +722,8 @@
           "euro": "Euro 6",
           "tank": "61.3",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT FWD (250 HP)"
+          "name": "2.0L 8AT FWD (250 HP)",
+          "cc": "2000"
         }
       ],
       "2.3L": [
@@ -733,7 +739,8 @@
           "euro": "Euro 6",
           "tank": "60.9",
           "fsys": "Direct Injection",
-          "name": "2.3L 8AT AWD (280 HP)"
+          "name": "2.3L 8AT AWD (280 HP)",
+          "cc": "2300"
         }
       ],
       "2.5 i-VCT": [
@@ -746,7 +753,8 @@
           "euro": "Euro 6",
           "tank": "42.0",
           "fsys": "Direct Injection",
-          "name": "2.5L i-VCT Atkinson CVT AWD (266 HP)"
+          "name": "2.5L i-VCT Atkinson CVT AWD (266 HP)",
+          "cc": "2500"
         }
       ],
       "2.5L": [
@@ -760,7 +768,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.5L CVT AWD (266 HP)"
+          "name": "2.5L CVT AWD (266 HP)",
+          "cc": "2500"
         }
       ]
     }
@@ -847,7 +856,8 @@
           "y0": "2009",
           "euro": "Euro 5",
           "fsys": "Sequential Multiport Electronic Injection",
-          "name": "5.0L Ti-VCT AWD 6AT (360 HP)"
+          "name": "5.0L Ti-VCT AWD 6AT (360 HP)",
+          "cc": "5000"
         },
         {
           "hp": "360",
@@ -860,7 +870,8 @@
           "y0": "2009",
           "euro": "Euro 5",
           "fsys": "Sequential Multiport Electronic Injection",
-          "name": "5.0L Ti-VCT RWD 6AT (360 HP)"
+          "name": "5.0L Ti-VCT RWD 6AT (360 HP)",
+          "cc": "5000"
         }
       ],
       "5.4L": [
@@ -882,6 +893,46 @@
           "top": "171",
           "fsys": "Electronic Injection",
           "name": "5.4L RWD 4AT (300 HP)"
+        }
+      ]
+    }
+  },
+  "Mark VII": {
+    "Mk1 (1984-1992)": {
+      "5.0 V8": [
+        {
+          "name": "5.0 V8 (225 HP)",
+          "fuel": "Gasoline",
+          "cc": "4942",
+          "hp": "225",
+          "kw": "168",
+          "tq": "407",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1984",
+          "y1": "1992",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Mark VIII": {
+    "Mk1 (1993-1998)": {
+      "4.6 V8": [
+        {
+          "name": "4.6 V8 (280 HP)",
+          "fuel": "Gasoline",
+          "cc": "4601",
+          "hp": "280",
+          "kw": "209",
+          "tq": "386",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1993",
+          "y1": "1998",
+          "euro": "Euro 1"
         }
       ]
     }
@@ -1681,7 +1732,8 @@
           "euro": "Euro 6",
           "tank": "75.7",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L HEV CVT AWD (310 HP)"
+          "name": "2.0L HEV CVT AWD (310 HP)",
+          "cc": "2000"
         }
       ],
       "2.0L": [
@@ -1697,7 +1749,8 @@
           "euro": "Euro 6",
           "tank": "75.7",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (250 HP)"
+          "name": "2.0L 8AT AWD (250 HP)",
+          "cc": "1999"
         }
       ]
     },
@@ -1751,7 +1804,8 @@
           "euro": "Euro 6",
           "tank": "68.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT (250 HP)"
+          "name": "2.0L 8AT (250 HP)",
+          "cc": "1999"
         },
         {
           "hp": "250",
@@ -1765,7 +1819,8 @@
           "euro": "Euro 6",
           "tank": "68.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (250 HP)"
+          "name": "2.0L 8AT AWD (250 HP)",
+          "cc": "1999"
         }
       ],
       "2.7 EcoBoost": [
@@ -1801,7 +1856,8 @@
           "euro": "Euro 6",
           "tank": "68.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.7L V6 8AT AWD (335 HP)"
+          "name": "2.7L V6 8AT AWD (335 HP)",
+          "cc": "2700"
         }
       ]
     }
@@ -2271,7 +2327,9 @@
         {
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "2.0L 8AT"
+          "name": "2.0L 8AT",
+          "fuel": "Gasoline",
+          "cc": "2000"
         }
       ]
     },

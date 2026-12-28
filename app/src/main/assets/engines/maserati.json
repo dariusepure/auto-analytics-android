@@ -1,4 +1,24 @@
 {
+  "222": {
+    "Mk1 (1988-1993)": {
+      "2.0 V6 Biturbo": [
+        {
+          "name": "2.0 V6 Biturbo (220 HP)",
+          "fuel": "Gasoline",
+          "cc": "1996",
+          "hp": "220",
+          "kw": "162",
+          "tq": "275",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1988",
+          "y1": "1993",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "3200 GT": {
     "Mk1 (1998+)": {
       "3.2 V8": [
@@ -40,6 +60,26 @@
           "acc": "5.1",
           "fsys": "Turbocharged Multipoint Injection",
           "name": "3.2L V8 6MT RWD (370 HP)"
+        }
+      ]
+    }
+  },
+  "Biturbo": {
+    "Mk1 (1981-1994)": {
+      "2.0 V6 Biturbo": [
+        {
+          "name": "2.0 V6 Biturbo (180 HP)",
+          "fuel": "Gasoline",
+          "cc": "1996",
+          "hp": "180",
+          "kw": "132",
+          "tq": "255",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1981",
+          "y1": "1994",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -465,7 +505,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 RWD (542 HP)"
+          "name": "3.0L V6 RWD (542 HP)",
+          "cc": "3000"
         }
       ],
       "92.5 KWh": [
@@ -1518,6 +1559,26 @@
           "acc": "8.3",
           "fsys": "Carburetors",
           "name": "4.7L V8 5MT (260 HP)"
+        }
+      ]
+    }
+  },
+  "Shamal": {
+    "Mk1 (1990-1996)": {
+      "3.2 V8 Biturbo": [
+        {
+          "name": "3.2 V8 Biturbo (326 HP)",
+          "fuel": "Gasoline",
+          "cc": "3217",
+          "hp": "326",
+          "kw": "240",
+          "tq": "432",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1990",
+          "y1": "1996",
+          "euro": "Non-Euro"
         }
       ]
     }

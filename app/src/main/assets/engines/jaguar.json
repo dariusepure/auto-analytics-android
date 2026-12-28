@@ -2095,7 +2095,8 @@
           "co2": "130",
           "acc": "7.6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L 8AT (204 HP)"
+          "name": "2.0L 8AT (204 HP)",
+          "cc": "1999"
         },
         {
           "hp": "204",
@@ -2111,7 +2112,8 @@
           "co2": "137",
           "acc": "8",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L 8AT AWD (204 HP)"
+          "name": "2.0L 8AT AWD (204 HP)",
+          "cc": "1999"
         },
         {
           "hp": "250",
@@ -2127,7 +2129,8 @@
           "co2": "181",
           "acc": "6.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT (250 HP)"
+          "name": "2.0L 8AT (250 HP)",
+          "cc": "1999"
         },
         {
           "hp": "250",
@@ -2140,7 +2143,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (250 HP)"
+          "name": "2.0L 8AT AWD (250 HP)",
+          "cc": "1999"
         },
         {
           "hp": "250",
@@ -2153,7 +2157,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT (250 HP)"
+          "name": "2.0L 8AT (250 HP)",
+          "cc": "1999"
         },
         {
           "hp": "250",
@@ -2166,7 +2171,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (250 HP)"
+          "name": "2.0L 8AT AWD (250 HP)",
+          "cc": "1999"
         },
         {
           "hp": "300",
@@ -2180,7 +2186,8 @@
           "euro": "Euro 6",
           "acc": "6.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L 8AT AWD (300 HP)"
+          "name": "2.0L 8AT AWD (300 HP)",
+          "cc": "1999"
         }
       ]
     },
@@ -4093,6 +4100,26 @@
           "acc": "5.6",
           "fsys": "Multipoint Injection",
           "name": "4.0L Supercharged V8 5AT (370 HP)"
+        }
+      ]
+    }
+  },
+  "XJS": {
+    "Mk1 (1975-1996)": {
+      "5.3 V12": [
+        {
+          "name": "5.3 V12 (285 HP)",
+          "fuel": "Gasoline",
+          "cc": "5343",
+          "hp": "285",
+          "kw": "210",
+          "tq": "431",
+          "cyl": "V12",
+          "gb": "3-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1975",
+          "y1": "1992",
+          "euro": "Non-Euro"
         }
       ]
     }

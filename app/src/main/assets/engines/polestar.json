@@ -1,4 +1,22 @@
 {
+  "1": {
+    "Mk1 (2019-2022)": {
+      "2.0L": [
+        {
+          "name": "2.0L (600 HP)",
+          "hp": "600",
+          "tq": "1000",
+          "fuel": "Hybrid",
+          "cyl": "L4",
+          "drv": "Front Wheel Drive",
+          "y0": "2019",
+          "y1": "2022",
+          "euro": "Euro 6",
+          "cc": "2000"
+        }
+      ]
+    }
+  },
   "2": {
     "Mk1 (2022+)": {
       "435 HP": [
@@ -58,6 +76,36 @@
       ]
     }
   },
+  "3": {
+    "Mk1 (2022+)": {
+      "Long Range": [
+        {
+          "name": "Long Range Dual motor 111 KWh (490 HP)",
+          "hp": "489",
+          "fuel": "Electric",
+          "gb": "1-Speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "top": "209",
+          "acc": "5"
+        }
+      ],
+      "Performance Pack": [
+        {
+          "name": "Performance Pack 111 KWh AWD (517 HP)",
+          "hp": "517",
+          "fuel": "Electric",
+          "gb": "1-Speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "top": "209",
+          "acc": "4.7"
+        }
+      ]
+    }
+  },
   "4": {
     "Mk1 (2024+)": {
       "Long range": [
@@ -65,7 +113,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "acc": "3.8",
-          "name": "Long range Dual motor 102 KWh (544 HP)"
+          "name": "Long range Dual motor 102 KWh (544 HP)",
+          "fuel": "Electric"
         }
       ]
     }

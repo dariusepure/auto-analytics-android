@@ -265,5 +265,65 @@
         }
       ]
     }
+  },
+  "A310": {
+    "Mk1 (1971-1984)": {
+      "2.7 V6": [
+        {
+          "name": "2.7 V6 (150 HP)",
+          "fuel": "Gasoline",
+          "cc": "2664",
+          "hp": "150",
+          "kw": "110",
+          "tq": "203",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1976",
+          "y1": "1984",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "A610": {
+    "Mk1 (1991-1995)": {
+      "3.0 V6 Turbo": [
+        {
+          "name": "3.0 V6 Turbo (250 HP)",
+          "fuel": "Gasoline",
+          "cc": "2963",
+          "hp": "250",
+          "kw": "184",
+          "tq": "350",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1991",
+          "y1": "1995",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "V6": {
+    "GTA (1984-1991)": {
+      "2.5 V6 Turbo": [
+        {
+          "name": "2.5 V6 Turbo (200 HP)",
+          "fuel": "Gasoline",
+          "cc": "2458",
+          "hp": "200",
+          "kw": "147",
+          "tq": "290",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1985",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
   }
 }

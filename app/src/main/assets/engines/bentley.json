@@ -306,7 +306,8 @@
           "top": "290",
           "acc": "4.5",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.0L V8 AWD (550 HP)"
+          "name": "4.0L V8 AWD (550 HP)",
+          "cc": "3956"
         },
         {
           "hp": "550",
@@ -344,7 +345,8 @@
           "top": "306",
           "acc": "3.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6.0L V12 8AT AWD (635 HP)"
+          "name": "6.0L V12 8AT AWD (635 HP)",
+          "cc": "6000"
         }
       ],
       "6.0 W12": [
@@ -977,7 +979,8 @@
           "euro": "Euro 6",
           "top": "335",
           "acc": "3.2",
-          "name": "4.0L V8 8AT RWD (782 HP)"
+          "name": "4.0L V8 8AT RWD (782 HP)",
+          "cc": "3993"
         }
       ]
     },
@@ -1080,7 +1083,8 @@
           "top": "319",
           "acc": "4",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.0L V8 8AT RWD (550 HP)"
+          "name": "4.0L V8 8AT RWD (550 HP)",
+          "cc": "3993"
         }
       ],
       "6.0 TSI W12": [
@@ -1232,7 +1236,8 @@
           "y0": "2022",
           "euro": "Euro 6",
           "acc": "4",
-          "name": "GT S 4.0L V8 8AT RWD (550 HP)"
+          "name": "GT S 4.0L V8 8AT RWD (550 HP)",
+          "cc": "4000"
         }
       ],
       "Speed 6.0L W12 8AT": [
@@ -1421,6 +1426,26 @@
       ]
     }
   },
+  "Eight": {
+    "Mk1 (1984-1992)": {
+      "6.75 V8": [
+        {
+          "name": "6.75 V8 (220 HP)",
+          "fuel": "Gasoline",
+          "cc": "6750",
+          "hp": "220",
+          "kw": "162",
+          "tq": "480",
+          "cyl": "V8",
+          "gb": "3-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1984",
+          "y1": "1992",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Flying Spur": {
     "Mk4 (2025+)": {
       "4.0 V8": [
@@ -1434,7 +1459,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.0L V8 AWD (782 HP)"
+          "name": "4.0L V8 AWD (782 HP)",
+          "cc": "3993"
         }
       ]
     },
@@ -1454,7 +1480,8 @@
           "co2": "337",
           "acc": "4.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.9L V6 (543 HP)"
+          "name": "2.9L V6 (543 HP)",
+          "cc": "2900"
         }
       ],
       "6.0 W12 TSI": [
@@ -1698,6 +1725,26 @@
           "tank": "96.1",
           "fsys": "Turbocharged Multipoint Injection",
           "name": "Speed 6.75L V8 8AT RWD (537 HP)"
+        }
+      ]
+    }
+  },
+  "Turbo R": {
+    "Mk1 (1985-1997)": {
+      "6.75 V8 Turbo": [
+        {
+          "name": "6.75 V8 Turbo (325 HP)",
+          "fuel": "Gasoline",
+          "cc": "6750",
+          "hp": "325",
+          "kw": "239",
+          "tq": "660",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1985",
+          "y1": "1997",
+          "euro": "Non-Euro"
         }
       ]
     }

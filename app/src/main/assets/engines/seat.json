@@ -2444,7 +2444,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI 6MT (150 HP)"
+          "name": "1.5L TSI 6MT (150 HP)",
+          "cc": "1500"
         },
         {
           "hp": "150",
@@ -2456,7 +2457,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TSI 7AT (150 HP)"
+          "name": "1.5L TSI 7AT (150 HP)",
+          "cc": "1500"
         }
       ],
       "2.0 TDI": [
@@ -2470,7 +2472,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "2.0L TDI 6MT (115 HP)"
+          "name": "2.0L TDI 6MT (115 HP)",
+          "cc": "1968"
         },
         {
           "hp": "150",
@@ -2536,7 +2539,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L TSI 7AT AWD (190 HP)"
+          "name": "2.0L TSI 7AT AWD (190 HP)",
+          "cc": "2000"
         }
       ]
     },
@@ -6372,6 +6376,26 @@
       ]
     }
   },
+  "Inca": {
+    "Mk1 (1995-2003)": {
+      "1.9 SDI": [
+        {
+          "name": "1.9 SDI (64 HP)",
+          "fuel": "Diesel",
+          "cc": "1896",
+          "hp": "64",
+          "kw": "47",
+          "tq": "125",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "2003",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
   "Leon": {
     "Mk4 (2020+)": {
       "1.0 eTSI": [
@@ -6384,7 +6408,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.0L eTSI (110 HP)"
+          "name": "1.0L eTSI (110 HP)",
+          "cc": "1000"
         },
         {
           "hp": "110",
@@ -6395,7 +6420,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.0L eTSI (110 HP)"
+          "name": "1.0L eTSI (110 HP)",
+          "cc": "1000"
         }
       ],
       "1.0 TSI": [
@@ -6434,7 +6460,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (204 HP)"
+          "name": "1.4L TSI 6AT (204 HP)",
+          "cc": "1390"
         },
         {
           "hp": "204",
@@ -6446,7 +6473,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.4L TSI 6AT (204 HP)"
+          "name": "1.4L TSI 6AT (204 HP)",
+          "cc": "1390"
         }
       ],
       "1.5 eTSI": [
@@ -6459,7 +6487,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L eTSI (150 HP)"
+          "name": "1.5L eTSI (150 HP)",
+          "cc": "1500"
         },
         {
           "hp": "150",
@@ -6470,7 +6499,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L eTSI (150 HP)"
+          "name": "1.5L eTSI (150 HP)",
+          "cc": "1500"
         }
       ],
       "1.5 TGI": [
@@ -6483,7 +6513,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TGI (130 HP)"
+          "name": "1.5L TGI (130 HP)",
+          "cc": "1500"
         }
       ],
       "1.5 TSI": [
@@ -6508,7 +6539,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI (130 HP)"
+          "name": "1.5L TSI (130 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -6531,7 +6563,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L TSI (150 HP)"
+          "name": "1.5L TSI (150 HP)",
+          "cc": "1498"
         }
       ],
       "2.0 TDI": [
@@ -6544,7 +6577,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "2.0L TDI (115 HP)"
+          "name": "2.0L TDI (115 HP)",
+          "cc": "1968"
         },
         {
           "hp": "150",
@@ -6555,7 +6589,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Common Rail",
-          "name": "2.0L TDI (150 HP))"
+          "name": "2.0L TDI (150 HP))",
+          "cc": "1968"
         }
       ],
       "2.0 TSI": [
@@ -6568,7 +6603,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "2.0L TSI (190 HP)"
+          "name": "2.0L TSI (190 HP)",
+          "cc": "1984"
         }
       ]
     },
@@ -8744,7 +8780,9 @@
           "y0": "2019",
           "euro": "Euro 6",
           "top": "130",
-          "name": "61 Kw (83 HP)"
+          "name": "61 Kw (83 HP)",
+          "fuel": "Gasoline",
+          "cc": "1398"
         }
       ]
     },
@@ -8892,6 +8930,25 @@
           "acc": "13.2",
           "fsys": "Multipoint Injection",
           "name": "1.0L 5MT FWD (75 HP)"
+        }
+      ]
+    }
+  },
+  "Taco": {
+    "Mk1 (2018+)": {
+      "2.0 TDI": [
+        {
+          "name": "2.0 TDI (150 HP)",
+          "fuel": "Diesel",
+          "cc": "1968",
+          "hp": "150",
+          "kw": "110",
+          "tq": "340",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6"
         }
       ]
     }

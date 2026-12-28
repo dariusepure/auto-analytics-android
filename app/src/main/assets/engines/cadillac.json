@@ -818,7 +818,8 @@
           "hwy": "6.9",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L Turbo 8AT AWD (240 HP)"
+          "name": "2.0L Turbo 8AT AWD (240 HP)",
+          "cc": "2000"
         },
         {
           "hp": "240.3",
@@ -835,7 +836,8 @@
           "hwy": "6.9",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L Turbo 8AT RWD (240 HP)"
+          "name": "2.0L Turbo 8AT RWD (240 HP)",
+          "cc": "2000"
         }
       ],
       "2.7 Turbo": [
@@ -853,7 +855,8 @@
           "hwy": "7.8",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.7L Turbo 8AT AWD (313 HP)"
+          "name": "2.7L Turbo 8AT AWD (313 HP)",
+          "cc": "2700"
         },
         {
           "hp": "313.3",
@@ -869,7 +872,8 @@
           "hwy": "7.8",
           "tank": "65.9",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.7L Turbo 8AT RWD (313 HP)"
+          "name": "2.7L Turbo 8AT RWD (313 HP)",
+          "cc": "2700"
         }
       ],
       "2.7L": [
@@ -884,7 +888,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.7L 10AT (320 HP)"
+          "name": "2.7L 10AT (320 HP)",
+          "cc": "2700"
         }
       ],
       "3.6 V6": [
@@ -900,7 +905,8 @@
           "euro": "Euro 6",
           "top": "304",
           "acc": "3.9",
-          "name": "3.6L V6 10AT (472 HP)"
+          "name": "3.6L V6 10AT (472 HP)",
+          "cc": "3600"
         }
       ]
     }
@@ -920,7 +926,8 @@
           "euro": "Euro 6",
           "tank": "65.9",
           "fsys": "Direct Injection With Electronic Throttle Control",
-          "name": "2.0L Turbo 10AT AWD (240 HP)"
+          "name": "2.0L Turbo 10AT AWD (240 HP)",
+          "cc": "2000"
         },
         {
           "hp": "240",
@@ -934,7 +941,8 @@
           "euro": "Euro 6",
           "tank": "65.9",
           "fsys": "Direct Injection With Electronic Throttle Control",
-          "name": "2.0L Turbo 10AT RWD (240 HP)"
+          "name": "2.0L Turbo 10AT RWD (240 HP)",
+          "cc": "2000"
         }
       ],
       "3.0 Turbo V6": [
@@ -950,7 +958,8 @@
           "euro": "Euro 6",
           "tank": "65.9",
           "fsys": "Direct Injection With Electronic Throttle Control",
-          "name": "3.0L Turbo V6 10AT AWD (340 HP)"
+          "name": "3.0L Turbo V6 10AT AWD (340 HP)",
+          "cc": "3000"
         },
         {
           "hp": "340",
@@ -964,7 +973,8 @@
           "euro": "Euro 6",
           "tank": "65.9",
           "fsys": "Direct Injection With Electronic Throttle Control",
-          "name": "3.0L Turbo V6 10AT RWD (340 HP)"
+          "name": "3.0L Turbo V6 10AT RWD (340 HP)",
+          "cc": "3000"
         }
       ]
     },
@@ -997,7 +1007,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 10AT RWD (335 HP)"
+          "name": "3.0L V6 10AT RWD (335 HP)",
+          "cc": "3000"
         },
         {
           "hp": "355",
@@ -1010,7 +1021,8 @@
           "y0": "2020",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 10 AT (355 HP)"
+          "name": "3.0L V6 10 AT (355 HP)",
+          "cc": "3000"
         }
       ],
       "6.2 Supercharged V8": [
@@ -1026,7 +1038,8 @@
           "euro": "Euro 6",
           "top": "322",
           "acc": "3.8",
-          "name": "6.2L Supercharged V8 10AT (668 HP)"
+          "name": "6.2L Supercharged V8 10AT (668 HP)",
+          "cc": "6200"
         }
       ]
     }
@@ -1121,7 +1134,8 @@
           "y0": "2018",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.2L V8 10AT (550 HP)"
+          "name": "4.2L V8 10AT (550 HP)",
+          "cc": "4200"
         }
       ]
     }
@@ -2146,7 +2160,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.0L DOHC I-6 10AT AWD (277 HP)"
+          "name": "3.0L DOHC I-6 10AT AWD (277 HP)",
+          "cc": "3000"
         },
         {
           "hp": "277",
@@ -2160,7 +2175,8 @@
           "euro": "Euro 6",
           "tank": "90.8",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.0L DOHC I-6 10AT RWD (277 HP)"
+          "name": "3.0L DOHC I-6 10AT RWD (277 HP)",
+          "cc": "3000"
         }
       ],
       "6.2 V8": [
@@ -2477,6 +2493,26 @@
           "acc": "8.4",
           "fsys": "Electronic Injection",
           "name": "6.0 4AT (350 HP)"
+        }
+      ]
+    }
+  },
+  "Fleetwood": {
+    "Mk1 (1993-1996)": {
+      "5.7 V8": [
+        {
+          "name": "5.7 V8 (260 HP)",
+          "fuel": "Gasoline",
+          "cc": "5733",
+          "hp": "260",
+          "kw": "194",
+          "tq": "447",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1993",
+          "y1": "1996",
+          "euro": "Euro 1"
         }
       ]
     }
@@ -2999,7 +3035,8 @@
           "cyl": "L4",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "2.0L Turbocharged 9AT FWD (238 HP)"
+          "name": "2.0L Turbocharged 9AT FWD (238 HP)",
+          "cc": "2000"
         }
       ]
     },
@@ -3055,7 +3092,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L VVT 9AT FWD (237 HP)"
+          "name": "2.0L VVT 9AT FWD (237 HP)",
+          "cc": "2000"
         }
       ],
       "2.0L": [
@@ -3108,7 +3146,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.6L V6 VVT 9AT FWD (310 HP)"
+          "name": "3.6L V6 VVT 9AT FWD (310 HP)",
+          "cc": "3648"
         },
         {
           "hp": "314",
@@ -3145,6 +3184,25 @@
           "tank": "71.9",
           "fsys": "Direct Injection",
           "name": "3.6L V6 8AT FWD (314 HP)"
+        }
+      ]
+    }
+  },
+  "XT6": {
+    "Mk1 (2019+)": {
+      "3.6 V6": [
+        {
+          "name": "3.6 V6 (310 HP)",
+          "fuel": "Gasoline",
+          "cc": "3649",
+          "hp": "310",
+          "kw": "231",
+          "tq": "367",
+          "cyl": "V6",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6"
         }
       ]
     }

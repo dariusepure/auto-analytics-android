@@ -9,7 +9,8 @@
           "drv": "Front Wheel Drive",
           "y0": "1994",
           "y1": "2000",
-          "euro": "Euro 1"
+          "euro": "Euro 1",
+          "cc": "1398"
         }
       ],
       "114 1.4L": [
@@ -36,7 +37,268 @@
           "drv": "Front Wheel Drive",
           "y0": "1994",
           "y1": "2000",
+          "euro": "Euro 1",
+          "cc": "1396"
+        }
+      ]
+    }
+  },
+  "200": {
+    "Mk3 (1995-1999)": {
+      "1.4 16V": [
+        {
+          "name": "1.4 16V (103 HP)",
+          "fuel": "Gasoline",
+          "cc": "1396",
+          "hp": "103",
+          "kw": "76",
+          "tq": "127",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "1999",
           "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "25": {
+    "Mk1 (1999-2005)": {
+      "1.4 16V": [
+        {
+          "name": "1.4 16V (84 HP)",
+          "fuel": "Gasoline",
+          "cc": "1396",
+          "hp": "84",
+          "kw": "62",
+          "tq": "110",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "400": {
+    "Mk2 (1995-1999)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (111 HP)",
+          "fuel": "Gasoline",
+          "cc": "1588",
+          "hp": "111",
+          "kw": "82",
+          "tq": "145",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "1999",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "45": {
+    "Mk1 (1999-2005)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (109 HP)",
+          "fuel": "Gasoline",
+          "cc": "1588",
+          "hp": "109",
+          "kw": "80",
+          "tq": "138",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "600": {
+    "Mk1 (1993-1999)": {
+      "2.0 Si": [
+        {
+          "name": "2.0 Si (131 HP)",
+          "fuel": "Gasoline",
+          "cc": "1997",
+          "hp": "131",
+          "kw": "96",
+          "tq": "178",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1993",
+          "y1": "1999",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  },
+  "75": {
+    "Mk1 (1999-2005)": {
+      "2.0 CDT": [
+        {
+          "name": "2.0 CDT (116 HP)",
+          "fuel": "Diesel",
+          "cc": "1951",
+          "hp": "116",
+          "kw": "85",
+          "tq": "260",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "800": {
+    "Mk2 (1991-1999)": {
+      "2.0 Ti": [
+        {
+          "name": "2.0 Ti (197 HP)",
+          "fuel": "Gasoline",
+          "cc": "1994",
+          "hp": "197",
+          "kw": "145",
+          "tq": "240",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1991",
+          "y1": "1999",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "CityRover": {
+    "Mk1 (2003-2005)": {
+      "1.4L": [
+        {
+          "name": "1.4L (85 HP)",
+          "fuel": "Gasoline",
+          "cc": "1405",
+          "hp": "85",
+          "kw": "63",
+          "tq": "114",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2003",
+          "y1": "2005",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
+  "Commerce": {
+    "Mk1 (2003-2005)": {
+      "1.4L": [
+        {
+          "name": "1.4L (84 HP)",
+          "fuel": "Gasoline",
+          "cc": "1396",
+          "hp": "84",
+          "kw": "62",
+          "tq": "110",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2003",
+          "y1": "2005",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
+  "Maestro": {
+    "Mk1 (1984-1994)": {
+      "1.6L": [
+        {
+          "name": "1.6L (86 HP)",
+          "fuel": "Gasoline",
+          "cc": "1598",
+          "hp": "86",
+          "kw": "63",
+          "tq": "131",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "y1": "1994",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Metro": {
+    "Mk2 (1990-1998)": {
+      "1.1L": [
+        {
+          "name": "1.1L (60 HP)",
+          "fuel": "Gasoline",
+          "cc": "1120",
+          "hp": "60",
+          "kw": "44",
+          "tq": "90",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1990",
+          "y1": "1998",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Montego": {
+    "Mk1 (1984-1995)": {
+      "2.0L": [
+        {
+          "name": "2.0L (117 HP)",
+          "fuel": "Gasoline",
+          "cc": "1994",
+          "hp": "117",
+          "kw": "86",
+          "tq": "175",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "y1": "1995",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Streetwise": {
+    "Mk1 (2003-2005)": {
+      "1.4 16V": [
+        {
+          "name": "1.4 16V (84 HP)",
+          "fuel": "Gasoline",
+          "cc": "1396",
+          "hp": "84",
+          "kw": "62",
+          "tq": "110",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2003",
+          "y1": "2005",
+          "euro": "Euro 3"
         }
       ]
     }

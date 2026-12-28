@@ -285,6 +285,166 @@
       ]
     }
   },
+  "2101": {
+    "Mk1 (1970-1988)": {
+      "1.2L": [
+        {
+          "name": "1.2L (60 HP)",
+          "fuel": "Gasoline",
+          "cc": "1198",
+          "hp": "60",
+          "kw": "44",
+          "tq": "87",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1970",
+          "y1": "1988",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2102": {
+    "Mk1 (1971-1985)": {
+      "1.2L": [
+        {
+          "name": "1.2L (60 HP)",
+          "fuel": "Gasoline",
+          "cc": "1198",
+          "hp": "60",
+          "kw": "44",
+          "tq": "87",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1971",
+          "y1": "1985",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2103": {
+    "Mk1 (1972-1984)": {
+      "1.5L": [
+        {
+          "name": "1.5L (75 HP)",
+          "fuel": "Gasoline",
+          "cc": "1452",
+          "hp": "75",
+          "kw": "55",
+          "tq": "106",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1972",
+          "y1": "1984",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2104": {
+    "Mk1 (1984-2012)": {
+      "1.5L": [
+        {
+          "name": "1.5L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1452",
+          "hp": "72",
+          "kw": "53",
+          "tq": "104",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1984",
+          "y1": "2012",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2105": {
+    "Mk1 (1980-2010)": {
+      "1.3L": [
+        {
+          "name": "1.3L (64 HP)",
+          "fuel": "Gasoline",
+          "cc": "1294",
+          "hp": "64",
+          "kw": "47",
+          "tq": "94",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1980",
+          "y1": "2010",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2106": {
+    "Mk1 (1976-2006)": {
+      "1.6L": [
+        {
+          "name": "1.6L (75 HP)",
+          "fuel": "Gasoline",
+          "cc": "1569",
+          "hp": "75",
+          "kw": "55",
+          "tq": "116",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1976",
+          "y1": "2006",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "2107": {
+    "Mk1 (1982-2012)": {
+      "1.5L": [
+        {
+          "name": "1.5L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1452",
+          "hp": "72",
+          "kw": "53",
+          "tq": "104",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1982",
+          "y1": "2012",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Granta": {
+    "Mk1 (2011+)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (98 HP)",
+          "fuel": "Gasoline",
+          "cc": "1596",
+          "hp": "98",
+          "kw": "72",
+          "tq": "145",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2011",
+          "y1": "2024",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
   "Kalina": {
     "Mk1 (2006+)": {
       "1.4 TDI": [
@@ -354,6 +514,26 @@
           "acc": "13",
           "fsys": "Multipoint Injection",
           "name": "1.6i 5MT FWD (81 HP)"
+        }
+      ]
+    }
+  },
+  "Largus": {
+    "Mk1 (2012+)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (102 HP)",
+          "fuel": "Gasoline",
+          "cc": "1598",
+          "hp": "102",
+          "kw": "75",
+          "tq": "145",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2024",
+          "euro": "Euro 5"
         }
       ]
     }
@@ -507,6 +687,26 @@
           "tank": "43.9",
           "fsys": "Multipoint Injection",
           "name": "1.6L 5MT (106 HP)"
+        }
+      ]
+    }
+  },
+  "Riva": {
+    "Mk1 (1980-2010)": {
+      "1.5L": [
+        {
+          "name": "1.5L (72 HP)",
+          "fuel": "Gasoline",
+          "cc": "1452",
+          "hp": "72",
+          "kw": "53",
+          "tq": "104",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1980",
+          "y1": "2010",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -696,6 +896,46 @@
           "acc": "15",
           "fsys": "Carburetor",
           "name": "1.5L 5MT FWD (72 HP)"
+        }
+      ]
+    }
+  },
+  "Vesta": {
+    "Mk1 (2015+)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (106 HP)",
+          "fuel": "Gasoline",
+          "cc": "1596",
+          "hp": "106",
+          "kw": "78",
+          "tq": "148",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2015",
+          "y1": "2024",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
+  "XRAY": {
+    "Mk1 (2016-2022)": {
+      "1.6 16V": [
+        {
+          "name": "1.6 16V (106 HP)",
+          "fuel": "Gasoline",
+          "cc": "1596",
+          "hp": "106",
+          "kw": "78",
+          "tq": "148",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "y1": "2022",
+          "euro": "Euro 6"
         }
       ]
     }

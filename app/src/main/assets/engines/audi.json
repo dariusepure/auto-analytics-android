@@ -1749,6 +1749,26 @@
       ]
     }
   },
+  "50": {
+    "Mk1 (1974-1978)": {
+      "1.1L": [
+        {
+          "name": "1.1L (50 HP)",
+          "fuel": "Gasoline",
+          "cc": "1093",
+          "hp": "50",
+          "kw": "37",
+          "tq": "75",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1974",
+          "y1": "1978",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "80": {
     "B4 (1991-1996)": {
       "1.9 TD": [
@@ -3541,7 +3561,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "35 TDI 1.5L MHEV 7AT S-tronic FWD (150 HP)"
+          "name": "35 TDI 1.5L MHEV 7AT S-tronic FWD (150 HP)",
+          "cc": "1968"
         },
         {
           "hp": "150",
@@ -3551,7 +3572,8 @@
           "gb": "7- Automatic Speed S Tronic",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "35 TDI 1.5L MHEV 7AT S-tronic (150 HP)"
+          "name": "35 TDI 1.5L MHEV 7AT S-tronic (150 HP)",
+          "cc": "1968"
         },
         {
           "hp": "150",
@@ -3606,7 +3628,8 @@
           "drv": "Front Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "35 TFSI 1.5L MHEV 7AT S-tronic FWD (150 HP)"
+          "name": "35 TFSI 1.5L MHEV 7AT S-tronic FWD (150 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -3616,7 +3639,8 @@
           "gb": "7- Automatic Speed S Tronic",
           "y0": "2025",
           "euro": "Euro 6",
-          "name": "35 TFSI 1.5L MHEV 7AT S-tronic (150 HP)"
+          "name": "35 TFSI 1.5L MHEV 7AT S-tronic (150 HP)",
+          "cc": "1498"
         },
         {
           "hp": "150",
@@ -22293,7 +22317,8 @@
           "y0": "2019",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.0L V6 TFSI 7AT AWD (335 HP)"
+          "name": "3.0L V6 TFSI 7AT AWD (335 HP)",
+          "cc": "3000"
         }
       ],
       "45 TDI": [
@@ -22357,7 +22382,8 @@
           "co2": "172",
           "acc": "5.2",
           "fsys": "Turbocharged Common Rail",
-          "name": "55 TDI 8AT AWD (349 HP)"
+          "name": "55 TDI 8AT AWD (349 HP)",
+          "cc": "2967"
         }
       ]
     },
@@ -23438,7 +23464,8 @@
           "euro": "Euro 6",
           "acc": "5.7",
           "fsys": "Turbocharged Direct Injection",
-          "name": "55 TFSI quattro (340 HP)"
+          "name": "55 TFSI quattro (340 HP)",
+          "cc": "2967"
         },
         {
           "hp": "340",
@@ -25064,7 +25091,7 @@
     "Mk2 (2025+)": {
       "S e-tron": [
         {
-          "fuel": "Plug-In Hybrid",
+          "fuel": "Electric",
           "drv": "All Wheel Drive",
           "y0": "2025",
           "euro": "Euro 6",
@@ -25105,7 +25132,8 @@
           "comb": "5.4",
           "co2": "124",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.5L TFSI 6MT (150 HP)"
+          "name": "1.5L TFSI 6MT (150 HP)",
+          "cc": "1500"
         }
       ]
     },
@@ -27780,7 +27808,8 @@
           "top": "225",
           "acc": "7.1",
           "fsys": "Turbocharged Common Rail",
-          "name": "45 TDI V6 quattro 8AT AWD (231 HP)"
+          "name": "45 TDI V6 quattro 8AT AWD (231 HP)",
+          "cc": "2967"
         }
       ],
       "50 95": [
@@ -27809,7 +27838,8 @@
           "top": "241",
           "acc": "6.1",
           "fsys": "Turbocharged Common Rail",
-          "name": "50 TDI V6 quattro AWD 8AT (286 HP)"
+          "name": "50 TDI V6 quattro AWD 8AT (286 HP)",
+          "cc": "2967"
         }
       ],
       "55 114": [
@@ -28147,7 +28177,8 @@
           "top": "319",
           "acc": "3.7",
           "fsys": "Direct Injection",
-          "name": "5.2 V10 7AT (540 HP)"
+          "name": "5.2 V10 7AT (540 HP)",
+          "fuel": "Gasoline"
         },
         {
           "hp": "540",
@@ -28657,6 +28688,26 @@
           "acc": "3.8",
           "fsys": "Turbocharged Direct Injection",
           "name": "4.0L TFSIV8 8AT AWD (600 HP)"
+        }
+      ]
+    }
+  },
+  "RS2": {
+    "B4 (1994-1995)": {
+      "2.2 Turbo": [
+        {
+          "name": "2.2 Turbo (315 HP)",
+          "fuel": "Gasoline",
+          "cc": "2226",
+          "hp": "315",
+          "kw": "232",
+          "tq": "410",
+          "cyl": "L5",
+          "gb": "6-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1994",
+          "y1": "1995",
+          "euro": "Euro 1"
         }
       ]
     }
@@ -29250,6 +29301,26 @@
           "acc": "5.8",
           "fsys": "Direct Injection",
           "name": "2.0L TFSI 6MT (231 hp)"
+        }
+      ]
+    }
+  },
+  "S2": {
+    "B4 (1990-1995)": {
+      "2.2 Turbo": [
+        {
+          "name": "2.2 Turbo (230 HP)",
+          "fuel": "Gasoline",
+          "cc": "2226",
+          "hp": "230",
+          "kw": "169",
+          "tq": "350",
+          "cyl": "L5",
+          "gb": "6-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1990",
+          "y1": "1995",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -30977,7 +31048,8 @@
           "top": "249",
           "acc": "5.1",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.0L TDI V6 8AT AWD (341 HP)"
+          "name": "3.0L TDI V6 8AT AWD (341 HP)",
+          "cc": "2967"
         },
         {
           "hp": "341",
@@ -31214,7 +31286,8 @@
           "top": "249",
           "acc": "4.1",
           "fsys": "Turbocharged Direct Injection",
-          "name": "4.0L TFSI quattro 8AT AWD (507 HP)"
+          "name": "4.0L TFSI quattro 8AT AWD (507 HP)",
+          "cc": "4000"
         }
       ],
       "4.0 TSI V8": [

@@ -302,6 +302,362 @@
       ]
     }
   },
+  "G": {
+    "Mk5 (2013-2014)": {
+      "3.6 V6": [
+        {
+          "name": "3.6L V6 7AT AWD (328 HP)",
+          "hp": "332",
+          "cc": "3696",
+          "tq": "365",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2013",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "11.8"
+        }
+      ],
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 7AT RWD (328 HP)",
+          "hp": "332.5",
+          "cc": "3696",
+          "tq": "365",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2013",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "11.2"
+        }
+      ]
+    },
+    "Mk1 (2012-2013)": {
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 7AT (343 HP)",
+          "hp": "348",
+          "cc": "3696",
+          "tq": "370",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "11.8",
+          "top": "269",
+          "acc": "6.3"
+        }
+      ]
+    },
+    "Mk3 (2011-2013)": {
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 6MT (348 HP)",
+          "hp": "348",
+          "cc": "3696",
+          "tq": "374",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "6-speed manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "12.4",
+          "top": "270",
+          "acc": "5.8"
+        },
+        {
+          "name": "3.7L V6 7AT (348 HP)",
+          "hp": "348",
+          "cc": "3696",
+          "tq": "374",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "10.7",
+          "top": "270",
+          "acc": "5.8"
+        }
+      ]
+    },
+    "Mk6 (2011-2013)": {
+      "2.5 V6": [
+        {
+          "name": "2.5L V6 AWD (218 HP)",
+          "hp": "218",
+          "cc": "2496",
+          "tq": "254",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-speed automatic w/DS mode and Downshift Rev Matching",
+          "drv": "All Wheel Drive",
+          "y0": "2011",
+          "y1": "2013",
+          "euro": "Euro 5"
+        }
+      ],
+      "2.5L": [
+        {
+          "name": "2.5L RWD V6 (218 HP)",
+          "hp": "218",
+          "cc": "2496",
+          "tq": "254",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-speed automatic w/DS mode and Downshift Rev Matching",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2013",
+          "euro": "Euro 5"
+        }
+      ]
+    },
+    "Mk2 (2009-2013)": {
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 6MT RWD (320 HP)",
+          "hp": "324",
+          "cc": "3696",
+          "tq": "359",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "6-speed manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2009",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "11.9",
+          "top": "249",
+          "acc": "6.2"
+        },
+        {
+          "name": "3.7L V6 7AT RWD (320 HP)",
+          "hp": "324",
+          "cc": "3696",
+          "tq": "359",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2009",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "11.4",
+          "top": "249",
+          "acc": "6.4"
+        }
+      ]
+    },
+    "Mk4 (2008-2013)": {
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 6MT RWD (333 HP)",
+          "hp": "333",
+          "cc": "3696",
+          "tq": "359",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "6-Speed manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2013",
+          "euro": "Euro 4",
+          "comb": "10.6",
+          "top": "249",
+          "acc": "5.8"
+        },
+        {
+          "name": "3.7L V6 7AT RWD (320 HP)",
+          "hp": "320",
+          "cc": "3696",
+          "tq": "359",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2013",
+          "euro": "Euro 4",
+          "comb": "10.6",
+          "top": "249",
+          "acc": "5.9"
+        }
+      ]
+    },
+    "Mk7 (2008-2011)": {
+      "3.7 V6": [
+        {
+          "name": "3.7L V6 6MT RWD (328 HP)",
+          "hp": "333",
+          "cc": "3696",
+          "tq": "365",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "6-speed manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "top": "249",
+          "acc": "5.8"
+        },
+        {
+          "name": "3.7L V6 7AT AWD (328 HP)",
+          "hp": "333",
+          "cc": "3696",
+          "tq": "365",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2008",
+          "y1": "2011",
+          "euro": "Euro 4"
+        },
+        {
+          "name": "3.7L V6 7AT RWD (328 HP)",
+          "hp": "333",
+          "cc": "3696",
+          "tq": "365",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "11.2",
+          "top": "243",
+          "acc": "6"
+        }
+      ]
+    }
+  },
+  "I": {
+    "Mk1 (1999-2004)": {
+      "3.0 V6": [
+        {
+          "name": "3.0L V6 4AT FWD (227 HP)",
+          "hp": "227",
+          "cc": "2988",
+          "tq": "295",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2004",
+          "euro": "Euro 2",
+          "comb": "10",
+          "top": "209",
+          "acc": "8.3"
+        },
+        {
+          "name": "3.0L V6 5MT FWD (227 HP)",
+          "hp": "227",
+          "cc": "2988",
+          "tq": "295",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2004",
+          "euro": "Euro 2",
+          "comb": "10",
+          "top": "209",
+          "acc": "8.3"
+        }
+      ],
+      "3.5 V6": [
+        {
+          "name": "3.5L V6 4AT FWD (258 HP)",
+          "hp": "258",
+          "cc": "3490",
+          "tq": "330",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2004",
+          "euro": "Euro 2",
+          "top": "209",
+          "acc": "8.2"
+        }
+      ]
+    },
+    "Mk2 (1995-1999)": {
+      "3.0 V6": [
+        {
+          "name": "3.0L V6 4AT FWD (190 HP)",
+          "hp": "192",
+          "cc": "2988",
+          "tq": "278",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "1999",
+          "euro": "Euro 1",
+          "top": "204",
+          "acc": "7.7"
+        },
+        {
+          "name": "3.0L V6 5MT FWD (190 HP)",
+          "hp": "192",
+          "cc": "2988",
+          "tq": "278",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1995",
+          "y1": "1999",
+          "euro": "Euro 1",
+          "comb": "11.2",
+          "top": "204",
+          "acc": "7.7"
+        }
+      ]
+    }
+  },
+  "J": {
+    "Mk1 (1993-1997)": {
+      "3.0 V6": [
+        {
+          "name": "3.0L V6 4AT (213 HP)",
+          "hp": "213",
+          "cc": "2960",
+          "tq": "262",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1993",
+          "y1": "1997",
+          "euro": "Euro 1",
+          "comb": "13.1",
+          "top": "204",
+          "acc": "8.5"
+        }
+      ]
+    }
+  },
   "JX": {
     "Mk1 (2012-2014)": {
       "3.5 V6": [
@@ -323,6 +679,299 @@
           "acc": "9",
           "fsys": "Multipoint Injection",
           "name": "3.5L V6 CVT (265 HP)"
+        }
+      ]
+    }
+  },
+  "M": {
+    "Mk2 (2010-2013)": {
+      "30d V6": [
+        {
+          "name": "30d V6 7AT RWD (238 HP)",
+          "hp": "238",
+          "cc": "2993",
+          "tq": "549",
+          "fuel": "Diesel",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "6.2",
+          "top": "249",
+          "acc": "6.9"
+        }
+      ],
+      "35h V6": [
+        {
+          "name": "35h V6 7AT RWD (364 HP)",
+          "hp": "306",
+          "cc": "3498",
+          "tq": "350",
+          "fuel": "Hybrid Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "6.9",
+          "top": "249",
+          "acc": "5.5"
+        }
+      ],
+      "37 V6": [
+        {
+          "name": "37 V6 7AT AWD (334 HP)",
+          "hp": "334",
+          "cc": "3696",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "10.9",
+          "top": "245",
+          "acc": "6.5"
+        },
+        {
+          "name": "37 V6 7AT RWD (320 HP)",
+          "hp": "324",
+          "cc": "3696",
+          "tq": "488",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "8.5",
+          "top": "249",
+          "acc": "6.2"
+        }
+      ],
+      "M56 V8": [
+        {
+          "name": "M56 V8 7AT AWD (426 HP)",
+          "hp": "426",
+          "cc": "5552",
+          "tq": "565",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "7-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "11.2",
+          "top": "249",
+          "acc": "6.2"
+        },
+        {
+          "name": "M56 V8 7AT RWD (426 HP)",
+          "hp": "426",
+          "cc": "5552",
+          "tq": "565",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "7-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "11.2",
+          "top": "249",
+          "acc": "6.2"
+        }
+      ]
+    },
+    "Mk3 (2005-2010)": {
+      "M35 3.5i": [
+        {
+          "name": "M35 3.5i V6 5AT AWD (280 HP)",
+          "hp": "280",
+          "cc": "3498",
+          "tq": "363",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed manual",
+          "drv": "All Wheel Drive",
+          "y0": "2005",
+          "y1": "2010",
+          "euro": "Euro 4",
+          "comb": "13.6",
+          "top": "209",
+          "acc": "7.1"
+        },
+        {
+          "name": "M35 3.5i V6 5AT RWD (280 HP)",
+          "hp": "280",
+          "cc": "3498",
+          "tq": "363",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2010",
+          "euro": "Euro 4",
+          "comb": "13.6",
+          "top": "209",
+          "acc": "7.1"
+        }
+      ],
+      "M45 4.5i": [
+        {
+          "name": "M45 4.5i V8 5AT RWD (340 HP)",
+          "hp": "334",
+          "cc": "4494",
+          "tq": "455",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "5-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2010",
+          "euro": "Euro 4",
+          "top": "238",
+          "acc": "6.2"
+        }
+      ]
+    },
+    "Mk4 (2003-2005)": {
+      "4.5 V8": [
+        {
+          "name": "4.5L V8 5AT RWD 345 HP)",
+          "hp": "344",
+          "cc": "4494",
+          "tq": "451",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "5-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2003",
+          "y1": "2005",
+          "euro": "Euro 3",
+          "comb": "13.1",
+          "top": "235",
+          "acc": "5.8"
+        }
+      ]
+    },
+    "Mk1 (1990-1992)": {
+      "3.0 V6": [
+        {
+          "name": "3.0L V6 4AT RWD (164 HP)",
+          "hp": "164",
+          "cc": "2966",
+          "tq": "244",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1990",
+          "y1": "1992",
+          "euro": "Non-Euro",
+          "comb": "12.2",
+          "top": "204",
+          "acc": "10.2"
+        }
+      ]
+    },
+    "Mk5 (1990-1992)": {
+      "3.0 V6": [
+        {
+          "name": "3.0L V6 4AT RWD (162 HP)",
+          "hp": "162",
+          "cc": "2966",
+          "tq": "244",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1990",
+          "y1": "1992",
+          "euro": "Non-Euro",
+          "comb": "12",
+          "top": "204",
+          "acc": "10"
+        }
+      ]
+    }
+  },
+  "Q": {
+    "Mk1 (2001-2006)": {
+      "4.5 V8": [
+        {
+          "name": "4.5L V8 5AT FWD (280 HP)",
+          "hp": "280",
+          "cc": "4494",
+          "tq": "451",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "5-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2001",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "comb": "12.5",
+          "top": "230"
+        },
+        {
+          "name": "4.5L V8 5AT FWD (340 HP)",
+          "hp": "340",
+          "cc": "4494",
+          "tq": "446",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "5-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2001",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "comb": "12.5",
+          "top": "230"
+        }
+      ]
+    },
+    "Mk2 (1996-2000)": {
+      "4.1L": [
+        {
+          "name": "4.1L 4AT (270 HP)",
+          "hp": "269",
+          "cc": "4130",
+          "tq": "377",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "4-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2000",
+          "euro": "Euro 2"
+        }
+      ]
+    },
+    "Mk3 (1989-1996)": {
+      "4.5 V8": [
+        {
+          "name": "4.5L V8 4AT (178 HP)",
+          "hp": "278",
+          "cc": "4494",
+          "tq": "396",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "4-Speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1989",
+          "y1": "1996",
+          "euro": "Non-Euro",
+          "comb": "13.8",
+          "top": "241"
         }
       ]
     }
@@ -1947,7 +2596,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L CVT (268 HP)"
+          "name": "2.0L CVT (268 HP)",
+          "cc": "2000"
         }
       ]
     }
@@ -2324,7 +2974,8 @@
           "drv": "All Wheel Drive",
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "5.6L V8 7AT AWD (400 HP)"
+          "name": "5.6L V8 7AT AWD (400 HP)",
+          "cc": "5552"
         },
         {
           "hp": "400",
@@ -2336,7 +2987,8 @@
           "drv": "Rear Wheel Drive",
           "y0": "2022",
           "euro": "Euro 6",
-          "name": "5.6L V8 7AT RWD (400 HP)"
+          "name": "5.6L V8 7AT RWD (400 HP)",
+          "cc": "5552"
         }
       ]
     },

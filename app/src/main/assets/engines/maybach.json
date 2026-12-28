@@ -125,5 +125,43 @@
         }
       ]
     }
+  },
+  "GLS": {
+    "X167 (2020+)": {
+      "GLS 600": [
+        {
+          "name": "GLS 600 (557 HP)",
+          "fuel": "Hybrid",
+          "cc": "3982",
+          "hp": "557",
+          "kw": "410",
+          "tq": "730",
+          "cyl": "V8",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
+  "S-Class": {
+    "Z223 (2021+)": {
+      "S 680 V12": [
+        {
+          "name": "S 680 V12 (612 HP)",
+          "fuel": "Gasoline",
+          "cc": "5980",
+          "hp": "612",
+          "kw": "450",
+          "tq": "900",
+          "cyl": "V12",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6"
+        }
+      ]
+    }
   }
 }

@@ -98,6 +98,26 @@
       ]
     }
   },
+  "CC": {
+    "CC8S (2002-2003)": {
+      "4.7 V8": [
+        {
+          "name": "4.7 V8 (655 HP)",
+          "fuel": "Gasoline",
+          "cc": "4700",
+          "hp": "655",
+          "kw": "488",
+          "tq": "750",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2002",
+          "y1": "2003",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
   "CC8S": {
     "Mk1 (2002-2005)": {
       "4.7 V8": [
@@ -187,7 +207,8 @@
           "acc": "1.9",
           "tank": "75.0",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L AWD (1723 HP)"
+          "name": "2.0L AWD (1723 HP)",
+          "cc": "2000"
         }
       ]
     }
@@ -204,7 +225,8 @@
           "gb": "9-Speed Automatic Light Speed Transmission (Lst)",
           "drv": "All Wheel Drive",
           "fsys": "Turbocharge Direct Injection",
-          "name": "5.0L V8 9AT AWD (1280 HP)"
+          "name": "5.0L V8 9AT AWD (1280 HP)",
+          "cc": "5000"
         }
       ]
     }

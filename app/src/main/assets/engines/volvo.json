@@ -1,4 +1,44 @@
 {
+  "240": {
+    "Mk1 (1974-1993)": {
+      "2.3L": [
+        {
+          "name": "2.3L (116 HP)",
+          "fuel": "Gasoline",
+          "cc": "2316",
+          "hp": "116",
+          "kw": "85",
+          "tq": "185",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1985",
+          "y1": "1993",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "340": {
+    "Mk1 (1976-1991)": {
+      "1.4L": [
+        {
+          "name": "1.4L (70 HP)",
+          "fuel": "Gasoline",
+          "cc": "1397",
+          "hp": "70",
+          "kw": "51",
+          "tq": "106",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1980",
+          "y1": "1991",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "440": {
     "Mk2 (1993-1996)": {
       "1.6i": [
@@ -643,6 +683,26 @@
           "tank": "60.2",
           "fsys": "Multipoint Injection",
           "name": "2.0L 5MT FWD (110 HP)"
+        }
+      ]
+    }
+  },
+  "740": {
+    "Mk1 (1984-1992)": {
+      "2.3L": [
+        {
+          "name": "2.3L (116 HP)",
+          "fuel": "Gasoline",
+          "cc": "2316",
+          "hp": "116",
+          "kw": "85",
+          "tq": "185",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1984",
+          "y1": "1992",
+          "euro": "Non-Euro"
         }
       ]
     }

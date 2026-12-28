@@ -188,6 +188,46 @@
       ]
     }
   },
+  "Carry": {
+    "Mk10 (1999+)": {
+      "1.3L": [
+        {
+          "name": "1.3L (78 HP)",
+          "fuel": "Gasoline",
+          "cc": "1298",
+          "hp": "78",
+          "kw": "57",
+          "tq": "104",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1999",
+          "y1": "2015",
+          "euro": "Euro 2"
+        }
+      ]
+    }
+  },
+  "Celerio": {
+    "Mk1 (2014-2021)": {
+      "1.0L": [
+        {
+          "name": "1.0L (68 HP)",
+          "fuel": "Gasoline",
+          "cc": "998",
+          "hp": "68",
+          "kw": "50",
+          "tq": "90",
+          "cyl": "L3",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2014",
+          "y1": "2021",
+          "euro": "Euro 5"
+        }
+      ]
+    }
+  },
   "Grand Vitara": {
     "Mk2 (2008+)": {
       "1.6L": [
@@ -932,7 +972,8 @@
           "y0": "2023",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L 4AT"
+          "name": "1.5L 4AT",
+          "cc": "1500"
         },
         {
           "fuel": "Gasoline",
@@ -940,7 +981,8 @@
           "y0": "2023",
           "euro": "Euro 6",
           "fsys": "Direct Injection",
-          "name": "1.5L 5MT"
+          "name": "1.5L 5MT",
+          "cc": "1500"
         }
       ]
     },
@@ -1291,6 +1333,26 @@
       ]
     }
   },
+  "Liana": {
+    "Mk1 (2001-2007)": {
+      "1.6L": [
+        {
+          "name": "1.6L (106 HP)",
+          "fuel": "Gasoline",
+          "cc": "1586",
+          "hp": "106",
+          "kw": "78",
+          "tq": "144",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2001",
+          "y1": "2007",
+          "euro": "Euro 3"
+        }
+      ]
+    }
+  },
   "S-Cross": {
     "Mk1 (2022+)": {
       "1.4 Boosterjet": [
@@ -1401,6 +1463,26 @@
           "tank": "46.9",
           "fsys": "Multipoint Injection Naturally Aspirated",
           "name": "1.5L FHEV AGS 6AT FWD (116 HP)"
+        }
+      ]
+    }
+  },
+  "Samurai": {
+    "Mk1 (1985-2004)": {
+      "1.3L": [
+        {
+          "name": "1.3L (69 HP)",
+          "fuel": "Gasoline",
+          "cc": "1298",
+          "hp": "69",
+          "kw": "51",
+          "tq": "103",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1985",
+          "y1": "2004",
+          "euro": "Non-Euro"
         }
       ]
     }
@@ -1644,7 +1726,8 @@
           "euro": "Euro 6",
           "acc": "12.2",
           "fsys": "Direct Injection",
-          "name": "1.2L Dualjet CVT (83 HP)"
+          "name": "1.2L Dualjet CVT (83 HP)",
+          "cc": "1200"
         }
       ],
       "1.2 MHEV": [
@@ -1653,7 +1736,8 @@
           "cyl": "L3",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "1.2L MHEV"
+          "name": "1.2L MHEV",
+          "cc": "1200"
         }
       ]
     },

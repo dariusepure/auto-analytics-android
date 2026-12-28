@@ -164,6 +164,25 @@
       ]
     }
   },
+  "Plus 6": {
+    "Mk1 (2019+)": {
+      "3.0 Turbo": [
+        {
+          "name": "3.0 Turbo (340 HP)",
+          "fuel": "Gasoline",
+          "cc": "2998",
+          "hp": "340",
+          "kw": "250",
+          "tq": "500",
+          "cyl": "L6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6"
+        }
+      ]
+    }
+  },
   "Plus 8": {
     "Mk1 (2012+)": {
       "4.8 v8": [
@@ -254,6 +273,25 @@
           "acc": "5.5",
           "fsys": "Multipoint Injection",
           "name": "3.7L V6 6MT RWD (284 HP)"
+        }
+      ]
+    }
+  },
+  "Super 3": {
+    "Mk1 (2022+)": {
+      "1.5L": [
+        {
+          "name": "1.5L (118 HP)",
+          "fuel": "Gasoline",
+          "cc": "1498",
+          "hp": "118",
+          "kw": "87",
+          "tq": "150",
+          "cyl": "L3",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6"
         }
       ]
     }

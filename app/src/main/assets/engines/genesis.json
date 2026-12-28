@@ -933,7 +933,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.5L (300 HP)"
+          "name": "2.5L (300 HP)",
+          "cc": "2500"
         }
       ],
       "3.5L": [
@@ -945,7 +946,8 @@
           "y0": "2025",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.5L (375 HP)"
+          "name": "3.5L (375 HP)",
+          "cc": "3500"
         }
       ]
     },

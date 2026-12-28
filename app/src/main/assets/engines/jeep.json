@@ -793,6 +793,46 @@
       ]
     }
   },
+  "CJ": {
+    "CJ-7 (1976-1986)": {
+      "4.2L": [
+        {
+          "name": "4.2L (112 HP)",
+          "fuel": "Gasoline",
+          "cc": "4228",
+          "hp": "112",
+          "kw": "84",
+          "tq": "285",
+          "cyl": "L6",
+          "gb": "4-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1976",
+          "y1": "1986",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
+  "Comanche": {
+    "MJ (1986-1992)": {
+      "4.0L": [
+        {
+          "name": "4.0L (190 HP)",
+          "fuel": "Gasoline",
+          "cc": "3960",
+          "hp": "190",
+          "kw": "142",
+          "tq": "305",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1986",
+          "y1": "1992",
+          "euro": "Non-Euro"
+        }
+      ]
+    }
+  },
   "Commander": {
     "Mk1 (2005-2010)": {
       "3.0 CRD": [
@@ -1451,7 +1491,8 @@
           "gb": "6-Speed Manual",
           "drv": "Front Wheel Drive",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L GSE 6MT (130 HP)"
+          "name": "1.3L GSE 6MT (130 HP)",
+          "cc": "1300"
         },
         {
           "hp": "150",
@@ -1462,7 +1503,8 @@
           "gb": "6-Speed Automatic",
           "drv": "Front Wheel Drive",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L GSE 6AT (150 HP)"
+          "name": "1.3L GSE 6AT (150 HP)",
+          "cc": "1300"
         }
       ],
       "1.3 PHEV": [
@@ -1476,7 +1518,8 @@
           "drv": "All Wheel Drive",
           "acc": "7.5",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L PHEV 6AT AWD (190 HP)"
+          "name": "1.3L PHEV 6AT AWD (190 HP)",
+          "cc": "1300"
         },
         {
           "hp": "190",
@@ -1488,7 +1531,8 @@
           "drv": "All Wheel Drive",
           "acc": "7.5",
           "fsys": "Turbocharged Direct Injection",
-          "name": "1.3L PHEV 6AT AWD (240 HP)"
+          "name": "1.3L PHEV 6AT AWD (240 HP)",
+          "cc": "1300"
         }
       ],
       "1.6 MultiJet": [
@@ -1501,7 +1545,8 @@
           "gb": "6-Speed Manual",
           "drv": "Front Wheel Drive",
           "fsys": "Turbocharged Common Rail",
-          "name": "1.6L MultiJet 6MT (130 HP)"
+          "name": "1.6L MultiJet 6MT (130 HP)",
+          "cc": "1598"
         }
       ],
       "2.0 CRD": [
@@ -1669,7 +1714,8 @@
           "y0": "2021",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.0L EcoDisel V6 Star & Stop 8AT 4x4 (260 HP)"
+          "name": "3.0L EcoDisel V6 Star & Stop 8AT 4x4 (260 HP)",
+          "cc": "3000"
         }
       ],
       "3.6 Pentastar V6": [
@@ -1683,7 +1729,8 @@
           "drv": "All Wheel Drive",
           "y0": "2024",
           "euro": "Euro 6",
-          "name": "3.6L Pentastar V6 6MT (289 HP)"
+          "name": "3.6L Pentastar V6 6MT (289 HP)",
+          "cc": "3600"
         }
       ],
       "3.6 V6": [
@@ -1789,7 +1836,9 @@
           "drv": "All Wheel Drive",
           "y0": "2020",
           "euro": "Euro 6",
-          "name": "3.6L V6 4x4 (290 HP)"
+          "name": "3.6L V6 4x4 (290 HP)",
+          "fuel": "Gasoline",
+          "cc": "3604"
         }
       ],
       "5.7 V8": [
@@ -1820,7 +1869,9 @@
           "drv": "All Wheel Drive",
           "y0": "2020",
           "euro": "Euro 6",
-          "name": "5.7L V8 4x4 8AT (357 HP)"
+          "name": "5.7L V8 4x4 8AT (357 HP)",
+          "fuel": "Gasoline",
+          "cc": "5654"
         }
       ],
       "6.2 HEMI V8": [
@@ -3215,7 +3266,8 @@
           "y0": "1963",
           "euro": "Non-Euro",
           "fsys": "Carburetor",
-          "name": "5.9L V8 4AT AWD (299 HP)"
+          "name": "5.9L V8 4AT AWD (299 HP)",
+          "cc": "5900"
         }
       ]
     }
@@ -3234,7 +3286,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L PHEV 6MT AWD (375 HP)"
+          "name": "2.0L PHEV 6MT AWD (375 HP)",
+          "cc": "2000"
         },
         {
           "hp": "380",
@@ -3247,7 +3300,8 @@
           "euro": "Euro 6",
           "acc": "6.4",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L PHEV 8AT (380 HP)"
+          "name": "2.0L PHEV 8AT (380 HP)",
+          "cc": "2000"
         }
       ],
       "2.0L": [
@@ -3261,7 +3315,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "2.0L AWD (270 HP)"
+          "name": "2.0L AWD (270 HP)",
+          "cc": "2000"
         }
       ],
       "3.6 V6": [
@@ -3275,7 +3330,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.6L V6 AWD (285 HP)"
+          "name": "3.6L V6 AWD (285 HP)",
+          "cc": "3605"
         },
         {
           "hp": "285",
@@ -3288,7 +3344,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "3.6L V6 6MT AWD (285 HP)"
+          "name": "3.6L V6 6MT AWD (285 HP)",
+          "cc": "3605"
         }
       ],
       "6.4 V8 PHEV": [
@@ -3303,7 +3360,8 @@
           "y0": "2024",
           "euro": "Euro 6",
           "fsys": "Turbocharged Direct Injection",
-          "name": "6.4L V8 PHEV 8AT AWD (470 HP)"
+          "name": "6.4L V8 PHEV 8AT AWD (470 HP)",
+          "cc": "6400"
         }
       ]
     },
@@ -3342,7 +3400,8 @@
           "y0": "2018",
           "euro": "Euro 6",
           "fsys": "Turbocharged Common Rail",
-          "name": "3.0L EcoDiesel V6 8AT AWD (260 HP)"
+          "name": "3.0L EcoDiesel V6 8AT AWD (260 HP)",
+          "cc": "3000"
         }
       ],
       "3.6 V6": [
