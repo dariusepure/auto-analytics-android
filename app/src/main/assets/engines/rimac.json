@@ -1,0 +1,18 @@
+{
+  "Nevera": {
+    "Mk1 (2021+)": {
+      "120 KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "2-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "1.97",
+          "fsys": "Electric",
+          "name": "120 KWh (1888 HP)"
+        }
+      ]
+    }
+  }
+}

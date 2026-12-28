@@ -1,0 +1,524 @@
+{
+  "Ateca": {
+    "Mk1 (2018+)": {
+      "2.0 TSI": [
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "cc": "1984",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "comb": "7.4",
+          "city": "8.9",
+          "hwy": "6.5",
+          "co2": "168",
+          "top": "246",
+          "acc": "5.2",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "2.0L TSI 7AT AWD (300 HP)"
+        }
+      ]
+    }
+  },
+  "Born": {
+    "Mk1 (2021+)": {
+      "45KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "8.9",
+          "fsys": "Electric",
+          "name": "45KWh (148 HP)"
+        }
+      ],
+      "58 KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "7.3",
+          "fsys": "Electric",
+          "name": "58 KWh (201 HP)"
+        }
+      ],
+      "77 KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "7",
+          "fsys": "Electric",
+          "name": "77 KWh (228 HP)"
+        }
+      ]
+    }
+  },
+  "Formentor": {
+    "Mk1 (2021+)": {
+      "1.4 TSI": [
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1395",
+          "tq": "250",
+          "fuel": "Plug-In Hybrid",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "204",
+          "acc": "7.8",
+          "tank": "40.1",
+          "fsys": "Direct Injection",
+          "name": "1.4L TSI 6AT FWD (204 HP)"
+        }
+      ],
+      "1.5 TSI": [
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1498",
+          "tq": "250",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "1.9",
+          "co2": "43",
+          "top": "204",
+          "acc": "8.9",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.5L TSI 6MT FWD (150 HP)"
+        },
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1498",
+          "tq": "250",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "1.9",
+          "co2": "43",
+          "top": "204",
+          "acc": "8.9",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.5L TSI 7AT FWD (150 HP)"
+        }
+      ],
+      "2.0 TDI": [
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1968",
+          "tq": "340",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "4.3",
+          "city": "5.2",
+          "hwy": "3.7",
+          "co2": "113",
+          "top": "204",
+          "acc": "9.3",
+          "tank": "50.0",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.0L TDI EVO 6MT FWD (150 HP)"
+        },
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1968",
+          "tq": "360",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "5.1",
+          "city": "5.9",
+          "hwy": "4.6",
+          "co2": "135",
+          "top": "203",
+          "acc": "8.6",
+          "tank": "50.0",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.0L TDI EVO 7AT AWD (150 HP)"
+        }
+      ],
+      "2.0 TSI": [
+        {
+          "hp": "190",
+          "kw": "139.7",
+          "cc": "1984",
+          "tq": "320",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.5",
+          "co2": "171",
+          "top": "220",
+          "acc": "7.1",
+          "tank": "54.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L TSI 7AT AWD (190 HP)"
+        },
+        {
+          "hp": "245",
+          "kw": "180.2",
+          "cc": "1984",
+          "tq": "370",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.7",
+          "co2": "174",
+          "top": "238",
+          "acc": "6.8",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L TSI 7AT FWD (245 HP)"
+        }
+      ],
+      "VZ 2.0L": [
+        {
+          "hp": "310",
+          "kw": "228",
+          "cc": "1984",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "249",
+          "acc": "4.9",
+          "tank": "54.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "VZ 2.0L TSI 7AT 4DRIVE (310 HP)"
+        }
+      ],
+      "VZ5 2.5L": [
+        {
+          "hp": "310",
+          "kw": "228",
+          "cc": "2480",
+          "tq": "480",
+          "fuel": "Gasoline",
+          "cyl": "L5",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "city": "12.2",
+          "hwy": "7.5",
+          "co2": "212",
+          "top": "249",
+          "acc": "4.2",
+          "tank": "54.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "VZ5 2.5L TSI 7AT AWD (390 HP)"
+        }
+      ]
+    }
+  },
+  "Leon": {
+    "Mk1 (2021+)": {
+      "1.0 EcoTSi": [
+        {
+          "hp": "115",
+          "kw": "84.6",
+          "cc": "999",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "196",
+          "acc": "10.1",
+          "tank": "50.0",
+          "fsys": "Direct Injection",
+          "name": "1.0L EcoTSi 6MT Start & Stop (115 HP)"
+        }
+      ],
+      "1.4 TSI PHEV": [
+        {
+          "hp": "245",
+          "kw": "180.2",
+          "cc": "1395",
+          "tq": "400",
+          "fuel": "Hybrid",
+          "cyl": "L4",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "1.4L TSI PHEV (245 HP)"
+        }
+      ],
+      "1.5 EcoTSI": [
+        {
+          "hp": "130",
+          "kw": "95.6",
+          "cc": "1498",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "208",
+          "acc": "9.5",
+          "tank": "50.0",
+          "fsys": "Direct Injection",
+          "name": "1.5L EcoTSI Evo 6MT Start & Stop (130 HP)"
+        },
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1498",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "216",
+          "acc": "8.2",
+          "tank": "50.0",
+          "fsys": "Direct Injection",
+          "name": "1.5L EcoTSI Evo 6MT Start & Stop (150 HP)"
+        },
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1498",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "216",
+          "acc": "8.3",
+          "tank": "50.0",
+          "fsys": "Direct Injection",
+          "name": "1.5L EcoTSI Evo 7AT Start & Stop (150 HP)"
+        }
+      ],
+      "1.6 TDI": [
+        {
+          "hp": "115",
+          "kw": "84.6",
+          "cc": "1598",
+          "tq": "250",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "195",
+          "acc": "10.6",
+          "tank": "50.0",
+          "fsys": "Common Rail",
+          "name": "1.6L TDI 5MT Start & Stop (115 HP)"
+        }
+      ],
+      "2.0 TDI": [
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1968",
+          "tq": "340",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "216",
+          "acc": "8.8",
+          "tank": "50.0",
+          "fsys": "Common Rail",
+          "name": "2.0L TDI CR 6MT Start & Stop (150 HP)"
+        },
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1968",
+          "tq": "340",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "212",
+          "acc": "8.7",
+          "tank": "50.0",
+          "fsys": "Common Rail",
+          "name": "2.0L TDI CR 7AT Start & Stop (150 HP)"
+        }
+      ],
+      "2.0 TSI": [
+        {
+          "hp": "245",
+          "kw": "180.2",
+          "cc": "1984",
+          "tq": "370",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "2.0L TSI (245 HP)"
+        },
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "cc": "1984",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "2.0L TSI (300 HP)"
+        }
+      ]
+    }
+  },
+  "Tavascan": {
+    "Mk1 (2024+)": {
+      "Dual motor": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "5.6",
+          "fsys": "Electric",
+          "name": "Dual motor AWD (340 HP)"
+        }
+      ],
+      "Single motor": [
+        {
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "5.6",
+          "fsys": "Electric",
+          "name": "Single motor RWD (286 HP)"
+        }
+      ]
+    }
+  },
+  "Terramar": {
+    "Mk1 (2025+)": {
+      "1.5 eTSI": [
+        {
+          "hp": "150",
+          "kw": "110.3",
+          "cc": "1498",
+          "tq": "250",
+          "fuel": "Mild Hybrid",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "comb": "6.1",
+          "co2": "139",
+          "top": "204",
+          "acc": "9.3",
+          "tank": "54.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.5L eTSI MHEV 7AT FWD (150 HP)"
+        }
+      ],
+      "1.5 TSI PHEV": [
+        {
+          "hp": "177",
+          "kw": "130.2",
+          "cc": "1498",
+          "tq": "250",
+          "fuel": "Plug-In Hybrid",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "comb": "0.4",
+          "co2": "10",
+          "top": "216",
+          "acc": "7.3",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.5L TSI PHEV 6AT FWD (272 HP)"
+        }
+      ],
+      "2.0 TSI": [
+        {
+          "hp": "265",
+          "kw": "194.9",
+          "cc": "1984",
+          "tq": "400",
+          "fuel": "Plug-In Hybrid",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "comb": "8.4",
+          "co2": "191",
+          "top": "243",
+          "acc": "5.9",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L TSI 7AT AWD (265 HP)"
+        }
+      ]
+    }
+  }
+}

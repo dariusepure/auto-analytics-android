@@ -1,0 +1,703 @@
+{
+  "110": {
+    "Mk1 (1998-2008)": {
+      "1.5 16V": [
+        {
+          "hp": "94",
+          "kw": "69",
+          "cc": "1499",
+          "tq": "130",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.4",
+          "co2": "186",
+          "top": "188",
+          "acc": "12",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 16V 5MT FWD (94 HP)"
+        }
+      ],
+      "1.5 8V": [
+        {
+          "hp": "70",
+          "kw": "52",
+          "cc": "1499",
+          "tq": "115",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.3",
+          "city": "10",
+          "hwy": "5.8",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 8V 5MT FWD (70 HP)"
+        }
+      ],
+      "1.6 16V": [
+        {
+          "hp": "90",
+          "kw": "67",
+          "cc": "1598",
+          "tq": "131",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.7",
+          "city": "10.1",
+          "hwy": "6.3",
+          "co2": "184",
+          "top": "185",
+          "acc": "12.5",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 16V 5MT FWD (90 HP)"
+        }
+      ],
+      "1.6 8V": [
+        {
+          "hp": "81",
+          "kw": "60",
+          "cc": "1598",
+          "tq": "120",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.5",
+          "city": "10",
+          "hwy": "6",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 8V 5MT FWD (81 HP)"
+        }
+      ]
+    }
+  },
+  "111": {
+    "Mk1 (1998-2008)": {
+      "1.5 16V": [
+        {
+          "hp": "94",
+          "kw": "69",
+          "cc": "1499",
+          "tq": "130",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.4",
+          "city": "10",
+          "hwy": "5.7",
+          "co2": "186",
+          "top": "185",
+          "acc": "12",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 16V 5MT FWD (94 HP)"
+        }
+      ],
+      "1.5 8V": [
+        {
+          "hp": "70",
+          "kw": "52",
+          "cc": "1499",
+          "tq": "115",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.3",
+          "city": "10",
+          "hwy": "5.8",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 8V 5MT FWD (70 HP)"
+        }
+      ],
+      "1.6 16V": [
+        {
+          "hp": "90",
+          "kw": "67",
+          "cc": "1596",
+          "tq": "131",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.7",
+          "city": "10.1",
+          "hwy": "6.3",
+          "co2": "184",
+          "top": "185",
+          "acc": "12.5",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 16V 5MT FWD (90 HP)"
+        }
+      ],
+      "1.6 8V": [
+        {
+          "hp": "81",
+          "kw": "60",
+          "cc": "1596",
+          "tq": "120",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1998",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.5",
+          "city": "10",
+          "hwy": "6",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 8V 5MT FWD (81 HP)"
+        }
+      ]
+    }
+  },
+  "112": {
+    "Mk1 (1999-2008)": {
+      "1.5 16V": [
+        {
+          "hp": "94",
+          "kw": "69",
+          "cc": "1499",
+          "tq": "130",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.4",
+          "city": "10",
+          "hwy": "5.7",
+          "co2": "186",
+          "top": "185",
+          "acc": "12",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 16V 5MT FWD (94 HP)"
+        }
+      ],
+      "1.5 8V": [
+        {
+          "hp": "70",
+          "kw": "52",
+          "cc": "1499",
+          "tq": "115",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.3",
+          "city": "10",
+          "hwy": "5.8",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.5L 8V 5MT FWD (70 HP)"
+        }
+      ],
+      "1.6 16V": [
+        {
+          "hp": "90",
+          "kw": "67",
+          "cc": "1596",
+          "tq": "131",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.7",
+          "city": "10.1",
+          "hwy": "6.3",
+          "co2": "184",
+          "top": "185",
+          "acc": "12.5",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 16V 5MT FWD (90 HP)"
+        }
+      ],
+      "1.6 8V": [
+        {
+          "hp": "81",
+          "kw": "60",
+          "cc": "1596",
+          "tq": "120",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2008",
+          "euro": "Euro 2",
+          "comb": "7.5",
+          "city": "10",
+          "hwy": "6",
+          "co2": "180",
+          "top": "167",
+          "acc": "14",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 8V 5MT FWD (81 HP)"
+        }
+      ]
+    }
+  },
+  "Kalina": {
+    "Mk1 (2006+)": {
+      "1.4 TDI": [
+        {
+          "hp": "70",
+          "kw": "51.5",
+          "cc": "1596",
+          "tq": "122",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2007",
+          "y1": "2013",
+          "euro": "Euro 4",
+          "comb": "7.1",
+          "city": "9.6",
+          "hwy": "5.7",
+          "co2": "177",
+          "top": "165",
+          "acc": "13",
+          "fsys": "Turbocharged Common Rail",
+          "name": "1.4L TDI 5MT FWD (70 HP)"
+        }
+      ],
+      "1.6 TDCi": [
+        {
+          "hp": "90",
+          "kw": "66.2",
+          "cc": "1596",
+          "tq": "122",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2007",
+          "y1": "2013",
+          "euro": "Euro 4",
+          "comb": "7.1",
+          "city": "9.6",
+          "hwy": "5.7",
+          "co2": "177",
+          "top": "165",
+          "acc": "13",
+          "fsys": "Turbocharged Common Rail",
+          "name": "1.6L TDCi 5MT FWD (90 HP)"
+        }
+      ],
+      "1.6i": [
+        {
+          "hp": "81",
+          "kw": "60",
+          "cc": "1596",
+          "tq": "122",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2007",
+          "y1": "2013",
+          "euro": "Euro 4",
+          "comb": "7.1",
+          "city": "9.6",
+          "hwy": "5.7",
+          "co2": "177",
+          "top": "165",
+          "acc": "13",
+          "fsys": "Multipoint Injection",
+          "name": "1.6i 5MT FWD (81 HP)"
+        }
+      ]
+    }
+  },
+  "Niva": {
+    "Mk1 (1976+)": {
+      "1.6L": [
+        {
+          "hp": "77",
+          "kw": "57",
+          "cc": "1568",
+          "tq": "120",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1976",
+          "euro": "Non-Euro",
+          "comb": "11.6",
+          "co2": "276",
+          "top": "132",
+          "acc": "23",
+          "tank": "45.0",
+          "fsys": "Carburetor",
+          "name": "1.6L 5MT AWD (77 HP)"
+        }
+      ],
+      "1.7i": [
+        {
+          "hp": "80",
+          "kw": "59",
+          "cc": "1690",
+          "tq": "133",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1976",
+          "euro": "Non-Euro",
+          "comb": "10.6",
+          "city": "11.4",
+          "hwy": "9",
+          "co2": "282",
+          "top": "137",
+          "acc": "19",
+          "tank": "45.0",
+          "fsys": "Monopoint Injection",
+          "name": "1.7i 5MT AWD (80 HP)"
+        },
+        {
+          "hp": "84",
+          "kw": "62",
+          "cc": "1690",
+          "tq": "137",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1976",
+          "euro": "Non-Euro",
+          "comb": "10.6",
+          "city": "13.2",
+          "hwy": "9",
+          "co2": "264",
+          "top": "137",
+          "acc": "22",
+          "tank": "45.0",
+          "fsys": "Monopoint Injection",
+          "name": "1.7i 5MT AWD (84 HP)"
+        }
+      ],
+      "1.9 D": [
+        {
+          "hp": "65",
+          "kw": "48",
+          "cc": "1905",
+          "tq": "122",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "All Wheel Drive",
+          "y0": "1976",
+          "euro": "Non-Euro",
+          "comb": "7.8",
+          "co2": "186",
+          "top": "125",
+          "acc": "25",
+          "tank": "45.0",
+          "fsys": "Indirect Injection",
+          "name": "1.9L D 5MT AWD (65 HP)"
+        }
+      ]
+    }
+  },
+  "Priora": {
+    "Mk1 (2008-2018)": {
+      "1.6L": [
+        {
+          "hp": "87",
+          "kw": "64",
+          "cc": "1596",
+          "tq": "140",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2008",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "7",
+          "top": "187",
+          "acc": "10.5",
+          "tank": "43.9",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 5MT (87 HP)"
+        },
+        {
+          "hp": "98",
+          "kw": "72.1",
+          "cc": "1596",
+          "tq": "145",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2008",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "top": "187",
+          "acc": "10.5",
+          "tank": "43.9",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 5MT (98 HP)"
+        },
+        {
+          "hp": "106",
+          "kw": "78",
+          "cc": "1596",
+          "tq": "148",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2008",
+          "y1": "2018",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "top": "187",
+          "acc": "10.5",
+          "tank": "43.9",
+          "fsys": "Multipoint Injection",
+          "name": "1.6L 5MT (106 HP)"
+        }
+      ]
+    }
+  },
+  "Samara": {
+    "Mk1 (1984+)": {
+      "1.1L": [
+        {
+          "hp": "53",
+          "kw": "39",
+          "cc": "1099",
+          "tq": "79",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1986",
+          "y1": "1999",
+          "euro": "Non-Euro",
+          "comb": "7.3",
+          "co2": "174",
+          "top": "138",
+          "acc": "20",
+          "tank": "43.2",
+          "fsys": "Carburetor",
+          "name": "1.1L 4MT FWD (53 HP)"
+        },
+        {
+          "hp": "53",
+          "kw": "39",
+          "cc": "1099",
+          "tq": "80",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "euro": "Non-Euro",
+          "comb": "7.3",
+          "co2": "174",
+          "top": "140",
+          "acc": "20",
+          "tank": "43.2",
+          "fsys": "Carburetor",
+          "name": "1.1L 4MT FWD (53 HP)"
+        }
+      ],
+      "1.3i": [
+        {
+          "hp": "68",
+          "kw": "50",
+          "cc": "1288",
+          "tq": "97",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1986",
+          "y1": "1999",
+          "euro": "Non-Euro",
+          "comb": "7.1",
+          "co2": "169",
+          "top": "146",
+          "acc": "16",
+          "tank": "43.2",
+          "fsys": "Multipoint Injection",
+          "name": "1.3i 5MT FWD (68 HP)"
+        }
+      ],
+      "1.3L": [
+        {
+          "hp": "65",
+          "kw": "48",
+          "cc": "1288",
+          "tq": "92",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1986",
+          "y1": "1999",
+          "euro": "Non-Euro",
+          "comb": "7.1",
+          "co2": "169",
+          "top": "148",
+          "acc": "16",
+          "tank": "43.2",
+          "fsys": "Carburetor",
+          "name": "1.3L 4MT FWD (65 HP)"
+        },
+        {
+          "hp": "65",
+          "kw": "48",
+          "cc": "1288",
+          "tq": "92",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "euro": "Non-Euro",
+          "comb": "7.1",
+          "co2": "169",
+          "top": "148",
+          "acc": "16",
+          "fsys": "Carburetor",
+          "name": "1.3L 5MT FWD (65 HP)"
+        }
+      ],
+      "1.5i": [
+        {
+          "hp": "71",
+          "kw": "52",
+          "cc": "1499",
+          "tq": "118",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "y1": "2004",
+          "euro": "Non-Euro",
+          "comb": "7.1",
+          "top": "159",
+          "acc": "14",
+          "tank": "43.2",
+          "fsys": "Multipoint Injection",
+          "name": "1.5i 5MT FWD (72 HP)"
+        },
+        {
+          "hp": "72",
+          "kw": "53",
+          "cc": "1499",
+          "tq": "118",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1986",
+          "y1": "1999",
+          "euro": "Non-Euro",
+          "comb": "7.5",
+          "co2": "178",
+          "top": "154",
+          "acc": "14",
+          "tank": "43.2",
+          "fsys": "Multipoint Injection",
+          "name": "1.5i 5MT FWD (72 HP)"
+        }
+      ],
+      "1.5L": [
+        {
+          "hp": "72",
+          "kw": "53",
+          "cc": "1499",
+          "tq": "110",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "y1": "2004",
+          "euro": "Non-Euro",
+          "comb": "7.4",
+          "top": "153",
+          "acc": "15",
+          "tank": "43.2",
+          "fsys": "Carburetor",
+          "name": "1.5L 5MT FWD (72 HP)"
+        },
+        {
+          "hp": "72",
+          "kw": "53",
+          "cc": "1499",
+          "tq": "118",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1984",
+          "euro": "Non-Euro",
+          "comb": "7.4",
+          "city": "8.7",
+          "hwy": "5.7",
+          "co2": "176",
+          "top": "154",
+          "acc": "15",
+          "fsys": "Carburetor",
+          "name": "1.5L 5MT FWD (72 HP)"
+        }
+      ]
+    }
+  }
+}

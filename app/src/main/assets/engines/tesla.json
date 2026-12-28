@@ -1,0 +1,569 @@
+{
+  "Cybertruck": {
+    "Mk1 (2021+)": {
+      "123 KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "4.2",
+          "fsys": "Electric",
+          "name": "123 KWh Dual Motor AWD (600 HP)"
+        }
+      ],
+      "Cyberbeast Tri": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "2.7",
+          "fsys": "Electric",
+          "name": "Cyberbeast Tri Motor 123 KWh AWD (845 HP)"
+        }
+      ],
+      "Single Motor": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "acc": "6.7",
+          "fsys": "Electric",
+          "name": "Single Motor RWD"
+        }
+      ]
+    }
+  },
+  "Model 3": {
+    "Mk2 (2024+)": {
+      "Dual Motor": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "Dual Motor Standard Range AWD (444 HP)"
+        },
+        {
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "Dual Motor Standard Range RWD (279 HP)"
+        }
+      ]
+    },
+    "Mk1 (2018-2024)": {
+      "Long Range": [
+        {
+          "hp": "283",
+          "kw": "208.1",
+          "tq": "450",
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5",
+          "fsys": "Electric",
+          "name": "Long Range 75 KWh RWD (283 HP)"
+        },
+        {
+          "hp": "346",
+          "kw": "254.5",
+          "tq": "510",
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "233",
+          "acc": "4.4",
+          "fsys": "Electric",
+          "name": "Long Range 75 KWh AWD (346 HP)"
+        }
+      ],
+      "Mid Range": [
+        {
+          "hp": "283",
+          "kw": "208.1",
+          "tq": "450",
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.4",
+          "fsys": "Electric",
+          "name": "Mid Range 62 KWh RWD (283 HP)"
+        }
+      ],
+      "Performance 75": [
+        {
+          "hp": "450",
+          "kw": "331",
+          "tq": "639",
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "261",
+          "acc": "3.2",
+          "fsys": "Electric",
+          "name": "Performance 75 KWh AWD (450 HP)"
+        }
+      ],
+      "Standard Range": [
+        {
+          "hp": "283",
+          "kw": "208.1",
+          "tq": "450",
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "209",
+          "acc": "5.6",
+          "fsys": "Electric",
+          "name": "Standard Range 50 KWh RWD (283 HP)"
+        }
+      ]
+    }
+  },
+  "Model S": {
+    "Mk2 (2016+)": {
+      "100D": [
+        {
+          "tq": "0",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "4.4",
+          "fsys": "100 Kwh Li-Ion Battery Pack",
+          "name": "100D"
+        }
+      ],
+      "70": [
+        {
+          "hp": "319.4",
+          "kw": "234.9",
+          "tq": "441",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.7",
+          "fsys": "70 Kwh Li-Ion Battery Pack",
+          "name": "70 AWD (315 HP)"
+        }
+      ],
+      "70D": [
+        {
+          "hp": "332.5",
+          "kw": "244.6",
+          "tq": "525",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.4",
+          "fsys": "70 Kwh Li-Ion Battery Pack",
+          "name": "70D AWD (328 HP)"
+        }
+      ],
+      "90D": [
+        {
+          "hp": "422.8",
+          "kw": "311",
+          "tq": "658",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "4.3",
+          "fsys": "90 Kwh Li-Ion Battery Pack",
+          "name": "90D AWD (417 HP)"
+        }
+      ],
+      "P100D": [
+        {
+          "hp": "613",
+          "kw": "450.9",
+          "tq": "1074",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "2.5",
+          "fsys": "100 Kwh Li-Ion Battery Pack",
+          "name": "P100D AWD (613 HP)"
+        }
+      ],
+      "P90D": [
+        {
+          "hp": "539",
+          "kw": "396.7",
+          "tq": "967",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "2.9",
+          "fsys": "90 Kwh Li-Ion Battery Pack",
+          "name": "P90D AWD (532 HP)"
+        }
+      ]
+    },
+    "Mk1 (2012-2016)": {
+      "60": [
+        {
+          "hp": "385",
+          "kw": "283",
+          "tq": "441",
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "193",
+          "acc": "6.1",
+          "fsys": "Electric",
+          "name": "60 RWD (380 HP)"
+        }
+      ],
+      "70": [
+        {
+          "hp": "387.5",
+          "kw": "285",
+          "tq": "441",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.8",
+          "fsys": "70 Kwh Li-Ion Battery Pack",
+          "name": "70 RWD (387 HP)"
+        }
+      ],
+      "70D": [
+        {
+          "hp": "525",
+          "kw": "386.1",
+          "tq": "525",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.4",
+          "fsys": "70 Kwh Li-Ion Battery Pack",
+          "name": "70D RWD (525 HP)"
+        }
+      ],
+      "85": [
+        {
+          "hp": "385",
+          "kw": "283",
+          "tq": "441",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "201",
+          "acc": "5.6",
+          "fsys": "85 Kwh Li-Ion Battery Pack",
+          "name": "85 RWD (380 HP)"
+        }
+      ],
+      "85D": [
+        {
+          "hp": "381",
+          "kw": "280",
+          "tq": "441",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "5.4",
+          "fsys": "85 Kwh Li-Ion Battery Pack",
+          "name": "85D RWD (376 HP)"
+        }
+      ],
+      "90D": [
+        {
+          "hp": "525",
+          "kw": "386.1",
+          "tq": "658",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "4.4",
+          "fsys": "90 Kwh Li-Ion Battery Pack",
+          "name": "90D AWD (525 HP)"
+        }
+      ],
+      "P85D": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "3.3",
+          "fsys": "Electric",
+          "name": "P85D AWD (691 HP)"
+        }
+      ],
+      "P90D": [
+        {
+          "hp": "762",
+          "kw": "560.5",
+          "tq": "967",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2012",
+          "y1": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "3",
+          "fsys": "Electric",
+          "name": "P90D AWD (762 HP)"
+        }
+      ]
+    }
+  },
+  "Model X": {
+    "Mk2 (2022+)": {
+      "Dual Motor": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "3.8",
+          "fsys": "Electric",
+          "name": "Dual Motor AWD 100 kWh (670 Hp)"
+        }
+      ],
+      "Long Range": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "acc": "3.9",
+          "fsys": "Electric",
+          "name": "Long Range AWD 100 kWh (670 Hp)"
+        }
+      ],
+      "Plaid Dual": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "acc": "2.6",
+          "fsys": "Electric",
+          "name": "Plaid Dual Motor AWD 100 kWh (1020 HP)"
+        }
+      ],
+      "Plaid Tri": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "2.5",
+          "fsys": "Electric",
+          "name": "Plaid Tri Motor AWD 100 kWh (1020 HP)"
+        }
+      ]
+    },
+    "Mk1 (2016-2022)": {
+      "75D": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "225",
+          "acc": "5.2",
+          "fsys": "75 Kwh Lithium-Ion Battery",
+          "name": "75D AWD (333 HP)"
+        }
+      ],
+      "90D": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "5",
+          "fsys": "90 Kwh Lithium-Ion Battery",
+          "name": "90D AWD (525 HP)"
+        }
+      ],
+      "P100D": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "3",
+          "fsys": "100 Kwh Lithium-Ion Battery",
+          "name": "P100D AWD (613 HP)"
+        }
+      ],
+      "P90D": [
+        {
+          "hp": "773",
+          "kw": "568.5",
+          "tq": "930",
+          "fuel": "Electric",
+          "gb": "Single Gear",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "euro": "Non-Euro",
+          "top": "249",
+          "acc": "3.2",
+          "fsys": "90 Kwh Lithium-Ion Battery",
+          "name": "P90D AWD (762 HP)"
+        }
+      ]
+    }
+  },
+  "Model Y": {
+    "Mk1 (2019+)": {
+      "Y Standard": [
+        {
+          "hp": "204",
+          "kw": "150",
+          "tq": "350",
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2019",
+          "euro": "Non-Euro",
+          "top": "200",
+          "acc": "6.2",
+          "name": "Y Standard Range 60 KWh (204 HP)"
+        }
+      ]
+    }
+  },
+  "Roadster": {
+    "Mk2 (2018+)": {
+      "568 KW": [
+        {
+          "hp": "772",
+          "kw": "567.8",
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Non-Euro",
+          "top": "401",
+          "acc": "2.1",
+          "fsys": "Electric",
+          "name": "568 KW AWD (772 HP)"
+        }
+      ]
+    },
+    "Mk1 (2008-2012)": {
+      "AC induction": [
+        {
+          "hp": "248",
+          "kw": "182.4",
+          "tq": "370",
+          "fuel": "Electric",
+          "gb": "Single Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2009",
+          "y1": "2012",
+          "euro": "Non-Euro",
+          "top": "200",
+          "acc": "3.9",
+          "fsys": "53 Kwh 375 V Lithium-Ion Battery",
+          "name": "AC induction (248 HP)"
+        },
+        {
+          "hp": "248",
+          "kw": "185",
+          "tq": "374",
+          "fuel": "Electric",
+          "cyl": "375 Volt Ac Induction Air-Cooled Electric Motor With Variable Frequency Drive",
+          "gb": "Single Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "euro": "Non-Euro",
+          "top": "209",
+          "acc": "4",
+          "fsys": "Ac Induction",
+          "name": "AC induction 1AT (248 HP)"
+        }
+      ],
+      "SPORT AC": [
+        {
+          "hp": "288",
+          "kw": "211.8",
+          "tq": "400",
+          "fuel": "Electric",
+          "gb": "Single Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2009",
+          "y1": "2012",
+          "euro": "Non-Euro",
+          "top": "200",
+          "acc": "3.7",
+          "fsys": "53 Kwh 375 V Lithium-Ion Battery",
+          "name": "SPORT AC induction (288 HP)"
+        }
+      ]
+    }
+  }
+}

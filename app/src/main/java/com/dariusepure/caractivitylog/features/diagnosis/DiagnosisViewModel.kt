@@ -4,7 +4,6 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.dariusepure.caractivitylog.R
-import com.dariusepure.caractivitylog.features.add_edit_car.CarQueryRepository
 import com.dariusepure.caractivitylog.features.diagnosis.GeminiRepository
 import com.dariusepure.caractivitylog.features.cars.CarRepository
 import com.dariusepure.caractivitylog.core.domain.Car
@@ -20,7 +19,6 @@ import javax.inject.Inject
 class DiagnosisViewModel @Inject constructor(
     private val geminiRepository: GeminiRepository,
     private val carRepository: CarRepository,
-    private val carQueryRepository: CarQueryRepository,
     @ApplicationContext private val context: Context
 ) : ViewModel() {
 
@@ -89,41 +87,6 @@ class DiagnosisViewModel @Inject constructor(
                 val insuranceLabel = if (isRomanian) "RCA" else "Insurance"
                 val vignetteLabel = if (isRomanian) "Rovinietă" else "Vignette"
 
-                val carQuerySpecs = carQueryRepository.findBestTrim(
-                    make = car.make,
-                    model = car.model,
-                    year = car.year.takeIf { it > 0 },
-                    engineSizeCc = car.engineSize.toDoubleOrNull(),
-                    powerHp = car.power.toDouble().takeIf { it > 0 },
-                    fuelType = car.fuelType
-                )?.toScannedCarData()
-
-                val extraFactorySpecs = buildList {
-                    val effectiveTorque = car.torque.takeIf { it > 0 } ?: carQuerySpecs?.torque?.toInt()
-                    val effectiveWeight = car.weight.takeIf { it > 0 } ?: carQuerySpecs?.weight?.toInt()
-                    val effectiveTank = car.fuelTankCapacity.takeIf { it > 0 } ?: carQuerySpecs?.fuelTankCapacity
-                    val effectiveTopSpeed = car.topSpeed.takeIf { it > 0 } ?: carQuerySpecs?.topSpeed
-                    val effectiveAccel = car.acceleration0to100.takeIf { it > 0 } ?: carQuerySpecs?.acceleration0to100
-                    val effectiveCo2 = car.co2Emissions.takeIf { it > 0 } ?: carQuerySpecs?.co2Emissions?.toInt()
-                    val effectiveCombined = car.fuelConsumptionCombined.takeIf { it > 0 } ?: carQuerySpecs?.fuelConsumptionCombined
-                    val effectiveGearbox = car.gearboxType.ifBlank { carQuerySpecs?.gearboxType.orEmpty() }
-                    val effectiveDrivetrain = car.drivetrain.ifBlank { carQuerySpecs?.drivetrain.orEmpty() }
-                    val effectiveBody = car.vehicleType.ifBlank { carQuerySpecs?.vehicleType.orEmpty() }
-                    val effectiveCylLayout = car.cylinderLayout.ifBlank { carQuerySpecs?.cylinderLayout.orEmpty() }
-
-                    if (effectiveTorque != null && effectiveTorque > 0) add("Cuplu: $effectiveTorque Nm")
-                    if (effectiveWeight != null && effectiveWeight > 0) add("Greutate: $effectiveWeight kg")
-                    if (effectiveTank != null && effectiveTank > 0) add("Rezervor: $effectiveTank L")
-                    if (effectiveTopSpeed != null && effectiveTopSpeed > 0) add("Viteză max: ${effectiveTopSpeed.toInt()} km/h")
-                    if (effectiveAccel != null && effectiveAccel > 0) add("0-100: $effectiveAccel s")
-                    if (effectiveCo2 != null && effectiveCo2 > 0) add("CO2: $effectiveCo2 g/km")
-                    if (effectiveCombined != null && effectiveCombined > 0) add("Consum mixt fabrică: $effectiveCombined L/100km")
-                    if (effectiveGearbox.isNotBlank()) add("Transmisie: $effectiveGearbox")
-                    if (effectiveDrivetrain.isNotBlank()) add("Tracțiune: $effectiveDrivetrain")
-                    if (effectiveBody.isNotBlank()) add("Caroserie: $effectiveBody")
-                    if (effectiveCylLayout.isNotBlank()) add("Cilindri: $effectiveCylLayout")
-                }.joinToString(", ")
-
                 val carContext = if (isRomanian) {
                     """
                         Informații complete despre vehicul:
@@ -137,7 +100,7 @@ class DiagnosisViewModel @Inject constructor(
                             * $inspectionLabel: ${inspections.firstOrNull()?.expiryDate ?: "Necunoscut"}
                             * $insuranceLabel: ${insurances.firstOrNull()?.expiryDate ?: "Necunoscut"}
                             * $vignetteLabel: ${vignettes.firstOrNull()?.expiryDate ?: "Necunoscut"}
-                        - Detalii tehnice: Serie șasiu (final): ${car.vin.takeLast(6)}${if (extraFactorySpecs.isNotBlank()) ", $extraFactorySpecs" else ""}
+                        - Detalii tehnice: Transmisie ${car.gearboxType}, Tracțiune ${car.drivetrain}, Serie șasiu (final): ${car.vin.takeLast(6)}
                     """.trimIndent()
                 } else {
                     """
@@ -152,7 +115,7 @@ class DiagnosisViewModel @Inject constructor(
                             * $inspectionLabel: ${inspections.firstOrNull()?.expiryDate ?: "Unknown"}
                             * $insuranceLabel: ${insurances.firstOrNull()?.expiryDate ?: "Unknown"}
                             * $vignetteLabel: ${vignettes.firstOrNull()?.expiryDate ?: "Unknown"}
-                        - Technical details: VIN (last 6): ${car.vin.takeLast(6)}${if (extraFactorySpecs.isNotBlank()) ", $extraFactorySpecs" else ""}
+                        - Technical details: Transmission ${car.gearboxType}, Drivetrain ${car.drivetrain}, VIN (last 6): ${car.vin.takeLast(6)}
                     """.trimIndent()
                 }
                 

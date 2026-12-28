@@ -1,0 +1,44 @@
+{
+  "Seven": {
+    "Mk1 (2013+)": {
+      "0.66": [
+        {
+          "hp": "81",
+          "kw": "60",
+          "cc": "660",
+          "tq": "107",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "5-Speed, Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2013",
+          "euro": "Euro 5",
+          "comb": "4.9",
+          "co2": "114",
+          "top": "161",
+          "acc": "6.7",
+          "fsys": "Direct Injection",
+          "name": "0.66 (80 HP)"
+        }
+      ],
+      "R 2.0": [
+        {
+          "hp": "314",
+          "kw": "231",
+          "cc": "1998",
+          "tq": "297",
+          "fuel": "Gasoline",
+          "cyl": "4",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2013",
+          "euro": "Euro 5",
+          "top": "249",
+          "acc": "2.9",
+          "fsys": "Direct Injection",
+          "name": "R 2.0 Duratec (314 HP)"
+        }
+      ]
+    }
+  }
+}

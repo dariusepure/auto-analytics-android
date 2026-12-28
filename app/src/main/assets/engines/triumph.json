@@ -1,0 +1,213 @@
+{
+  "Spitfire": {
+    "1500 (1974-1980)": {
+      "1.5L": [
+        {
+          "name": "1.5L 4MT RWD (71 HP)",
+          "hp": "71",
+          "kw": "53",
+          "cc": "1493",
+          "tq": "111",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1974",
+          "y1": "1980",
+          "euro": "Non-Euro",
+          "top": "163"
+        }
+      ]
+    },
+    "Mk4 (1970-1974)": {
+      "1.3L": [
+        {
+          "name": "1.3L 4MT RWD (63 HP)",
+          "hp": "63",
+          "kw": "47",
+          "cc": "1296",
+          "tq": "96",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1970",
+          "y1": "1974",
+          "euro": "Non-Euro",
+          "top": "153"
+        }
+      ]
+    },
+    "Mk3 (1967-1970)": {
+      "1.3L": [
+        {
+          "name": "1.3L 4MT RWD (75 HP)",
+          "hp": "75",
+          "kw": "56",
+          "cc": "1296",
+          "tq": "98",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1967",
+          "y1": "1970",
+          "euro": "Non-Euro",
+          "top": "153"
+        }
+      ]
+    },
+    "Mk2 (1964-1967)": {
+      "1.1L": [
+        {
+          "name": "1.1L 4MT RWD (67 HP)",
+          "hp": "67",
+          "kw": "50",
+          "cc": "1147",
+          "tq": "91",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1964",
+          "y1": "1967",
+          "euro": "Non-Euro",
+          "top": "151"
+        }
+      ]
+    },
+    "Mk1 (1962-1964)": {
+      "1.1L": [
+        {
+          "name": "1.1L 4MT RWD (63 HP)",
+          "hp": "63",
+          "kw": "47",
+          "cc": "1147",
+          "tq": "91",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1964",
+          "euro": "Non-Euro",
+          "top": "148"
+        }
+      ]
+    }
+  },
+  "Stag": {
+    "Mk1 (1970-1977)": {
+      "3.0 V8": [
+        {
+          "name": "3.0L V8 4MT RWD (145 HP)",
+          "hp": "145",
+          "kw": "108",
+          "cc": "2997",
+          "tq": "226",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1970",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "top": "188"
+        }
+      ]
+    }
+  },
+  "TR6": {
+    "Mk1 (1968-1976)": {
+      "2.5 PI": [
+        {
+          "name": "2.5L I6 PI 4MT RWD (125 HP)",
+          "hp": "125",
+          "kw": "93",
+          "cc": "2498",
+          "tq": "197",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1973",
+          "y1": "1976",
+          "euro": "Non-Euro",
+          "top": "185"
+        },
+        {
+          "name": "2.5L I6 PI 4MT RWD (150 HP)",
+          "hp": "150",
+          "kw": "112",
+          "cc": "2498",
+          "tq": "197",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1968",
+          "y1": "1972",
+          "euro": "Non-Euro",
+          "top": "192"
+        }
+      ]
+    }
+  },
+  "TR7": {
+    "Mk1 (1974-1981)": {
+      "2.0L": [
+        {
+          "name": "2.0L I4 5MT RWD (105 HP)",
+          "hp": "105",
+          "kw": "78",
+          "cc": "1998",
+          "tq": "149",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1974",
+          "y1": "1981",
+          "euro": "Non-Euro",
+          "top": "175"
+        }
+      ]
+    }
+  },
+  "TR8": {
+    "Mk1 (1977-1981)": {
+      "3.5 V8": [
+        {
+          "name": "3.5L V8 5MT RWD (134 HP)",
+          "hp": "134",
+          "kw": "100",
+          "cc": "3528",
+          "tq": "270",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1977",
+          "y1": "1981",
+          "euro": "Non-Euro",
+          "top": "193"
+        },
+        {
+          "name": "3.5L V8 5MT RWD (152 HP)",
+          "hp": "152",
+          "kw": "113",
+          "cc": "3528",
+          "tq": "270",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1978",
+          "y1": "1981",
+          "euro": "Non-Euro",
+          "top": "201"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "2": {
+    "Mk1 (2022+)": {
+      "435 HP": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Speed",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "435 HP"
+        }
+      ],
+      "78 KWh": [
+        {
+          "fuel": "Electric",
+          "gb": "Single Speed",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Non-Euro",
+          "top": "204",
+          "acc": "4.7",
+          "fsys": "Electric",
+          "name": "78 KWh (408 HP)"
+        }
+      ],
+      "Long range": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "4.5",
+          "fsys": "Electric",
+          "name": "Long range Dual motor 82 KWh AWD (421 HP)"
+        },
+        {
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "6.2",
+          "fsys": "Electric",
+          "name": "Long range Single motor 82 KWh RWD (299 HP)"
+        }
+      ],
+      "Standard range": [
+        {
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "acc": "6.4",
+          "fsys": "Electric",
+          "name": "Standard range Single motor 69 KWh RWD (272 HP)"
+        }
+      ]
+    }
+  },
+  "4": {
+    "Mk1 (2024+)": {
+      "Long range": [
+        {
+          "y0": "2024",
+          "euro": "Euro 6",
+          "acc": "3.8",
+          "name": "Long range Dual motor 102 KWh (544 HP)"
+        }
+      ]
+    }
+  }
+}

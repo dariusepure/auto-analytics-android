@@ -1,0 +1,266 @@
+{
+  "ATTO 2": {
+    "Mk1 (2025+)": {
+      "45.12 KWh": [
+        {
+          "name": "45.12 KWh FWD (177 HP)",
+          "hp": "177",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "acc": "7.9"
+        }
+      ],
+      "51.1 KWh": [
+        {
+          "name": "51.1 KWh FWD (177 HP)",
+          "hp": "177",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "159",
+          "acc": "7.9"
+        }
+      ],
+      "64.8 KWh": [
+        {
+          "name": "64.8 KWh FWD (204 HP)",
+          "hp": "204",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "159",
+          "acc": "7.9"
+        }
+      ],
+      "DM-i 1.5L": [
+        {
+          "name": "DM-i 1.5L 18 kWh PHEV FWD (212 HP)",
+          "hp": "98",
+          "cc": "1498",
+          "fuel": "Plug-in Hybrid",
+          "cyl": "L4",
+          "gb": "e-CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "comb": "5.1",
+          "top": "180",
+          "acc": "7.5"
+        },
+        {
+          "name": "DM-i 1.5L 7.8 kWh PHEV FWD (166 HP)",
+          "hp": "98",
+          "cc": "1498",
+          "fuel": "Plug-in Hybrid",
+          "cyl": "L4",
+          "gb": "e-CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "comb": "5.1",
+          "top": "180",
+          "acc": "9.1"
+        }
+      ]
+    }
+  },
+  "Atto 3": {
+    "Mk1 (2025+)": {
+      "74.8 KWh": [
+        {
+          "name": "74.8 KWh AWD (449 HP)",
+          "hp": "449",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "200",
+          "acc": "3.9"
+        },
+        {
+          "name": "74.8 KWh RWD (313 HP)",
+          "hp": "313",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "180",
+          "acc": "5.5"
+        }
+      ]
+    },
+    "Mk2 (2022-2025)": {
+      "Extended Range": [
+        {
+          "name": "Extended Range 60.48 kWh FWD (204 HP)",
+          "hp": "204",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2022",
+          "y1": "2025",
+          "euro": "Non-Euro",
+          "acc": "7.3"
+        }
+      ],
+      "Standard Range": [
+        {
+          "name": "Standard Range 49.92 kWh FWD (204 HP)",
+          "hp": "204",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2022",
+          "y1": "2025",
+          "euro": "Non-Euro",
+          "acc": "7.3"
+        }
+      ]
+    }
+  },
+  "Dolphin": {
+    "Mk1 (2026+)": {
+      "1.5 7.42 kWh": [
+        {
+          "name": "1.5L 7.42 kWh PHEV FWD E-CVT (176 HP)",
+          "hp": "95",
+          "tq": "120",
+          "fuel": "Plug-in Hybrid",
+          "cyl": "L4",
+          "gb": "E-CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2026",
+          "euro": "Euro 6",
+          "comb": "2.6",
+          "top": "180",
+          "acc": "8.3"
+        }
+      ],
+      "1.5 PHEV 18.3": [
+        {
+          "name": "1.5L PHEV 18.3 kWh FWD E-CVT (212 HP)",
+          "hp": "95",
+          "tq": "120",
+          "fuel": "Plug-in Hybrid",
+          "cyl": "L4",
+          "gb": "E-CVT",
+          "drv": "Front Wheel Drive",
+          "y0": "2026",
+          "euro": "Euro 6",
+          "comb": "1.4",
+          "top": "180",
+          "acc": "8.3"
+        }
+      ]
+    },
+    "Mk2 (2025+)": {
+      "30 KWh": [
+        {
+          "name": "30 KWh FWD (88 HP)",
+          "hp": "88",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "150",
+          "acc": "11.1"
+        }
+      ],
+      "43.2 KWh": [
+        {
+          "name": "43.2 KWh FWD (156 HP)",
+          "hp": "156",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "150",
+          "acc": "9.1"
+        },
+        {
+          "name": "43.2 KWh FWD (88 HP)",
+          "hp": "88",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Non-Euro",
+          "top": "150",
+          "acc": "12.1"
+        }
+      ]
+    }
+  },
+  "Sealion 7": {
+    "Mk1 (2024+)": {
+      "82.5 KWh": [
+        {
+          "name": "82.5 KWh AWD (530 HP)",
+          "hp": "530",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "top": "216",
+          "acc": "4.5"
+        },
+        {
+          "name": "82.5 KWh RWD (313 HP)",
+          "hp": "313",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "top": "216",
+          "acc": "6.7"
+        }
+      ],
+      "91.3 KWh": [
+        {
+          "name": "91.3 KWh AWD (530 HP)",
+          "hp": "530",
+          "fuel": "Electric",
+          "gb": "1-speed automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Non-Euro",
+          "top": "216",
+          "acc": "4.5"
+        }
+      ]
+    }
+  },
+  "Shark": {
+    "Mk1 (2026+)": {
+      "1.5T PHEV": [
+        {
+          "name": "1.5T PHEV 32.2 kWh E-CVT AWD (436 HP)",
+          "hp": "150",
+          "cc": "1497",
+          "tq": "240",
+          "fuel": "Plug-in Hybrid",
+          "cyl": "L4",
+          "gb": "E-CVT",
+          "drv": "All Wheel Drive",
+          "y0": "2026",
+          "euro": "Euro 6",
+          "top": "180",
+          "acc": "5.7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1925 @@
+{
+  "Century": {
+    "Mk3 (1996-2005)": {
+      "3.1 V6": [
+        {
+          "hp": "162.2",
+          "kw": "119.3",
+          "cc": "3136",
+          "tq": "251",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1996",
+          "y1": "2005",
+          "euro": "Euro 2",
+          "comb": "10.2",
+          "city": "11.8",
+          "hwy": "8.1",
+          "fsys": "Electronic Injection",
+          "name": "3.1L V6 4AT (160 HP)"
+        },
+        {
+          "hp": "177.4",
+          "kw": "130.5",
+          "cc": "3136",
+          "tq": "264",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1996",
+          "y1": "2005",
+          "euro": "Euro 2",
+          "comb": "9.7",
+          "city": "11.7",
+          "hwy": "7.2",
+          "co2": "231",
+          "top": "195",
+          "fsys": "Electronic Injection",
+          "name": "3.1L V6 4AT (175 HP)"
+        }
+      ]
+    },
+    "Mk2 (1989-1996)": {
+      "2.5L": [
+        {
+          "hp": "111",
+          "kw": "82",
+          "cc": "2471",
+          "tq": "183",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "3-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1989",
+          "euro": "Non-Euro",
+          "comb": "11.5",
+          "tank": "62.8",
+          "fsys": "Monopoint Injection",
+          "name": "2.5L 3AT FWD (110 HP)"
+        }
+      ],
+      "3.3 V6": [
+        {
+          "hp": "162",
+          "kw": "119",
+          "cc": "3340",
+          "tq": "251",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "3-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1989",
+          "euro": "Non-Euro",
+          "comb": "12.3",
+          "tank": "62.8",
+          "fsys": "Multipoint Injection",
+          "name": "3.3L V6 3AT FWD (160 HP)"
+        },
+        {
+          "hp": "162",
+          "kw": "119",
+          "cc": "3340",
+          "tq": "251",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1989",
+          "euro": "Non-Euro",
+          "comb": "11.8",
+          "city": "13.1",
+          "hwy": "9.4",
+          "co2": "280",
+          "top": "193",
+          "tank": "62.8",
+          "fsys": "Multipoint Injection",
+          "name": "3.3L V6 4AT FWD (160 HP)"
+        }
+      ]
+    },
+    "Mk1 (1939-1942)": {
+      "5.2L": [
+        {
+          "hp": "143",
+          "kw": "105",
+          "cc": "5231",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "3-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1939",
+          "y1": "1942",
+          "euro": "Non-Euro",
+          "fsys": "Carburetor",
+          "name": "5.2L 3MT (143 HP)"
+        }
+      ]
+    }
+  },
+  "Enclave": {
+    "Mk4 (2022+)": {
+      "2.5 Turbo": [
+        {
+          "hp": "333",
+          "kw": "244.6",
+          "tq": "442",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "name": "2.5L Turbo 8AT AWD (333 HP)"
+        },
+        {
+          "hp": "333",
+          "kw": "244.6",
+          "tq": "442",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "name": "2.5L Turbo 8AT FWD (333 HP)"
+        }
+      ],
+      "3.6 V6": [
+        {
+          "hp": "310",
+          "kw": "228",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.6L V6 9AT (310 HP)"
+        }
+      ]
+    },
+    "Mk3 (2018-2022)": {
+      "3.6 V6": [
+        {
+          "hp": "305",
+          "kw": "224.5",
+          "cc": "3649",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "9-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "comb": "11.8",
+          "tank": "82.9",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 9AT FWD (301 HP)"
+        }
+      ]
+    },
+    "Mk2 (2012-2017)": {
+      "3.6 V6": [
+        {
+          "hp": "262",
+          "kw": "192",
+          "cc": "3556",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "comb": "13.1",
+          "city": "14.7",
+          "hwy": "10.7",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 6AT AWD (292 HP)"
+        }
+      ]
+    },
+    "Mk1 (2007-2012)": {
+      "3.6 V6": [
+        {
+          "hp": "275",
+          "kw": "202",
+          "cc": "3564",
+          "tq": "340",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2007",
+          "y1": "2012",
+          "euro": "Euro 4",
+          "city": "14.7",
+          "hwy": "9.8",
+          "tank": "82.9",
+          "fsys": "Electronic Injection",
+          "name": "3.6L V6 6AT (275 HP)"
+        },
+        {
+          "hp": "275",
+          "kw": "202",
+          "cc": "3564",
+          "tq": "340",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2007",
+          "y1": "2012",
+          "euro": "Euro 4",
+          "city": "14.7",
+          "hwy": "10.7",
+          "tank": "82.9",
+          "fsys": "Electronic Injection",
+          "name": "3.6L V6 6AT AWD (275 HP)"
+        },
+        {
+          "hp": "288",
+          "kw": "212",
+          "cc": "3564",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2007",
+          "y1": "2012",
+          "euro": "Euro 4",
+          "city": "14.7",
+          "hwy": "10.7",
+          "tank": "82.9",
+          "fsys": "Electronic Injection",
+          "name": "3.6L V6 6AT AWD (288 HP)"
+        },
+        {
+          "hp": "288",
+          "kw": "212",
+          "cc": "3564",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 6 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "2007",
+          "y1": "2012",
+          "euro": "Euro 4",
+          "city": "13.8",
+          "hwy": "9.8",
+          "tank": "82.9",
+          "fsys": "Electronic Injection",
+          "name": "3.6L V6 6AT (288 HP)"
+        }
+      ]
+    }
+  },
+  "Encore": {
+    "Mk3 (2024+)": {
+      "1.2 Ecotec": [
+        {
+          "hp": "139",
+          "kw": "102.2",
+          "tq": "219",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "Cvt",
+          "drv": "Front Wheel Drive",
+          "y0": "2024",
+          "euro": "Euro 6",
+          "city": "8.1",
+          "hwy": "7.8",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.2L Ecotec CVT (139 HP)"
+        }
+      ],
+      "1.3 Ecotec": [
+        {
+          "hp": "157",
+          "kw": "115.6",
+          "tq": "236",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2024",
+          "euro": "Euro 6",
+          "city": "9",
+          "hwy": "8.4",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.3L Ecotec 9AT AWD (157 HP)"
+        },
+        {
+          "hp": "157",
+          "kw": "115.6",
+          "tq": "236",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "Cvt",
+          "drv": "Front Wheel Drive",
+          "y0": "2024",
+          "euro": "Euro 6",
+          "city": "8.1",
+          "hwy": "7.6",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.3L Ecotec CVT (157 HP)"
+        }
+      ]
+    },
+    "Mk2 (2020-2024)": {
+      "1.2 ECOTEC": [
+        {
+          "hp": "137",
+          "kw": "100.8",
+          "tq": "219",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Cvt",
+          "drv": "Front Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "city": "9",
+          "hwy": "7.8",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.2L ECOTEC CVT (137 HP)"
+        }
+      ],
+      "1.3 ECOTEC": [
+        {
+          "hp": "155",
+          "kw": "114",
+          "tq": "236",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "city": "7.8",
+          "hwy": "7.4",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.3L ECOTEC 9AT (155 HP)"
+        },
+        {
+          "hp": "155",
+          "kw": "114",
+          "tq": "236",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "city": "9",
+          "hwy": "8.1",
+          "tank": "50.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.3L ECOTEC 9AT AWD (155 HP)"
+        }
+      ]
+    },
+    "Mk1 (2014-2019)": {
+      "1.4 Turbo": [
+        {
+          "hp": "137",
+          "kw": "101",
+          "cc": "1364",
+          "tq": "201",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2014",
+          "euro": "Euro 5",
+          "comb": "9",
+          "city": "10.2",
+          "hwy": "7.8",
+          "top": "185",
+          "acc": "10.5",
+          "tank": "53.0",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "1.4L Turbo AWD 6AT (138 HP)"
+        },
+        {
+          "hp": "137",
+          "kw": "101",
+          "cc": "1364",
+          "tq": "201",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2014",
+          "euro": "Euro 5",
+          "comb": "8.4",
+          "city": "9.4",
+          "hwy": "7.1",
+          "top": "187",
+          "acc": "10.7",
+          "tank": "53.0",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "1.4L Turbo FWD 6AT (138 HP)"
+        }
+      ],
+      "1.4L": [
+        {
+          "hp": "140",
+          "kw": "103",
+          "cc": "1364",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "8.4",
+          "city": "9.4",
+          "hwy": "7.1",
+          "tank": "53.0",
+          "fsys": "Multipoint Injection",
+          "name": "1.4L 6AT (140 HP)"
+        },
+        {
+          "hp": "140",
+          "kw": "103",
+          "cc": "1364",
+          "tq": "200",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "8.7",
+          "city": "9.8",
+          "hwy": "7.8",
+          "tank": "53.0",
+          "fsys": "Multipoint Injection",
+          "name": "1.4L 6AT 4x4 (140 HP)"
+        },
+        {
+          "hp": "155",
+          "kw": "114",
+          "cc": "1399",
+          "tq": "239",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "6.9",
+          "city": "8.4",
+          "tank": "53.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.4L 6AT Start&Stop (155 HP)"
+        },
+        {
+          "hp": "155",
+          "kw": "114",
+          "cc": "1399",
+          "tq": "239",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "8.4",
+          "city": "9",
+          "hwy": "7.6",
+          "tank": "53.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.4L 6AT Start&Stop 4x4 (155 HP)"
+        }
+      ]
+    }
+  },
+  "Envision": {
+    "Mk2 (2018+)": {
+      "2.0 Turbo ECOTEC": [
+        {
+          "hp": "234",
+          "kw": "172.3",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "city": "10.7",
+          "hwy": "8.1",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L Turbo ECOTEC 9AT AWD (234 HP)"
+        },
+        {
+          "hp": "234.2",
+          "kw": "172.3",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "city": "9.8",
+          "hwy": "7.6",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L Turbo ECOTEC 9AT FWD (234 HP)"
+        }
+      ],
+      "2.0L": [
+        {
+          "hp": "252",
+          "kw": "185.3",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "10.6",
+          "city": "11.7",
+          "hwy": "9.4",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L 9AT AWD (252 HP)"
+        }
+      ],
+      "2.0T": [
+        {
+          "hp": "169",
+          "kw": "124.3",
+          "cc": "1490",
+          "tq": "250",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "7.4",
+          "top": "185",
+          "acc": "10.9",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0T 7AT AWD (169 HP)"
+        },
+        {
+          "hp": "169",
+          "kw": "124.3",
+          "cc": "1490",
+          "tq": "250",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dsg",
+          "drv": "Front Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "6.6",
+          "top": "190",
+          "acc": "10.3",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0T 7AT FWD (169 HP)"
+        },
+        {
+          "hp": "260",
+          "kw": "191.2",
+          "cc": "1998",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "8.6",
+          "top": "209",
+          "acc": "8.2",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "2.0T 9AT AWD (260 HP)"
+        }
+      ],
+      "2.5L": [
+        {
+          "hp": "197",
+          "kw": "144.9",
+          "tq": "260",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "9.8",
+          "city": "11.2",
+          "hwy": "8.7",
+          "tank": "64.0",
+          "fsys": "Direct Injection",
+          "name": "2.5L 6AT AWD (197 HP)"
+        },
+        {
+          "hp": "197",
+          "kw": "144.9",
+          "tq": "260",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2018",
+          "y1": "2020",
+          "euro": "Euro 6",
+          "comb": "9.4",
+          "city": "10.6",
+          "hwy": "8.1",
+          "tank": "64.0",
+          "fsys": "Direct Injection",
+          "name": "2.5L 6AT FWD (197 HP)"
+        }
+      ],
+      "Plus 552T": [
+        {
+          "hp": "213.9",
+          "kw": "157.3",
+          "tq": "270",
+          "fuel": "Mild Hybrid",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic Hydra-Matic",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "city": "10.7",
+          "hwy": "8.1",
+          "top": "204",
+          "acc": "8.6",
+          "tank": "68.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "Plus 552T MHEV 9AT FWD (214 HP)"
+        }
+      ],
+      "Plus 652T": [
+        {
+          "hp": "240",
+          "kw": "176.7",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Mild Hybrid",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic Hydra-Matic",
+          "drv": "Front Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.4",
+          "top": "209",
+          "acc": "8.1",
+          "tank": "68.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "Plus 652T MHEV 9AT FWD (240 HP)"
+        },
+        {
+          "hp": "240.3",
+          "kw": "176.7",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Mild Hybrid",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic Hydra-Matic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.6",
+          "top": "209",
+          "acc": "8.4",
+          "tank": "68.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "Plus 652T MHEV 9AT AWD (240 HP)"
+        }
+      ]
+    },
+    "Mk1 (2014-2018)": {
+      "2.0L": [
+        {
+          "hp": "255.5",
+          "kw": "187.9",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2014",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "10.7",
+          "city": "11.8",
+          "hwy": "9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0 6AT AWD (252 HP)"
+        }
+      ],
+      "2.5L": [
+        {
+          "hp": "199.7",
+          "kw": "146.9",
+          "cc": "2457",
+          "tq": "260",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2014",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "11.2",
+          "hwy": "8.4",
+          "fsys": "Direct Injection",
+          "name": "2.5 6AT AWD (197 HP)"
+        },
+        {
+          "hp": "199.7",
+          "kw": "146.9",
+          "cc": "2457",
+          "tq": "260",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2014",
+          "y1": "2018",
+          "euro": "Euro 5",
+          "comb": "9.4",
+          "city": "10.7",
+          "hwy": "8.1",
+          "fsys": "Direct Injection",
+          "name": "2.5 6AT FWD (197 HP)"
+        }
+      ]
+    }
+  },
+  "LaCrosse": {
+    "Mk3 (2017+)": {
+      "3.6 V6": [
+        {
+          "hp": "309.2",
+          "kw": "227.4",
+          "cc": "3649",
+          "tq": "363",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 8AT AWD (305 HP)"
+        },
+        {
+          "hp": "314.3",
+          "kw": "231.2",
+          "cc": "3556",
+          "tq": "363",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "city": "11.8",
+          "hwy": "8.1",
+          "fsys": "Multipoint Injection",
+          "name": "3.6 V6 9AT (310 HP)"
+        }
+      ]
+    },
+    "Mk2 (2010-2017)": {
+      "2.4 Ecotec": [
+        {
+          "hp": "185",
+          "kw": "136",
+          "cc": "2384",
+          "tq": "233",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic (Hydra-Matic)",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "8.6",
+          "city": "9.4",
+          "hwy": "6.5",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "2.4L Ecotec 6AT (185 HP)"
+        }
+      ],
+      "2.4L": [
+        {
+          "hp": "200",
+          "kw": "147.1",
+          "cc": "2384",
+          "tq": "279",
+          "fuel": "Hybrid",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic (Hydra-Matic)",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "8.1",
+          "city": "9.4",
+          "hwy": "6.5",
+          "top": "225",
+          "acc": "8.2",
+          "fsys": "Direct Injection",
+          "name": "2.4L 6AT (197 HP)"
+        }
+      ],
+      "3.0 V6": [
+        {
+          "hp": "258",
+          "kw": "190",
+          "cc": "2994",
+          "tq": "286",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "13.1",
+          "hwy": "8.7",
+          "top": "220",
+          "acc": "7.7",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "3.0L V6 6AT (258 HP)"
+        }
+      ],
+      "3.6 V6": [
+        {
+          "hp": "284",
+          "kw": "209",
+          "cc": "3564",
+          "tq": "354",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "10.2",
+          "city": "13.8",
+          "hwy": "9",
+          "top": "240",
+          "acc": "7.1",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 6AT (284 HP)"
+        },
+        {
+          "hp": "307",
+          "kw": "226",
+          "cc": "3564",
+          "tq": "358",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "11.2",
+          "city": "13.8",
+          "hwy": "8.7",
+          "top": "249",
+          "acc": "6.6",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 6AT (303 HP)"
+        },
+        {
+          "hp": "307",
+          "kw": "226",
+          "cc": "3564",
+          "tq": "358",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2010",
+          "euro": "Euro 5",
+          "comb": "11.8",
+          "city": "14.7",
+          "hwy": "9",
+          "top": "240",
+          "acc": "6.8",
+          "tank": "65.9",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 AWD 6AT (303 HP)"
+        }
+      ]
+    },
+    "Mk1 (2005-2010)": {
+      "3.6L": [
+        {
+          "hp": "243",
+          "kw": "179",
+          "cc": "3564",
+          "tq": "305",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "euro": "Euro 4",
+          "comb": "10.7",
+          "city": "12.4",
+          "hwy": "8.4",
+          "co2": "254",
+          "tank": "65.9",
+          "fsys": "Electronic Injection",
+          "name": "3.6L 4AT FWD (243 HP)"
+        }
+      ],
+      "3.8L": [
+        {
+          "hp": "203",
+          "kw": "149",
+          "cc": "3791",
+          "tq": "312",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "euro": "Euro 4",
+          "comb": "10.2",
+          "city": "11.8",
+          "hwy": "8.1",
+          "co2": "242",
+          "tank": "65.9",
+          "fsys": "Electronic Injection",
+          "name": "3.8L 4AT FWD (203 HP)"
+        }
+      ],
+      "5.3i V8": [
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "cc": "5327",
+          "tq": "438",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "euro": "Euro 4",
+          "tank": "65.9",
+          "fsys": "Electronic Injection",
+          "name": "5.3i V8 16V 4AT FWD (300 HP)"
+        }
+      ]
+    }
+  },
+  "LeSabre": {
+    "Mk2 (1999-2005)": {
+      "3.8 V6": [
+        {
+          "hp": "208",
+          "kw": "153",
+          "cc": "3791",
+          "tq": "312",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1999",
+          "y1": "2005",
+          "euro": "Euro 2",
+          "comb": "9.8",
+          "city": "11.9",
+          "hwy": "7.3",
+          "co2": "233",
+          "top": "200",
+          "fsys": "Electronic Injection",
+          "name": "3.8L V6 4AT (208 HP)"
+        }
+      ]
+    },
+    "Mk1 (1991-1999)": {
+      "3.8 V6": [
+        {
+          "hp": "173",
+          "kw": "127",
+          "cc": "3791",
+          "tq": "305",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1991",
+          "y1": "1999",
+          "euro": "Non-Euro",
+          "fsys": "Electronic Injection",
+          "name": "3.8L V6 4AT (173 HP)"
+        }
+      ]
+    }
+  },
+  "Lucerne": {
+    "Mk1 (2005-2011)": {
+      "3.8 V6": [
+        {
+          "hp": "200",
+          "kw": "147",
+          "cc": "3791",
+          "tq": "308",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "9.3",
+          "city": "12.4",
+          "hwy": "8.4",
+          "co2": "221",
+          "top": "180",
+          "tank": "70.0",
+          "fsys": "Electronic Injection",
+          "name": "3.8L V6 4AT FWD (200 HP)"
+        }
+      ],
+      "3.9 V6": [
+        {
+          "hp": "230",
+          "kw": "169",
+          "cc": "3880",
+          "tq": "321",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "10",
+          "city": "13.8",
+          "hwy": "9",
+          "tank": "70.0",
+          "fsys": "Sequential Fuel Injection",
+          "name": "3.9L V6 4AT FWD (227 HP)"
+        }
+      ],
+      "4.6 V8": [
+        {
+          "hp": "279",
+          "kw": "205",
+          "cc": "4565",
+          "tq": "407",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "10",
+          "city": "13.8",
+          "hwy": "9",
+          "co2": "238",
+          "tank": "70.0",
+          "fsys": "Electronic Injection",
+          "name": "4.6L V8 4AT FWD (209 HP)"
+        }
+      ]
+    }
+  },
+  "Park Avenue": {
+    "Mk2 (1997-2005)": {
+      "3.8 Supercharged V6": [
+        {
+          "hp": "243",
+          "kw": "179",
+          "cc": "3791",
+          "tq": "380",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1997",
+          "y1": "2005",
+          "euro": "Euro 2",
+          "comb": "11.1",
+          "city": "13.4",
+          "hwy": "8.2",
+          "co2": "264",
+          "top": "220",
+          "tank": "70.0",
+          "fsys": "Electronic Injection",
+          "name": "3.8L Supercharged V6 4AT (243 HP)"
+        }
+      ],
+      "3.8 V6": [
+        {
+          "hp": "208",
+          "kw": "153",
+          "cc": "3791",
+          "tq": "312",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "1997",
+          "y1": "2005",
+          "euro": "Euro 2",
+          "comb": "9.8",
+          "city": "11.9",
+          "hwy": "7.3",
+          "co2": "233",
+          "top": "200",
+          "acc": "9.5",
+          "tank": "68.1",
+          "fsys": "Electronic Injection",
+          "name": "3.8L V6 4AT (208 HP)"
+        }
+      ]
+    },
+    "Mk1 (1991-1996)": {
+      "3.8L": [
+        {
+          "hp": "208",
+          "kw": "153",
+          "cc": "3791",
+          "tq": "260",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1991",
+          "y1": "1996",
+          "euro": "Non-Euro",
+          "fsys": "Electronic Injection",
+          "name": "3.8"
+        }
+      ]
+    }
+  },
+  "Rainier": {
+    "Mk1 (2003-2007)": {
+      "4.2L": [
+        {
+          "hp": "279",
+          "kw": "205",
+          "cc": "4160",
+          "tq": "373",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2003",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "comb": "13.1",
+          "city": "14.7",
+          "hwy": "11.2",
+          "co2": "311",
+          "top": "175",
+          "acc": "8.2",
+          "fsys": "Electronic Injection",
+          "name": "4.2L 4AT RWD (279 HP)"
+        }
+      ],
+      "5.3L": [
+        {
+          "hp": "305",
+          "kw": "224",
+          "cc": "5328",
+          "tq": "447",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2003",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "city": "16.8",
+          "hwy": "13.1",
+          "top": "177",
+          "fsys": "Electronic Injection",
+          "name": "5.3L 4AT AWD (305 HP)"
+        },
+        {
+          "hp": "305",
+          "kw": "224",
+          "cc": "5328",
+          "tq": "447",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "4-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2003",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "comb": "13.8",
+          "city": "15.7",
+          "hwy": "12.4",
+          "co2": "329",
+          "top": "180",
+          "fsys": "Electronic Injection",
+          "name": "5.3L 4AT RWD (305 HP)"
+        }
+      ]
+    }
+  },
+  "Regal": {
+    "Mk4 (2017+)": {
+      "2.0 VVT": [
+        {
+          "hp": "250",
+          "kw": "183.9",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "city": "11.2",
+          "hwy": "8.1",
+          "tank": "62.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L VVT 8AT AWD (250 HP)"
+        },
+        {
+          "hp": "250",
+          "kw": "183.9",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "9-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "city": "10.7",
+          "hwy": "7.4",
+          "tank": "62.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L VVT 9AT (250 HP)"
+        }
+      ],
+      "3.6 V6": [
+        {
+          "hp": "310",
+          "kw": "228",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "city": "12.4",
+          "hwy": "8.7",
+          "tank": "62.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.6L V6 8AT AWD (310 HP)"
+        },
+        {
+          "hp": "314",
+          "kw": "231.2",
+          "cc": "3556",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "9-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "city": "12.4",
+          "hwy": "8.7",
+          "tank": "62.1",
+          "fsys": "Direct Injection",
+          "name": "3.6L V6 9AT AWD (310 HP)"
+        }
+      ]
+    },
+    "Mk3 (2010-2017)": {
+      "1.6 LPG": [
+        {
+          "hp": "112",
+          "kw": "82.4",
+          "cc": "1598",
+          "tq": "147",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "7.6",
+          "city": "10.6",
+          "hwy": "5.9",
+          "top": "192",
+          "acc": "13.5",
+          "tank": "70.0",
+          "fsys": "Multipoint Injection Naturally Aspirated",
+          "name": "1.6L LPG 6MT (112 HP)"
+        }
+      ],
+      "2.0 Turbo": [
+        {
+          "hp": "223",
+          "kw": "164",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "12",
+          "hwy": "7.7",
+          "top": "235",
+          "acc": "7.4",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L Turbo 6AT (223 HP)"
+        },
+        {
+          "hp": "223",
+          "kw": "164",
+          "cc": "1998",
+          "tq": "350",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "11.8",
+          "hwy": "7.3",
+          "top": "235",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L Turbo 6MT (223 HP)"
+        },
+        {
+          "hp": "262",
+          "kw": "193",
+          "cc": "1998",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "12",
+          "hwy": "7.7",
+          "top": "235",
+          "acc": "7.4",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L Turbo 6AT (259 HP)"
+        }
+      ],
+      "2.0L": [
+        {
+          "hp": "273",
+          "kw": "201",
+          "cc": "1998",
+          "tq": "400",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "city": "11.2",
+          "hwy": "7.8",
+          "top": "261",
+          "acc": "6.5",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L 6AT (270 HP)"
+        }
+      ],
+      "2.4 eAssist": [
+        {
+          "hp": "182",
+          "kw": "133.9",
+          "cc": "2384",
+          "tq": "233",
+          "fuel": "Mild Hybrid",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "8",
+          "city": "9.4",
+          "hwy": "6.5",
+          "top": "225",
+          "acc": "8.3",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.4L eAssist Start & Stop 6AT (185 HP)"
+        }
+      ],
+      "2.4 ECOTEC": [
+        {
+          "hp": "182",
+          "kw": "133.9",
+          "cc": "2384",
+          "tq": "232",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2013",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "comb": "9.8",
+          "city": "11.8",
+          "hwy": "7.6",
+          "acc": "7.1",
+          "tank": "59.1",
+          "fsys": "Direct Injection",
+          "name": "2.4L ECOTEC 6AT (182 HP)"
+        }
+      ],
+      "2.4L": [
+        {
+          "hp": "182",
+          "kw": "133.9",
+          "cc": "2384",
+          "tq": "233",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2010",
+          "y1": "2013",
+          "euro": "Euro 5",
+          "comb": "10.2",
+          "city": "12.4",
+          "hwy": "7.8",
+          "top": "225",
+          "acc": "8.3",
+          "tank": "70.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.4L 6AT (185 HP)"
+        }
+      ]
+    },
+    "Mk2 (1997-2004)": {
+      "3.8 Supercharged": [
+        {
+          "hp": "243",
+          "kw": "179",
+          "cc": "3781",
+          "tq": "380",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1997",
+          "y1": "2004",
+          "euro": "Euro 2",
+          "comb": "10.7",
+          "city": "13.1",
+          "hwy": "8.7",
+          "co2": "254",
+          "top": "220",
+          "fsys": "Electronic Injection",
+          "name": "3.8 Supercharged"
+        }
+      ],
+      "3.8L": [
+        {
+          "hp": "203",
+          "kw": "149",
+          "cc": "3791",
+          "tq": "310",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1997",
+          "y1": "2004",
+          "euro": "Euro 2",
+          "comb": "9.8",
+          "city": "11.8",
+          "hwy": "8.1",
+          "co2": "233",
+          "top": "195",
+          "fsys": "Electronic Injection",
+          "name": "3.8"
+        }
+      ]
+    },
+    "Mk1 (1988-1996)": {
+      "3.1L": [
+        {
+          "hp": "137",
+          "kw": "101",
+          "cc": "3128",
+          "tq": "244",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1988",
+          "y1": "1996",
+          "euro": "Non-Euro",
+          "top": "190",
+          "fsys": "Electronic Injection",
+          "name": "3.1"
+        }
+      ],
+      "3.8L": [
+        {
+          "hp": "172",
+          "kw": "127",
+          "cc": "3791",
+          "tq": "298",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 4 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1988",
+          "y1": "1996",
+          "euro": "Non-Euro",
+          "city": "11.8",
+          "hwy": "8.1",
+          "top": "200",
+          "fsys": "Electronic Injection",
+          "name": "3.8"
+        }
+      ]
+    }
+  },
+  "Rendezvous": {
+    "Mk1 (2002-2007)": {
+      "3.4 V6": [
+        {
+          "hp": "188",
+          "kw": "138",
+          "cc": "3350",
+          "tq": "285",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2002",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "comb": "10.6",
+          "city": "12.6",
+          "hwy": "8.3",
+          "co2": "252",
+          "top": "180",
+          "acc": "9.9",
+          "tank": "68.1",
+          "fsys": "Electronic Injection",
+          "name": "3.4L V6 4AT (208 HP)"
+        }
+      ],
+      "3.5L": [
+        {
+          "hp": "198",
+          "kw": "145.6",
+          "cc": "3564",
+          "tq": "289",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2002",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "comb": "10.7",
+          "city": "12.8",
+          "hwy": "8.1",
+          "co2": "254",
+          "top": "172",
+          "acc": "11.4",
+          "tank": "68.1",
+          "fsys": "Multipoint Injection",
+          "name": "3.5L 4AT AWD (198 HP)"
+        }
+      ],
+      "3.6L": [
+        {
+          "hp": "246",
+          "kw": "181",
+          "cc": "3564",
+          "tq": "315",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2002",
+          "y1": "2007",
+          "euro": "Euro 3",
+          "comb": "10.7",
+          "city": "12.8",
+          "hwy": "8.1",
+          "co2": "254",
+          "top": "172",
+          "acc": "11.4",
+          "tank": "68.1",
+          "fsys": "Electronic Injection",
+          "name": "3.6L 4AT AWD (247 HP)"
+        }
+      ]
+    }
+  },
+  "Riviera": {
+    "Mk2 (1986-1993)": {
+      "3.8L": [
+        {
+          "hp": "172",
+          "kw": "127",
+          "cc": "3791",
+          "tq": "298",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 3 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1986",
+          "y1": "1993",
+          "euro": "Non-Euro",
+          "top": "193",
+          "fsys": "Electronic Injection",
+          "name": "3.8"
+        }
+      ]
+    },
+    "Mk1 (1963-1965)": {
+      "6.6L": [
+        {
+          "hp": "330",
+          "kw": "242",
+          "cc": "6555",
+          "tq": "603",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "Automatic, 3 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "1963",
+          "y1": "1965",
+          "euro": "Non-Euro",
+          "fsys": "Carburetor",
+          "name": "6.6"
+        }
+      ]
+    }
+  },
+  "Roadmaster": {
+    "Mk2 (1949-1958)": {
+      "5.2L": [
+        {
+          "hp": "182",
+          "kw": "134",
+          "cc": "5230",
+          "tq": "407",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "Automatic, 3 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "1949",
+          "y1": "1958",
+          "euro": "Non-Euro",
+          "fsys": "Carburetor",
+          "name": "5.2"
+        }
+      ]
+    },
+    "Mk1 (1940-1949)": {
+      "5.2L": [
+        {
+          "hp": "143",
+          "kw": "105",
+          "cc": "5231",
+          "fuel": "Gasoline",
+          "cyl": "L8",
+          "gb": "Manual, 3 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "1940",
+          "euro": "Non-Euro",
+          "fsys": "Carburetor",
+          "name": "5.2"
+        }
+      ]
+    }
+  },
+  "Skylark": {
+    "Mk2 (1991-1997)": {
+      "3.3L": [
+        {
+          "hp": "160",
+          "kw": "119",
+          "cc": "3344",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "Automatic, 3 Speed",
+          "drv": "Front Wheel Drive",
+          "y0": "1991",
+          "y1": "1997",
+          "euro": "Non-Euro",
+          "fsys": "Electronic Injection",
+          "name": "3.3"
+        }
+      ]
+    },
+    "Mk1 (1953-1954)": {
+      "5.3 V8": [
+        {
+          "hp": "200",
+          "kw": "147",
+          "cc": "5277",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "3-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "1953",
+          "y1": "1954",
+          "euro": "Non-Euro",
+          "top": "170",
+          "fsys": "Carburetor",
+          "name": "5.3L V8 3AT (200 HP)"
+        }
+      ]
+    }
+  },
+  "Terraza": {
+    "Mk1 (2005-2007)": {
+      "3.5 V6": [
+        {
+          "hp": "203",
+          "kw": "149",
+          "cc": "3498",
+          "tq": "298",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2005",
+          "y1": "2007",
+          "euro": "Euro 4",
+          "city": "13.8",
+          "hwy": "10.8",
+          "top": "180",
+          "acc": "11",
+          "tank": "95.0",
+          "fsys": "Multipoint Injection",
+          "name": "3.5L V6 4AT AWD (203 HP)"
+        },
+        {
+          "hp": "203",
+          "kw": "149",
+          "cc": "3498",
+          "tq": "298",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "y1": "2007",
+          "euro": "Euro 4",
+          "city": "13.1",
+          "hwy": "9.8",
+          "top": "180",
+          "acc": "11",
+          "tank": "95.0",
+          "fsys": "Multipoint Injection",
+          "name": "3.5L V6 4AT FWD (203 HP)"
+        }
+      ],
+      "3.9 V6": [
+        {
+          "hp": "237",
+          "kw": "174.3",
+          "cc": "3880",
+          "tq": "324",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "4-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2005",
+          "y1": "2007",
+          "euro": "Euro 4",
+          "city": "13.1",
+          "hwy": "9.4",
+          "top": "175",
+          "tank": "95.0",
+          "fsys": "Multipoint Injection",
+          "name": "3.9L V6 4AT FWD (237 HP)"
+        }
+      ]
+    }
+  },
+  "Verano": {
+    "Mk1 (2012-2017)": {
+      "2.0 Turbo": [
+        {
+          "hp": "254",
+          "kw": "187",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6 Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "city": "11.2",
+          "hwy": "7.8",
+          "top": "190",
+          "acc": "6.4",
+          "fsys": "Direct Injection And Electronic Throttle Control",
+          "name": "2.0L Turbo 6AT FWD (250 HP)"
+        },
+        {
+          "hp": "254",
+          "kw": "187",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Six Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "top": "190",
+          "acc": "6.4",
+          "fsys": "Direct Injection And Electronic Throttle Control",
+          "name": "2.0L Turbo 6MT FWD (250 HP)"
+        }
+      ],
+      "2.4 EcoTec": [
+        {
+          "hp": "182",
+          "kw": "134",
+          "cc": "2384",
+          "tq": "232",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "6-Speed Automatic",
+          "drv": "Front Wheel Drive",
+          "y0": "2012",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "city": "11.2",
+          "hwy": "7.4",
+          "top": "190",
+          "acc": "8.9",
+          "fsys": "Direct Injection",
+          "name": "2.4L EcoTec FWD (182 HP)"
+        }
+      ]
+    }
+  }
+}

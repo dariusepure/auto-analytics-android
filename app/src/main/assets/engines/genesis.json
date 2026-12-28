@@ -1,0 +1,995 @@
+{
+  "G70": {
+    "Mk2 (2021+)": {
+      "2.0 T-GDi": [
+        {
+          "hp": "197",
+          "kw": "144.9",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "8.5",
+          "co2": "194",
+          "top": "217",
+          "acc": "9.3",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDi 8AT AWD (197 HP)"
+        },
+        {
+          "hp": "245",
+          "kw": "180.2",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "co2": "212",
+          "top": "235",
+          "acc": "6.9",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDi 8AT AWD (245 HP)"
+        },
+        {
+          "hp": "245",
+          "kw": "180.2",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "co2": "194",
+          "top": "235",
+          "acc": "6.4",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDi 8AT RWD (245 HP)"
+        },
+        {
+          "hp": "252",
+          "kw": "185.3",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "10.1",
+          "city": "11.5",
+          "hwy": "8.5",
+          "co2": "172",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDi 8AT AWD (252 HP)"
+        },
+        {
+          "hp": "252",
+          "kw": "185.3",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "city": "10.5",
+          "hwy": "7.9",
+          "co2": "158",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDi 8AT RWD (252 HP)"
+        }
+      ],
+      "2.2 CRDi": [
+        {
+          "hp": "200",
+          "kw": "147.1",
+          "cc": "2199",
+          "tq": "440",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.3",
+          "co2": "191",
+          "top": "225",
+          "acc": "8.2",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L CRDi 8AT AWD (200 HP)"
+        },
+        {
+          "hp": "200",
+          "kw": "147.1",
+          "cc": "2199",
+          "tq": "440",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "6.8",
+          "co2": "177",
+          "top": "225",
+          "acc": "7.7",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L CRDi 8AT RWD (200 HP)"
+        }
+      ],
+      "2.2 e-VGT": [
+        {
+          "hp": "202",
+          "kw": "148.6",
+          "cc": "2199",
+          "tq": "441",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "7.5",
+          "city": "8.4",
+          "hwy": "6.4",
+          "co2": "144",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L e-VGT 8AT AWD (202 HP)"
+        },
+        {
+          "hp": "202",
+          "kw": "148.6",
+          "cc": "2199",
+          "tq": "441",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "6.7",
+          "city": "7.5",
+          "hwy": "5.7",
+          "co2": "127",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L e-VGT 8AT RWD (202 HP)"
+        }
+      ],
+      "3.3 T-GDi V6": [
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "11.2",
+          "city": "13",
+          "hwy": "9.2",
+          "co2": "193",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L T-GDi V6 AWD (370 HP)"
+        },
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "10.6",
+          "city": "12.2",
+          "hwy": "8.5",
+          "co2": "182",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L T-GDi V6 RWD (370 HP)"
+        }
+      ]
+    },
+    "Mk1 (2017-2021)": {
+      "2.0 T-GDI": [
+        {
+          "hp": "252",
+          "kw": "185.3",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "10",
+          "city": "11.3",
+          "hwy": "8.3",
+          "co2": "168",
+          "acc": "6.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDI 8AT AWD (252 HP)"
+        },
+        {
+          "hp": "252",
+          "kw": "185.3",
+          "cc": "1998",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "city": "10.6",
+          "hwy": "7.8",
+          "co2": "156",
+          "acc": "6.2",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L T-GDI 8AT RWD (252 HP)"
+        }
+      ],
+      "2.2 D": [
+        {
+          "hp": "202",
+          "kw": "148.6",
+          "cc": "2199",
+          "tq": "450",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "7.3",
+          "city": "8.1",
+          "hwy": "6.3",
+          "co2": "140",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L D 8AT AWD (202 HP)"
+        },
+        {
+          "hp": "202",
+          "kw": "148.6",
+          "cc": "2199",
+          "tq": "450",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "6.5",
+          "city": "7.4",
+          "hwy": "5.6",
+          "co2": "124",
+          "tank": "60.2",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L D 8AT RWD (202 HP)"
+        }
+      ],
+      "3.3 T-GDI V6": [
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "11.6",
+          "city": "10.5",
+          "hwy": "9.5",
+          "co2": "197",
+          "top": "270",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L T-GDI V6 8AT AWD (370 HP)"
+        },
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "11.1",
+          "city": "12.6",
+          "hwy": "9.4",
+          "co2": "188",
+          "top": "270",
+          "acc": "4.7",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L T-GDI V6 8AT RWD (370 HP)"
+        }
+      ],
+      "Sport 3.3L": [
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "520",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "10.5",
+          "city": "11.6",
+          "hwy": "9.5",
+          "co2": "197",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "Sport 3.3L T-GDi V6 8AT AWD (370 HP)"
+        },
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "520",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "y1": "2021",
+          "euro": "Euro 6",
+          "comb": "11.1",
+          "city": "12.6",
+          "hwy": "9.4",
+          "co2": "188",
+          "tank": "60.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "Sport 3.3L T-GDi V6 8AT RWD (370 HP)"
+        }
+      ]
+    }
+  },
+  "G80": {
+    "Mk2 (2020+)": {
+      "2.2L": [
+        {
+          "hp": "212.9",
+          "kw": "156.6",
+          "cc": "2151",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L 8AT (213 HP)"
+        }
+      ],
+      "2.5L": [
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "cc": "2497",
+          "tq": "422",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.5L 8AT (300 HP)"
+        }
+      ],
+      "3.5 V6": [
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "cc": "3470",
+          "tq": "530",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.5L V6 8AT (375 HP)"
+        }
+      ],
+      "EV 272": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Non-Euro",
+          "acc": "5.1",
+          "fsys": "Electric",
+          "name": "EV 272 KW (370 HP)"
+        }
+      ]
+    },
+    "Mk1 (2016-2019)": {
+      "3.3 GDI V6": [
+        {
+          "hp": "282",
+          "kw": "207.4",
+          "cc": "3342",
+          "tq": "347",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "11.2",
+          "city": "12.8",
+          "hwy": "9.3",
+          "co2": "199",
+          "tank": "76.8",
+          "fsys": "Direct Injection",
+          "name": "3.3L GDI V6 8AT AWD (282 HP)"
+        },
+        {
+          "hp": "282",
+          "kw": "207.4",
+          "cc": "3342",
+          "tq": "347",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "10.4",
+          "city": "11.9",
+          "hwy": "8.6",
+          "co2": "184",
+          "tank": "76.8",
+          "fsys": "Direct Injection",
+          "name": "3.3L GDI V6 8AT RWD (282 HP)"
+        }
+      ],
+      "3.8 V6": [
+        {
+          "hp": "315",
+          "kw": "231.7",
+          "cc": "3778",
+          "tq": "397",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "12.4",
+          "city": "14.7",
+          "hwy": "9.4",
+          "co2": "208",
+          "tank": "76.8",
+          "fsys": "Direct Injection",
+          "name": "3.8L V6 8AT AWD (315 HP)"
+        },
+        {
+          "hp": "315",
+          "kw": "231.7",
+          "cc": "3778",
+          "tq": "397",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "10.7",
+          "city": "13.1",
+          "hwy": "8.4",
+          "tank": "76.8",
+          "fsys": "Direct Injection",
+          "name": "3.8L V6 8AT RWD (315 HP)"
+        }
+      ],
+      "5.0 V8": [
+        {
+          "hp": "426",
+          "kw": "313.3",
+          "cc": "5038",
+          "tq": "519",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "13.1",
+          "city": "15.7",
+          "hwy": "10.2",
+          "tank": "76.8",
+          "fsys": "Direct Injection",
+          "name": "5.0L V8 8AT RWD (426 HP)"
+        }
+      ]
+    }
+  },
+  "G90": {
+    "Mk2 (2020+)": {
+      "3.3 V6": [
+        {
+          "hp": "365",
+          "kw": "268.5",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "11.4",
+          "city": "13.1",
+          "hwy": "9.3",
+          "co2": "190",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L V6 8AT (365 HP)"
+        },
+        {
+          "hp": "365",
+          "kw": "268.5",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "12.3",
+          "city": "14.3",
+          "hwy": "10.1",
+          "co2": "214",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L V6 8AT AWD (365 HP)"
+        }
+      ],
+      "3.5 T-GDI": [
+        {
+          "hp": "380",
+          "kw": "279.5",
+          "cc": "3470",
+          "fuel": "Gasoline",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.5L T-GDI 8AT (380 HP)"
+        },
+        {
+          "hp": "380",
+          "kw": "279.5",
+          "cc": "3470",
+          "fuel": "Gasoline",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.5L T-GDI 8AT AWD (380 HP)"
+        }
+      ],
+      "5.0 V8": [
+        {
+          "hp": "420",
+          "kw": "308.9",
+          "cc": "5038",
+          "tq": "519",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "13.7",
+          "city": "16.1",
+          "hwy": "10.7",
+          "co2": "239",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "5.0L V8 8AT (420 HP)"
+        },
+        {
+          "hp": "420",
+          "kw": "308.9",
+          "cc": "5038",
+          "tq": "519",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "5.0L V8 8AT AWD (420 HP)"
+        }
+      ],
+      "LWB 3.5L": [
+        {
+          "cc": "3470",
+          "fuel": "Gasoline",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "LWB 3.5L T-GDI 48V 8AT AWD"
+        }
+      ]
+    },
+    "Mk1 (2016-2019)": {
+      "3.3 V6": [
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "11.8",
+          "city": "13.8",
+          "hwy": "9.8",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L V6 8AT AWD (370 HP)"
+        },
+        {
+          "hp": "370",
+          "kw": "272.1",
+          "cc": "3342",
+          "tq": "510",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "11.8",
+          "city": "13.8",
+          "hwy": "9.8",
+          "tank": "82.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.3L V6 8AT RWD (370 HP)"
+        }
+      ],
+      "5.0 V8": [
+        {
+          "hp": "426",
+          "kw": "313.3",
+          "cc": "5038",
+          "tq": "519",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "13.1",
+          "city": "15.7",
+          "hwy": "10.2",
+          "tank": "82.9",
+          "fsys": "Direct Injection",
+          "name": "5.0L V8 8AT AWD (426 HP)"
+        },
+        {
+          "hp": "426",
+          "kw": "313.3",
+          "cc": "5038",
+          "tq": "519",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "12.4",
+          "city": "14.7",
+          "hwy": "9.8",
+          "fsys": "Direct Injection",
+          "name": "5.0L V8 8AT RWD (426 HP)"
+        }
+      ]
+    }
+  },
+  "GV60": {
+    "Mk1 (2023+)": {
+      "Performance 77.4": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "Performance 77.4 kWh AWD (435 Hp)"
+        }
+      ],
+      "Sport Plus": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "acc": "4",
+          "fsys": "Electric",
+          "name": "Sport Plus 77.4 kWh AWD (490 Hp)"
+        }
+      ],
+      "Standard 77.4": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "Standard 77.4 kWh AWD (318 Hp)"
+        },
+        {
+          "fuel": "Electric",
+          "drv": "Rear Wheel Drive",
+          "y0": "2023",
+          "euro": "Non-Euro",
+          "fsys": "Electric",
+          "name": "Standard 77.4 kWh RWD (228 Hp)"
+        }
+      ]
+    }
+  },
+  "GV70": {
+    "Mk1 (2020+)": {
+      "2.2 e-VGT": [
+        {
+          "hp": "210",
+          "kw": "154.5",
+          "cc": "2151",
+          "tq": "441",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "7.7",
+          "city": "8.7",
+          "hwy": "6.7",
+          "co2": "149",
+          "tank": "65.9",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L e-VGT 8AT AWD (210 HP)"
+        },
+        {
+          "hp": "210",
+          "kw": "154.5",
+          "cc": "2151",
+          "tq": "441",
+          "fuel": "Diesel",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "7.3",
+          "city": "8.3",
+          "hwy": "6.3",
+          "co2": "140",
+          "tank": "65.9",
+          "fsys": "Turbocharged Common Rail",
+          "name": "2.2L e-VGT 8AT RWD (210 HP)"
+        }
+      ],
+      "2.5 T-GDI V6": [
+        {
+          "hp": "304",
+          "kw": "223.6",
+          "cc": "2497",
+          "tq": "422",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "10.2",
+          "city": "11.5",
+          "hwy": "8.7",
+          "co2": "174",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.5L T-GDI V6 8AT AWD (304 HP)"
+        },
+        {
+          "hp": "304",
+          "kw": "223.6",
+          "cc": "2497",
+          "tq": "422",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "9.3",
+          "city": "10.4",
+          "hwy": "8.1",
+          "co2": "173",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.5L T-GDI V6 8AT RWD (304 HP)"
+        }
+      ],
+      "3.5 T-GDI V6": [
+        {
+          "hp": "380",
+          "kw": "279.5",
+          "cc": "3470",
+          "tq": "530",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "11.6",
+          "city": "13.3",
+          "hwy": "9.7",
+          "co2": "200",
+          "tank": "65.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.5L T-GDI V6 8AT AWD (380 HP)"
+        }
+      ],
+      "77.4 kWh": [
+        {
+          "fuel": "Electric",
+          "gb": "1-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Non-Euro",
+          "acc": "4.2",
+          "fsys": "Electric",
+          "name": "77.4 kWh AWD (435 Hp)"
+        }
+      ]
+    }
+  },
+  "GV80": {
+    "Mk2 (2025+)": {
+      "2.5L": [
+        {
+          "hp": "300",
+          "kw": "220.6",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.5L (300 HP)"
+        }
+      ],
+      "3.5L": [
+        {
+          "hp": "375",
+          "kw": "275.8",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.5L (375 HP)"
+        }
+      ]
+    },
+    "Mk1 (2021-2025)": {
+      "3.0L": [
+        {
+          "hp": "278",
+          "kw": "204.5",
+          "cc": "2996",
+          "tq": "588",
+          "fuel": "Diesel",
+          "cyl": "L6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "8.9",
+          "city": "9.9",
+          "hwy": "7.8",
+          "co2": "173",
+          "tank": "79.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.0L 8AT 7 Seats (278 HP)"
+        },
+        {
+          "hp": "278",
+          "kw": "204.5",
+          "cc": "2996",
+          "tq": "588",
+          "fuel": "Diesel",
+          "cyl": "L6",
+          "gb": "8-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "9.2",
+          "city": "10.2",
+          "hwy": "7.9",
+          "co2": "179",
+          "tank": "79.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.0L 8AT AWD (278 HP)"
+        }
+      ]
+    }
+  }
+}

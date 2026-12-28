@@ -1,0 +1,261 @@
+{
+  "Aero 8": {
+    "Mk3 (2015+)": {
+      "4.8 V8": [
+        {
+          "hp": "367",
+          "kw": "270",
+          "cc": "4799",
+          "tq": "489",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "euro": "Euro 6",
+          "comb": "11",
+          "city": "16.4",
+          "hwy": "7.9",
+          "co2": "256",
+          "top": "249",
+          "acc": "4.5",
+          "fsys": "Direct Injection",
+          "name": "4.8L V8 6AT (367 HP)"
+        },
+        {
+          "hp": "367",
+          "kw": "270",
+          "cc": "4799",
+          "tq": "489",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "euro": "Euro 6",
+          "comb": "12.1",
+          "city": "18.2",
+          "hwy": "8.7",
+          "co2": "282",
+          "top": "274",
+          "acc": "4.5",
+          "fsys": "Direct Injection",
+          "name": "4.8L V8 6MT (367 HP)"
+        }
+      ]
+    },
+    "Mk2 (2008-2009)": {
+      "4.8 V8": [
+        {
+          "hp": "368",
+          "kw": "270",
+          "cc": "4799",
+          "tq": "502",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2009",
+          "euro": "Euro 4",
+          "comb": "11.2",
+          "city": "16.6",
+          "hwy": "8.2",
+          "co2": "269",
+          "top": "274",
+          "acc": "4.5",
+          "fsys": "Multipoint Injection",
+          "name": "4.8 V8 6MT (368 HP)"
+        }
+      ]
+    },
+    "Mk1 (2001-2008)": {
+      "4.4 V8": [
+        {
+          "hp": "286",
+          "kw": "210",
+          "cc": "4398",
+          "tq": "440",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2001",
+          "euro": "Euro 3",
+          "comb": "12.4",
+          "city": "18.4",
+          "hwy": "8.9",
+          "co2": "264",
+          "top": "257",
+          "acc": "5",
+          "fsys": "Multipoint Injection",
+          "name": "4.4L V8 6MT (286 HP)"
+        },
+        {
+          "hp": "325",
+          "kw": "239",
+          "cc": "4398",
+          "tq": "447",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "y1": "2008",
+          "euro": "Euro 3",
+          "comb": "12.4",
+          "city": "18.5",
+          "hwy": "8.9",
+          "co2": "295",
+          "top": "257",
+          "acc": "5",
+          "fsys": "Multipoint Injection",
+          "name": "4.4L V8 6MT (325 HP)"
+        }
+      ]
+    }
+  },
+  "Plus 4": {
+    "Mk1 (2005+)": {
+      "2.0 i4": [
+        {
+          "hp": "142",
+          "kw": "106",
+          "cc": "1999",
+          "tq": "254",
+          "fuel": "Gasoline",
+          "cyl": "4",
+          "gb": "Five Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2006",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "city": "9.8",
+          "hwy": "5.3",
+          "co2": "162",
+          "top": "177",
+          "acc": "8",
+          "fsys": "Direct Petrol Injection",
+          "name": "2.0l i4"
+        }
+      ],
+      "2.0L": [
+        {
+          "hp": "145",
+          "kw": "107",
+          "cc": "1999",
+          "tq": "190",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "Manual, 5 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2020",
+          "euro": "Euro 4",
+          "comb": "6.9",
+          "city": "9.8",
+          "hwy": "5.3",
+          "co2": "171",
+          "top": "190",
+          "acc": "7.5",
+          "fsys": "Multipoint Injection",
+          "name": "2.0 L"
+        }
+      ]
+    }
+  },
+  "Plus 8": {
+    "Mk1 (2012+)": {
+      "4.8 v8": [
+        {
+          "hp": "362",
+          "kw": "270",
+          "cc": "4799",
+          "tq": "489",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6 Speed Manual Or Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "euro": "Euro 5",
+          "comb": "12.4",
+          "city": "16.8",
+          "hwy": "8.7",
+          "co2": "282",
+          "top": "249",
+          "acc": "4.5",
+          "fsys": "Direct Petrol Injection",
+          "name": "4.8 v8"
+        }
+      ]
+    }
+  },
+  "Roadster": {
+    "Mk1 (2004+)": {
+      "3.0 V6": [
+        {
+          "hp": "226",
+          "kw": "166",
+          "cc": "2987",
+          "tq": "280",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "euro": "Euro 3",
+          "comb": "9.7",
+          "city": "13.9",
+          "hwy": "7.4",
+          "co2": "231",
+          "top": "215",
+          "acc": "5",
+          "fsys": "Multipoint Injection",
+          "name": "3.0L V6 5MT RWD (226 HP)"
+        }
+      ],
+      "3.7 V6": [
+        {
+          "hp": "280",
+          "kw": "209",
+          "cc": "3721",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2006",
+          "euro": "Euro 4",
+          "comb": "9.8",
+          "city": "14.7",
+          "hwy": "6.9",
+          "co2": "230",
+          "top": "217",
+          "acc": "6",
+          "fsys": "Direct Petrol Injection",
+          "name": "3.7L V6 6MT (280 HP)"
+        },
+        {
+          "hp": "284",
+          "kw": "209",
+          "cc": "3721",
+          "tq": "353",
+          "fuel": "Gasoline",
+          "cyl": "V6",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "euro": "Euro 3",
+          "comb": "9.8",
+          "city": "14.7",
+          "hwy": "6.9",
+          "co2": "230",
+          "top": "225",
+          "acc": "5.5",
+          "fsys": "Multipoint Injection",
+          "name": "3.7L V6 6MT RWD (284 HP)"
+        }
+      ]
+    }
+  }
+}

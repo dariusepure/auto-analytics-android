@@ -1,0 +1,180 @@
+{
+  "Centodieci": {
+    "Mk1 (2019+)": {
+      "8.0 W16": [
+        {
+          "hp": "1600",
+          "kw": "1176.8",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Automatic Speed Dual Clutch",
+          "drv": "Rear Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6",
+          "top": "380",
+          "acc": "2.4",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "8.0L W16 7AT (1600 HP)"
+        }
+      ]
+    }
+  },
+  "Chiron": {
+    "Mk1 (2016+)": {
+      "8.0 W16": [
+        {
+          "hp": "1500",
+          "kw": "1103.2",
+          "cc": "7993",
+          "tq": "1600",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic (Dsg)",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "comb": "10.5",
+          "city": "6.7",
+          "hwy": "15.5",
+          "co2": "516",
+          "top": "420",
+          "acc": "2.3",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "8.0L W16 7AT (1500 HP)"
+        },
+        {
+          "hp": "1600",
+          "kw": "1176.8",
+          "cc": "7993",
+          "tq": "1600",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic (Dsg)",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "top": "420",
+          "acc": "2.3",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "8.0L W16 7AT (1600 HP)"
+        }
+      ]
+    }
+  },
+  "Divo": {
+    "Mk1 (2018+)": {
+      "8.0 W16": [
+        {
+          "hp": "1500",
+          "kw": "1103.2",
+          "cc": "7993",
+          "tq": "1600",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic (Dsg)",
+          "drv": "All Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "top": "380",
+          "acc": "2.3",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "8.0L W16 AWD (1500 HP)"
+        }
+      ]
+    }
+  },
+  "Veyron": {
+    "Mk2 (2009-2015)": {
+      "8.0 W16": [
+        {
+          "hp": "1001",
+          "kw": "736",
+          "cc": "7993",
+          "tq": "1250",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic (Dsg)",
+          "drv": "All Wheel Drive",
+          "y0": "2009",
+          "y1": "2015",
+          "euro": "Euro 5",
+          "comb": "26.1",
+          "city": "39.2",
+          "hwy": "15.7",
+          "co2": "574",
+          "top": "407",
+          "acc": "2.7",
+          "fsys": "Direct Injection",
+          "name": "8.0L W16 7AT (1001 HP)"
+        },
+        {
+          "hp": "1200",
+          "kw": "883",
+          "cc": "7993",
+          "tq": "1500",
+          "fuel": "Gasoline",
+          "cyl": "16",
+          "gb": "7-Speed Automatic",
+          "drv": "All Wheel Drive",
+          "y0": "2012",
+          "y1": "2015",
+          "euro": "Euro 5",
+          "comb": "23.1",
+          "city": "37.3",
+          "hwy": "14.9",
+          "co2": "535",
+          "top": "410",
+          "acc": "2.6",
+          "fsys": "Direct Injection",
+          "name": "8.0 W16 7AT (1200 HP)"
+        },
+        {
+          "hp": "1201",
+          "kw": "883",
+          "cc": "7993",
+          "tq": "1500",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic (Dsg)",
+          "drv": "All Wheel Drive",
+          "y0": "2010",
+          "y1": "2011",
+          "euro": "Euro 5",
+          "comb": "23.5",
+          "city": "33.6",
+          "hwy": "15.7",
+          "co2": "539",
+          "top": "415",
+          "acc": "2.5",
+          "fsys": "Direct Injection",
+          "name": "8.0L W16 7AT (1201 HP)"
+        }
+      ]
+    },
+    "Mk1 (2005-2010)": {
+      "8.0 W16": [
+        {
+          "hp": "1001",
+          "kw": "736",
+          "cc": "7993",
+          "tq": "1250",
+          "fuel": "Gasoline",
+          "cyl": "W16",
+          "gb": "7-Speed Automatic Sequential",
+          "drv": "All Wheel Drive",
+          "y0": "2005",
+          "y1": "2011",
+          "euro": "Euro 4",
+          "comb": "24.2",
+          "city": "40.6",
+          "hwy": "14.7",
+          "co2": "574",
+          "top": "407",
+          "acc": "3.2",
+          "fsys": "Electronic Injection",
+          "name": "8.0L W16 7AT (1001 HP)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "A110": {
+    "Mk4 (2025+)": {
+      "1.8L": [
+        {
+          "hp": "345",
+          "kw": "253.7",
+          "cc": "1798",
+          "tq": "420",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.8L 7AT RWD (345 HP)"
+        }
+      ]
+    },
+    "Mk3 (2021-2025)": {
+      "1.8L": [
+        {
+          "hp": "255",
+          "kw": "187.9",
+          "cc": "1798",
+          "tq": "320",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "6.7",
+          "co2": "152",
+          "top": "249",
+          "acc": "4.5",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.8L 7AT (255 HP)"
+        },
+        {
+          "hp": "304",
+          "kw": "223.7",
+          "cc": "1798",
+          "tq": "340",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "6.8",
+          "co2": "153",
+          "top": "249",
+          "acc": "4.2",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "1.8L 7AT (304 HP)"
+        }
+      ],
+      "GT 1.8L": [
+        {
+          "hp": "304",
+          "kw": "223.7",
+          "cc": "1798",
+          "tq": "340",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "comb": "6.8",
+          "co2": "153",
+          "top": "249",
+          "acc": "4.2",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "GT 1.8L 7AT (304 HP)"
+        }
+      ]
+    },
+    "Mk2 (2017-2021)": {
+      "A110 1.8L": [
+        {
+          "hp": "252",
+          "kw": "185.4",
+          "cc": "1800",
+          "tq": "320",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dct",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "comb": "6.2",
+          "co2": "140",
+          "top": "249",
+          "acc": "4.5",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "A110 1.8L 7AT RWD (252 HP)"
+        }
+      ],
+      "A110S 1.8L": [
+        {
+          "hp": "292",
+          "kw": "214.8",
+          "cc": "1800",
+          "tq": "320",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "7-Speed Automatic Dct",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "comb": "6.2",
+          "co2": "140",
+          "top": "249",
+          "acc": "4.4",
+          "tank": "45.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "A110S 1.8L 7AT RWD (292 HP)"
+        }
+      ]
+    },
+    "Mk1 (1962-1977)": {
+      "0.9L": [
+        {
+          "hp": "51",
+          "kw": "37.5",
+          "cc": "956",
+          "tq": "74",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "comb": "7",
+          "top": "175",
+          "acc": "14.5",
+          "fsys": "Carburetor",
+          "name": "0.9L 4MT (51 HP)"
+        }
+      ],
+      "1.1L": [
+        {
+          "hp": "66",
+          "kw": "48.5",
+          "cc": "1108",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "top": "180",
+          "fsys": "Carburetor",
+          "name": "1.1L 4MT (66 HP)"
+        },
+        {
+          "hp": "95",
+          "kw": "69.9",
+          "cc": "1108",
+          "tq": "98",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "comb": "10",
+          "top": "195",
+          "acc": "9",
+          "fsys": "2 Carburetors",
+          "name": "1.1L 4MT (95 HP)"
+        }
+      ],
+      "1.3L": [
+        {
+          "hp": "110",
+          "kw": "80.9",
+          "cc": "1296",
+          "tq": "127",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "comb": "14",
+          "top": "209",
+          "acc": "7",
+          "fsys": "2 Carburetors",
+          "name": "1.3L 5MT (110 HP)"
+        },
+        {
+          "hp": "120",
+          "kw": "88.3",
+          "cc": "1296",
+          "tq": "122",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "comb": "11",
+          "top": "216",
+          "acc": "6.8",
+          "fsys": "2 Carburetors",
+          "name": "1.3L 5MT (120 HP)"
+        }
+      ],
+      "1.5L": [
+        {
+          "hp": "90",
+          "kw": "66.2",
+          "cc": "1470",
+          "tq": "0",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "top": "185",
+          "fsys": "Carburetor",
+          "name": "1.5L 5MT (90 HP)"
+        }
+      ],
+      "1.6L": [
+        {
+          "hp": "92",
+          "kw": "67.7",
+          "cc": "1565",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "top": "175",
+          "fsys": "Carburetor",
+          "name": "1.6L 5MT (92 HP)"
+        },
+        {
+          "hp": "125",
+          "kw": "91.9",
+          "cc": "1565",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1962",
+          "y1": "1977",
+          "euro": "Non-Euro",
+          "top": "209",
+          "fsys": "2 Carburetors",
+          "name": "1.6L 5MT (125 HP)"
+        }
+      ]
+    }
+  }
+}

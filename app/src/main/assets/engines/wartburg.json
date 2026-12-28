@@ -1,0 +1,138 @@
+{
+  "1.3": {
+    "Mk1 (1988-1991)": {
+      "1.3L": [
+        {
+          "name": "1.3L EA111 4MT FWD (58 HP)",
+          "hp": "58",
+          "kw": "43",
+          "cc": "1272",
+          "tq": "96",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1988",
+          "y1": "1991",
+          "euro": "Non-Euro",
+          "top": "140"
+        }
+      ]
+    }
+  },
+  "311": {
+    "Mk1 (1956-1965)": {
+      "0.9L": [
+        {
+          "name": "0.9L 2-Stroke 4MT FWD (37 HP)",
+          "hp": "37",
+          "kw": "27",
+          "cc": "901",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1956",
+          "y1": "1962",
+          "euro": "Non-Euro",
+          "top": "115"
+        }
+      ],
+      "1.0L": [
+        {
+          "name": "1.0L 2-Stroke 4MT FWD (45 HP)",
+          "hp": "45",
+          "kw": "33",
+          "cc": "992",
+          "tq": "93",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1962",
+          "y1": "1965",
+          "euro": "Non-Euro",
+          "top": "125"
+        }
+      ]
+    }
+  },
+  "312": {
+    "Mk1 (1965-1967)": {
+      "1.0L": [
+        {
+          "name": "1.0L 2-Stroke 4MT FWD (45 HP)",
+          "hp": "45",
+          "kw": "33",
+          "cc": "992",
+          "tq": "93",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1965",
+          "y1": "1967",
+          "euro": "Non-Euro",
+          "top": "125"
+        }
+      ]
+    }
+  },
+  "313": {
+    "Mk1 (1957-1960)": {
+      "0.9L": [
+        {
+          "name": "0.9L 2-Stroke Sport 4MT FWD (50 HP)",
+          "hp": "50",
+          "kw": "37",
+          "cc": "900",
+          "tq": "88",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1957",
+          "y1": "1960",
+          "euro": "Non-Euro",
+          "top": "140"
+        }
+      ]
+    }
+  },
+  "353": {
+    "Mk1 (1966-1989)": {
+      "1.0L": [
+        {
+          "name": "1.0L 2-Stroke 4MT FWD (45 HP)",
+          "hp": "45",
+          "kw": "33",
+          "cc": "992",
+          "tq": "93",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1966",
+          "y1": "1969",
+          "euro": "Non-Euro",
+          "top": "125"
+        },
+        {
+          "name": "1.0L 2-Stroke 4MT FWD (50 HP)",
+          "hp": "50",
+          "kw": "37",
+          "cc": "992",
+          "tq": "98",
+          "fuel": "Gasoline",
+          "cyl": "L3",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1969",
+          "y1": "1989",
+          "euro": "Non-Euro",
+          "top": "130"
+        }
+      ]
+    }
+  }
+}

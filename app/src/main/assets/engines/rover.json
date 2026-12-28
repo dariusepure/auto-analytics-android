@@ -1,0 +1,44 @@
+{
+  "100": {
+    "Mk1 (1994-2000)": {
+      "111": [
+        {
+          "name": "111 FWD (60 HP)",
+          "hp": "60",
+          "fuel": "Gasoline",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "2000",
+          "euro": "Euro 1"
+        }
+      ],
+      "114 1.4L": [
+        {
+          "name": "114 1.4L 5MT FWD (75 HP)",
+          "hp": "75",
+          "cc": "1396",
+          "tq": "117",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "5-speed manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "2000",
+          "euro": "Euro 1",
+          "comb": "6.6",
+          "top": "159",
+          "acc": "12.1"
+        },
+        {
+          "name": "114 1.4L FWD (102 HP)",
+          "hp": "12",
+          "fuel": "Gasoline",
+          "drv": "Front Wheel Drive",
+          "y0": "1994",
+          "y1": "2000",
+          "euro": "Euro 1"
+        }
+      ]
+    }
+  }
+}

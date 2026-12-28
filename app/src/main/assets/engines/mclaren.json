@@ -1,0 +1,496 @@
+{
+  "540C": {
+    "Mk1 (2015+)": {
+      "3.8 V8": [
+        {
+          "hp": "540",
+          "kw": "397.2",
+          "cc": "3799",
+          "tq": "540",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "euro": "Euro 6",
+          "comb": "11.1",
+          "city": "16.6",
+          "hwy": "8.1",
+          "co2": "258",
+          "top": "320",
+          "acc": "3.5",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8 V8 7AT (540 HP)"
+        }
+      ]
+    }
+  },
+  "570GT": {
+    "Mk1 (2016+)": {
+      "3.8 V8": [
+        {
+          "hp": "570",
+          "kw": "419.2",
+          "cc": "3799",
+          "tq": "600",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "euro": "Euro 6",
+          "comb": "10.7",
+          "city": "0",
+          "hwy": "0",
+          "co2": "249",
+          "top": "328",
+          "acc": "3.4",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8 V8 7AT (570 HP)"
+        }
+      ]
+    }
+  },
+  "570S": {
+    "Mk1 (2016+)": {
+      "3.8 V8": [
+        {
+          "hp": "570",
+          "kw": "419.2",
+          "cc": "3799",
+          "tq": "600",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "comb": "10.7",
+          "city": "17.2",
+          "hwy": "7.4",
+          "co2": "249",
+          "top": "328",
+          "acc": "3.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8 V8 7AT (570 HP)"
+        },
+        {
+          "hp": "570",
+          "kw": "419",
+          "cc": "3799",
+          "tq": "601",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "euro": "Euro 6",
+          "comb": "9.2",
+          "co2": "258",
+          "top": "328",
+          "acc": "3.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8 V8 7AT (570 HP)"
+        }
+      ]
+    }
+  },
+  "600LT": {
+    "Mk1 (2018+)": {
+      "3.8 V8": [
+        {
+          "hp": "600",
+          "kw": "441.3",
+          "cc": "3799",
+          "tq": "620",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "top": "333",
+          "acc": "3.2",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8L V8 7AT (600 HP)"
+        }
+      ]
+    }
+  },
+  "650S": {
+    "Mk1 (2014-2017)": {
+      "3.8 V8": [
+        {
+          "hp": "650",
+          "kw": "478",
+          "cc": "3800",
+          "tq": "678",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2014",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "comb": "11.7",
+          "city": "17.6",
+          "hwy": "8.5",
+          "co2": "275",
+          "top": "333",
+          "acc": "2.9",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8L V8 7AT (650 HP)"
+        },
+        {
+          "hp": "650",
+          "kw": "478.1",
+          "cc": "3799",
+          "tq": "678",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2014",
+          "y1": "2017",
+          "euro": "Euro 5",
+          "comb": "13.1",
+          "city": "14.7",
+          "hwy": "10.7",
+          "co2": "275",
+          "top": "333",
+          "acc": "3",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8L V8 7AT RWD (650 HP)"
+        }
+      ]
+    }
+  },
+  "675LT": {
+    "Mk1 (2015-2017)": {
+      "3.8 V8": [
+        {
+          "hp": "675",
+          "kw": "496",
+          "cc": "3799",
+          "tq": "700",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "y1": "2017",
+          "euro": "Euro 6",
+          "comb": "11.6",
+          "co2": "275",
+          "top": "330",
+          "acc": "2.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8 V8 7AT (675 HP)"
+        },
+        {
+          "hp": "675",
+          "kw": "496.5",
+          "cc": "3799",
+          "tq": "700",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2016",
+          "y1": "2017",
+          "euro": "Euro 6",
+          "comb": "11.6",
+          "city": "17.8",
+          "hwy": "8.2",
+          "co2": "275",
+          "top": "327",
+          "acc": "2.9",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.8L V8 7AT RWD (675 HP)"
+        }
+      ]
+    }
+  },
+  "720S": {
+    "Mk1 (2017+)": {
+      "4.0 V8": [
+        {
+          "hp": "720",
+          "kw": "529.6",
+          "cc": "3994",
+          "tq": "770",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic Ssg",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "comb": "11.6",
+          "city": "16.8",
+          "hwy": "8.6",
+          "co2": "276",
+          "top": "341",
+          "acc": "2.9",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "4.0L V8 7AT RWD (720 HP)"
+        },
+        {
+          "hp": "720.1",
+          "kw": "529.6",
+          "cc": "3994",
+          "tq": "770",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "comb": "10.7",
+          "city": "16.4",
+          "hwy": "7.4",
+          "co2": "249",
+          "top": "341",
+          "acc": "2.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "4.0L V8 7AT RWD (720 HP)"
+        }
+      ]
+    }
+  },
+  "750S": {
+    "Mk1 (2024+)": {
+      "4.0 V8": [
+        {
+          "hp": "750",
+          "kw": "551.6",
+          "tq": "800",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2024",
+          "euro": "Euro 6",
+          "comb": "12.2",
+          "co2": "276",
+          "top": "332",
+          "acc": "2.8",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "4.0L V8 7AT RWD (750 HP)"
+        }
+      ]
+    }
+  },
+  "765LT": {
+    "Mk1 (2020+)": {
+      "4.0 V8": [
+        {
+          "hp": "765",
+          "kw": "562.7",
+          "cc": "3994",
+          "tq": "800",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "top": "330",
+          "acc": "2.8",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "4.0L V8 7AT (765 HP)"
+        }
+      ]
+    }
+  },
+  "Artura": {
+    "Mk2 (2025+)": {
+      "3.0 V6 PHEV": [
+        {
+          "hp": "605",
+          "kw": "445",
+          "cc": "2993",
+          "tq": "585",
+          "fuel": "Plug-In Hybrid",
+          "cyl": "V6",
+          "gb": "8-Speed Ssg (Reverse Using E-Motor) With Electronic Differential (E-Diff). Electric, Comfort, Sport And Track Modes",
+          "y0": "2025",
+          "euro": "Euro 6",
+          "top": "330",
+          "acc": "3",
+          "tank": "65.1",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.0L V6 PHEV 8AT (700 HP)"
+        }
+      ]
+    },
+    "Mk1 (2021-2025)": {
+      "3.0 V6": [
+        {
+          "hp": "585",
+          "kw": "430.3",
+          "cc": "2993",
+          "tq": "585",
+          "fuel": "Hybrid Gasoline",
+          "cyl": "V6",
+          "gb": "8-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2021",
+          "euro": "Euro 6",
+          "top": "330",
+          "acc": "3.1",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "3.0L V6 8AT (680 HP)"
+        }
+      ]
+    }
+  },
+  "GT": {
+    "Mk1 (2020+)": {
+      "4.0 V8": [
+        {
+          "hp": "620",
+          "kw": "456",
+          "cc": "3994",
+          "tq": "630",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "comb": "10.8",
+          "city": "14.6",
+          "hwy": "8.7",
+          "co2": "245",
+          "top": "327",
+          "acc": "3.2",
+          "tank": "71.9",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "4.0L V8 7AT RWD (620 HP)"
+        }
+      ]
+    }
+  },
+  "MP4-12C": {
+    "Mk1 (2011-2015)": {
+      "3.8 v8": [
+        {
+          "hp": "625",
+          "kw": "460",
+          "cc": "3799",
+          "tq": "601",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "y1": "2015",
+          "euro": "Euro 5",
+          "comb": "13.1",
+          "city": "16.8",
+          "hwy": "10.7",
+          "co2": "279",
+          "top": "328",
+          "acc": "3.1",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "3.8 v8 7AT (625 HP)"
+        }
+      ],
+      "3.8 V8": [
+        {
+          "hp": "600",
+          "kw": "441",
+          "cc": "3799",
+          "tq": "601",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "13.1",
+          "city": "15.7",
+          "hwy": "10.7",
+          "co2": "279",
+          "top": "322",
+          "acc": "3.3",
+          "fsys": "Multipoint Injection",
+          "name": "3.8L V8 7AT RWD (600 HP)"
+        },
+        {
+          "hp": "625",
+          "kw": "460",
+          "cc": "3799",
+          "tq": "601",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "11.7",
+          "city": "14.7",
+          "hwy": "9.8",
+          "co2": "279",
+          "top": "333",
+          "acc": "3.1",
+          "fsys": "Multipoint Injection",
+          "name": "3.8L V8 7AT RWD (625 HP)"
+        }
+      ]
+    }
+  },
+  "P1": {
+    "Mk1 (2013+)": {
+      "3.8 V8": [
+        {
+          "hp": "737",
+          "kw": "542",
+          "cc": "3799",
+          "tq": "720",
+          "fuel": "Hybrid",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic (Ssg)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2013",
+          "euro": "Euro 5",
+          "city": "14.7",
+          "hwy": "11.2",
+          "co2": "200",
+          "top": "349",
+          "acc": "2.5",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "3.8 V8 7AT (737 HP)"
+        }
+      ]
+    }
+  },
+  "Senna": {
+    "Mk1 (2018+)": {
+      "4.0 V8": [
+        {
+          "hp": "800",
+          "kw": "588.4",
+          "cc": "3999",
+          "tq": "800",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "drv": "Rear Wheel Drive",
+          "y0": "2018",
+          "euro": "Euro 6",
+          "top": "340",
+          "acc": "2.8",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "4.0 V8 (800 HP)"
+        }
+      ]
+    }
+  }
+}

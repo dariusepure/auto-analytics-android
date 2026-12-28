@@ -1,0 +1,181 @@
+{
+  "Huayra": {
+    "Mk2 (2017+)": {
+      "6.0 V12": [
+        {
+          "hp": "764",
+          "kw": "561.9",
+          "cc": "5980",
+          "tq": "1000",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "y1": "2019",
+          "euro": "Euro 6",
+          "comb": "20.5",
+          "city": "23.5",
+          "hwy": "16.8",
+          "co2": "470",
+          "top": "370",
+          "acc": "3",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "6.0L V12 7AT (764 HP)"
+        },
+        {
+          "hp": "802.2",
+          "kw": "590",
+          "cc": "5980",
+          "tq": "1050",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2019",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "6.0L V12 7AT (802 HP)"
+        }
+      ]
+    },
+    "Mk1 (2012-2017)": {
+      "6.0 V12": [
+        {
+          "hp": "730",
+          "kw": "537",
+          "cc": "5980",
+          "tq": "1001",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2012",
+          "euro": "Euro 5",
+          "comb": "20.1",
+          "city": "23.5",
+          "hwy": "16.8",
+          "top": "360",
+          "acc": "3.3",
+          "fsys": "Twin-Turbo Direct Injection",
+          "name": "6.0 V12 7AT (730 HP)"
+        }
+      ]
+    }
+  },
+  "Utopia": {
+    "Mk1 (2022+)": {
+      "6.0 V12": [
+        {
+          "hp": "864",
+          "kw": "635.5",
+          "cc": "5980",
+          "tq": "1100",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "7-Speed Transversal Amt (Automated Manual Transmission)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2022",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "6.0L V12 7AT RWD (864 HP)"
+        }
+      ]
+    }
+  },
+  "Zonda": {
+    "Mk1 (2002+)": {
+      "7.3 V12": [
+        {
+          "hp": "555",
+          "kw": "408",
+          "cc": "7291",
+          "tq": "750",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "Manual, 6 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2003",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "acc": "3.7",
+          "fsys": "Multipoint Injection",
+          "name": "7.3 V12"
+        },
+        {
+          "hp": "602",
+          "kw": "443",
+          "cc": "7291",
+          "tq": "760",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "Manual, 6 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "euro": "Euro 4",
+          "top": "344",
+          "acc": "3.6",
+          "fsys": "Multipoint Injection",
+          "name": "7.3 V12"
+        },
+        {
+          "hp": "650",
+          "kw": "478",
+          "cc": "7291",
+          "tq": "780",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "Manual, 6 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2006",
+          "y1": "2009",
+          "euro": "Euro 4",
+          "top": "344",
+          "acc": "3.6",
+          "fsys": "Multipoint Injection",
+          "name": "7.3 V12"
+        },
+        {
+          "hp": "678",
+          "kw": "505",
+          "cc": "7291",
+          "tq": "780",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "6-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2009",
+          "y1": "2010",
+          "euro": "Euro 5",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "10",
+          "top": "349",
+          "acc": "3.4",
+          "fsys": "Multipoint Injection",
+          "name": "7.3 V12 6AT (678 HP)"
+        },
+        {
+          "hp": "678",
+          "kw": "505",
+          "cc": "7291",
+          "tq": "780",
+          "fuel": "Gasoline",
+          "cyl": "V12",
+          "gb": "6-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2008",
+          "y1": "2009",
+          "euro": "Euro 4",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "10",
+          "top": "349",
+          "acc": "3.4",
+          "fsys": "Multipoint Injection",
+          "name": "7.3 V12 6AT (678 HP)"
+        }
+      ]
+    }
+  }
+}

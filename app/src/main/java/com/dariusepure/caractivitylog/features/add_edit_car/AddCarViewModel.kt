@@ -30,7 +30,6 @@ class AddCarViewModel @Inject constructor(
     private val carRepository: CarRepository,
     private val authRepository: AuthRepository,
     private val geminiRepository: GeminiRepository,
-    private val carQueryRepository: CarQueryRepository,
     private val preferenceRepository: PreferenceRepository,
     @ApplicationContext private val context: Context
 ) : ViewModel() {
@@ -73,9 +72,8 @@ class AddCarViewModel @Inject constructor(
             _state.value = AddCarState.Scanning
             geminiRepository.scanRegistrationCertificate(bitmap)
                 .onSuccess { data ->
-                    val enriched = data.map { carQueryRepository.enrichScannedData(it) }
                     _state.value = AddCarState.Idle
-                    _scannedDataEvent.trySend(enriched)
+                    _scannedDataEvent.trySend(data)
                 }
                 .onFailure { e ->
                     val message = when {
@@ -94,9 +92,8 @@ class AddCarViewModel @Inject constructor(
             _state.value = AddCarState.Scanning
             geminiRepository.scanDocument(uri, mimeType)
                 .onSuccess { data ->
-                    val enriched = data.map { carQueryRepository.enrichScannedData(it) }
                     _state.value = AddCarState.Idle
-                    _scannedDataEvent.trySend(enriched)
+                    _scannedDataEvent.trySend(data)
                 }
                 .onFailure { e ->
                     val message = when {

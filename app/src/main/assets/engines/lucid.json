@@ -1,0 +1,42 @@
+{
+  "Air": {
+    "Mk1 (2021+)": {
+      "Dream Edition": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "top": "270",
+          "acc": "2.6",
+          "fsys": "Electric",
+          "name": "Dream Edition Performance AWD (1111 HP)"
+        }
+      ],
+      "Grand Touring": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "top": "270",
+          "acc": "2.6",
+          "fsys": "Electric",
+          "name": "Grand Touring AWD (800 HP)"
+        }
+      ],
+      "Touring": [
+        {
+          "fuel": "Electric",
+          "drv": "All Wheel Drive",
+          "y0": "2021",
+          "euro": "Non-Euro",
+          "top": "270",
+          "acc": "2.6",
+          "fsys": "Electric",
+          "name": "Touring AWD (620 HP)"
+        }
+      ]
+    }
+  }
+}

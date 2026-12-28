@@ -446,6 +446,166 @@ fun AddCarScreen(
     var frontBrakesWidth by remember { mutableStateOf(0.dp) }
     var rearBrakesWidth by remember { mutableStateOf(0.dp) }
 
+    var generationExpanded by remember { mutableStateOf(false) }
+    var generationWidth by remember { mutableStateOf(0.dp) }
+    var engineBadgeExpanded by remember { mutableStateOf(false) }
+    var engineWidth by remember { mutableStateOf(0.dp) }
+    var yearExpanded by remember { mutableStateOf(false) }
+    var yearWidth by remember { mutableStateOf(0.dp) }
+    var engineSizeExpanded by remember { mutableStateOf(false) }
+    var engineSizeWidth by remember { mutableStateOf(0.dp) }
+    var powerExpanded by remember { mutableStateOf(false) }
+    var powerWidth by remember { mutableStateOf(0.dp) }
+    var gearsExpanded by remember { mutableStateOf(false) }
+    var gearsWidth by remember { mutableStateOf(0.dp) }
+
+    val variantsForBadge = remember(make, model, generation, engineVariant) {
+        if (engineVariant.isBlank()) emptyList()
+        else CarEngines.getVariants(context, make, model, generation, engineVariant)
+    }
+
+    val clearEngineSpecs: () -> Unit = {
+        engineSize = ""
+        fuelType = ""
+        fuelSystem = ""
+        power = ""
+        torque = ""
+        cylinderLayout = ""
+        numberOfCylinders = ""
+        emissionStandard = ""
+        topSpeed = ""
+        acceleration0to100 = ""
+        fuelConsumptionCombined = ""
+        fuelConsumptionUrban = ""
+        fuelConsumptionExtraUrban = ""
+        co2Emissions = ""
+        fuelTankCapacity = ""
+        drivetrain = ""
+        gearboxType = ""
+        gears = ""
+    }
+
+    val applyUniqueSpecs: (List<EngineSpec>, Boolean) -> Unit = { specs, resetAmbiguous ->
+        if (specs.isNotEmpty()) {
+            CarEngines.uniqueValue(specs) { it.displacementCc }?.let { engineSize = it }
+                ?: if (resetAmbiguous) engineSize = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedFuel }?.takeIf { it in fuelTypes }?.let { fuelType = it }
+                ?: if (resetAmbiguous) fuelType = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedFuelSystem }?.let { fuelSystem = it }
+                ?: if (resetAmbiguous) fuelSystem = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.powerForUnit(powerUnit) }?.let { power = it }
+                ?: if (resetAmbiguous) power = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.torqueNm }?.let { torque = it }
+                ?: if (resetAmbiguous) torque = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedCylinderLayout }?.takeIf { it in cylinderLayouts }?.let { cylinderLayout = it }
+                ?: if (resetAmbiguous) cylinderLayout = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedCylinderCount }?.let { numberOfCylinders = it }
+                ?: if (resetAmbiguous) numberOfCylinders = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.euroStandard }?.takeIf { it in emissionStandards }?.let { emissionStandard = it }
+                ?: if (resetAmbiguous) emissionStandard = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.topSpeedKmh }?.let { topSpeed = it }
+                ?: if (resetAmbiguous) topSpeed = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.zeroToHundredS }?.let { acceleration0to100 = it }
+                ?: if (resetAmbiguous) acceleration0to100 = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.fuelCombinedL100 }?.let { fuelConsumptionCombined = it }
+                ?: if (resetAmbiguous) fuelConsumptionCombined = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.fuelCityL100 }?.let { fuelConsumptionUrban = it }
+                ?: if (resetAmbiguous) fuelConsumptionUrban = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.fuelHighwayL100 }?.let { fuelConsumptionExtraUrban = it }
+                ?: if (resetAmbiguous) fuelConsumptionExtraUrban = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.co2Gkm }?.let { co2Emissions = it }
+                ?: if (resetAmbiguous) co2Emissions = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.fuelTankCapacityL }?.let { fuelTankCapacity = it }
+                ?: if (resetAmbiguous) fuelTankCapacity = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedDrivetrain }?.takeIf { it in drivetrainOptions }?.let { drivetrain = it }
+                ?: if (resetAmbiguous) drivetrain = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedGearbox }?.takeIf { it in gearboxTypes }?.let { gearboxType = it }
+                ?: if (resetAmbiguous) gearboxType = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.mappedGears }?.let { gears = it }
+                ?: if (resetAmbiguous) gears = "" else Unit
+        }
+    }
+
+    val cascadeNarrowSpecs: (
+        String, String, String, String, String, String, String
+    ) -> Unit = { p, cc, f, gb, gr, drv, euro ->
+        if (variantsForBadge.isNotEmpty()) {
+            val narrowed = CarEngines.filterSpecs(
+                variants = variantsForBadge,
+                power = p,
+                powerUnit = powerUnit,
+                engineSize = cc,
+                fuelType = f,
+                gearboxType = gb,
+                gears = gr,
+                drivetrain = drv,
+                emissionStandard = euro,
+            )
+            applyUniqueSpecs(narrowed, false)
+        }
+    }
+
+    val yearCatalogOptions = remember(generation, variantsForBadge) {
+        if (generation.isBlank() && variantsForBadge.isEmpty()) emptyList()
+        else CarEngines.getYearsForGeneration(generation, variantsForBadge)
+    }
+    val engineSizeCatalogOptions = remember(variantsForBadge, power, powerUnit, fuelType, gearboxType, gears, drivetrain, emissionStandard) {
+        CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "engineSize")
+        ) { it.displacementCc }
+    }
+    val fuelCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, gearboxType, gears, drivetrain, emissionStandard) {
+        val matched = CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "fuelType")
+        ) { it.mappedFuel }.filter { it in fuelTypes }
+        matched.ifEmpty { fuelTypes }
+    }
+    val powerCatalogOptions = remember(variantsForBadge, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard) {
+        CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "power")
+        ) { it.powerForUnit(powerUnit) }
+    }
+    val emissionCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain) {
+        val matched = CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "emissionStandard")
+        ) { it.euroStandard }.filter { it in emissionStandards }
+        matched.ifEmpty { emissionStandards }
+    }
+    val gearboxCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gears, drivetrain, emissionStandard) {
+        val matched = CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "gearboxType")
+        ) { it.mappedGearbox }.filter { it in gearboxTypes }
+        matched.ifEmpty { gearboxTypes }
+    }
+    val gearsCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, drivetrain, emissionStandard) {
+        CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "gears")
+        ) { it.mappedGears }
+    }
+    val drivetrainCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, emissionStandard) {
+        val matched = CarEngines.distinctValues(
+            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "drivetrain")
+        ) { it.mappedDrivetrain }.filter { it in drivetrainOptions }
+        matched.ifEmpty { drivetrainOptions }
+    }
+
 
     val handleBack = {
         val hasRequiredData = make.isNotBlank() && model.isNotBlank()
@@ -776,7 +936,12 @@ fun AddCarScreen(
                                 if (make.isNotEmpty()) {
                                     IconButton(
                                         onClick = { 
-                                            make = "" 
+                                            make = ""
+                                            model = ""
+                                            generation = ""
+                                            engineVariant = ""
+                                            year = ""
+                                            clearEngineSpecs()
                                             showFullBrandList = true
                                             makeExpanded = true
                                         }
@@ -838,6 +1003,13 @@ fun AddCarScreen(
                                                 }
                                             },
                                             onClick = {
+                                                if (make != brand) {
+                                                    model = ""
+                                                    generation = ""
+                                                    engineVariant = ""
+                                                    year = ""
+                                                    clearEngineSpecs()
+                                                }
                                                 make = brand
                                                 makeExpanded = false
                                                 showFullBrandList = false
@@ -881,7 +1053,11 @@ fun AddCarScreen(
                                 if (model.isNotEmpty()) {
                                     IconButton(
                                         onClick = { 
-                                            model = "" 
+                                            model = ""
+                                            generation = ""
+                                            engineVariant = ""
+                                            year = ""
+                                            clearEngineSpecs()
                                             showFullModelList = true
                                             modelExpanded = true
                                         }
@@ -917,6 +1093,12 @@ fun AddCarScreen(
                                         DropdownMenuItem(
                                             text = { Text(carModel) },
                                             onClick = {
+                                                if (model != carModel) {
+                                                    generation = ""
+                                                    engineVariant = ""
+                                                    year = ""
+                                                    clearEngineSpecs()
+                                                }
                                                 model = carModel
                                                 modelExpanded = false
                                                 showFullModelList = false
@@ -930,56 +1112,212 @@ fun AddCarScreen(
                 }
 
 
-                OutlinedTextField(
-                    value = generation,
-                    onValueChange = { generation = it },
-                    label = { Text(stringResource(R.string.car_generation_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    enabled = state !is AddCarState.Pending,
-                    trailingIcon = if (generation.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { generation = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                val generationsForModel = remember(make, model) {
+                    CarEngines.getGenerations(context, make, model)
+                }
+                val filteredGenerations = remember(generation, generationsForModel) {
+                    if (generation.isBlank()) generationsForModel
+                    else generationsForModel.filter { it.contains(generation, ignoreCase = true) }
+                }
+
+                ExposedDropdownMenuBox(
+                    expanded = generationExpanded && filteredGenerations.isNotEmpty(),
+                    onExpandedChange = { generationExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = generation,
+                        onValueChange = {
+                            generation = it
+                            generationExpanded = filteredGenerations.isNotEmpty()
+                        },
+                        label = { Text(stringResource(R.string.car_generation_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { generationWidth = with(density) { it.size.width.toDp() } },
+                        singleLine = true,
+                        enabled = state !is AddCarState.Pending,
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (generation.isNotEmpty()) {
+                                    IconButton(onClick = {
+                                        generation = ""
+                                        engineVariant = ""
+                                        year = ""
+                                        clearEngineSpecs()
+                                        generationExpanded = generationsForModel.isNotEmpty()
+                                    }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                if (generationsForModel.isNotEmpty()) {
+                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = generationExpanded)
+                                }
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (generationExpanded && filteredGenerations.isNotEmpty()) {
+                        Popup(
+                            onDismissRequest = { generationExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(generationWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    filteredGenerations.forEach { genOption ->
+                                        DropdownMenuItem(
+                                            text = { Text(genOption) },
+                                            onClick = {
+                                                if (generation != genOption) {
+                                                    engineVariant = ""
+                                                    year = ""
+                                                    clearEngineSpecs()
+                                                }
+                                                generation = genOption
+                                                generationExpanded = false
+                                                engineBadgeExpanded = true
+                                            }
+                                        )
+                                    }
+                                }
                             }
                         }
-                    } else null
-                )
+                    }
+                }
 
+                val badgesForGen = remember(make, model, generation) {
+                    CarEngines.getBadges(context, make, model, generation)
+                }
+                val filteredBadges = remember(engineVariant, badgesForGen) {
+                    if (engineVariant.isBlank()) badgesForGen
+                    else badgesForGen.filter { it.contains(engineVariant, ignoreCase = true) }
+                }
 
-                OutlinedTextField(
-                    value = engineVariant,
-                    onValueChange = { engineVariant = it },
-                    label = { Text(stringResource(R.string.car_engine_variant_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    enabled = state !is AddCarState.Pending,
-                    trailingIcon = if (engineVariant.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { engineVariant = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                ExposedDropdownMenuBox(
+                    expanded = engineBadgeExpanded && filteredBadges.isNotEmpty(),
+                    onExpandedChange = { engineBadgeExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = engineVariant,
+                        onValueChange = {
+                            engineVariant = it
+                            engineBadgeExpanded = filteredBadges.isNotEmpty()
+                        },
+                        label = { Text(stringResource(R.string.car_engine_variant_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { engineWidth = with(density) { it.size.width.toDp() } },
+                        singleLine = true,
+                        enabled = state !is AddCarState.Pending,
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (engineVariant.isNotEmpty()) {
+                                    IconButton(onClick = {
+                                        engineVariant = ""
+                                        clearEngineSpecs()
+                                        engineBadgeExpanded = badgesForGen.isNotEmpty()
+                                    }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                if (badgesForGen.isNotEmpty()) {
+                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = engineBadgeExpanded)
+                                }
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (engineBadgeExpanded && filteredBadges.isNotEmpty()) {
+                        Popup(
+                            onDismissRequest = { engineBadgeExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(engineWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    filteredBadges.forEach { badge ->
+                                        DropdownMenuItem(
+                                            text = { Text(badge) },
+                                            onClick = {
+                                                engineVariant = badge
+                                                engineBadgeExpanded = false
+                                                val matches = CarEngines.getVariants(context, make, model, generation, badge)
+                                                applyUniqueSpecs(matches, true)
+                                            }
+                                        )
+                                    }
+                                }
                             }
                         }
-                    } else null
-                )
+                    }
+                }
 
 
-                OutlinedTextField(
-                    value = year,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) year = it },
-                    label = { Text(stringResource(R.string.car_year_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    enabled = state !is AddCarState.Pending,
-                    trailingIcon = if (year.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { year = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                ExposedDropdownMenuBox(
+                    expanded = yearExpanded && yearCatalogOptions.isNotEmpty(),
+                    onExpandedChange = { yearExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = year,
+                        onValueChange = { if (it.all { char -> char.isDigit() }) year = it },
+                        label = { Text(stringResource(R.string.car_year_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { yearWidth = with(density) { it.size.width.toDp() } },
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                        enabled = state !is AddCarState.Pending,
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (year.isNotEmpty()) {
+                                    IconButton(onClick = { year = "" }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                if (yearCatalogOptions.isNotEmpty()) {
+                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = yearExpanded)
+                                }
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (yearExpanded && yearCatalogOptions.isNotEmpty()) {
+                        Popup(
+                            onDismissRequest = { yearExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(yearWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    yearCatalogOptions.forEach { y ->
+                                        DropdownMenuItem(
+                                            text = { Text(y) },
+                                            onClick = {
+                                                year = y
+                                                yearExpanded = false
+                                            }
+                                        )
+                                    }
+                                }
                             }
                         }
-                    } else null
-                )
+                    }
+                }
                 
                 var colorExpanded by remember { mutableStateOf(false) }
                 ExposedDropdownMenuBox(
@@ -1319,21 +1657,62 @@ fun AddCarScreen(
                 onToggle = { engineExpanded = !engineExpanded }
             ) {
                 // Engine Capacity (Full width)
-                OutlinedTextField(
-                    value = engineSize,
-                    onValueChange = { engineSize = it },
-                    label = { Text(stringResource(R.string.car_engine_size_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    suffix = { Text(if (context.resources.configuration.locales[0].language == "ro") "cmc" else "cc") },
-                    trailingIcon = if (engineSize.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { engineSize = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                ExposedDropdownMenuBox(
+                    expanded = engineSizeExpanded && engineSizeCatalogOptions.size > 1,
+                    onExpandedChange = { engineSizeExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = engineSize,
+                        onValueChange = { engineSize = it },
+                        label = { Text(stringResource(R.string.car_engine_size_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { engineSizeWidth = with(density) { it.size.width.toDp() } },
+                        singleLine = true,
+                        suffix = { Text(if (context.resources.configuration.locales[0].language == "ro") "cmc" else "cc") },
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (engineSize.isNotEmpty()) {
+                                    IconButton(onClick = { engineSize = "" }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                if (engineSizeCatalogOptions.size > 1) {
+                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = engineSizeExpanded)
+                                }
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (engineSizeExpanded && engineSizeCatalogOptions.size > 1) {
+                        Popup(
+                            onDismissRequest = { engineSizeExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(engineSizeWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    val unitSuffix = if (context.resources.configuration.locales[0].language == "ro") "cmc" else "cc"
+                                    engineSizeCatalogOptions.forEach { cc ->
+                                        DropdownMenuItem(
+                                            text = { Text("$cc $unitSuffix") },
+                                            onClick = {
+                                                engineSize = cc
+                                                engineSizeExpanded = false
+                                                cascadeNarrowSpecs(power, cc, fuelType, gearboxType, gears, drivetrain, emissionStandard)
+                                            }
+                                        )
+                                    }
+                                }
                             }
                         }
-                    } else null
-                )
+                    }
+                }
 
 
                 // Fuel & Injection System
@@ -1365,13 +1744,14 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    fuelTypes.forEach { type ->
+                                    fuelCatalogOptions.forEach { type ->
                                         DropdownMenuItem(
                                             text = { Text(getFuelTypeLabel(context, type)) },
                                             onClick = {
                                                 fuelType = type
                                                 fuelSystem = ""
                                                 fuelTypeExpanded = false
+                                                cascadeNarrowSpecs(power, engineSize, type, gearboxType, gears, drivetrain, emissionStandard)
                                             }
                                         )
                                     }
@@ -1499,14 +1879,62 @@ fun AddCarScreen(
 
                 // Power & Torque
                 Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    OutlinedTextField(
-                        value = power,
-                        onValueChange = { if (it.all { char -> char.isDigit() }) power = it },
-                        label = { Text(stringResource(R.string.car_power_label)) },
-                        modifier = Modifier.weight(1f),
-                        singleLine = true,
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
-                    )
+                    ExposedDropdownMenuBox(
+                        expanded = powerExpanded && powerCatalogOptions.size > 1,
+                        onExpandedChange = { powerExpanded = it },
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        OutlinedTextField(
+                            value = power,
+                            onValueChange = { if (it.all { char -> char.isDigit() }) power = it },
+                            label = { Text(stringResource(R.string.car_power_label)) },
+                            modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                                .onGloballyPositioned { powerWidth = with(density) { it.size.width.toDp() } },
+                            singleLine = true,
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                            trailingIcon = {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    if (power.isNotEmpty()) {
+                                        IconButton(onClick = { power = "" }) {
+                                            Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                        }
+                                    }
+                                    if (powerCatalogOptions.size > 1) {
+                                        ExposedDropdownMenuDefaults.TrailingIcon(expanded = powerExpanded)
+                                    }
+                                }
+                            },
+                            colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                        )
+                        if (powerExpanded && powerCatalogOptions.size > 1) {
+                            Popup(
+                                onDismissRequest = { powerExpanded = false },
+                                popupPositionProvider = DropdownPositionProvider(),
+                                properties = PopupProperties(focusable = false, clippingEnabled = false)
+                            ) {
+                                Surface(
+                                    modifier = Modifier.width(powerWidth).heightIn(max = 300.dp),
+                                    shape = RoundedCornerShape(4.dp),
+                                    tonalElevation = 3.dp,
+                                    shadowElevation = 3.dp
+                                ) {
+                                    Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                        val pUnitLabel = getPowerUnitLabel(context, powerUnit)
+                                        powerCatalogOptions.forEach { pVal ->
+                                            DropdownMenuItem(
+                                                text = { Text("$pVal $pUnitLabel") },
+                                                onClick = {
+                                                    power = pVal
+                                                    powerExpanded = false
+                                                    cascadeNarrowSpecs(pVal, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard)
+                                                }
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
                     Spacer(Modifier.width(8.dp))
                     ExposedDropdownMenuBox(
                         expanded = powerUnitExpanded,
@@ -1802,12 +2230,13 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    emissionStandards.forEach { standard ->
+                                    emissionCatalogOptions.forEach { standard ->
                                         DropdownMenuItem(
                                             text = { Text(getEmissionStandardLabel(context, standard)) },
                                             onClick = {
                                                 emissionStandard = standard
                                                 emissionStandardExpanded = false
+                                                cascadeNarrowSpecs(power, engineSize, fuelType, gearboxType, gears, drivetrain, standard)
                                             }
                                         )
                                     }
@@ -1925,12 +2354,13 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    gearboxTypes.forEach { type ->
+                                    gearboxCatalogOptions.forEach { type ->
                                         DropdownMenuItem(
                                             text = { Text(getGearboxTypeLabel(context, type)) },
                                             onClick = {
                                                 gearboxType = type
                                                 gearboxTypeExpanded = false
+                                                cascadeNarrowSpecs(power, engineSize, fuelType, type, gears, drivetrain, emissionStandard)
                                             }
                                         )
                                     }
@@ -1940,21 +2370,61 @@ fun AddCarScreen(
                     }
                 }
 
-                OutlinedTextField(
-                    value = gears,
-                    onValueChange = { gears = it },
-                    label = { Text(stringResource(R.string.car_gears_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    trailingIcon = if (gears.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { gears = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                ExposedDropdownMenuBox(
+                    expanded = gearsExpanded && gearsCatalogOptions.size > 1,
+                    onExpandedChange = { gearsExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = gears,
+                        onValueChange = { gears = it },
+                        label = { Text(stringResource(R.string.car_gears_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { gearsWidth = with(density) { it.size.width.toDp() } },
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (gears.isNotEmpty()) {
+                                    IconButton(onClick = { gears = "" }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                if (gearsCatalogOptions.size > 1) {
+                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = gearsExpanded)
+                                }
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (gearsExpanded && gearsCatalogOptions.size > 1) {
+                        Popup(
+                            onDismissRequest = { gearsExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(gearsWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    gearsCatalogOptions.forEach { g ->
+                                        DropdownMenuItem(
+                                            text = { Text(g) },
+                                            onClick = {
+                                                gears = g
+                                                gearsExpanded = false
+                                                cascadeNarrowSpecs(power, engineSize, fuelType, gearboxType, g, drivetrain, emissionStandard)
+                                            }
+                                        )
+                                    }
+                                }
                             }
                         }
-                    } else null
-                )
+                    }
+                }
 
 
                 // Drivetrain
@@ -1995,12 +2465,13 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    drivetrainOptions.forEach { option ->
+                                    drivetrainCatalogOptions.forEach { option ->
                                         DropdownMenuItem(
                                             text = { Text(getDrivetrainLabel(context, option)) },
                                             onClick = {
                                                 drivetrain = option
                                                 drivetrainExpanded = false
+                                                cascadeNarrowSpecs(power, engineSize, fuelType, gearboxType, gears, option, emissionStandard)
                                             }
                                         )
                                     }

@@ -1,0 +1,638 @@
+{
+  "Cerbera": {
+    "Mk2 (2000-2004)": {
+      "4.0L": [
+        {
+          "hp": "350",
+          "kw": "258",
+          "cc": "3996",
+          "tq": "448",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "15",
+          "co2": "354.6",
+          "top": "274",
+          "acc": "4.4",
+          "fsys": "Electronic Injection",
+          "name": "4.0L Speed Six 5MT (350 HP)"
+        }
+      ],
+      "4.2L": [
+        {
+          "hp": "360",
+          "kw": "265",
+          "cc": "4185",
+          "tq": "435",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "290",
+          "acc": "4.2",
+          "fsys": "Electronic Injection",
+          "name": "4.2L SPeed Eight 5MT (360 HP)"
+        }
+      ],
+      "4.5 Red": [
+        {
+          "hp": "440",
+          "kw": "324",
+          "cc": "4475",
+          "tq": "545",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "311",
+          "acc": "3.9",
+          "fsys": "Electronic Injection",
+          "name": "4.5L Red Rose 5MT (440 HP)"
+        }
+      ],
+      "4.5L": [
+        {
+          "hp": "420",
+          "kw": "309",
+          "cc": "4475",
+          "tq": "515",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2004",
+          "euro": "Euro 3",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "309",
+          "acc": "4.2",
+          "fsys": "Electronic Injection",
+          "name": "4.5L Speed Eight 5MT (420 HP)"
+        }
+      ]
+    },
+    "Mk1 (1996-2000)": {
+      "4.0L": [
+        {
+          "hp": "350",
+          "kw": "258",
+          "cc": "3996",
+          "tq": "448",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2000",
+          "euro": "Euro 2",
+          "comb": "15",
+          "co2": "357",
+          "top": "274",
+          "acc": "4.4",
+          "fsys": "Electronic Injection",
+          "name": "4.0L Speed Six 5MT FWD (350 HP)"
+        }
+      ],
+      "4.2L": [
+        {
+          "hp": "360",
+          "kw": "265",
+          "cc": "4185",
+          "tq": "435",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2000",
+          "euro": "Euro 2",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "290",
+          "acc": "4.2",
+          "fsys": "Electronic Injection",
+          "name": "4.2L Speed Eight 5MT FWD (360 HP)"
+        }
+      ],
+      "4.5 Red": [
+        {
+          "hp": "440",
+          "kw": "324",
+          "cc": "4475",
+          "tq": "545",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2000",
+          "euro": "Euro 2",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "311",
+          "acc": "3.9",
+          "fsys": "Electronic Injection",
+          "name": "4.5L Red Rose 5MT (440 HP)"
+        }
+      ],
+      "4.5L": [
+        {
+          "hp": "420",
+          "kw": "309",
+          "cc": "4475",
+          "tq": "515",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1996",
+          "y1": "2000",
+          "euro": "Euro 2",
+          "comb": "16",
+          "city": "19.9",
+          "hwy": "12",
+          "co2": "380.8",
+          "top": "290",
+          "acc": "4.2",
+          "fsys": "Electronic Injection",
+          "name": "4.5L Speed Eight 5MT (420 HP)"
+        }
+      ]
+    }
+  },
+  "Chimaera": {
+    "Mk1 (1992-2001)": {
+      "4.0 HC": [
+        {
+          "hp": "279",
+          "kw": "205.2",
+          "cc": "3950",
+          "tq": "414",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2001",
+          "euro": "Euro 1",
+          "comb": "15",
+          "city": "19",
+          "hwy": "11",
+          "co2": "357",
+          "top": "254",
+          "acc": "4.7",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "4.0L HC 400 V8 5MT (279 HP)"
+        }
+      ],
+      "4.0L": [
+        {
+          "hp": "243",
+          "kw": "178.7",
+          "cc": "3950",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2001",
+          "euro": "Euro 1",
+          "comb": "12",
+          "co2": "285.6",
+          "top": "245",
+          "acc": "5.2",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 400 V8 5MT (243 HP)"
+        }
+      ],
+      "430 V8": [
+        {
+          "hp": "284",
+          "kw": "208.9",
+          "cc": "4250",
+          "tq": "414",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2001",
+          "euro": "Euro 1",
+          "comb": "15",
+          "city": "19",
+          "hwy": "11",
+          "co2": "357",
+          "top": "254",
+          "acc": "4.6",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "430 V8 5MT (284 HP)"
+        }
+      ],
+      "450 V8": [
+        {
+          "hp": "289",
+          "kw": "212.6",
+          "cc": "4546",
+          "tq": "420",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2001",
+          "euro": "Euro 1",
+          "comb": "14",
+          "city": "18",
+          "hwy": "10",
+          "co2": "333.2",
+          "top": "261",
+          "acc": "4.7",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "450 V8 5MT (289 HP)"
+        }
+      ],
+      "500 V8": [
+        {
+          "hp": "345",
+          "kw": "253.7",
+          "cc": "4988",
+          "tq": "434",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2001",
+          "euro": "Euro 1",
+          "comb": "15",
+          "city": "19",
+          "hwy": "11",
+          "co2": "357",
+          "top": "282",
+          "acc": "4.1",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "500 V8 5MT (245 HP)"
+        }
+      ]
+    }
+  },
+  "Griffith": {
+    "Mk2 (2017+)": {
+      "5.0 V8": [
+        {
+          "cc": "4951",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2017",
+          "euro": "Euro 6",
+          "top": "322",
+          "acc": "4",
+          "fsys": "Direct Injection",
+          "name": "5.0 V8 6MT"
+        }
+      ]
+    },
+    "Mk1 (1992-2002)": {
+      "4.0 V8": [
+        {
+          "hp": "241",
+          "kw": "177",
+          "cc": "3948",
+          "tq": "366",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2002",
+          "euro": "Euro 1",
+          "comb": "15.5",
+          "city": "19",
+          "hwy": "12",
+          "co2": "369",
+          "top": "254",
+          "acc": "5.2",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "4.0L V8 5MT RWD (240 HP)"
+        }
+      ],
+      "4.3 V8": [
+        {
+          "hp": "280",
+          "kw": "206",
+          "cc": "4280",
+          "tq": "414",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2002",
+          "euro": "Euro 1",
+          "top": "256",
+          "acc": "4.7",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "4.3L V8 5MT RWD (280 HP)"
+        }
+      ],
+      "5.0 V8": [
+        {
+          "hp": "326",
+          "kw": "239.8",
+          "cc": "4997",
+          "tq": "434",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2002",
+          "euro": "Euro 1",
+          "comb": "15.5",
+          "city": "19",
+          "hwy": "12",
+          "co2": "369",
+          "top": "259",
+          "acc": "4.2",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "5.0L V8 5MT RWD (326 HP)"
+        }
+      ],
+      "500 V8": [
+        {
+          "hp": "340",
+          "kw": "250",
+          "cc": "4997",
+          "tq": "475",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "1992",
+          "y1": "2002",
+          "euro": "Euro 1",
+          "comb": "15.5",
+          "city": "19",
+          "hwy": "12",
+          "co2": "369",
+          "top": "259",
+          "acc": "4.2",
+          "tank": "57.2",
+          "fsys": "Electronic Injection",
+          "name": "500 V8 5MT RWD (340 HP)"
+        }
+      ]
+    }
+  },
+  "Sagaris": {
+    "Mk1 (2004-2006)": {
+      "4": [
+        {
+          "hp": "380",
+          "kw": "283",
+          "cc": "3996",
+          "tq": "473",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "Manual, 5 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "top": "295",
+          "acc": "3.9",
+          "fsys": "Multipoint Injection",
+          "name": "4"
+        }
+      ]
+    }
+  },
+  "Tuscan": {
+    "Mk2 (2005-2006)": {
+      "4": [
+        {
+          "hp": "400",
+          "kw": "294",
+          "cc": "3996",
+          "tq": "451",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "Manual, 5 Speed",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2006",
+          "euro": "Euro 4",
+          "comb": "17.6",
+          "city": "19.9",
+          "hwy": "15",
+          "co2": "416.5",
+          "top": "314",
+          "acc": "3.9",
+          "fsys": "Electronic Injection",
+          "name": "4"
+        }
+      ],
+      "4.0L": [
+        {
+          "hp": "360",
+          "kw": "264.8",
+          "cc": "3996",
+          "tq": "420",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2006",
+          "euro": "Euro 4",
+          "comb": "17.6",
+          "city": "19.9",
+          "hwy": "15",
+          "top": "306",
+          "acc": "3.9",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (360 HP)"
+        },
+        {
+          "hp": "380",
+          "kw": "279.5",
+          "cc": "3996",
+          "tq": "420",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2006",
+          "euro": "Euro 4",
+          "comb": "17.6",
+          "city": "19.9",
+          "hwy": "15",
+          "top": "306",
+          "acc": "3.9",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (380 HP)"
+        },
+        {
+          "hp": "394",
+          "kw": "290",
+          "cc": "3996",
+          "tq": "451",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2006",
+          "euro": "Euro 4",
+          "comb": "17.6",
+          "city": "19.9",
+          "hwy": "15",
+          "top": "306",
+          "acc": "3.9",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (394 HP)"
+        },
+        {
+          "hp": "400",
+          "kw": "294.2",
+          "cc": "3996",
+          "tq": "427",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2005",
+          "y1": "2006",
+          "euro": "Euro 4",
+          "comb": "17.6",
+          "city": "19.9",
+          "hwy": "15",
+          "top": "306",
+          "acc": "3.9",
+          "tank": "65.1",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (400 HP)"
+        }
+      ]
+    },
+    "Mk1 (2000-2006)": {
+      "3.6L": [
+        {
+          "hp": "350",
+          "kw": "257",
+          "cc": "3605",
+          "tq": "389",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2001",
+          "y1": "2005",
+          "euro": "Euro 3",
+          "comb": "16.4",
+          "city": "19",
+          "hwy": "14",
+          "top": "282",
+          "acc": "4.4",
+          "fsys": "Electronic Injection",
+          "name": "3.6L 5MT (350 HP)"
+        }
+      ],
+      "4.0L": [
+        {
+          "hp": "394",
+          "kw": "290",
+          "cc": "3996",
+          "tq": "420",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2001",
+          "y1": "2005",
+          "euro": "Euro 3",
+          "top": "306",
+          "acc": "3.9",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (394 HP)"
+        },
+        {
+          "hp": "400",
+          "kw": "294",
+          "cc": "3996",
+          "tq": "451",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "5-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "top": "314",
+          "acc": "3.9",
+          "fsys": "Electronic Injection",
+          "name": "4.0L 5MT (400 HP)"
+        }
+      ],
+      "4.2L": [
+        {
+          "hp": "440",
+          "kw": "324",
+          "cc": "4200",
+          "tq": "475",
+          "fuel": "Gasoline",
+          "cyl": "L6",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2000",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "top": "319",
+          "acc": "3.8",
+          "fsys": "Electronic Injection",
+          "name": "4.2L 6MT (440 HP)"
+        }
+      ]
+    }
+  }
+}

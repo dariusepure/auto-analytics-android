@@ -1,0 +1,257 @@
+{
+  "Agera": {
+    "Mk1 (2010-2016)": {
+      "5.0 V8": [
+        {
+          "hp": "960",
+          "kw": "706",
+          "cc": "5065",
+          "tq": "1100",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2010",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "14.7",
+          "hwy": "12.5",
+          "top": "420",
+          "acc": "2.8",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0 V8 7AT (910 HP)"
+        },
+        {
+          "hp": "1115",
+          "kw": "820",
+          "cc": "5065",
+          "tq": "1100",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "14.7",
+          "hwy": "12.5",
+          "top": "439",
+          "acc": "2.8",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0 V8 7AT (1,115 HP)"
+        },
+        {
+          "hp": "1130",
+          "kw": "831",
+          "cc": "5065",
+          "tq": "1100",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2013",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "14.7",
+          "hwy": "12.5",
+          "top": "439",
+          "acc": "2.9",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0 V8 7AT (1,130 HP)"
+        },
+        {
+          "hp": "1140",
+          "kw": "838",
+          "cc": "5065",
+          "tq": "1200",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2011",
+          "y1": "2014",
+          "euro": "Euro 5",
+          "comb": "14.7",
+          "hwy": "12.5",
+          "top": "443",
+          "acc": "2.8",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0 V8 7AT (1,140 HP)"
+        },
+        {
+          "hp": "1176",
+          "kw": "865",
+          "cc": "5065",
+          "tq": "1001",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "y1": "2016",
+          "euro": "Euro 6",
+          "top": "443",
+          "tank": "82.1",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0L V8 7AT (1,176 HP)"
+        }
+      ]
+    }
+  },
+  "CC8S": {
+    "Mk1 (2002-2005)": {
+      "4.7 V8": [
+        {
+          "hp": "655",
+          "kw": "482",
+          "cc": "4700",
+          "tq": "752",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2002",
+          "y1": "2005",
+          "euro": "Euro 3",
+          "top": "386",
+          "acc": "3.2",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "4.7 V8 6MT (655 HP)"
+        }
+      ]
+    }
+  },
+  "CCR": {
+    "Mk1 (2004-2006)": {
+      "4.7 V8": [
+        {
+          "hp": "806",
+          "kw": "601",
+          "cc": "4700",
+          "tq": "921",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2004",
+          "y1": "2006",
+          "euro": "Euro 3",
+          "comb": "17",
+          "city": "22",
+          "hwy": "13",
+          "top": "394",
+          "acc": "3.2",
+          "fsys": "Supercharged Multipoint Injection",
+          "name": "4.7 V8 6MT (806 HP)"
+        }
+      ]
+    }
+  },
+  "CCX": {
+    "Mk1 (2006-2010)": {
+      "4.7 V8": [
+        {
+          "hp": "817",
+          "kw": "601",
+          "cc": "4700",
+          "tq": "921",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "6-Speed Manual",
+          "drv": "Rear Wheel Drive",
+          "y0": "2006",
+          "y1": "2010",
+          "euro": "Euro 4",
+          "comb": "17",
+          "city": "21",
+          "hwy": "13.1",
+          "top": "394",
+          "acc": "3.2",
+          "fsys": "Supercharged Multipoint Injection",
+          "name": "4.7 V8 6MT (817 HP)"
+        }
+      ]
+    }
+  },
+  "Gemera": {
+    "Mk1 (2020+)": {
+      "2.0L": [
+        {
+          "fuel": "Ethanol",
+          "cyl": "L3",
+          "gb": "Hydracopu Direct Drive",
+          "drv": "All Wheel Drive",
+          "y0": "2020",
+          "euro": "Euro 6",
+          "top": "401",
+          "acc": "1.9",
+          "tank": "75.0",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "2.0L AWD (1723 HP)"
+        }
+      ]
+    }
+  },
+  "Jesko": {
+    "Mk1": {
+      "5.0 V8": [
+        {
+          "hp": "1280",
+          "kw": "941.4",
+          "tq": "1500",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "9-Speed Automatic Light Speed Transmission (Lst)",
+          "drv": "All Wheel Drive",
+          "fsys": "Turbocharge Direct Injection",
+          "name": "5.0L V8 9AT AWD (1280 HP)"
+        }
+      ]
+    }
+  },
+  "One:1": {
+    "Mk1 (2014-2015)": {
+      "5.0 V8": [
+        {
+          "hp": "1360",
+          "kw": "1000",
+          "cc": "5065",
+          "tq": "1371",
+          "fuel": "Gasoline",
+          "cyl": "V8",
+          "gb": "7-Speed Automatic",
+          "drv": "Rear Wheel Drive",
+          "y0": "2014",
+          "y1": "2015",
+          "euro": "Euro 5",
+          "comb": "14.7",
+          "top": "452",
+          "acc": "2.8",
+          "tank": "73.8",
+          "fsys": "Turbocharged Multipoint Injection",
+          "name": "5.0L V8 7AT (1,360 HP)"
+        }
+      ]
+    }
+  },
+  "Regera": {
+    "Mk1 (2015+)": {
+      "5.0 V8": [
+        {
+          "hp": "1115",
+          "kw": "820",
+          "cc": "5065",
+          "tq": "1001",
+          "fuel": "Hybrid",
+          "cyl": "V8",
+          "gb": "Single Gear (Koenigsegg Direct Drive)",
+          "drv": "Rear Wheel Drive",
+          "y0": "2015",
+          "euro": "Euro 6",
+          "fsys": "Turbocharged Direct Injection",
+          "name": "5.0 V8 (1,509 HP)"
+        }
+      ]
+    }
+  }
+}

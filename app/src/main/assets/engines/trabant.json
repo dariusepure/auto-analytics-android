@@ -1,0 +1,44 @@
+{
+  "1.1": {
+    "Mk1 (1990-1991)": {
+      "1.1L": [
+        {
+          "name": "1.1L 4MT FWD (41 HP)",
+          "hp": "41",
+          "kw": "30",
+          "cc": "1043",
+          "tq": "74",
+          "fuel": "Gasoline",
+          "cyl": "L4",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1990",
+          "y1": "1991",
+          "euro": "Non-Euro",
+          "top": "125"
+        }
+      ]
+    }
+  },
+  "601": {
+    "Mk1 (1964-1990)": {
+      "0.6L": [
+        {
+          "name": "0.6L 2-Stroke 4MT FWD (26 HP)",
+          "hp": "26",
+          "kw": "19",
+          "cc": "594",
+          "tq": "54",
+          "fuel": "Gasoline",
+          "cyl": "L2",
+          "gb": "4-Speed Manual",
+          "drv": "Front Wheel Drive",
+          "y0": "1964",
+          "y1": "1990",
+          "euro": "Non-Euro",
+          "top": "100"
+        }
+      ]
+    }
+  }
+}
