@@ -138,9 +138,7 @@
             "top": "200",
             "acc": "9.3",
             "tank": "60.2"
-          }
-        ],
-        "1.4 Multiair": [
+          },
           {
             "engineCode": "",
             "hp": "170",
@@ -194,7 +192,7 @@
             "tank": "54.9"
           }
         ],
-        "2.0 Multijet": [
+        "2.0 MultiJet": [
           {
             "engineCode": "",
             "hp": "140",
@@ -219,9 +217,7 @@
             "top": "190",
             "acc": "9.9",
             "tank": "60.2"
-          }
-        ],
-        "2.0 MultiJet": [
+          },
           {
             "engineCode": "",
             "hp": "140",

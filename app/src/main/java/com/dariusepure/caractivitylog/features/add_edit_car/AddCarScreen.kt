@@ -463,8 +463,8 @@ fun AddCarScreen(
     var gearsExpanded by remember { mutableStateOf(false) }
     var gearsWidth by remember { mutableStateOf(0.dp) }
 
-    val variantsForBadge = remember(make, model, generation, engineVariant) {
-        if (engineVariant.isBlank()) emptyList()
+    val variantsForBadge = remember(make, model, generation, engineVariant, context) {
+        if (make.isBlank() || model.isBlank()) emptyList()
         else CarEngines.getVariants(context, make, model, generation, engineVariant)
     }
 
@@ -600,45 +600,31 @@ fun AddCarScreen(
 
     val yearCatalogOptions = remember(generation, variantsForBadge) {
         if (generation.isBlank() && variantsForBadge.isEmpty()) emptyList()
-        else CarEngines.getYearsForGeneration(generation, variantsForBadge)
+        else CarSpecsRepository.getYearsForGeneration(generation, variantsForBadge)
     }
-    val engineSizeCatalogOptions = remember(variantsForBadge, power, powerUnit, fuelType, gearboxType, gears, drivetrain, emissionStandard) {
-        CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "engineSize")
-        ) { it.displacementCc }
+    val engineSizeCatalogOptions = remember(variantsForBadge) {
+        CarSpecsRepository.distinctValues(variantsForBadge) { it.displacementCc }
     }
-    val fuelCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, gearboxType, gears, drivetrain, emissionStandard) {
-        val matched = CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "fuelType")
-        ) { it.mappedFuel }.filter { it in fuelTypes }
+    val fuelCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedFuel }.filter { it in fuelTypes }
         matched.ifEmpty { fuelTypes }
     }
-    val powerCatalogOptions = remember(variantsForBadge, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard) {
-        CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "power")
-        ) { it.powerForUnit(powerUnit) }
+    val powerCatalogOptions = remember(variantsForBadge, powerUnit) {
+        CarSpecsRepository.distinctValues(variantsForBadge) { it.powerForUnit(powerUnit) }
     }
-    val emissionCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain) {
-        val matched = CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "emissionStandard")
-        ) { it.euroStandard }.filter { it in emissionStandards }
+    val emissionCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.euroStandard }.filter { it in emissionStandards }
         matched.ifEmpty { emissionStandards }
     }
-    val gearboxCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gears, drivetrain, emissionStandard) {
-        val matched = CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "gearboxType")
-        ) { it.mappedGearbox }.filter { it in gearboxTypes }
+    val gearboxCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedGearbox }.filter { it in gearboxTypes }
         matched.ifEmpty { gearboxTypes }
     }
-    val gearsCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, drivetrain, emissionStandard) {
-        CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "gears")
-        ) { it.mappedGears }
+    val gearsCatalogOptions = remember(variantsForBadge) {
+        CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedGears }
     }
-    val drivetrainCatalogOptions = remember(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, emissionStandard) {
-        val matched = CarEngines.distinctValues(
-            CarEngines.filterSpecs(variantsForBadge, power, powerUnit, engineSize, fuelType, gearboxType, gears, drivetrain, emissionStandard, excludeField = "drivetrain")
-        ) { it.mappedDrivetrain }.filter { it in drivetrainOptions }
+    val drivetrainCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedDrivetrain }.filter { it in drivetrainOptions }
         matched.ifEmpty { drivetrainOptions }
     }
 
@@ -943,9 +929,10 @@ fun AddCarScreen(
                 isExpanded = identityExpanded,
                 onToggle = { identityExpanded = !identityExpanded }
             ) {
-                val filteredBrands = remember(make, showFullBrandList) {
-                    if (showFullBrandList || make.isEmpty()) carBrands.filter { it != "Other" }
-                    else carBrands.filter { it.startsWith(make, ignoreCase = true) && it != "Other" }
+                val availableBrands = remember(context) { CarSpecsRepository.getAvailableBrands(context) }
+                val filteredBrands = remember(make, showFullBrandList, availableBrands) {
+                    if (showFullBrandList || make.isEmpty()) availableBrands
+                    else availableBrands.filter { it.startsWith(make, ignoreCase = true) }
                 }
 
                 ExposedDropdownMenuBox(
@@ -1014,11 +1001,11 @@ fun AddCarScreen(
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
                                     filteredBrands.forEach { brand ->
-                                        val logoRes = CarFormatters.getBrandLogoResource(brand)
+                                        val logoModel = CarFormatters.getBrandLogoPath(brand, context)
                                         DropdownMenuItem(
                                             text = { 
                                                 Row(verticalAlignment = Alignment.CenterVertically) {
-                                                    if (logoRes != null) {
+                                                    if (logoModel != null) {
                                                         Box(
                                                             modifier = Modifier
                                                                 .size(32.dp)
@@ -1027,7 +1014,7 @@ fun AddCarScreen(
                                                             contentAlignment = Alignment.Center
                                                         ) {
                                                             Image(
-                                                                painter = painterResource(logoRes),
+                                                                painter = coil.compose.rememberAsyncImagePainter(logoModel),
                                                                 contentDescription = null,
                                                                 modifier = Modifier
                                                                     .size(32.dp)
@@ -1061,7 +1048,7 @@ fun AddCarScreen(
                     }
                 }
 
-                val modelsForBrand = remember(make) { carModels[make.uppercase()] ?: emptyList() }
+                val modelsForBrand = remember(make, context) { CarSpecsRepository.getModelsForBrand(context, make) }
                 val filteredModels = remember(model, modelsForBrand, showFullModelList) {
                     if (showFullModelList || model.isEmpty()) modelsForBrand
                     else modelsForBrand.filter { it.startsWith(model, ignoreCase = true) }

@@ -176,7 +176,7 @@
         ]
       },
       "engines": {
-        "1.0 T-GDi": [
+        "1.0 T-GDI": [
           {
             "engineCode": "G3LE / G3LF",
             "hp": "100",
@@ -326,9 +326,7 @@
             "top": "",
             "acc": "",
             "tank": ""
-          }
-        ],
-        "1.0 T-GDI": [
+          },
           {
             "engineCode": "G3LC",
             "hp": "100",

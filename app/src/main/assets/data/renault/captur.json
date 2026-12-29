@@ -34,7 +34,7 @@
         ]
       },
       "engines": {
-        "1.0 TCE": [
+        "1.0 TCe": [
           {
             "engineCode": "H4Dt",
             "hp": "91",
@@ -59,9 +59,7 @@
             "top": "",
             "acc": "",
             "tank": ""
-          }
-        ],
-        "1.0 TCe": [
+          },
           {
             "engineCode": "H4Dt",
             "hp": "91",
@@ -165,7 +163,7 @@
             "tank": ""
           }
         ],
-        "1.3 TCE": [
+        "1.3 TCe": [
           {
             "engineCode": "",
             "hp": "142",
@@ -240,9 +238,7 @@
             "top": "",
             "acc": "",
             "tank": ""
-          }
-        ],
-        "1.3 TCe": [
+          },
           {
             "engineCode": "H5Ht",
             "hp": "130",
@@ -471,9 +467,7 @@
             "top": "",
             "acc": "",
             "tank": ""
-          }
-        ],
-        "1.6 e-TECH": [
+          },
           {
             "engineCode": "K7M",
             "hp": "92",

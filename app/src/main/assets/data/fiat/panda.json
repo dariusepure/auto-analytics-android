@@ -234,7 +234,7 @@
             "tank": ""
           }
         ],
-        "1.3 Multijet": [
+        "1.3 MultiJet": [
           {
             "engineCode": "",
             "hp": "80",
@@ -259,9 +259,7 @@
             "top": "159",
             "acc": "14.3",
             "tank": "34.8"
-          }
-        ],
-        "1.3 MultiJet": [
+          },
           {
             "engineCode": "199A2000",
             "hp": "75",

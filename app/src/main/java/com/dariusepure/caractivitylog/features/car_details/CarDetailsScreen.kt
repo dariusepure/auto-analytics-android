@@ -360,7 +360,8 @@ private fun CarHeaderHeroCard(
     carAccentColor: Color,
     modifier: Modifier = Modifier
 ) {
-    val logoRes = remember(car.make) { CarFormatters.getBrandLogoResource(car.make) }
+    val context = LocalContext.current
+    val logoModel = remember(car.make, context) { CarFormatters.getBrandLogoPath(car.make, context) }
 
     Column(
         modifier = modifier
@@ -383,9 +384,9 @@ private fun CarHeaderHeroCard(
                     .fillMaxSize()
                     .padding(8.dp)
             ) {
-                if (logoRes != null) {
+                if (logoModel != null) {
                     Image(
-                        painter = painterResource(logoRes),
+                        painter = coil.compose.rememberAsyncImagePainter(logoModel),
                         contentDescription = null,
                         modifier = Modifier.fillMaxSize(),
                         contentScale = ContentScale.Fit

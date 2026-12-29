@@ -218,9 +218,7 @@
             "top": "196",
             "acc": "9.3",
             "tank": "40.9"
-          }
-        ],
-        "1.5 BlueHDI": [
+          },
           {
             "engineCode": "DV5RD",
             "hp": "101",
@@ -525,9 +523,7 @@
             "top": "200",
             "acc": "9.3",
             "tank": "45.0"
-          }
-        ],
-        "1.2 PureTECH": [
+          },
           {
             "engineCode": "EB2DT",
             "hp": "110",

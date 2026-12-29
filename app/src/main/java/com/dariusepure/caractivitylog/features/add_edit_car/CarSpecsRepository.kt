@@ -2,12 +2,9 @@ package com.dariusepure.caractivitylog.features.add_edit_car
 
 import android.content.Context
 import org.json.JSONObject
-import java.io.File
 import java.text.Normalizer
 import java.util.Calendar
 import java.util.concurrent.ConcurrentHashMap
-import io.ktor.client.request.get
-import io.ktor.client.statement.bodyAsText
 
 typealias CarEngines = CarSpecsRepository
 
@@ -94,7 +91,7 @@ object CarSpecsRepository {
         "Common Rail",
     )
 
-    // Per-brand lazy cache: brandSlug -> (model -> generation -> GenerationData)
+    // Per-brand in-memory cache: brandSlug -> (model -> generation -> GenerationData)
     private val brandCache = ConcurrentHashMap<String, Map<String, Map<String, GenerationData>>>()
 
     fun brandSlug(brand: String): String {
@@ -102,48 +99,6 @@ object CarSpecsRepository {
             .replace(Regex("\\p{InCombiningDiacriticalMarks}+"), "")
             .lowercase()
         return ascii.replace(Regex("[^a-z0-9]+"), "_").trim('_')
-    }
-
-    private fun parseEngineList(obj: JSONObject): Map<String, List<EngineSpec>> {
-        val badgeMap = LinkedHashMap<String, List<EngineSpec>>()
-        val badgeKeys = obj.keys()
-        while (badgeKeys.hasNext()) {
-            val badge = badgeKeys.next()
-            val arr = obj.optJSONArray(badge) ?: continue
-            val specs = List(arr.length()) { idx ->
-                val o = arr.getJSONObject(idx)
-                EngineSpec(
-                    name = o.optString("name", ""),
-                    engineCode = o.optString("engineCode", ""),
-                    powerHp = o.optString("hp", ""),
-                    powerKw = o.optString("kw", ""),
-                    displacementCc = o.optString("cc", ""),
-                    torqueNm = o.optString("tq", ""),
-                    fuel = o.optString("fuel", ""),
-                    cylinderLayout = o.optString("cylinderLayout", ""),
-                    numberOfCylinders = o.optString("numberOfCylinders", ""),
-                    cylinders = o.optString("cyl", ""),
-                    aspiration = o.optString("aspiration", ""),
-                    gearboxType = o.optString("gearboxType", ""),
-                    gears = o.optString("gears", ""),
-                    gearbox = o.optString("gb", ""),
-                    drivetrain = o.optString("drv", ""),
-                    yearStart = o.optString("y0", ""),
-                    yearEnd = o.optString("y1", ""),
-                    euroStandard = o.optString("euro", ""),
-                    fuelCombinedL100 = o.optString("comb", ""),
-                    fuelCityL100 = o.optString("city", ""),
-                    fuelHighwayL100 = o.optString("hwy", ""),
-                    co2Gkm = o.optString("co2", ""),
-                    topSpeedKmh = o.optString("top", ""),
-                    zeroToHundredS = o.optString("acc", ""),
-                    fuelTankCapacityL = o.optString("tank", ""),
-                    fuelSystem = o.optString("fsys", ""),
-                )
-            }
-            badgeMap[badge] = specs
-        }
-        return badgeMap
     }
 
     private fun parseGeneration(genObj: JSONObject): GenerationData {
@@ -165,14 +120,6 @@ object CarSpecsRepository {
         )
     }
 
-    fun clearCache(context: Context) {
-        brandCache.clear()
-        try {
-            File(context.applicationContext.filesDir, "engines").deleteRecursively()
-            File(context.applicationContext.filesDir, "data").deleteRecursively()
-        } catch (_: Exception) {}
-    }
-
     private fun loadBrand(
         context: Context,
         brand: String,
@@ -183,74 +130,23 @@ object CarSpecsRepository {
 
         val modelMap = mutableMapOf<String, Map<String, GenerationData>>()
 
-        // 1. Try reading model files from internal storage cache: filesDir/data/$slug/
-        val cacheBrandDir = File(context.applicationContext.filesDir, "data/$slug")
-        if (cacheBrandDir.exists() && cacheBrandDir.isDirectory) {
-            val files = cacheBrandDir.listFiles()?.filter { it.extension == "json" } ?: emptyList()
-            for (file in files) {
-                try {
-                    val raw = file.readText(Charsets.UTF_8)
-                    if (raw.trim().startsWith("{")) {
-                        val modelObj = JSONObject(raw)
-                        val modelName = modelObj.optString("model", "").ifBlank {
-                            file.nameWithoutExtension.replace("_", " ").split(" ")
-                                .joinToString(" ") { it.replaceFirstChar { c -> c.uppercase() } }
-                        }
-                        val gensObj = modelObj.optJSONObject("generations") ?: modelObj
-                        val genMap = LinkedHashMap<String, GenerationData>()
-                        val genKeys = gensObj.keys()
-                        while (genKeys.hasNext()) {
-                            val gen = genKeys.next()
-                            val genObj = gensObj.optJSONObject(gen) ?: continue
-                            genMap[gen] = parseGeneration(genObj)
-                        }
-                        if (genMap.isNotEmpty()) {
-                            modelMap[modelName] = genMap
-                        }
-                    }
-                } catch (_: Exception) {}
-            }
-        }
+        try {
+            val assetManager = context.assets
+            val assetFiles = assetManager.list("data/$slug") ?: emptyArray()
 
-        // 2. Fallback to assets/data/$slug/ or assets/data/$slug.json
-        if (modelMap.isEmpty()) {
-            try {
-                val assetManager = context.assets
-                val assetFiles = assetManager.list("data/$slug") ?: emptyArray()
-                if (assetFiles.isNotEmpty()) {
-                    for (fileName in assetFiles) {
-                        if (!fileName.endsWith(".json")) continue
-                        try {
-                            val raw = assetManager.open("data/$slug/$fileName").bufferedReader(Charsets.UTF_8).use { it.readText() }
-                            if (raw.trim().startsWith("{")) {
-                                val modelObj = JSONObject(raw)
-                                val modelName = modelObj.optString("model", "").ifBlank {
-                                    fileName.removeSuffix(".json").replace("_", " ").split(" ")
-                                        .joinToString(" ") { it.replaceFirstChar { c -> c.uppercase() } }
-                                }
-                                val gensObj = modelObj.optJSONObject("generations") ?: modelObj
-                                val genMap = LinkedHashMap<String, GenerationData>()
-                                val genKeys = gensObj.keys()
-                                while (genKeys.hasNext()) {
-                                    val gen = genKeys.next()
-                                    val genObj = gensObj.optJSONObject(gen) ?: continue
-                                    genMap[gen] = parseGeneration(genObj)
-                                }
-                                if (genMap.isNotEmpty()) {
-                                    modelMap[modelName] = genMap
-                                }
+            if (assetFiles.isNotEmpty()) {
+                // Read from assets/data/$slug/<model>.json
+                for (fileName in assetFiles) {
+                    if (!fileName.endsWith(".json")) continue
+                    try {
+                        val raw = assetManager.open("data/$slug/$fileName").bufferedReader(Charsets.UTF_8).use { it.readText() }
+                        if (raw.trim().startsWith("{")) {
+                            val modelObj = JSONObject(raw)
+                            val modelName = modelObj.optString("model", "").ifBlank {
+                                fileName.removeSuffix(".json").replace("_", " ").split(" ")
+                                    .joinToString(" ") { word -> word.replaceFirstChar { c -> c.uppercase() } }
                             }
-                        } catch (_: Exception) {}
-                    }
-                } else {
-                    // Fallback to single brand file assets/data/$slug.json if present
-                    val raw = assetManager.open("data/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
-                    if (raw.trim().startsWith("{")) {
-                        val modelsObj = JSONObject(raw)
-                        val modelKeys = modelsObj.keys()
-                        while (modelKeys.hasNext()) {
-                            val model = modelKeys.next()
-                            val gensObj = modelsObj.optJSONObject(model) ?: continue
+                            val gensObj = modelObj.optJSONObject("generations") ?: modelObj
                             val genMap = LinkedHashMap<String, GenerationData>()
                             val genKeys = gensObj.keys()
                             while (genKeys.hasNext()) {
@@ -258,37 +154,69 @@ object CarSpecsRepository {
                                 val genObj = gensObj.optJSONObject(gen) ?: continue
                                 genMap[gen] = parseGeneration(genObj)
                             }
-                            modelMap[model] = genMap
+                            if (genMap.isNotEmpty()) {
+                                modelMap[modelName] = genMap
+                            }
                         }
+                    } catch (_: Exception) {}
+                }
+            } else {
+                // Fallback to single brand file assets/data/$slug.json
+                val raw = assetManager.open("data/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+                if (raw.trim().startsWith("{")) {
+                    val modelsObj = JSONObject(raw)
+                    val modelKeys = modelsObj.keys()
+                    while (modelKeys.hasNext()) {
+                        val model = modelKeys.next()
+                        val gensObj = modelsObj.optJSONObject(model) ?: continue
+                        val genMap = LinkedHashMap<String, GenerationData>()
+                        val genKeys = gensObj.keys()
+                        while (genKeys.hasNext()) {
+                            val gen = genKeys.next()
+                            val genObj = gensObj.optJSONObject(gen) ?: continue
+                            genMap[gen] = parseGeneration(genObj)
+                        }
+                        modelMap[model] = genMap
                     }
                 }
-            } catch (_: Exception) {}
-        }
+            }
+        } catch (_: Exception) {}
 
         brandCache[slug] = modelMap
         return modelMap
     }
 
-    /** Downloads or updates brand data from a remote repository (e.g. GitHub raw URL) and saves it to local storage. */
-    suspend fun syncBrandFromRemote(
-        context: Context,
-        httpClient: io.ktor.client.HttpClient,
-        brand: String,
-        remoteBaseUrl: String
-    ): Boolean {
-        val slug = brandSlug(brand)
-        if (slug.isEmpty()) return false
-        return try {
-            val jsonText = httpClient.get("$remoteBaseUrl$slug.json").bodyAsText()
-            val dataDir = File(context.applicationContext.filesDir, "data")
-            if (!dataDir.exists()) dataDir.mkdirs()
-            val targetFile = File(dataDir, "$slug.json")
-            targetFile.writeText(jsonText, Charsets.UTF_8)
-            brandCache.remove(slug)
-            true
-        } catch (e: Exception) {
-            false
+    /** Returns all available brand names directly from assets/index.json or carBrands. */
+    fun getAvailableBrands(context: Context): List<String> {
+        val brandsSet = LinkedHashSet<String>()
+        try {
+            val text = context.assets.open("index.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            if (text.trim().startsWith("{")) {
+                val obj = JSONObject(text)
+                val keys = obj.keys()
+                while (keys.hasNext()) {
+                    val key = keys.next()
+                    val titleName = key.replace("_", " ").split(" ")
+                        .joinToString(" ") { word -> word.replaceFirstChar { c -> c.uppercase() } }
+                    brandsSet.add(titleName)
+                }
+            }
+        } catch (_: Exception) {}
+
+        if (brandsSet.isEmpty()) {
+            brandsSet.addAll(carBrands.filter { it != "Other" })
         }
+        return brandsSet.toList().sorted()
+    }
+
+    /** Returns all model names for a brand directly from assets. */
+    fun getModelsForBrand(context: Context, brand: String): List<String> {
+        if (brand.isBlank()) return emptyList()
+        val modelsMap = loadBrand(context.applicationContext, brand)
+        if (modelsMap.isNotEmpty()) {
+            return modelsMap.keys.toList().sorted()
+        }
+        return carModels[brand.uppercase()] ?: emptyList()
     }
 
     private fun findModelEntry(
@@ -303,13 +231,13 @@ object CarSpecsRepository {
         return models.entries.firstOrNull { it.key.lowercase() == target }?.value
     }
 
-    /** Returns car generations (newest-first, Auto-Data.net style) for the given brand and model. */
+    /** Returns car generations for the given brand and model. */
     fun getGenerations(context: Context, brand: String, model: String): List<String> {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         return entry.keys.toList()
     }
 
-    /** Returns generation-level metadata (dimensions, chassis, brakes, layout, country, tires). */
+    /** Returns generation-level metadata (dimensions, chassis, layout, tires). */
     fun getGenerationMeta(context: Context, brand: String, model: String, generation: String): GenerationMeta? {
         val entry = findModelEntry(context, brand, model) ?: return null
         val genData = entry[generation.trim()]
@@ -318,7 +246,7 @@ object CarSpecsRepository {
         return genData.meta
     }
 
-    /** Returns sorted engine badges (e.g. "2.0 TDI") for the given brand, model, and generation. */
+    /** Returns sorted engine badges for the given brand, model, and generation. */
     fun getBadges(context: Context, brand: String, model: String, generation: String): List<String> {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         if (generation.isBlank()) {
@@ -340,6 +268,16 @@ object CarSpecsRepository {
     ): List<EngineSpec> {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         val targetBadge = badge.trim().lowercase()
+
+        if (targetBadge.isBlank()) {
+            if (generation.isBlank()) {
+                return entry.values.flatMap { genData -> genData.engines.values.flatten() }
+            }
+            val genData = entry[generation.trim()]
+                ?: entry.entries.firstOrNull { it.key.equals(generation.trim(), ignoreCase = true) }?.value
+            return genData?.engines?.values?.flatten() ?: entry.values.flatMap { genData -> genData.engines.values.flatten() }
+        }
+
         if (generation.isBlank()) {
             return entry.values.flatMap { genData ->
                 genData.engines.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
@@ -352,7 +290,7 @@ object CarSpecsRepository {
         return genData.engines.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
     }
 
-    /** Progressively narrows variants based on already-selected fields (ignoring a specific field if excludeKey is set). */
+    /** Progressively narrows variants based on already-selected fields. */
     fun filterSpecs(
         variants: List<EngineSpec>,
         power: String = "",
@@ -378,7 +316,7 @@ object CarSpecsRepository {
         return filtered.ifEmpty { variants }
     }
 
-    /** Returns distinct non-empty values for a field across the given specs, sorted numerically if possible. */
+    /** Returns distinct non-empty values for a field across the given specs. */
     fun distinctValues(specs: List<EngineSpec>, selector: (EngineSpec) -> String): List<String> =
         specs.map(selector)
             .map { it.trim() }
@@ -386,13 +324,13 @@ object CarSpecsRepository {
             .distinct()
             .sortedWith(compareBy({ it.toDoubleOrNull() ?: Double.MAX_VALUE }, { it }))
 
-    /** Returns the single unambiguous value if all specs agree on it, or null if ambiguous/empty. */
+    /** Returns the single unambiguous value if all specs agree on it, or null. */
     fun uniqueValue(specs: List<EngineSpec>, selector: (EngineSpec) -> String): String? {
         val values = distinctValues(specs, selector)
         return if (values.size == 1) values.first() else null
     }
 
-    /** Expands generation year range (e.g. "B8 (2007-2016)" or "Mk3 (2024+)") into selectable years newest-first. */
+    /** Expands generation year range into selectable years. */
     fun getYearsForGeneration(generation: String, variants: List<EngineSpec>): List<String> {
         val currentYear = Calendar.getInstance().get(Calendar.YEAR)
         val rangeMatch = Regex("""((?:18|19|20)\d{2})\s*-\s*((?:18|19|20)\d{2})""").find(generation)

@@ -40,7 +40,7 @@
         ]
       },
       "engines": {
-        "1.5 Ecotec": [
+        "1.5 ECOTEC": [
           {
             "engineCode": "",
             "hp": "140",
@@ -65,9 +65,7 @@
             "top": "212",
             "acc": "9.9",
             "tank": ""
-          }
-        ],
-        "1.5 ECOTEC": [
+          },
           {
             "engineCode": "",
             "hp": "140",
@@ -1122,7 +1120,7 @@
             "tank": "70.0"
           }
         ],
-        "2.0 Biturbo CDTI": [
+        "2.0 BiTurbo CDTi": [
           {
             "engineCode": "",
             "hp": "194",
@@ -1147,9 +1145,7 @@
             "top": "209",
             "acc": "9.9",
             "tank": "70.0"
-          }
-        ],
-        "2.0 BiTurbo CDTI": [
+          },
           {
             "engineCode": "",
             "hp": "194",

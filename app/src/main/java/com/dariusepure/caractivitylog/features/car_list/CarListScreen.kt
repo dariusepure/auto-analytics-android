@@ -152,7 +152,7 @@ fun CarCard(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
-    val logoRes = remember(car.make) { CarFormatters.getBrandLogoResource(car.make) }
+    val logoModel = remember(car.make, context) { CarFormatters.getBrandLogoPath(car.make, context) }
 
     val specPills = remember(car, context) {
         val list = mutableListOf<Pair<ImageVector, String>>()
@@ -209,9 +209,9 @@ fun CarCard(
                         ),
                     contentAlignment = Alignment.Center
                 ) {
-                    if (logoRes != null) {
+                    if (logoModel != null) {
                         Image(
-                            painter = painterResource(logoRes),
+                            painter = coil.compose.rememberAsyncImagePainter(logoModel),
                             contentDescription = car.make,
                             modifier = Modifier
                                 .size(32.dp)

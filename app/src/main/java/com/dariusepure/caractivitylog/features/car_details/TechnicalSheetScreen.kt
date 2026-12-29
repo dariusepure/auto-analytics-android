@@ -119,7 +119,8 @@ fun TechnicalSheetScreen(
                         car.name.ifBlank { stringResource(R.string.car_unnamed) }
                     }
 
-                    val logoRes = remember(car.make) { CarFormatters.getBrandLogoResource(car.make) }
+                    val context = LocalContext.current
+                    val logoModel = remember(car.make, context) { CarFormatters.getBrandLogoPath(car.make, context) }
 
                     Column(
                         modifier = Modifier
@@ -128,7 +129,7 @@ fun TechnicalSheetScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
                     ) {
-                        if (logoRes != null) {
+                        if (logoModel != null) {
                             Surface(
                                 shape = RoundedCornerShape(16.dp),
                                 color = Color.White,
@@ -142,7 +143,7 @@ fun TechnicalSheetScreen(
                                         .padding(8.dp)
                                 ) {
                                     Image(
-                                        painter = painterResource(logoRes),
+                                        painter = coil.compose.rememberAsyncImagePainter(logoModel),
                                         contentDescription = car.make,
                                         modifier = Modifier.fillMaxSize(),
                                         contentScale = ContentScale.Fit

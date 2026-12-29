@@ -660,7 +660,7 @@
             "tank": "60.2"
           }
         ],
-        "2.0 BlueHDI": [
+        "2.0 BlueHDi": [
           {
             "engineCode": "DW10FD",
             "hp": "177",
@@ -710,9 +710,7 @@
             "top": "208",
             "acc": "9.1",
             "tank": "53.0"
-          }
-        ],
-        "2.0 BlueHDi": [
+          },
           {
             "engineCode": "DW10FD",
             "hp": "150",

@@ -34,7 +34,7 @@
         ]
       },
       "engines": {
-        "3.5 V6 Ecoboost": [
+        "3.5 V6 EcoBoost": [
           {
             "engineCode": "",
             "hp": "365",
@@ -59,9 +59,7 @@
             "top": "",
             "acc": "",
             "tank": ""
-          }
-        ],
-        "3.5 V6 EcoBoost": [
+          },
           {
             "engineCode": "",
             "hp": "360",
