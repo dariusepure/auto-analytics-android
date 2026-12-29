@@ -75,6 +75,7 @@ object AppModule {
         remoteConfig.setConfigSettingsAsync(configSettings)
         remoteConfig.setDefaultsAsync(mapOf(
             "cloudflare_worker_url" to "https://auto-analytics-virtual-mechanic.dariusepure1.workers.dev/",
+            "car_data_base_url" to "https://raw.githubusercontent.com/dariusepure/car-specs-dataset/main/engines/",
             "gemini_model_name" to "gemini-3.5-flash-lite",
             "gemini_timeout_seconds" to 30L,
             "gemini_temperature" to 0.3,

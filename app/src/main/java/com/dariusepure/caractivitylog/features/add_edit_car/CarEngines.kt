@@ -2,32 +2,37 @@ package com.dariusepure.caractivitylog.features.add_edit_car
 
 import android.content.Context
 import org.json.JSONObject
-import java.io.FileNotFoundException
+import java.io.File
 import java.text.Normalizer
 import java.util.Calendar
 import java.util.concurrent.ConcurrentHashMap
+import io.ktor.client.request.get
+import io.ktor.client.statement.bodyAsText
 
 data class GenerationMeta(
-    val manufacturingCountry: String = "",
-    val enginePosition: String = "",
-    val engineLayout: String = "",
-    val length: String = "",
-    val width: String = "",
-    val height: String = "",
-    val wheelbase: String = "",
-    val weight: String = "",
-    val bootSpace: String = "",
-    val numberOfSeats: String = "",
-    val numberOfDoors: String = "",
-    val vehicleType: String = "",
-    val frontSuspension: String = "",
-    val rearSuspension: String = "",
-    val frontBrakes: String = "",
-    val rearBrakes: String = "",
-    val tireWidth: String = "",
-    val tireAspectRatio: String = "",
-    val tireDiameter: String = "",
-)
+    val dimensions: CarDimensions = CarDimensions(),
+    val chassis: CarChassis = CarChassis(),
+) {
+    val manufacturingCountry: String get() = chassis.manufacturingCountry
+    val enginePosition: String get() = chassis.enginePosition
+    val engineLayout: String get() = chassis.engineLayout
+    val length: String get() = dimensions.length
+    val width: String get() = dimensions.width
+    val height: String get() = dimensions.height
+    val wheelbase: String get() = dimensions.wheelbase
+    val weight: String get() = dimensions.weight
+    val bootSpace: String get() = dimensions.bootSpace
+    val numberOfSeats: String get() = dimensions.numberOfSeats
+    val numberOfDoors: String get() = dimensions.numberOfDoors
+    val vehicleType: String get() = dimensions.vehicleType
+    val frontSuspension: String get() = chassis.frontSuspension
+    val rearSuspension: String get() = chassis.rearSuspension
+    val frontBrakes: String get() = chassis.frontBrakes
+    val rearBrakes: String get() = chassis.rearBrakes
+    val tireWidth: String get() = chassis.tireWidth
+    val tireAspectRatio: String get() = chassis.tireAspectRatio
+    val tireDiameter: String get() = chassis.tireDiameter
+}
 
 data class GenerationData(
     val meta: GenerationMeta = GenerationMeta(),
@@ -90,7 +95,7 @@ object CarEngines {
     // Per-brand lazy cache: brandSlug -> (model -> generation -> GenerationData)
     private val brandCache = ConcurrentHashMap<String, Map<String, Map<String, GenerationData>>>()
 
-    private fun brandSlug(brand: String): String {
+    fun brandSlug(brand: String): String {
         val ascii = Normalizer.normalize(brand.trim(), Normalizer.Form.NFKD)
             .replace(Regex("\\p{InCombiningDiacriticalMarks}+"), "")
             .lowercase()
@@ -140,42 +145,21 @@ object CarEngines {
     }
 
     private fun parseGeneration(genObj: JSONObject): GenerationData {
-        // New normalized structure: { manufacturingCountries, engineLayout, dimensions, chassis, engines }
-        val enginesObj = genObj.optJSONObject("engines") ?: return GenerationData(
-            meta = GenerationMeta(),
-            engines = parseEngineList(genObj),
-        )
-        val countries = genObj.optJSONArray("manufacturingCountries")
-        val firstCountry = if (countries != null && countries.length() > 0) countries.optString(0, "") else ""
-        val dims = genObj.optJSONObject("dimensions")
-        val chassis = genObj.optJSONObject("chassis")
-        val tires = chassis?.optJSONArray("tires")
-        val firstTire = if (tires != null && tires.length() > 0) tires.optJSONObject(0) else null
+        val enginesObj = genObj.optJSONObject("engines") ?: genObj
+        val dimsObj = genObj.optJSONObject("dimensions")
+        val chassisObj = genObj.optJSONObject("chassis")
+
+        val dimensions = CarDimensions.parse(dimsObj, genObj)
+        val chassis = CarChassis.parse(chassisObj, genObj)
+        val enginesData = CarEnginesData.parse(enginesObj)
 
         val meta = GenerationMeta(
-            manufacturingCountry = firstCountry,
-            enginePosition = genObj.optString("enginePosition", ""),
-            engineLayout = genObj.optString("engineLayout", genObj.optString("engineOrientation", "")),
-            length = dims?.optString("length", "") ?: "",
-            width = dims?.optString("width", "") ?: "",
-            height = dims?.optString("height", "") ?: "",
-            wheelbase = dims?.optString("wheelbase", "") ?: "",
-            weight = dims?.optString("weight", "") ?: "",
-            bootSpace = dims?.optString("bootSpace", "") ?: "",
-            numberOfSeats = dims?.optString("numberOfSeats", "") ?: "",
-            numberOfDoors = dims?.optString("numberOfDoors", "") ?: "",
-            vehicleType = dims?.optString("vehicleType", "") ?: "",
-            frontSuspension = chassis?.optString("frontSuspension", "") ?: "",
-            rearSuspension = chassis?.optString("rearSuspension", "") ?: "",
-            frontBrakes = chassis?.optString("frontBrakes", "") ?: "",
-            rearBrakes = chassis?.optString("rearBrakes", "") ?: "",
-            tireWidth = firstTire?.optString("width", "") ?: "",
-            tireAspectRatio = firstTire?.optString("aspectRatio", "") ?: "",
-            tireDiameter = firstTire?.optString("diameter", "") ?: "",
+            dimensions = dimensions,
+            chassis = chassis,
         )
         return GenerationData(
             meta = meta,
-            engines = parseEngineList(enginesObj),
+            engines = enginesData.badgeMap,
         )
     }
 
@@ -188,8 +172,13 @@ object CarEngines {
         brandCache[slug]?.let { return it }
 
         val raw = try {
-            context.assets.open("engines/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
-        } catch (_: FileNotFoundException) {
+            val cacheFile = File(context.applicationContext.filesDir, "engines/$slug.json")
+            if (cacheFile.exists()) {
+                cacheFile.readText(Charsets.UTF_8)
+            } else {
+                context.assets.open("engines/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            }
+        } catch (_: Exception) {
             brandCache[slug] = emptyMap()
             return emptyMap()
         }
@@ -211,6 +200,28 @@ object CarEngines {
         }
         brandCache[slug] = modelMap
         return modelMap
+    }
+
+    /** Downloads or updates brand data from a remote repository (e.g. GitHub raw URL) and saves it to local storage. */
+    suspend fun syncBrandFromRemote(
+        context: Context,
+        httpClient: io.ktor.client.HttpClient,
+        brand: String,
+        remoteBaseUrl: String
+    ): Boolean {
+        val slug = brandSlug(brand)
+        if (slug.isEmpty()) return false
+        return try {
+            val jsonText = httpClient.get("$remoteBaseUrl$slug.json").bodyAsText()
+            val enginesDir = File(context.applicationContext.filesDir, "engines")
+            if (!enginesDir.exists()) enginesDir.mkdirs()
+            val targetFile = File(enginesDir, "$slug.json")
+            targetFile.writeText(jsonText, Charsets.UTF_8)
+            brandCache.remove(slug)
+            true
+        } catch (e: Exception) {
+            false
+        }
     }
 
     private fun findModelEntry(

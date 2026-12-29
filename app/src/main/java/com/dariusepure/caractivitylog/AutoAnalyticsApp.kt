@@ -45,6 +45,7 @@ class AutoAnalyticsApp : Application(), Configuration.Provider {
         CoroutineScope(Dispatchers.IO).launch {
             NotificationHelper.createNotificationChannel(applicationContext)
             scheduleExpiryChecks()
+            scheduleCarSync()
         }
     }
 
@@ -57,6 +58,22 @@ class AutoAnalyticsApp : Application(), Configuration.Provider {
             "expiry_checks",
             ExistingPeriodicWorkPolicy.KEEP,
             expiryWorkRequest
+        )
+    }
+
+    private fun scheduleCarSync() {
+        val constraints = androidx.work.Constraints.Builder()
+            .setRequiredNetworkType(androidx.work.NetworkType.CONNECTED)
+            .build()
+
+        val syncWorkRequest = androidx.work.OneTimeWorkRequestBuilder<com.dariusepure.caractivitylog.core.util.CarSyncWorker>()
+            .setConstraints(constraints)
+            .build()
+
+        WorkManager.getInstance(this).enqueueUniqueWork(
+            "car_specs_sync",
+            androidx.work.ExistingWorkPolicy.KEEP,
+            syncWorkRequest
         )
     }
 }
