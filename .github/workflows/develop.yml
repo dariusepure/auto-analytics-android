@@ -84,6 +84,8 @@ jobs:
             python release.py major
           elif [[ "$LOWER_MSG" == *"minor"* ]]; then
             python release.py minor
+          elif [[ "$LOWER_MSG" == *"patch"* ]]; then
+            python release.py patch
           else
             python release.py patch
           fi

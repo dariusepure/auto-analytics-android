@@ -47,7 +47,7 @@ def bump(bump_type="patch"):
         print(f"Note: File updated, but Git commit failed ({e})")
 
 if __name__ == "__main__":
-    arg = sys.argv[1] if len(sys.argv) > 1 else "patch"
+    arg = sys.argv[1].lower() if len(sys.argv) > 1 else "patch"
     if arg in ["major", "minor", "patch"]:
         bump(arg)
     else:
