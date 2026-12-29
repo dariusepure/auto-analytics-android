@@ -21,6 +21,7 @@ data class Car(
     val powerUnit: String = "hp",
     val torque: Int = 0,
     val engineCode: String = "",
+    val enginePosition: String = "",
     val engineLayout: String = "",
     val cylinderLayout: String = "",
     val length: Int = 0,

@@ -85,6 +85,11 @@
     <string name="engine_layout_transverse">Transverse</string>
     <string name="engine_layout_longitudinal">Longitudinal</string>
 
+    <!-- Engine Positions -->
+    <string name="engine_position_front">Front</string>
+    <string name="engine_position_middle">Middle</string>
+    <string name="engine_position_rear">Rear</string>
+
     <!-- Cylinder Layouts -->
     <string name="cylinder_layout_inline">Inline</string>
     <string name="cylinder_layout_v">V</string>
@@ -281,6 +286,7 @@
     <string name="car_torque_label">Torque</string>
     <string name="car_engine_code_label">Engine Code</string>
     <string name="car_engine_layout_label">Engine Layout</string>
+    <string name="car_engine_position_label">Engine Position</string>
     <string name="car_cylinder_layout_label">Cylinder Layout</string>
     <string name="car_emission_standard_label">Emission Standard</string>
     <string name="car_aspiration_label">Engine Aspiration</string>

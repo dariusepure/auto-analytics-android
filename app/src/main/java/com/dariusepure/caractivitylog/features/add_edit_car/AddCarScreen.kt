@@ -138,6 +138,7 @@ fun AddCarScreen(
     val context = LocalContext.current
 
     val fuelTypes = listOf("Petrol", "Diesel", "Electric", "Hybrid", "LPG", "CNG", "Hydrogen")
+    val enginePositions = listOf("Front", "Middle", "Rear")
     val engineLayouts = listOf("Transverse", "Longitudinal")
     val cylinderLayouts = listOf("Inline", "V", "W", "Boxer")
     val aspirationOptions = listOf("Naturally Aspirated", "Turbocharged", "Supercharged")
@@ -179,6 +180,7 @@ fun AddCarScreen(
     var powerUnit by remember { mutableStateOf("hp") }
     var torque by remember { mutableStateOf("") }
     var engineCode by remember { mutableStateOf("") }
+    var enginePosition by remember { mutableStateOf("") }
     var engineLayout by remember { mutableStateOf("") }
     var cylinderLayout by remember { mutableStateOf("") }
     var emissionStandard by remember { mutableStateOf("") }
@@ -389,6 +391,7 @@ fun AddCarScreen(
     var makeExpanded by remember { mutableStateOf(false) }
     var showFullBrandList by remember { mutableStateOf(false) }
     var fuelTypeExpanded by remember { mutableStateOf(false) }
+    var enginePositionExpanded by remember { mutableStateOf(false) }
     var engineLayoutExpanded by remember { mutableStateOf(false) }
     var emissionStandardExpanded by remember { mutableStateOf(false) }
     var aspirationExpanded by remember { mutableStateOf(false) }
@@ -436,6 +439,7 @@ fun AddCarScreen(
     var fuelSystemWidth by remember { mutableStateOf(0.dp) }
     var aspirationWidth by remember { mutableStateOf(0.dp) }
     var powerUnitWidth by remember { mutableStateOf(0.dp) }
+    var enginePositionWidth by remember { mutableStateOf(0.dp) }
     var engineLayoutWidth by remember { mutableStateOf(0.dp) }
     var cylinderLayoutWidth by remember { mutableStateOf(0.dp) }
     var emissionStandardWidth by remember { mutableStateOf(0.dp) }
@@ -465,9 +469,11 @@ fun AddCarScreen(
     }
 
     val clearEngineSpecs: () -> Unit = {
+        engineCode = ""
         engineSize = ""
         fuelType = ""
         fuelSystem = ""
+        aspiration = ""
         power = ""
         torque = ""
         cylinderLayout = ""
@@ -485,8 +491,38 @@ fun AddCarScreen(
         gears = ""
     }
 
+    val applyGenerationMeta: (GenerationMeta?) -> Unit = { meta ->
+        if (meta != null) {
+            if (meta.enginePosition in enginePositions) enginePosition = meta.enginePosition
+            if (meta.engineLayout in engineLayouts) engineLayout = meta.engineLayout
+            if (meta.manufacturingCountry.isNotBlank()) manufacturingCountry = meta.manufacturingCountry
+            if (meta.length.isNotBlank()) length = meta.length
+            if (meta.width.isNotBlank()) width = meta.width
+            if (meta.height.isNotBlank()) height = meta.height
+            if (meta.wheelbase.isNotBlank()) wheelbase = meta.wheelbase
+            if (meta.weight.isNotBlank()) weight = meta.weight
+            if (meta.bootSpace.isNotBlank()) bootSpace = meta.bootSpace
+            if (meta.numberOfSeats.isNotBlank()) numberOfSeats = meta.numberOfSeats
+            if (meta.numberOfDoors.isNotBlank()) numberOfDoors = meta.numberOfDoors
+            if (meta.vehicleType in vehicleTypes) vehicleType = meta.vehicleType
+            if (meta.frontSuspension in frontSuspensionOptions) frontSuspension = meta.frontSuspension
+            if (meta.rearSuspension in rearSuspensionOptions) rearSuspension = meta.rearSuspension
+            if (meta.frontBrakes in brakeOptions) frontBrakes = meta.frontBrakes
+            if (meta.rearBrakes in brakeOptions) rearBrakes = meta.rearBrakes
+            if (meta.tireWidth.isNotBlank()) tireWidth = meta.tireWidth
+            if (meta.tireAspectRatio.isNotBlank()) tireAspectRatio = meta.tireAspectRatio
+            if (meta.tireDiameter.isNotBlank()) tireDiameter = meta.tireDiameter
+        }
+    }
+
     val applyUniqueSpecs: (List<EngineSpec>, Boolean) -> Unit = { specs, resetAmbiguous ->
         if (specs.isNotEmpty()) {
+            CarEngines.uniqueValue(specs) { it.engineCode }?.let { engineCode = it }
+                ?: if (resetAmbiguous) engineCode = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.aspiration }?.takeIf { it in aspirationOptions }?.let { aspiration = it }
+                ?: if (resetAmbiguous) aspiration = "" else Unit
+
             CarEngines.uniqueValue(specs) { it.displacementCc }?.let { engineSize = it }
                 ?: if (resetAmbiguous) engineSize = "" else Unit
 
@@ -627,6 +663,7 @@ fun AddCarScreen(
                 powerUnit = powerUnit,
                 torque = torque,
                 engineCode = engineCode,
+                enginePosition = enginePosition,
                 engineLayout = engineLayout,
                 cylinderLayout = cylinderLayout,
                 emissionStandard = emissionStandard,
@@ -695,6 +732,7 @@ fun AddCarScreen(
                 powerUnit = car.powerUnit.ifBlank { "hp" }
                 torque = car.torque.takeIf { it != 0 }?.toString() ?: ""
                 engineCode = car.engineCode
+                enginePosition = car.enginePosition
                 engineLayout = car.engineLayout
                 cylinderLayout = car.cylinderLayout
                 emissionStandard = car.emissionStandard
@@ -788,6 +826,7 @@ fun AddCarScreen(
                                     powerUnit = powerUnit,
                                     torque = torque,
                                     engineCode = engineCode,
+                                    enginePosition = enginePosition,
                                     engineLayout = engineLayout,
                                     cylinderLayout = cylinderLayout,
                                     emissionStandard = emissionStandard,
@@ -1180,6 +1219,7 @@ fun AddCarScreen(
                                                 }
                                                 generation = genOption
                                                 generationExpanded = false
+                                                applyGenerationMeta(CarEngines.getGenerationMeta(context, make, model, genOption))
                                                 engineBadgeExpanded = true
                                             }
                                         )
@@ -2017,6 +2057,59 @@ fun AddCarScreen(
                     } else null
                 )
 
+
+                // Engine Position (Poziție)
+                ExposedDropdownMenuBox(
+                    expanded = enginePositionExpanded,
+                    onExpandedChange = { enginePositionExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = CarTranslations.getEnginePositionLabel(context, enginePosition),
+                        onValueChange = { },
+                        readOnly = true,
+                        label = { Text(stringResource(R.string.car_engine_position_label)) },
+                        modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryNotEditable, true).fillMaxWidth()
+                            .onGloballyPositioned { enginePositionWidth = with(density) { it.size.width.toDp() } },
+                        trailingIcon = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (enginePosition.isNotEmpty()) {
+                                    IconButton(onClick = { enginePosition = "" }) {
+                                        Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                    }
+                                }
+                                ExposedDropdownMenuDefaults.TrailingIcon(expanded = enginePositionExpanded)
+                            }
+                        },
+                        colors = ExposedDropdownMenuDefaults.outlinedTextFieldColors()
+                    )
+                    if (enginePositionExpanded) {
+                        Popup(
+                            onDismissRequest = { enginePositionExpanded = false },
+                            popupPositionProvider = DropdownPositionProvider(),
+                            properties = PopupProperties(focusable = false, clippingEnabled = false)
+                        ) {
+                            Surface(
+                                modifier = Modifier.width(enginePositionWidth).heightIn(max = 300.dp),
+                                shape = RoundedCornerShape(4.dp),
+                                tonalElevation = 3.dp,
+                                shadowElevation = 3.dp
+                            ) {
+                                Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                                    enginePositions.forEach { position ->
+                                        DropdownMenuItem(
+                                            text = { Text(CarTranslations.getEnginePositionLabel(context, position)) },
+                                            onClick = {
+                                                enginePosition = position
+                                                enginePositionExpanded = false
+                                            }
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
 
                 // Engine Layout (Dispunere)
                 ExposedDropdownMenuBox(

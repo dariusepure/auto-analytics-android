@@ -44,6 +44,13 @@ object CarTranslations {
         else -> layout
     }
 
+    fun getEnginePositionLabel(context: Context, position: String): String = when (position) {
+        "Front" -> context.getString(R.string.engine_position_front)
+        "Middle" -> context.getString(R.string.engine_position_middle)
+        "Rear" -> context.getString(R.string.engine_position_rear)
+        else -> position
+    }
+
     fun getCylinderLayoutLabel(context: Context, layout: String): String = when (layout) {
         "Inline" -> context.getString(R.string.cylinder_layout_inline)
         "V" -> context.getString(R.string.cylinder_layout_v)

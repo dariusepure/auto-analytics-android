@@ -7,14 +7,47 @@ import java.text.Normalizer
 import java.util.Calendar
 import java.util.concurrent.ConcurrentHashMap
 
+data class GenerationMeta(
+    val manufacturingCountry: String = "",
+    val enginePosition: String = "",
+    val engineLayout: String = "",
+    val length: String = "",
+    val width: String = "",
+    val height: String = "",
+    val wheelbase: String = "",
+    val weight: String = "",
+    val bootSpace: String = "",
+    val numberOfSeats: String = "",
+    val numberOfDoors: String = "",
+    val vehicleType: String = "",
+    val frontSuspension: String = "",
+    val rearSuspension: String = "",
+    val frontBrakes: String = "",
+    val rearBrakes: String = "",
+    val tireWidth: String = "",
+    val tireAspectRatio: String = "",
+    val tireDiameter: String = "",
+)
+
+data class GenerationData(
+    val meta: GenerationMeta = GenerationMeta(),
+    val engines: Map<String, List<EngineSpec>> = emptyMap(),
+)
+
 data class EngineSpec(
     val name: String,
+    val engineCode: String = "",
     val powerHp: String = "",
     val powerKw: String = "",
     val displacementCc: String = "",
     val torqueNm: String = "",
     val fuel: String = "",
+    val cylinderLayout: String = "",
+    val numberOfCylinders: String = "",
     val cylinders: String = "",
+    val aspiration: String = "",
+    val gearboxType: String = "",
+    val gears: String = "",
     val gearbox: String = "",
     val drivetrain: String = "",
     val yearStart: String = "",
@@ -34,18 +67,28 @@ data class EngineSpec(
         return raw.substringBefore(".").trim()
     }
 
-    val mappedFuel: String get() = CarEngines.mapFuelType(fuel)
-    val mappedGearbox: String get() = CarEngines.mapGearboxType(gearbox)
-    val mappedGears: String get() = CarEngines.extractGears(gearbox)
-    val mappedDrivetrain: String get() = CarEngines.mapDrivetrain(drivetrain)
-    val mappedCylinderLayout: String get() = CarEngines.mapCylinderLayout(cylinders)
-    val mappedCylinderCount: String get() = cylinders.filter { it.isDigit() }
-    val mappedFuelSystem: String get() = CarEngines.mapFuelSystem(fuelSystem, mappedFuel)
+    val mappedFuel: String get() = fuel.ifBlank { "" }.let { CarEngines.mapFuelType(it) }
+    val mappedGearbox: String get() = gearboxType.ifBlank { CarEngines.mapGearboxType(gearbox) }
+    val mappedGears: String get() = gears.ifBlank { CarEngines.extractGears(gearbox) }
+    val mappedDrivetrain: String get() = drivetrain.takeIf { it in setOf("FWD", "RWD", "AWD") } ?: CarEngines.mapDrivetrain(drivetrain)
+    val mappedCylinderLayout: String get() = cylinderLayout.takeIf { it in setOf("Inline", "V", "W", "Boxer") } ?: CarEngines.mapCylinderLayout(cylinders)
+    val mappedCylinderCount: String get() = numberOfCylinders.ifBlank { cylinders.filter { it.isDigit() } }
+    val mappedFuelSystem: String get() = fuelSystem.takeIf { it in CarEngines.validFuelSystems } ?: CarEngines.mapFuelSystem(fuelSystem, mappedFuel)
 }
 
 object CarEngines {
-    // Per-brand lazy cache: brandSlug -> (model -> generation -> badge -> variants)
-    private val brandCache = ConcurrentHashMap<String, Map<String, Map<String, Map<String, List<EngineSpec>>>>>()
+    val validFuelSystems = setOf(
+        "Carburetor",
+        "Single Point Injection",
+        "Multi Point Injection",
+        "Direct Injection",
+        "Injection Pump",
+        "Pumpe Duse",
+        "Common Rail",
+    )
+
+    // Per-brand lazy cache: brandSlug -> (model -> generation -> GenerationData)
+    private val brandCache = ConcurrentHashMap<String, Map<String, Map<String, GenerationData>>>()
 
     private fun brandSlug(brand: String): String {
         val ascii = Normalizer.normalize(brand.trim(), Normalizer.Form.NFKD)
@@ -54,10 +97,92 @@ object CarEngines {
         return ascii.replace(Regex("[^a-z0-9]+"), "_").trim('_')
     }
 
+    private fun parseEngineList(obj: JSONObject): Map<String, List<EngineSpec>> {
+        val badgeMap = LinkedHashMap<String, List<EngineSpec>>()
+        val badgeKeys = obj.keys()
+        while (badgeKeys.hasNext()) {
+            val badge = badgeKeys.next()
+            val arr = obj.optJSONArray(badge) ?: continue
+            val specs = List(arr.length()) { idx ->
+                val o = arr.getJSONObject(idx)
+                EngineSpec(
+                    name = o.optString("name", ""),
+                    engineCode = o.optString("engineCode", ""),
+                    powerHp = o.optString("hp", ""),
+                    powerKw = o.optString("kw", ""),
+                    displacementCc = o.optString("cc", ""),
+                    torqueNm = o.optString("tq", ""),
+                    fuel = o.optString("fuel", ""),
+                    cylinderLayout = o.optString("cylinderLayout", ""),
+                    numberOfCylinders = o.optString("numberOfCylinders", ""),
+                    cylinders = o.optString("cyl", ""),
+                    aspiration = o.optString("aspiration", ""),
+                    gearboxType = o.optString("gearboxType", ""),
+                    gears = o.optString("gears", ""),
+                    gearbox = o.optString("gb", ""),
+                    drivetrain = o.optString("drv", ""),
+                    yearStart = o.optString("y0", ""),
+                    yearEnd = o.optString("y1", ""),
+                    euroStandard = o.optString("euro", ""),
+                    fuelCombinedL100 = o.optString("comb", ""),
+                    fuelCityL100 = o.optString("city", ""),
+                    fuelHighwayL100 = o.optString("hwy", ""),
+                    co2Gkm = o.optString("co2", ""),
+                    topSpeedKmh = o.optString("top", ""),
+                    zeroToHundredS = o.optString("acc", ""),
+                    fuelTankCapacityL = o.optString("tank", ""),
+                    fuelSystem = o.optString("fsys", ""),
+                )
+            }
+            badgeMap[badge] = specs
+        }
+        return badgeMap
+    }
+
+    private fun parseGeneration(genObj: JSONObject): GenerationData {
+        // New normalized structure: { manufacturingCountries, engineLayout, dimensions, chassis, engines }
+        val enginesObj = genObj.optJSONObject("engines") ?: return GenerationData(
+            meta = GenerationMeta(),
+            engines = parseEngineList(genObj),
+        )
+        val countries = genObj.optJSONArray("manufacturingCountries")
+        val firstCountry = if (countries != null && countries.length() > 0) countries.optString(0, "") else ""
+        val dims = genObj.optJSONObject("dimensions")
+        val chassis = genObj.optJSONObject("chassis")
+        val tires = chassis?.optJSONArray("tires")
+        val firstTire = if (tires != null && tires.length() > 0) tires.optJSONObject(0) else null
+
+        val meta = GenerationMeta(
+            manufacturingCountry = firstCountry,
+            enginePosition = genObj.optString("enginePosition", ""),
+            engineLayout = genObj.optString("engineLayout", genObj.optString("engineOrientation", "")),
+            length = dims?.optString("length", "") ?: "",
+            width = dims?.optString("width", "") ?: "",
+            height = dims?.optString("height", "") ?: "",
+            wheelbase = dims?.optString("wheelbase", "") ?: "",
+            weight = dims?.optString("weight", "") ?: "",
+            bootSpace = dims?.optString("bootSpace", "") ?: "",
+            numberOfSeats = dims?.optString("numberOfSeats", "") ?: "",
+            numberOfDoors = dims?.optString("numberOfDoors", "") ?: "",
+            vehicleType = dims?.optString("vehicleType", "") ?: "",
+            frontSuspension = chassis?.optString("frontSuspension", "") ?: "",
+            rearSuspension = chassis?.optString("rearSuspension", "") ?: "",
+            frontBrakes = chassis?.optString("frontBrakes", "") ?: "",
+            rearBrakes = chassis?.optString("rearBrakes", "") ?: "",
+            tireWidth = firstTire?.optString("width", "") ?: "",
+            tireAspectRatio = firstTire?.optString("aspectRatio", "") ?: "",
+            tireDiameter = firstTire?.optString("diameter", "") ?: "",
+        )
+        return GenerationData(
+            meta = meta,
+            engines = parseEngineList(enginesObj),
+        )
+    }
+
     private fun loadBrand(
         context: Context,
         brand: String,
-    ): Map<String, Map<String, Map<String, List<EngineSpec>>>> {
+    ): Map<String, Map<String, GenerationData>> {
         val slug = brandSlug(brand)
         if (slug.isEmpty()) return emptyMap()
         brandCache[slug]?.let { return it }
@@ -70,49 +195,17 @@ object CarEngines {
         }
 
         val modelsObj = JSONObject(raw)
-        val modelMap = mutableMapOf<String, Map<String, Map<String, List<EngineSpec>>>>()
+        val modelMap = mutableMapOf<String, Map<String, GenerationData>>()
         val modelKeys = modelsObj.keys()
         while (modelKeys.hasNext()) {
             val model = modelKeys.next()
             val gensObj = modelsObj.getJSONObject(model)
-            val genMap = LinkedHashMap<String, Map<String, List<EngineSpec>>>()
+            val genMap = LinkedHashMap<String, GenerationData>()
             val genKeys = gensObj.keys()
             while (genKeys.hasNext()) {
                 val gen = genKeys.next()
-                val badgesObj = gensObj.getJSONObject(gen)
-                val badgeMap = LinkedHashMap<String, List<EngineSpec>>()
-                val badgeKeys = badgesObj.keys()
-                while (badgeKeys.hasNext()) {
-                    val badge = badgeKeys.next()
-                    val arr = badgesObj.getJSONArray(badge)
-                    val specs = List(arr.length()) { idx ->
-                        val o = arr.getJSONObject(idx)
-                        EngineSpec(
-                            name = o.optString("name", ""),
-                            powerHp = o.optString("hp", ""),
-                            powerKw = o.optString("kw", ""),
-                            displacementCc = o.optString("cc", ""),
-                            torqueNm = o.optString("tq", ""),
-                            fuel = o.optString("fuel", ""),
-                            cylinders = o.optString("cyl", ""),
-                            gearbox = o.optString("gb", ""),
-                            drivetrain = o.optString("drv", ""),
-                            yearStart = o.optString("y0", ""),
-                            yearEnd = o.optString("y1", ""),
-                            euroStandard = o.optString("euro", ""),
-                            fuelCombinedL100 = o.optString("comb", ""),
-                            fuelCityL100 = o.optString("city", ""),
-                            fuelHighwayL100 = o.optString("hwy", ""),
-                            co2Gkm = o.optString("co2", ""),
-                            topSpeedKmh = o.optString("top", ""),
-                            zeroToHundredS = o.optString("acc", ""),
-                            fuelTankCapacityL = o.optString("tank", ""),
-                            fuelSystem = o.optString("fsys", ""),
-                        )
-                    }
-                    badgeMap[badge] = specs
-                }
-                genMap[gen] = badgeMap
+                val genObj = gensObj.getJSONObject(gen)
+                genMap[gen] = parseGeneration(genObj)
             }
             modelMap[model] = genMap
         }
@@ -124,7 +217,7 @@ object CarEngines {
         context: Context,
         brand: String,
         model: String,
-    ): Map<String, Map<String, List<EngineSpec>>>? {
+    ): Map<String, GenerationData>? {
         if (brand.isBlank() || model.isBlank()) return null
         val models = loadBrand(context.applicationContext, brand)
         models[model.trim()]?.let { return it }
@@ -138,16 +231,25 @@ object CarEngines {
         return entry.keys.toList()
     }
 
+    /** Returns generation-level metadata (dimensions, chassis, brakes, layout, country, tires). */
+    fun getGenerationMeta(context: Context, brand: String, model: String, generation: String): GenerationMeta? {
+        val entry = findModelEntry(context, brand, model) ?: return null
+        val genData = entry[generation.trim()]
+            ?: entry.entries.firstOrNull { it.key.equals(generation.trim(), ignoreCase = true) }?.value
+            ?: return null
+        return genData.meta
+    }
+
     /** Returns sorted engine badges (e.g. "2.0 TDI") for the given brand, model, and generation. */
     fun getBadges(context: Context, brand: String, model: String, generation: String): List<String> {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         if (generation.isBlank()) {
-            return entry.values.flatMap { it.keys }.distinct().sortedBy { it.lowercase() }
+            return entry.values.flatMap { it.engines.keys }.distinct().sortedBy { it.lowercase() }
         }
-        val genMap = entry[generation.trim()]
+        val genData = entry[generation.trim()]
             ?: entry.entries.firstOrNull { it.key.equals(generation.trim(), ignoreCase = true) }?.value
             ?: return emptyList()
-        return genMap.keys.toList()
+        return genData.engines.keys.toList()
     }
 
     /** Returns all distinct spec variants for a given brand, model, generation, and engine badge. */
@@ -161,15 +263,15 @@ object CarEngines {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         val targetBadge = badge.trim().lowercase()
         if (generation.isBlank()) {
-            return entry.values.flatMap { genBadges ->
-                genBadges.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
+            return entry.values.flatMap { genData ->
+                genData.engines.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
             }
         }
-        val genMap = entry[generation.trim()]
+        val genData = entry[generation.trim()]
             ?: entry.entries.firstOrNull { it.key.equals(generation.trim(), ignoreCase = true) }?.value
             ?: return emptyList()
-        genMap[badge.trim()]?.let { return it }
-        return genMap.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
+        genData.engines[badge.trim()]?.let { return it }
+        return genData.engines.entries.firstOrNull { it.key.lowercase() == targetBadge }?.value ?: emptyList()
     }
 
     /** Progressively narrows variants based on already-selected fields (ignoring a specific field if excludeKey is set). */

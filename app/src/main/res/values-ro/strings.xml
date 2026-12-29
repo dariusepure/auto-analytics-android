@@ -85,6 +85,11 @@
     <string name="engine_layout_transverse">Transversal</string>
     <string name="engine_layout_longitudinal">Longitudinal</string>
 
+    <!-- Engine Positions -->
+    <string name="engine_position_front">Față</string>
+    <string name="engine_position_middle">Central</string>
+    <string name="engine_position_rear">Spate</string>
+
     <!-- Cylinder Layouts -->
     <string name="cylinder_layout_inline">În linie</string>
     <string name="cylinder_layout_v">V</string>
@@ -281,6 +286,7 @@
     <string name="car_torque_label">Cuplu</string>
     <string name="car_engine_code_label">Cod motor</string>
     <string name="car_engine_layout_label">Dispunere motor</string>
+    <string name="car_engine_position_label">Poziție motor</string>
     <string name="car_cylinder_layout_label">Configurație cilindri</string>
     <string name="car_emission_standard_label">Normă de poluare</string>
     <string name="car_aspiration_label">Aspirație motor</string>
