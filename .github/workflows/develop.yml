@@ -38,12 +38,15 @@ jobs:
     if: |
       github.event_name == 'push' && 
       github.ref == 'refs/heads/develop' && 
-      (contains(github.event.head_commit.message, '#patch') ||
-       contains(github.event.head_commit.message, '#minor') ||
-       contains(github.event.head_commit.message, '#major') ||
-       contains(github.event.head_commit.message, '[patch]') ||
-       contains(github.event.head_commit.message, '[minor]') ||
-       contains(github.event.head_commit.message, '[major]'))
+      (contains(github.event.head_commit.message, 'patch') ||
+       contains(github.event.head_commit.message, 'Patch') ||
+       contains(github.event.head_commit.message, 'PATCH') ||
+       contains(github.event.head_commit.message, 'minor') ||
+       contains(github.event.head_commit.message, 'Minor') ||
+       contains(github.event.head_commit.message, 'MINOR') ||
+       contains(github.event.head_commit.message, 'major') ||
+       contains(github.event.head_commit.message, 'Major') ||
+       contains(github.event.head_commit.message, 'MAJOR'))
     runs-on: ubuntu-latest
 
     steps:
@@ -74,9 +77,10 @@ jobs:
         run: |
           COMMIT_MSG="${{ github.event.head_commit.message }}"
           echo "Commit message: $COMMIT_MSG"
-          if [[ "$COMMIT_MSG" == *"#major"* ]] || [[ "$COMMIT_MSG" == *"[major]"* ]]; then
+          LOWER_MSG=$(echo "$COMMIT_MSG" | tr '[:upper:]' '[:lower:]')
+          if [[ "$LOWER_MSG" == *"major"* ]]; then
             python release.py major
-          elif [[ "$COMMIT_MSG" == *"#minor"* ]] || [[ "$COMMIT_MSG" == *"[minor]"* ]]; then
+          elif [[ "$LOWER_MSG" == *"minor"* ]]; then
             python release.py minor
           else
             python release.py patch
