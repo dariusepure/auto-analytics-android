@@ -36,7 +36,7 @@
       "engines": {
         "1.4 TSI": [
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -61,7 +61,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -140,7 +140,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -165,7 +165,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",

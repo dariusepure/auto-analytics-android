@@ -138,13 +138,20 @@ object CarFormatters {
     fun getBrandLogoPath(make: String, context: android.content.Context? = null): Any? {
         if (make.isBlank()) return null
         val slug = make.lowercase().replace(" ", "_").replace("ë", "e")
-        if (context != null) {
-            val cachedFile = java.io.File(context.filesDir, "logos/$slug.png")
-            if (cachedFile.exists()) {
-                return cachedFile
-            }
+        val assetUri = "file:///android_asset/logos/$slug.png"
+        if (context == null) return assetUri
+
+        val updateTime = try {
+            @Suppress("DEPRECATION")
+            context.packageManager.getPackageInfo(context.packageName, 0).lastUpdateTime
+        } catch (_: Exception) {
+            0L
         }
-        return "file:///android_asset/logos/$slug.png"
+        return coil.request.ImageRequest.Builder(context)
+            .data(assetUri)
+            .memoryCacheKey("brand_logo_${slug}_$updateTime")
+            .diskCachePolicy(coil.request.CachePolicy.DISABLED)
+            .build()
     }
 }
 

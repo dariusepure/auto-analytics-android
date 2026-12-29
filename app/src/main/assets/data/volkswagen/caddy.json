@@ -275,7 +275,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CAYA",
             "hp": "75",
             "kw": "55",
             "cc": "1598",
@@ -485,7 +485,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -512,7 +512,7 @@
         ],
         "2.0L": [
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",

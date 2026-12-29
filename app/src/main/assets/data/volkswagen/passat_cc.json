@@ -292,7 +292,7 @@
         ],
         "3.6 FSI": [
           {
-            "engineCode": "",
+            "engineCode": "BWS",
             "hp": "300",
             "kw": "221",
             "cc": "3598",

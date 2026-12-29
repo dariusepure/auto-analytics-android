@@ -1954,7 +1954,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -3753,7 +3753,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CAYB",
             "hp": "90",
             "kw": "66",
             "cc": "1598",
@@ -3828,7 +3828,7 @@
             "tank": "4.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAYC",
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -3878,7 +3878,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAYC",
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -5522,7 +5522,7 @@
         ],
         "3.2 V6": [
           {
-            "engineCode": "",
+            "engineCode": "AXZ",
             "hp": "250",
             "kw": "184",
             "cc": "3189",
@@ -5547,7 +5547,7 @@
             "tank": ""
           },
           {
-            "engineCode": "",
+            "engineCode": "AXZ",
             "hp": "250",
             "kw": "184",
             "cc": "3189",

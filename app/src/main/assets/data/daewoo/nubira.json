@@ -2,7 +2,7 @@
   "brand": "daewoo",
   "model": "Nubira",
   "generations": {
-    "Mk1 (1997+)": {
+    "J150 (1999-2003)": {
       "manufacturingCountries": [
         "South Korea",
         "Romania",
@@ -36,33 +36,6 @@
         ]
       },
       "engines": {
-        "1.6 16V": [
-          {
-            "engineCode": "",
-            "hp": "106",
-            "kw": "78",
-            "cc": "1598",
-            "tq": "145",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 2",
-            "y0": "1997",
-            "y1": "",
-            "comb": "8.8",
-            "city": "12.3",
-            "hwy": "6.8",
-            "co2": "210",
-            "top": "185",
-            "acc": "11",
-            "tank": "62.1"
-          }
-        ],
         "1.6L": [
           {
             "engineCode": "",
@@ -79,7 +52,7 @@
             "gears": "5",
             "drv": "FWD",
             "euro": "Euro 3",
-            "y0": "2000",
+            "y0": "1999",
             "y1": "2003",
             "comb": "7.8",
             "city": "10.7",
@@ -88,7 +61,72 @@
             "top": "185",
             "acc": "11",
             "tank": "62.1"
-          },
+          }
+        ],
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "133",
+            "kw": "98",
+            "cc": "1998",
+            "tq": "184",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "1999",
+            "y1": "2003",
+            "comb": "8.7",
+            "city": "12.7",
+            "hwy": "6.7",
+            "co2": "207",
+            "top": "195",
+            "acc": "9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "J100 (1997-1999)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Romania",
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4468",
+        "width": "1699",
+        "height": "1430",
+        "wheelbase": "2568",
+        "weight": "1313",
+        "bootSpace": "1436",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "185/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
           {
             "engineCode": "",
             "hp": "106",
@@ -105,42 +143,17 @@
             "drv": "FWD",
             "euro": "Euro 2",
             "y0": "1997",
-            "y1": "2000",
+            "y1": "1999",
             "comb": "8.8",
-            "city": "12.1",
-            "hwy": "7",
+            "city": "12.3",
+            "hwy": "6.8",
             "co2": "210",
-            "top": "175",
+            "top": "185",
             "acc": "11",
-            "tank": ""
+            "tank": "62.1"
           }
         ],
-        "2": [
-          {
-            "engineCode": "",
-            "hp": "133",
-            "kw": "98",
-            "cc": "1998",
-            "tq": "184",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2000",
-            "y1": "2003",
-            "comb": "8.7",
-            "city": "12.7",
-            "hwy": "6.7",
-            "co2": "207",
-            "top": "195",
-            "acc": "9",
-            "tank": ""
-          },
+        "2.0L": [
           {
             "engineCode": "",
             "hp": "133",
@@ -157,7 +170,7 @@
             "drv": "FWD",
             "euro": "Euro 2",
             "y0": "1997",
-            "y1": "2000",
+            "y1": "1999",
             "comb": "9.1",
             "city": "13.4",
             "hwy": "6.9",
@@ -165,9 +178,7 @@
             "top": "185",
             "acc": "9",
             "tank": ""
-          }
-        ],
-        "2.0L": [
+          },
           {
             "engineCode": "",
             "hp": "133",
@@ -184,7 +195,7 @@
             "drv": "FWD",
             "euro": "Euro 2",
             "y0": "1997",
-            "y1": "",
+            "y1": "1999",
             "comb": "",
             "city": "15.5",
             "hwy": "7.7",
@@ -192,56 +203,6 @@
             "top": "190",
             "acc": "11",
             "tank": "62.1"
-          },
-          {
-            "engineCode": "",
-            "hp": "133",
-            "kw": "98",
-            "cc": "1998",
-            "tq": "184",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 2",
-            "y0": "1997",
-            "y1": "",
-            "comb": "9.5",
-            "city": "13.5",
-            "hwy": "7.2",
-            "co2": "227",
-            "top": "195",
-            "acc": "9",
-            "tank": "62.1"
-          },
-          {
-            "engineCode": "",
-            "hp": "133",
-            "kw": "98",
-            "cc": "1998",
-            "tq": "184",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2000",
-            "y1": "2003",
-            "comb": "8.6",
-            "city": "12.2",
-            "hwy": "6.4",
-            "co2": "205",
-            "top": "195",
-            "acc": "9",
-            "tank": ""
           }
         ]
       }

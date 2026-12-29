@@ -668,7 +668,7 @@
         ]
       },
       "engines": {
-        "2.2 Duratorq": [
+        "2.2 TDCi": [
           {
             "engineCode": "",
             "hp": "125",
@@ -976,7 +976,7 @@
             "tank": "70.0"
           }
         ],
-        "3.2 Duratorq": [
+        "3.2 TDCi": [
           {
             "engineCode": "",
             "hp": "200",

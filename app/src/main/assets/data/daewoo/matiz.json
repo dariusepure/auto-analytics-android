@@ -2,7 +2,7 @@
   "brand": "daewoo",
   "model": "Matiz",
   "generations": {
-    "Mk2 (2005-2009)": {
+    "M200 (2005-2009)": {
       "manufacturingCountries": [
         "South Korea",
         "Romania",
@@ -34,7 +34,7 @@
             "engineCode": "",
             "hp": "52",
             "kw": "38",
-            "cc": "769",
+            "cc": "796",
             "tq": "72",
             "fuel": "Petrol",
             "cylinderLayout": "Inline",
@@ -85,7 +85,7 @@
         ]
       }
     },
-    "Mk1 (2001-2005)": {
+    "M150 (2001-2005)": {
       "manufacturingCountries": [
         "South Korea",
         "Romania",
@@ -150,31 +150,6 @@
             "top": "144",
             "acc": "17",
             "tank": ""
-          },
-          {
-            "engineCode": "",
-            "hp": "52",
-            "kw": "38",
-            "cc": "796",
-            "tq": "69",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "",
-            "y0": "",
-            "y1": "",
-            "comb": "6.3",
-            "city": "8.3",
-            "hwy": "5.2",
-            "co2": "161",
-            "top": "144",
-            "acc": "17.6",
-            "tank": ""
           }
         ],
         "1.0L": [
@@ -202,30 +177,74 @@
             "top": "152",
             "acc": "15.3",
             "tank": ""
+          }
+        ]
+      }
+    },
+    "M100 (1998-2000)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Romania",
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3498",
+        "width": "1499",
+        "height": "1478",
+        "wheelbase": "2339",
+        "weight": "751",
+        "bootSpace": "824",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "145/70 R13"
           },
           {
+            "width": "155",
+            "aspectRatio": "65",
+            "diameter": "13",
+            "raw": "155/65 R13"
+          }
+        ]
+      },
+      "engines": {
+        "0.8L": [
+          {
             "engineCode": "",
-            "hp": "64",
-            "kw": "47",
-            "cc": "995",
-            "tq": "87",
+            "hp": "51",
+            "kw": "38",
+            "cc": "796",
+            "tq": "69",
             "fuel": "Petrol",
             "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
+            "numberOfCylinders": "3",
             "aspiration": "",
             "fsys": "Multi Point Injection",
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "",
-            "y0": "",
-            "y1": "",
-            "comb": "6.6",
-            "city": "8.8",
-            "hwy": "5.3",
-            "co2": "157",
-            "top": "152",
-            "acc": "12.9",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2000",
+            "comb": "6.1",
+            "city": "7.9",
+            "hwy": "5.1",
+            "co2": "160",
+            "top": "144",
+            "acc": "17",
             "tank": ""
           }
         ]

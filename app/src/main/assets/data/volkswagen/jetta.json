@@ -454,7 +454,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -479,7 +479,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -506,7 +506,7 @@
         ],
         "1.4L": [
           {
-            "engineCode": "",
+            "engineCode": "CDGA",
             "hp": "150",
             "kw": "110",
             "cc": "1390",
@@ -585,7 +585,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -610,7 +610,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -635,7 +635,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -660,7 +660,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -980,7 +980,7 @@
         ],
         "1.6 FSI": [
           {
-            "engineCode": "",
+            "engineCode": "BLF",
             "hp": "116",
             "kw": "85",
             "cc": "1598",

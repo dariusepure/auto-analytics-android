@@ -421,7 +421,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CDGA",
             "hp": "150",
             "kw": "110",
             "cc": "1390",
@@ -498,7 +498,7 @@
         ],
         "1.6 FSI": [
           {
-            "engineCode": "",
+            "engineCode": "BLF",
             "hp": "116",
             "kw": "85",
             "cc": "1598",
@@ -860,7 +860,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -885,7 +885,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -910,7 +910,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -985,7 +985,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBBB",
             "hp": "170",
             "kw": "125",
             "cc": "1968",

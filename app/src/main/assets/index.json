@@ -3110,7 +3110,7 @@
       "slug": "cielo",
       "path": "data/daewoo/cielo.json",
       "generations": [
-        "Mk1 (1994-1997)"
+        "N100 (1994-2007)"
       ]
     },
     {
@@ -3134,7 +3134,7 @@
       "slug": "evanda",
       "path": "data/daewoo/evanda.json",
       "generations": [
-        "Mk1 (2004-2006)"
+        "V200 (2004-2006)"
       ]
     },
     {
@@ -3158,7 +3158,7 @@
       "slug": "lacetti",
       "path": "data/daewoo/lacetti.json",
       "generations": [
-        "Mk1 (2002-2011)"
+        "J200 (2002-2011)"
       ]
     },
     {
@@ -3166,7 +3166,7 @@
       "slug": "lanos",
       "path": "data/daewoo/lanos.json",
       "generations": [
-        "Mk1 (1996-2002)"
+        "T100 (1996-2002)"
       ]
     },
     {
@@ -3174,7 +3174,7 @@
       "slug": "leganza",
       "path": "data/daewoo/leganza.json",
       "generations": [
-        "Mk1 (1997-2002)"
+        "V100 (1997-2002)"
       ]
     },
     {
@@ -3190,7 +3190,7 @@
       "slug": "magnus",
       "path": "data/daewoo/magnus.json",
       "generations": [
-        "Mk1 (2002-2006)"
+        "V200 (2002-2006)"
       ]
     },
     {
@@ -3198,8 +3198,9 @@
       "slug": "matiz",
       "path": "data/daewoo/matiz.json",
       "generations": [
-        "Mk2 (2005-2009)",
-        "Mk1 (2001-2005)"
+        "M200 (2005-2009)",
+        "M150 (2001-2005)",
+        "M100 (1998-2000)"
       ]
     },
     {
@@ -3215,7 +3216,7 @@
       "slug": "nexia",
       "path": "data/daewoo/nexia.json",
       "generations": [
-        "Mk1 (1995-1998)"
+        "N100 (1995-1998)"
       ]
     },
     {
@@ -3223,7 +3224,8 @@
       "slug": "nubira",
       "path": "data/daewoo/nubira.json",
       "generations": [
-        "Mk1 (1997+)"
+        "J150 (1999-2003)",
+        "J100 (1997-1999)"
       ]
     },
     {
@@ -3231,7 +3233,7 @@
       "slug": "rezzo",
       "path": "data/daewoo/rezzo.json",
       "generations": [
-        "Mk1 (2000-2005)"
+        "U100 (2000-2005)"
       ]
     },
     {
@@ -3239,8 +3241,8 @@
       "slug": "tacuma",
       "path": "data/daewoo/tacuma.json",
       "generations": [
-        "Mk1 (2004-2008)",
-        "Mk2 (2000-2004)"
+        "U100 Facelift (2004-2008)",
+        "U100 (2000-2004)"
       ]
     },
     {

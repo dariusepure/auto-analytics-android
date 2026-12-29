@@ -186,7 +186,7 @@ object CarSpecsRepository {
         return modelMap
     }
 
-    /** Returns all available brand names directly from assets/index.json or carBrands. */
+    /** Returns all available brand names directly from assets/index.json. */
     fun getAvailableBrands(context: Context): List<String> {
         val brandsSet = LinkedHashSet<String>()
         try {
@@ -203,9 +203,6 @@ object CarSpecsRepository {
             }
         } catch (_: Exception) {}
 
-        if (brandsSet.isEmpty()) {
-            brandsSet.addAll(carBrands.filter { it != "Other" })
-        }
         return brandsSet.toList().sorted()
     }
 
@@ -213,10 +210,7 @@ object CarSpecsRepository {
     fun getModelsForBrand(context: Context, brand: String): List<String> {
         if (brand.isBlank()) return emptyList()
         val modelsMap = loadBrand(context.applicationContext, brand)
-        if (modelsMap.isNotEmpty()) {
-            return modelsMap.keys.toList().sorted()
-        }
-        return carModels[brand.uppercase()] ?: emptyList()
+        return modelsMap.keys.toList().sorted()
     }
 
     private fun findModelEntry(

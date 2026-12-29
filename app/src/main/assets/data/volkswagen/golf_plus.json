@@ -246,7 +246,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -271,7 +271,7 @@
             "tank": ""
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -296,7 +296,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAVD",
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -375,7 +375,7 @@
         ],
         "1.6 FSI": [
           {
-            "engineCode": "",
+            "engineCode": "BLF",
             "hp": "116",
             "kw": "85",
             "cc": "1598",
@@ -402,7 +402,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CAYC",
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -427,7 +427,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAYC",
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -481,7 +481,7 @@
         ],
         "1.9 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "BRU / BXF",
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -511,7 +511,7 @@
             "kw": "66",
             "cc": "1896",
             "tq": "210",
-            "fuel": "Petrol",
+            "fuel": "Diesel",
             "cylinderLayout": "Inline",
             "numberOfCylinders": "4",
             "aspiration": "Turbocharged",
@@ -531,7 +531,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "BKC / BXE / BLS",
             "hp": "105",
             "kw": "77",
             "cc": "1896",
@@ -556,7 +556,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "BKC / BXE / BLS",
             "hp": "105",
             "kw": "77",
             "cc": "1896",
@@ -610,7 +610,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -635,7 +635,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBDC",
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -660,7 +660,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -685,7 +685,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -710,7 +710,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -735,7 +735,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",

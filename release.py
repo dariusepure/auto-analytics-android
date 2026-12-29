@@ -4,7 +4,7 @@ import re
 import os
 import subprocess
 
-def bump(bump_type="patch"):
+def bump(bump_type="patch", target=None):
     path = os.path.join("app", "build.gradle.kts")
     if not os.path.exists(path):
         sys.exit(f"Error: File {path} not found.")
@@ -39,16 +39,24 @@ def bump(bump_type="patch"):
 
     print(f"Updated: {old_ver} ({old_code}) -> {new_ver} ({new_code})")
 
+    labels = {
+        "firebase": "Firebase App Distribution",
+        "play": "Google Play Store",
+    }
+    label = labels.get(target, "Release")
+    commit_msg = f"{label} v{new_ver} ({new_code})"
+
     try:
         subprocess.run(["git", "add", path], check=True)
-        subprocess.run(["git", "commit", "-m", f"chore(release): bump version to {new_ver} ({new_code})"], check=True)
+        subprocess.run(["git", "commit", "-m", commit_msg], check=True)
         print("Git commit created successfully! Run 'git push origin' to publish.")
     except Exception as e:
         print(f"Note: File updated, but Git commit failed ({e})")
 
 if __name__ == "__main__":
     arg = sys.argv[1].lower() if len(sys.argv) > 1 else "patch"
+    target = sys.argv[2].lower() if len(sys.argv) > 2 else None
     if arg in ["major", "minor", "patch"]:
-        bump(arg)
+        bump(arg, target)
     else:
-        sys.exit("Usage: python release.py [patch|minor|major]")
+        sys.exit("Usage: python release.py [patch|minor|major] [firebase|play]")

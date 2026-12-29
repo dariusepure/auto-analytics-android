@@ -649,7 +649,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -1372,7 +1372,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CDGA",
             "hp": "150",
             "kw": "110",
             "cc": "1390",
@@ -1503,7 +1503,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -1528,7 +1528,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -1553,7 +1553,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CBAB",
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -1628,7 +1628,7 @@
             "tank": ""
           },
           {
-            "engineCode": "",
+            "engineCode": "CBBB",
             "hp": "170",
             "kw": "125",
             "cc": "1968",

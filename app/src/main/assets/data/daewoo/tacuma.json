@@ -2,7 +2,7 @@
   "brand": "daewoo",
   "model": "Tacuma",
   "generations": {
-    "Mk1 (2004-2008)": {
+    "U100 Facelift (2004-2008)": {
       "manufacturingCountries": [
         "South Korea"
       ],
@@ -160,7 +160,7 @@
         ]
       }
     },
-    "Mk2 (2000-2004)": {
+    "U100 (2000-2004)": {
       "manufacturingCountries": [
         "South Korea"
       ],
