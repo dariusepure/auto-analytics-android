@@ -1,0 +1,110 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.5",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4600",
+        "width": "1852",
+        "height": "1615",
+        "wheelbase": "2771",
+        "weight": "2042",
+        "bootSpace": "549",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "255/50 R19"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "235/50 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "82 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "10.4",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "6.3",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

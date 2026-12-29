@@ -1,0 +1,152 @@
+{
+  "brand": "peugeot",
+  "model": "108",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Czechia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3475",
+        "width": "1615",
+        "height": "1461",
+        "wheelbase": "2339",
+        "weight": "860",
+        "bootSpace": "195",
+        "numberOfSeats": "",
+        "numberOfDoors": "5",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "165/65 R14"
+          },
+          {
+            "width": "165",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "165/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 e-VTi": [
+          {
+            "engineCode": "1KR-FE",
+            "hp": "69",
+            "kw": "51",
+            "cc": "998",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "3.8",
+            "city": "4.5",
+            "hwy": "3.5",
+            "co2": "88",
+            "top": "158",
+            "acc": "14.6",
+            "tank": "34.8"
+          }
+        ],
+        "1.0 VTi": [
+          {
+            "engineCode": "1KR-FE",
+            "hp": "69",
+            "kw": "51",
+            "cc": "998",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "4.2",
+            "city": "5",
+            "hwy": "3.8",
+            "co2": "97",
+            "top": "158",
+            "acc": "14.3",
+            "tank": "34.8"
+          },
+          {
+            "engineCode": "1KR-FE",
+            "hp": "69",
+            "kw": "51",
+            "cc": "998",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "4.1",
+            "city": "5",
+            "hwy": "3.6",
+            "co2": "95",
+            "top": "158",
+            "acc": "14.3",
+            "tank": "34.8"
+          }
+        ],
+        "1.2 VTi": [
+          {
+            "engineCode": "EB2",
+            "hp": "82",
+            "kw": "60",
+            "cc": "1199",
+            "tq": "117",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "4.3",
+            "city": "5",
+            "hwy": "3.7",
+            "co2": "99",
+            "top": "171",
+            "acc": "11",
+            "tank": "34.8"
+          }
+        ]
+      }
+    }
+  }
+}

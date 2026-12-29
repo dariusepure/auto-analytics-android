@@ -1,0 +1,73 @@
+{
+  "brand": "citroen",
+  "model": "C-Zero",
+  "generations": {
+    "Mk1": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3475",
+        "width": "1476",
+        "height": "1608",
+        "wheelbase": "2550",
+        "weight": "1120",
+        "bootSpace": "167",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "145/65 R15"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "175/55 R15"
+          }
+        ]
+      },
+      "engines": {
+        "Airdream High": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "130",
+            "acc": "15.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

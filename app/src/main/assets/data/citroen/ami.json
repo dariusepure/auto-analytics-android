@@ -1,0 +1,60 @@
+{
+  "brand": "citroen",
+  "model": "AMI",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Morocco"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "2410",
+        "width": "1389",
+        "height": "1519",
+        "wheelbase": "",
+        "weight": "485",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "5.5L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "45",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

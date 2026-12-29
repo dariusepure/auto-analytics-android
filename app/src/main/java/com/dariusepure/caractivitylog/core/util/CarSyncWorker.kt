@@ -10,9 +10,10 @@ import dagger.assisted.AssistedInject
 import io.ktor.client.HttpClient
 import io.ktor.client.request.get
 import io.ktor.client.statement.bodyAsText
+import io.ktor.client.statement.readBytes
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.json.JSONArray
+import org.json.JSONObject
 import java.io.File
 
 @HiltWorker
@@ -25,45 +26,79 @@ class CarSyncWorker @AssistedInject constructor(
 
     override suspend fun doWork(): Result = withContext(Dispatchers.IO) {
         try {
-            val baseUrl = remoteConfig.getString("car_data_base_url").takeIf { it.isNotBlank() }
-                ?: "https://raw.githubusercontent.com/dariusepure/car-specs-dataset/main/engines/"
+            val rawRepoUrl = remoteConfig.getString("car_data_base_url").takeIf { it.isNotBlank() }
+                ?: "https://raw.githubusercontent.com/dariusepure/car-specs-dataset/main/"
 
-            val manifestUrl = baseUrl.replace("engines/", "manifest.json")
+            val filesDir = applicationContext.filesDir
 
-            val brandSlugs = try {
-                val manifestJson = httpClient.get(manifestUrl).bodyAsText()
-                val jsonArray = JSONArray(manifestJson)
-                List(jsonArray.length()) { jsonArray.getString(it) }
-            } catch (e: Exception) {
-                // Fallback list of key brands if manifest fails
-                listOf(
-                    "abarth", "acura", "alfa_romeo", "alpine", "aston_martin", "audi",
-                    "bentley", "bmw", "bugatti", "buick", "byd", "cadillac", "caterham",
-                    "chevrolet", "chrysler", "citroen", "cupra", "dacia", "daewoo",
-                    "daihatsu", "dodge", "ds", "ferrari", "fiat", "ford", "genesis",
-                    "gmc", "honda", "hummer", "hyundai", "infiniti", "isuzu", "jaguar",
-                    "jeep", "kia", "koenigsegg", "lada", "lamborghini", "lancia",
-                    "land_rover", "lexus", "lincoln", "lotus", "lucid", "maserati",
-                    "maybach", "mazda", "mclaren", "mercedes_benz", "mg", "mini",
-                    "mitsubishi", "morgan", "moskvitch", "nissan", "opel", "pagani",
-                    "peugeot", "polestar", "porsche", "ram", "renault", "rimac",
-                    "rolls_royce", "rover", "saab", "seat", "skoda", "smart",
-                    "ssangyong", "subaru", "suzuki", "tesla", "toyota", "trabant",
-                    "triumph", "tvr", "vauxhall", "volkswagen", "volvo", "wartburg"
-                )
+            val dataDir = File(filesDir, "data")
+            if (!dataDir.exists()) dataDir.mkdirs()
+
+            val logosDir = File(filesDir, "logos")
+            if (!logosDir.exists()) logosDir.mkdirs()
+
+            // 1. Sync manifest.json by default to both filesDir and filesDir/data
+            try {
+                val manifestUrl = "${rawRepoUrl.trimEnd('/')}/manifest.json"
+                val manifestJsonText = httpClient.get(manifestUrl).bodyAsText()
+                if (manifestJsonText.trim().startsWith("{") || manifestJsonText.trim().startsWith("[")) {
+                    File(filesDir, "manifest.json").writeText(manifestJsonText, Charsets.UTF_8)
+                    File(dataDir, "manifest.json").writeText(manifestJsonText, Charsets.UTF_8)
+                }
+            } catch (_: Exception) {}
+
+            // 2. Sync index.json by default to both filesDir and filesDir/data
+            val indexUrl = "${rawRepoUrl.trimEnd('/')}/index.json"
+            val indexJsonText = try {
+                httpClient.get(indexUrl).bodyAsText()
+            } catch (_: Exception) {
+                ""
             }
 
-            val enginesDir = File(applicationContext.filesDir, "engines")
-            if (!enginesDir.exists()) enginesDir.mkdirs()
-
-            for (slug in brandSlugs) {
+            if (indexJsonText.trim().startsWith("{")) {
                 try {
-                    val fileUrl = "$baseUrl$slug.json"
-                    val jsonContent = httpClient.get(fileUrl).bodyAsText()
-                    val targetFile = File(enginesDir, "$slug.json")
-                    targetFile.writeText(jsonContent, Charsets.UTF_8)
-                } catch (e: Exception) {
-                    // Ignore individual brand sync failures and continue
+                    File(filesDir, "index.json").writeText(indexJsonText, Charsets.UTF_8)
+                    File(dataDir, "index.json").writeText(indexJsonText, Charsets.UTF_8)
+                } catch (_: Exception) {}
+
+                val indexObj = JSONObject(indexJsonText)
+                val brandKeys = indexObj.keys()
+
+                while (brandKeys.hasNext()) {
+                    val brandSlug = brandKeys.next()
+                    val modelsArr = indexObj.optJSONArray(brandSlug) ?: continue
+
+                    // 3. Download brand logo
+                    try {
+                        val logoUrl = "${rawRepoUrl.trimEnd('/')}/logos/$brandSlug.png"
+                        val logoBytes = httpClient.get(logoUrl).readBytes()
+                        if (logoBytes.isNotEmpty()) {
+                            val targetLogoFile = File(logosDir, "$brandSlug.png")
+                            targetLogoFile.writeBytes(logoBytes)
+                        }
+                    } catch (_: Exception) {}
+
+                    // 4. Download models
+                    val brandDir = File(dataDir, brandSlug)
+                    if (!brandDir.exists()) brandDir.mkdirs()
+
+                    for (i in 0 until modelsArr.length()) {
+                        val item = modelsArr.optJSONObject(i) ?: continue
+                        val modelPath = item.optString("path", "")
+                        if (modelPath.isBlank()) continue
+
+                        val fileUrl = "${rawRepoUrl.trimEnd('/')}/$modelPath"
+                        try {
+                            val modelJsonText = httpClient.get(fileUrl).bodyAsText()
+                            if (modelJsonText.trim().startsWith("{")) {
+                                val targetFileName = modelPath.substringAfterLast("/")
+                                val targetFile = File(brandDir, targetFileName)
+                                targetFile.writeText(modelJsonText, Charsets.UTF_8)
+                            }
+                        } catch (_: Exception) {
+                            // Ignore individual model sync failures and continue
+                        }
+                    }
                 }
             }
 

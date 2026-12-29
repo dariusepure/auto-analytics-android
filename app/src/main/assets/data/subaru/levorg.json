@@ -1,0 +1,94 @@
+{
+  "brand": "subaru",
+  "model": "Levorg",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4689",
+        "width": "1781",
+        "height": "1491",
+        "wheelbase": "2649",
+        "weight": "1568",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "225/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "1600",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "7.1",
+            "city": "8.5",
+            "hwy": "6.3",
+            "co2": "164",
+            "top": "209",
+            "acc": "8.9",
+            "tank": ""
+          }
+        ],
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "268",
+            "kw": "197",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "8.7",
+            "city": "11.9",
+            "hwy": "6.9",
+            "co2": "201",
+            "top": "209",
+            "acc": "6.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

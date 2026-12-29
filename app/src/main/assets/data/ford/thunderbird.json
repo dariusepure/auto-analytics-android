@@ -1,0 +1,886 @@
+{
+  "brand": "ford",
+  "model": "Thunderbird",
+  "generations": {
+    "Mk7 (2001-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4732",
+        "width": "1829",
+        "height": "1323",
+        "wheelbase": "2723",
+        "weight": "1699",
+        "bootSpace": "190",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "215/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "283",
+            "kw": "208",
+            "cc": "3950",
+            "tq": "388",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2005",
+            "comb": "",
+            "city": "13.8",
+            "hwy": "10.3",
+            "co2": "",
+            "top": "220",
+            "acc": "6.8",
+            "tank": ""
+          }
+        ],
+        "4.0L": [
+          {
+            "engineCode": "",
+            "hp": "256",
+            "kw": "188",
+            "cc": "3950",
+            "tq": "361",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2005",
+            "comb": "",
+            "city": "13.8",
+            "hwy": "10.2",
+            "co2": "",
+            "top": "209",
+            "acc": "7",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk6 (1989-1997)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5088",
+        "width": "1847",
+        "height": "1334",
+        "wheelbase": "2870",
+        "weight": "1604",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "225/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "141",
+            "kw": "104",
+            "cc": "3797",
+            "tq": "292",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1997",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "99.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "147",
+            "kw": "108",
+            "cc": "3797",
+            "tq": "285",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1997",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "99.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "234",
+            "kw": "172",
+            "cc": "3797",
+            "tq": "447",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1997",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "99.9"
+          }
+        ],
+        "4.6 V6": [
+          {
+            "engineCode": "",
+            "hp": "208",
+            "kw": "153",
+            "cc": "4601",
+            "tq": "380",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1997",
+            "comb": "13.5",
+            "city": "19",
+            "hwy": "11",
+            "co2": "",
+            "top": "",
+            "acc": "8.6",
+            "tank": "71.9"
+          }
+        ]
+      }
+    },
+    "Mk5 (1983-1988)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5047",
+        "width": "1847",
+        "height": "1339",
+        "wheelbase": "2870",
+        "weight": "1606",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.3L": [
+          {
+            "engineCode": "",
+            "hp": "190",
+            "kw": "140",
+            "cc": "2301",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1988",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "235",
+            "acc": "",
+            "tank": "99.9"
+          }
+        ],
+        "3.8L": [
+          {
+            "engineCode": "",
+            "hp": "142",
+            "kw": "104",
+            "cc": "3797",
+            "tq": "292",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1988",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "185",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "213",
+            "kw": "157",
+            "cc": "3797",
+            "tq": "427",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1988",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "225",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk4 (1977-1979)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5517",
+        "width": "1994",
+        "height": "1341",
+        "wheelbase": "2893",
+        "weight": "1813",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "4.9 V8": [
+          {
+            "engineCode": "",
+            "hp": "135",
+            "kw": "99",
+            "cc": "4942",
+            "tq": "332",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1977",
+            "y1": "1979",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "166",
+            "acc": "",
+            "tank": "100.3"
+          }
+        ],
+        "5.7 V8": [
+          {
+            "engineCode": "",
+            "hp": "137",
+            "kw": "101",
+            "cc": "5732",
+            "tq": "386",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1977",
+            "y1": "1979",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "99.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "154",
+            "kw": "113",
+            "cc": "5732",
+            "tq": "365",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1977",
+            "y1": "1979",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "175",
+            "acc": "",
+            "tank": "99.9"
+          }
+        ]
+      }
+    },
+    "Mk3 (1972-1976)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5486",
+        "width": "2014",
+        "height": "1323",
+        "wheelbase": "3058",
+        "weight": "2085",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "7": [
+          {
+            "engineCode": "",
+            "hp": "215",
+            "kw": "160",
+            "cc": "7031",
+            "tq": "443",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "1976",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "200",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "7.5L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "7538",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "1976",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1964-1972)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5217",
+        "width": "1963",
+        "height": "1334",
+        "wheelbase": "2875",
+        "weight": "2128",
+        "bootSpace": "173",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "215/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "6.4 V8": [
+          {
+            "engineCode": "",
+            "hp": "320",
+            "kw": "235",
+            "cc": "6391",
+            "tq": "579",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1966",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "9.5",
+            "tank": ""
+          }
+        ],
+        "6.4L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "6391",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1965",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1955-1965)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5090",
+        "width": "1882",
+        "height": "1346",
+        "wheelbase": "2753",
+        "weight": "1448",
+        "bootSpace": "569",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "75",
+            "diameter": "14",
+            "raw": "195/75 R14"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "114",
+            "kw": "84",
+            "cc": "3791",
+            "tq": "237",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "185",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "120",
+            "kw": "88",
+            "cc": "3791",
+            "tq": "252",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "190",
+            "acc": "",
+            "tank": "99.9"
+          }
+        ],
+        "3.9L": [
+          {
+            "engineCode": "",
+            "hp": "131",
+            "kw": "97",
+            "cc": "3910",
+            "tq": "290",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1957",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "4.2 V8": [
+          {
+            "engineCode": "",
+            "hp": "113",
+            "kw": "83",
+            "cc": "4186",
+            "tq": "264",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "",
+            "tank": "99.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "122",
+            "kw": "90",
+            "cc": "4186",
+            "tq": "278",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "190",
+            "acc": "",
+            "tank": "99.9"
+          }
+        ],
+        "5.1L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "5112",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1957",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "5.8L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "5768",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1960",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "6.4 V8": [
+          {
+            "engineCode": "",
+            "hp": "304",
+            "kw": "224",
+            "cc": "6384",
+            "tq": "579",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1961",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "208",
+            "acc": "9.1",
+            "tank": ""
+          }
+        ],
+        "7": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "7046",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1960",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "brand": "mazda",
+  "model": "MX-3",
+  "generations": {
+    "Mk1 (1991-1998)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4219",
+        "width": "1694",
+        "height": "1311",
+        "wheelbase": "2456",
+        "weight": "1060",
+        "bootSpace": "289",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.6i": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1598",
+            "tq": "135",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1998",
+            "comb": "7.4",
+            "city": "",
+            "hwy": "",
+            "co2": "176",
+            "top": "179",
+            "acc": "10.5",
+            "tank": "48.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "110",
+            "kw": "81",
+            "cc": "1598",
+            "tq": "134",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1998",
+            "comb": "7.4",
+            "city": "8.6",
+            "hwy": "5.7",
+            "co2": "164",
+            "top": "180",
+            "acc": "10.5",
+            "tank": "48.1"
+          }
+        ],
+        "1.8i V6": [
+          {
+            "engineCode": "",
+            "hp": "132",
+            "kw": "97",
+            "cc": "1845",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1998",
+            "comb": "8.5",
+            "city": "10.7",
+            "hwy": "6.6",
+            "co2": "226",
+            "top": "203",
+            "acc": "8.5",
+            "tank": "48.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1845",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1998",
+            "comb": "9",
+            "city": "",
+            "hwy": "",
+            "co2": "214",
+            "top": "203",
+            "acc": "8.5",
+            "tank": "48.1"
+          }
+        ]
+      }
+    }
+  }
+}

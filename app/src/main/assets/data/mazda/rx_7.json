@@ -1,0 +1,275 @@
+{
+  "brand": "mazda",
+  "model": "RX-7",
+  "generations": {
+    "Mk3 (1992+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4295",
+        "width": "1750",
+        "height": "1229",
+        "wheelbase": "2426",
+        "weight": "1300",
+        "bootSpace": "161",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "255/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.6 Rotary": [
+          {
+            "engineCode": "",
+            "hp": "237",
+            "kw": "174",
+            "cc": "2616",
+            "tq": "296",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "",
+            "comb": "11.1",
+            "city": "16",
+            "hwy": "7.6",
+            "co2": "262",
+            "top": "250",
+            "acc": "5.9",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "256",
+            "kw": "188",
+            "cc": "2616",
+            "tq": "296",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "",
+            "comb": "11.1",
+            "city": "16",
+            "hwy": "7.6",
+            "co2": "264",
+            "top": "250",
+            "acc": "5.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "276",
+            "kw": "203",
+            "cc": "2616",
+            "tq": "296",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "",
+            "comb": "11.1",
+            "city": "16",
+            "hwy": "7.6",
+            "co2": "264",
+            "top": "250",
+            "acc": "5.7",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1985-1992)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4290",
+        "width": "1689",
+        "height": "1240",
+        "wheelbase": "2428",
+        "weight": "1223",
+        "bootSpace": "201",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "engineCode": "",
+            "hp": "147",
+            "kw": "108",
+            "cc": "2354",
+            "tq": "183",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1985",
+            "y1": "1992",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "9.2",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "185",
+            "kw": "136",
+            "cc": "2354",
+            "tq": "245",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1985",
+            "y1": "1992",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "230",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1978-1985)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4293",
+        "width": "1674",
+        "height": "1270",
+        "wheelbase": "2421",
+        "weight": "995",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.3 Rotary": [
+          {
+            "engineCode": "",
+            "hp": "105",
+            "kw": "77",
+            "cc": "2292",
+            "tq": "144",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1978",
+            "y1": "1985",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "185",
+            "acc": "9.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "115",
+            "kw": "85",
+            "cc": "2292",
+            "tq": "152",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1978",
+            "y1": "1985",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "193",
+            "acc": "8.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

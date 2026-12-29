@@ -1,0 +1,114 @@
+{
+  "brand": "chevrolet",
+  "model": "Volt",
+  "generations": {
+    "Mk2 (2016-2019)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4582",
+        "width": "1808",
+        "height": "1433",
+        "wheelbase": "2695",
+        "weight": "1607",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.5 range": [
+          {
+            "engineCode": "",
+            "hp": "101",
+            "kw": "74",
+            "cc": "1499",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2019",
+            "comb": "5.6",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "33.7"
+          }
+        ]
+      }
+    },
+    "Mk1 (2011-2016)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4498",
+        "width": "1788",
+        "height": "1430",
+        "wheelbase": "2685",
+        "weight": "1715",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "Electric +": [
+          {
+            "engineCode": "",
+            "hp": "147",
+            "kw": "108",
+            "cc": "1398",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2011",
+            "y1": "2016",
+            "comb": "6.4",
+            "city": "6.7",
+            "hwy": "5.9",
+            "co2": "27",
+            "top": "161",
+            "acc": "9.3",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "brand": "jeep",
+  "model": "Gladiator",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5540",
+        "width": "1875",
+        "height": "1857",
+        "wheelbase": "3487",
+        "weight": "2109",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "75",
+            "diameter": "17",
+            "raw": "245/75 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 EcoDisel V6": [
+          {
+            "engineCode": "",
+            "hp": "260",
+            "kw": "191",
+            "cc": "3000",
+            "tq": "599",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "3.6 Pentastar V6": [
+          {
+            "engineCode": "",
+            "hp": "289",
+            "kw": "213",
+            "cc": "3600",
+            "tq": "353",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "3.6 V6": [
+          {
+            "engineCode": "",
+            "hp": "285",
+            "kw": "210",
+            "cc": "3604",
+            "tq": "353",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "82.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "285",
+            "kw": "210",
+            "cc": "3604",
+            "tq": "353",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "82.9"
+          }
+        ]
+      }
+    }
+  }
+}

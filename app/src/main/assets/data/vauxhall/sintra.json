@@ -1,0 +1,114 @@
+{
+  "brand": "vauxhall",
+  "model": "Sintra",
+  "generations": {
+    "Mk1 (1997-1999)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.2 DTi": [
+          {
+            "engineCode": "",
+            "hp": "116",
+            "kw": "85",
+            "cc": "2171",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "1999",
+            "comb": "7.9",
+            "city": "10",
+            "hwy": "6.8",
+            "co2": "209.4",
+            "top": "175",
+            "acc": "14.5",
+            "tank": "70.0"
+          }
+        ],
+        "2.2i 16V": [
+          {
+            "engineCode": "",
+            "hp": "141",
+            "kw": "104",
+            "cc": "2198",
+            "tq": "202",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "1999",
+            "comb": "9.5",
+            "city": "12.5",
+            "hwy": "8.1",
+            "co2": "229",
+            "top": "181",
+            "acc": "12.7",
+            "tank": "70.0"
+          }
+        ],
+        "3.0i V6": [
+          {
+            "engineCode": "",
+            "hp": "201",
+            "kw": "148",
+            "cc": "2962",
+            "tq": "260",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "1999",
+            "comb": "11.5",
+            "city": "15.6",
+            "hwy": "9.1",
+            "co2": "275",
+            "top": "201",
+            "acc": "10.8",
+            "tank": "70.0"
+          }
+        ]
+      }
+    }
+  }
+}

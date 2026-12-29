@@ -1,0 +1,112 @@
+{
+  "brand": "chrysler",
+  "model": "Saratoga",
+  "generations": {
+    "Mk1 (1989-1995)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4600",
+        "width": "1730",
+        "height": "1410",
+        "wheelbase": "2629",
+        "weight": "1305",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "2501",
+            "tq": "184",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1995",
+            "comb": "9.7",
+            "city": "14.4",
+            "hwy": "6.2",
+            "co2": "",
+            "top": "167",
+            "acc": "14.7",
+            "tank": "60.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "2501",
+            "tq": "184",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1995",
+            "comb": "9.7",
+            "city": "14.4",
+            "hwy": "6.2",
+            "co2": "",
+            "top": "163",
+            "acc": "13.8",
+            "tank": "60.9"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "141",
+            "kw": "104",
+            "cc": "2972",
+            "tq": "225",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1995",
+            "comb": "10.1",
+            "city": "14.2",
+            "hwy": "7.1",
+            "co2": "",
+            "top": "182",
+            "acc": "11",
+            "tank": "60.9"
+          }
+        ]
+      }
+    }
+  }
+}

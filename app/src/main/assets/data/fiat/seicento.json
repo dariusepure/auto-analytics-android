@@ -1,0 +1,148 @@
+{
+  "brand": "fiat",
+  "model": "Seicento",
+  "generations": {
+    "Mk2 (2004-2006)": {
+      "manufacturingCountries": [
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3338",
+        "width": "1509",
+        "height": "1445",
+        "wheelbase": "2200",
+        "weight": "810",
+        "bootSpace": "170",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "55",
+            "diameter": "13",
+            "raw": "165/55 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "engineCode": "187A1000",
+            "hp": "54",
+            "kw": "40",
+            "cc": "1108",
+            "tq": "88",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2006",
+            "comb": "5.8",
+            "city": "7.5",
+            "hwy": "4.8",
+            "co2": "",
+            "top": "150",
+            "acc": "14.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1998-2001)": {
+      "manufacturingCountries": [
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3320",
+        "width": "1501",
+        "height": "1450",
+        "wheelbase": "2200",
+        "weight": "705",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "0.9L": [
+          {
+            "engineCode": "",
+            "hp": "39",
+            "kw": "29",
+            "cc": "899",
+            "tq": "65",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Single Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "6.1",
+            "city": "7.9",
+            "hwy": "5.1",
+            "co2": "146",
+            "top": "140",
+            "acc": "18",
+            "tank": "40.1"
+          }
+        ],
+        "1.1L": [
+          {
+            "engineCode": "187A1000",
+            "hp": "54",
+            "kw": "40",
+            "cc": "1108",
+            "tq": "85",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Single Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "6.2",
+            "city": "8.5",
+            "hwy": "4.9",
+            "co2": "148",
+            "top": "150",
+            "acc": "13.8",
+            "tank": "40.1"
+          }
+        ]
+      }
+    }
+  }
+}

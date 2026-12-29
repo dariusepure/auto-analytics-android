@@ -1,0 +1,121 @@
+{
+  "brand": "cupra",
+  "model": "Terramar",
+  "generations": {
+    "Mk1 (2025+)": {
+      "manufacturingCountries": [
+        "Hungary"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4519",
+        "width": "1585",
+        "height": "1869",
+        "wheelbase": "2682",
+        "weight": "1563",
+        "bootSpace": "541",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 eTSI": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "6.1",
+            "city": "",
+            "hwy": "",
+            "co2": "139",
+            "top": "204",
+            "acc": "9.3",
+            "tank": "54.9"
+          }
+        ],
+        "1.5 TSI PHEV": [
+          {
+            "engineCode": "",
+            "hp": "177",
+            "kw": "130",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "0.4",
+            "city": "",
+            "hwy": "",
+            "co2": "10",
+            "top": "216",
+            "acc": "7.3",
+            "tank": "45.0"
+          }
+        ],
+        "2.0 TSI": [
+          {
+            "engineCode": "",
+            "hp": "265",
+            "kw": "195",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "8.4",
+            "city": "",
+            "hwy": "",
+            "co2": "191",
+            "top": "243",
+            "acc": "5.9",
+            "tank": "60.2"
+          }
+        ]
+      }
+    }
+  }
+}

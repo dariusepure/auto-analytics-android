@@ -1,0 +1,92 @@
+{
+  "brand": "chevrolet",
+  "model": "Astro",
+  "generations": {
+    "Mk1 (1994-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4821",
+        "width": "1969",
+        "height": "1902",
+        "wheelbase": "2824",
+        "weight": "2015",
+        "bootSpace": "4783",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "215/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "4.3 V6": [
+          {
+            "engineCode": "",
+            "hp": "193",
+            "kw": "142",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2005",
+            "comb": "14.7",
+            "city": "15.7",
+            "hwy": "12.4",
+            "co2": "",
+            "top": "180",
+            "acc": "12",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "193",
+            "kw": "142",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2005",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "185",
+            "acc": "11.3",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

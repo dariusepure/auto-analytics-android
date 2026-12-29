@@ -1,0 +1,60 @@
+{
+  "brand": "peugeot",
+  "model": "Bipper",
+  "generations": {
+    "Mk1 (2008-2017)": {
+      "manufacturingCountries": [
+        "Turkey"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.3 HDi": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1248",
+            "tq": "190",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2017",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

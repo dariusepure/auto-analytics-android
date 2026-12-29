@@ -1,0 +1,60 @@
+{
+  "brand": "wartburg",
+  "model": "313",
+  "generations": {
+    "Mk1 (1957-1960)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "0.9L": [
+          {
+            "engineCode": "",
+            "hp": "50",
+            "kw": "37",
+            "cc": "900",
+            "tq": "88",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1957",
+            "y1": "1960",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "140",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

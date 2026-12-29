@@ -1,0 +1,60 @@
+{
+  "brand": "dacia",
+  "model": "1309",
+  "generations": {
+    "Mk1 (1992-1998)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "engineCode": "",
+            "hp": "62",
+            "kw": "46",
+            "cc": "1397",
+            "tq": "102",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "1998",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

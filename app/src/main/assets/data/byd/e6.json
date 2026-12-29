@@ -1,0 +1,60 @@
+{
+  "brand": "byd",
+  "model": "E6",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "EV": [
+          {
+            "engineCode": "",
+            "hp": "94",
+            "kw": "70",
+            "cc": "",
+            "tq": "180",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

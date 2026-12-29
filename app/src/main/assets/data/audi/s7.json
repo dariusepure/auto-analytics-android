@@ -1,0 +1,155 @@
+{
+  "brand": "audi",
+  "model": "S7",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4978",
+        "width": "2118",
+        "height": "1417",
+        "wheelbase": "2929",
+        "weight": "2010",
+        "bootSpace": "524",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "255/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6 TDI": [
+          {
+            "engineCode": "",
+            "hp": "349",
+            "kw": "257",
+            "cc": "2967",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "6.5",
+            "city": "7.7",
+            "hwy": "5.8",
+            "co2": "170",
+            "top": "249",
+            "acc": "5.1",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2012-2017)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4981",
+        "width": "1910",
+        "height": "1407",
+        "wheelbase": "2916",
+        "weight": "2030",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "255/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "420",
+            "kw": "309",
+            "cc": "3993",
+            "tq": "550",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "9.6",
+            "city": "13.4",
+            "hwy": "7.5",
+            "co2": "225",
+            "top": "249",
+            "acc": "4.7",
+            "tank": ""
+          }
+        ],
+        "4.0 TFSI V8": [
+          {
+            "engineCode": "",
+            "hp": "450",
+            "kw": "331",
+            "cc": "3993",
+            "tq": "550",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "2017",
+            "comb": "9.3",
+            "city": "13.2",
+            "hwy": "7",
+            "co2": "215",
+            "top": "249",
+            "acc": "4.6",
+            "tank": "75.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.4",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Germany",
+        "United States",
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4582",
+        "width": "1852",
+        "height": "1615",
+        "wheelbase": "2766",
+        "weight": "2149",
+        "bootSpace": "544",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "235/50 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "77 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "1",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "6.2",
+            "tank": ""
+          }
+        ],
+        "82 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

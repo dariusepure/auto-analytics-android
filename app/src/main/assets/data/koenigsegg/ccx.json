@@ -1,0 +1,73 @@
+{
+  "brand": "koenigsegg",
+  "model": "CCX",
+  "generations": {
+    "Mk1 (2006-2010)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4293",
+        "width": "1996",
+        "height": "1120",
+        "wheelbase": "2659",
+        "weight": "1280",
+        "bootSpace": "119",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "335/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.7 V8": [
+          {
+            "engineCode": "",
+            "hp": "817",
+            "kw": "601",
+            "cc": "4700",
+            "tq": "921",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "17",
+            "city": "21",
+            "hwy": "13.1",
+            "co2": "",
+            "top": "394",
+            "acc": "3.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

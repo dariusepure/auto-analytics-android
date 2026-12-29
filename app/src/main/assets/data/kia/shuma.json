@@ -1,0 +1,127 @@
+{
+  "brand": "kia",
+  "model": "Shuma",
+  "generations": {
+    "Mk1 (1998-2004)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4480",
+        "width": "1710",
+        "height": "1420",
+        "wheelbase": "2560",
+        "weight": "1089",
+        "bootSpace": "328",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "185/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 16V": [
+          {
+            "engineCode": "",
+            "hp": "88",
+            "kw": "65",
+            "cc": "1498",
+            "tq": "135",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "7.9",
+            "city": "10.5",
+            "hwy": "6.3",
+            "co2": "185",
+            "top": "180",
+            "acc": "13.8",
+            "tank": "50.0"
+          }
+        ],
+        "1.6 16V": [
+          {
+            "engineCode": "",
+            "hp": "102",
+            "kw": "75",
+            "cc": "1594",
+            "tq": "148",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2004",
+            "comb": "8",
+            "city": "10.5",
+            "hwy": "6.5",
+            "co2": "190",
+            "top": "186",
+            "acc": "12.4",
+            "tank": "50.0"
+          }
+        ],
+        "1.8 16V": [
+          {
+            "engineCode": "",
+            "hp": "111",
+            "kw": "82",
+            "cc": "1793",
+            "tq": "152",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "9.1",
+            "city": "12.6",
+            "hwy": "7",
+            "co2": "216",
+            "top": "196",
+            "acc": "10.6",
+            "tank": "50.0"
+          }
+        ]
+      }
+    }
+  }
+}

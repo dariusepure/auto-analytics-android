@@ -1,0 +1,60 @@
+{
+  "brand": "gmc",
+  "model": "Syclone",
+  "generations": {
+    "Mk1 (1991)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "4.3 V6 Turbo": [
+          {
+            "engineCode": "",
+            "hp": "280",
+            "kw": "206",
+            "cc": "4300",
+            "tq": "475",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1991",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

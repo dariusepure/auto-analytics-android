@@ -1,0 +1,75 @@
+{
+  "brand": "moskvitch",
+  "model": "3",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {},
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.5 Turbo": [
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1499",
+            "tq": "210",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1499",
+            "tq": "210",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

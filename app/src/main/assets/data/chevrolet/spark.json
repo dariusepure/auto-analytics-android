@@ -1,0 +1,152 @@
+{
+  "brand": "chevrolet",
+  "model": "Spark",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3635",
+        "width": "1595",
+        "height": "1483",
+        "wheelbase": "2385",
+        "weight": "1019",
+        "bootSpace": "314",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "175/70 R14"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "185/55 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1399",
+            "tq": "127",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "7.1",
+            "city": "8.1",
+            "hwy": "6.2",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "34.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1399",
+            "tq": "127",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "7.1",
+            "city": "7.8",
+            "hwy": "6.2",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "34.1"
+          }
+        ],
+        "100 kW": [
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "",
+            "tq": "542",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2013",
+            "y1": "2016",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "145",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ],
+        "105 kW": [
+          {
+            "engineCode": "",
+            "hp": "143",
+            "kw": "105",
+            "cc": "",
+            "tq": "542",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2013",
+            "y1": "2016",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "145",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

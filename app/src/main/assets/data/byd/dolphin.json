@@ -1,0 +1,193 @@
+{
+  "brand": "byd",
+  "model": "Dolphin",
+  "generations": {
+    "Mk1 (2026+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.5 7.42 kWh": [
+          {
+            "engineCode": "",
+            "hp": "95",
+            "kw": "70",
+            "cc": "1500",
+            "tq": "120",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2026",
+            "y1": "",
+            "comb": "2.6",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "8.3",
+            "tank": ""
+          }
+        ],
+        "1.5 PHEV 18.3": [
+          {
+            "engineCode": "",
+            "hp": "95",
+            "kw": "70",
+            "cc": "1500",
+            "tq": "120",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2026",
+            "y1": "",
+            "comb": "1.4",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "8.3",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "30 KWh": [
+          {
+            "engineCode": "",
+            "hp": "88",
+            "kw": "65",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "150",
+            "acc": "11.1",
+            "tank": ""
+          }
+        ],
+        "43.2 KWh": [
+          {
+            "engineCode": "",
+            "hp": "156",
+            "kw": "115",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "150",
+            "acc": "9.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "88",
+            "kw": "65",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "150",
+            "acc": "12.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

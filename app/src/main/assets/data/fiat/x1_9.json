@@ -1,0 +1,94 @@
+{
+  "brand": "fiat",
+  "model": "X1/9",
+  "generations": {
+    "Mk1 (1972-1989)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3830",
+        "width": "1570",
+        "height": "1171",
+        "wheelbase": "2202",
+        "weight": "880",
+        "bootSpace": "278",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "80",
+            "diameter": "13",
+            "raw": "145/80 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.3L": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1290",
+            "tq": "98",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "1989",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "169",
+            "acc": "12.5",
+            "tank": ""
+          }
+        ],
+        "1.5L": [
+          {
+            "engineCode": "",
+            "hp": "86",
+            "kw": "63",
+            "cc": "1498",
+            "tq": "118",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "1989",
+            "comb": "8.1",
+            "city": "",
+            "hwy": "",
+            "co2": "193",
+            "top": "180",
+            "acc": "12.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

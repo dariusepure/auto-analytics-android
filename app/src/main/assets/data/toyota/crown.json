@@ -1,0 +1,235 @@
+{
+  "brand": "toyota",
+  "model": "Crown",
+  "generations": {
+    "Mk2 (2023+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4928",
+        "width": "1839",
+        "height": "1539",
+        "wheelbase": "2850",
+        "weight": "1910",
+        "bootSpace": "430",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "225/55 R19"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "225/45 R21"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "2393",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "5.7",
+            "tank": ""
+          }
+        ],
+        "2.5 DOHC": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "2500",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "6.5",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "2.5 e-CVT": [
+          {
+            "engineCode": "",
+            "hp": "184",
+            "kw": "135",
+            "cc": "2487",
+            "tq": "221",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.6",
+            "tank": "54.9"
+          }
+        ],
+        "2.5 HEV": [
+          {
+            "engineCode": "",
+            "hp": "191",
+            "kw": "140",
+            "cc": "2487",
+            "tq": "241",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.3",
+            "tank": "54.9"
+          }
+        ]
+      }
+    },
+    "Mk1 (1979-1983)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4859",
+        "width": "1720",
+        "height": "1430",
+        "wheelbase": "2690",
+        "weight": "1442",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.2 d": [
+          {
+            "engineCode": "",
+            "hp": "67",
+            "kw": "49",
+            "cc": "2188",
+            "tq": "132",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1979",
+            "y1": "1983",
+            "comb": "9.2",
+            "city": "",
+            "hwy": "",
+            "co2": "243.8",
+            "top": "140",
+            "acc": "24",
+            "tank": ""
+          }
+        ],
+        "2.8L": [
+          {
+            "engineCode": "",
+            "hp": "145",
+            "kw": "107",
+            "cc": "2759",
+            "tq": "226",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1979",
+            "y1": "1983",
+            "comb": "11",
+            "city": "",
+            "hwy": "",
+            "co2": "261.8",
+            "top": "195",
+            "acc": "11.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "brand": "acura",
+  "model": "RLX",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5032",
+        "width": "1890",
+        "height": "1466",
+        "wheelbase": "2850",
+        "weight": "1804",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "245/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "310",
+            "kw": "228",
+            "cc": "3471",
+            "tq": "369",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "8.1",
+            "city": "8.1",
+            "hwy": "7.8",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "57.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "314",
+            "kw": "231",
+            "cc": "3471",
+            "tq": "369",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "7.8",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "314",
+            "kw": "231",
+            "cc": "3500",
+            "tq": "370",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "7.8",
+            "city": "8.4",
+            "hwy": "7.4",
+            "co2": "",
+            "top": "203",
+            "acc": "7.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "350",
+            "kw": "257",
+            "cc": "3500",
+            "tq": "369",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "7.6",
+            "co2": "",
+            "top": "209",
+            "acc": "5.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

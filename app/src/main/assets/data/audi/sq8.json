@@ -1,0 +1,154 @@
+{
+  "brand": "audi",
+  "model": "SQ8",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Slovakia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5006",
+        "width": "2189",
+        "height": "1707",
+        "wheelbase": "2997",
+        "weight": "2650",
+        "bootSpace": "606",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "285/45 R20"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "285/45 R21"
+          }
+        ]
+      },
+      "engines": {
+        "114 kWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "4.5",
+            "tank": ""
+          }
+        ],
+        "4.0 TDI V8": [
+          {
+            "engineCode": "",
+            "hp": "435",
+            "kw": "320",
+            "cc": "3956",
+            "tq": "900",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "7.8",
+            "city": "8.6",
+            "hwy": "7.3",
+            "co2": "205",
+            "top": "249",
+            "acc": "4.8",
+            "tank": ""
+          }
+        ],
+        "4.0 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "507",
+            "kw": "373",
+            "cc": "4000",
+            "tq": "770",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "249",
+            "acc": "4.1",
+            "tank": ""
+          }
+        ],
+        "4.0 TSI V8": [
+          {
+            "engineCode": "",
+            "hp": "507",
+            "kw": "373",
+            "cc": "3956",
+            "tq": "769",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "7.8",
+            "city": "8.6",
+            "hwy": "7.3",
+            "co2": "205",
+            "top": "249",
+            "acc": "4.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

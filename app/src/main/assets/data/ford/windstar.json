@@ -1,0 +1,119 @@
+{
+  "brand": "ford",
+  "model": "Windstar",
+  "generations": {
+    "Mk1 (1998-2004)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5118",
+        "width": "1910",
+        "height": "1656",
+        "wheelbase": "3066",
+        "weight": "1822",
+        "bootSpace": "4089",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "215/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "152",
+            "kw": "112",
+            "cc": "2998",
+            "tq": "252",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "",
+            "city": "13.8",
+            "hwy": "10.2",
+            "co2": "",
+            "top": "180",
+            "acc": "13.5",
+            "tank": "95.0"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "155",
+            "kw": "114",
+            "cc": "3802",
+            "tq": "298",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "",
+            "city": "13.8",
+            "hwy": "10.2",
+            "co2": "",
+            "top": "166",
+            "acc": "",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "3802",
+            "tq": "325",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "",
+            "city": "13.8",
+            "hwy": "10.2",
+            "co2": "",
+            "top": "175",
+            "acc": "",
+            "tank": "95.0"
+          }
+        ]
+      }
+    }
+  }
+}

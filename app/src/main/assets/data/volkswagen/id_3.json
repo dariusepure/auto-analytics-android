@@ -1,0 +1,215 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.3",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4265",
+        "width": "1808",
+        "height": "1565",
+        "wheelbase": "2771",
+        "weight": "1815",
+        "bootSpace": "385",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "215/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "58 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.4",
+            "tank": ""
+          }
+        ],
+        "77 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2020-2024)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4262",
+        "width": "1808",
+        "height": "1552",
+        "wheelbase": "2766",
+        "weight": "1737",
+        "bootSpace": "385",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "215/55 R18"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "215/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "45 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "58 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "9.6",
+            "tank": ""
+          }
+        ],
+        "77 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

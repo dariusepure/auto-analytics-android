@@ -1,0 +1,60 @@
+{
+  "brand": "renault",
+  "model": "Austral",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Spain"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4511",
+        "width": "1524",
+        "height": "1643",
+        "wheelbase": "2667",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.2 E-TECH": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "1200",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

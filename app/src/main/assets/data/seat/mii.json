@@ -1,0 +1,223 @@
+{
+  "brand": "seat",
+  "model": "Mii",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "Slovakia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3556",
+        "width": "1646",
+        "height": "1478",
+        "wheelbase": "2421",
+        "weight": "",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "61 Kw": [
+          {
+            "engineCode": "",
+            "hp": "83",
+            "kw": "61",
+            "cc": "1398",
+            "tq": "212",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "130",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2011-2019)": {
+      "manufacturingCountries": [
+        "Slovakia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3556",
+        "width": "1641",
+        "height": "1478",
+        "wheelbase": "2421",
+        "weight": "929",
+        "bootSpace": "238",
+        "numberOfSeats": "",
+        "numberOfDoors": "5",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "165/70 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 MPI": [
+          {
+            "engineCode": "",
+            "hp": "68",
+            "kw": "50",
+            "cc": "999",
+            "tq": "90",
+            "fuel": "CNG",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2019",
+            "comb": "4.5",
+            "city": "",
+            "hwy": "",
+            "co2": "83",
+            "top": "164",
+            "acc": "16.8",
+            "tank": ""
+          }
+        ],
+        "1.0L": [
+          {
+            "engineCode": "",
+            "hp": "60",
+            "kw": "44",
+            "cc": "999",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2019",
+            "comb": "4.5",
+            "city": "5.6",
+            "hwy": "3.9",
+            "co2": "105",
+            "top": "159",
+            "acc": "14.4",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "60",
+            "kw": "44",
+            "cc": "999",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2019",
+            "comb": "4.5",
+            "city": "5.6",
+            "hwy": "3.9",
+            "co2": "105",
+            "top": "159",
+            "acc": "14.4",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "999",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2019",
+            "comb": "4.5",
+            "city": "",
+            "hwy": "",
+            "co2": "105",
+            "top": "171",
+            "acc": "14",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "999",
+            "tq": "95",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2019",
+            "comb": "4.7",
+            "city": "5.9",
+            "hwy": "4",
+            "co2": "106",
+            "top": "171",
+            "acc": "13.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

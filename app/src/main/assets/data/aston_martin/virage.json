@@ -1,0 +1,220 @@
+{
+  "brand": "aston_martin",
+  "model": "Virage",
+  "generations": {
+    "Mk3 (2011-2012)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4704",
+        "width": "1905",
+        "height": "1283",
+        "wheelbase": "2741",
+        "weight": "1785",
+        "bootSpace": "184",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "295/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "engineCode": "",
+            "hp": "496",
+            "kw": "365",
+            "cc": "5935",
+            "tq": "569",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2012",
+            "comb": "15",
+            "city": "22.4",
+            "hwy": "10.8",
+            "co2": "349",
+            "top": "299",
+            "acc": "4.6",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1992-1996)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4770",
+        "width": "1869",
+        "height": "1331",
+        "wheelbase": "2611",
+        "weight": "1640",
+        "bootSpace": "255",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "255/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "5.3 V8": [
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "5341",
+            "tq": "465",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "1996",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "235",
+            "acc": "6.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1988-1993)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4770",
+        "width": "1869",
+        "height": "1331",
+        "wheelbase": "2611",
+        "weight": "1925",
+        "bootSpace": "255",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "255/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "5.3 V8": [
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "5431",
+            "tq": "475",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1995",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "250",
+            "acc": "6.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "5431",
+            "tq": "475",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1995",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "250",
+            "acc": "6.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

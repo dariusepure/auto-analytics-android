@@ -1,0 +1,60 @@
+{
+  "brand": "bmw",
+  "model": "Z1",
+  "generations": {
+    "Mk1 (1988-1991)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3950",
+        "width": "1801",
+        "height": "1278",
+        "wheelbase": "2446",
+        "weight": "1250",
+        "bootSpace": "261",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "2494",
+            "tq": "222",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1991",
+            "comb": "9.2",
+            "city": "12.6",
+            "hwy": "6.7",
+            "co2": "218",
+            "top": "225",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

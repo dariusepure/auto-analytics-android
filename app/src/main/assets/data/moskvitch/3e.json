@@ -1,0 +1,50 @@
+{
+  "brand": "moskvitch",
+  "model": "3e",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {},
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "EV": [
+          {
+            "engineCode": "",
+            "hp": "193",
+            "kw": "142",
+            "cc": "",
+            "tq": "340",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "brand": "suzuki",
+  "model": "Alto",
+  "generations": {
+    "Mk2 (2009-2013)": {
+      "manufacturingCountries": [
+        "Japan",
+        "India"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3500",
+        "width": "1600",
+        "height": "1471",
+        "wheelbase": "2360",
+        "weight": "880",
+        "bootSpace": "130",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "165/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.0L": [
+          {
+            "engineCode": "",
+            "hp": "68",
+            "kw": "50",
+            "cc": "997",
+            "tq": "89",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "2013",
+            "comb": "5.2",
+            "city": "6.7",
+            "hwy": "4.5",
+            "co2": "122",
+            "top": "150",
+            "acc": "17",
+            "tank": "34.8"
+          },
+          {
+            "engineCode": "",
+            "hp": "68",
+            "kw": "50",
+            "cc": "997",
+            "tq": "89",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "2013",
+            "comb": "4.4",
+            "city": "5.5",
+            "hwy": "3.8",
+            "co2": "103",
+            "top": "154",
+            "acc": "14",
+            "tank": "34.8"
+          }
+        ]
+      }
+    },
+    "Mk1 (2002-2006)": {
+      "manufacturingCountries": [
+        "Japan",
+        "India"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3495",
+        "width": "1476",
+        "height": "1455",
+        "wheelbase": "2360",
+        "weight": "805",
+        "bootSpace": "178",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "155",
+            "aspectRatio": "65",
+            "diameter": "13",
+            "raw": "155/65 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "engineCode": "",
+            "hp": "63",
+            "kw": "46",
+            "cc": "1061",
+            "tq": "85",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2006",
+            "comb": "4.9",
+            "city": "6.5",
+            "hwy": "4",
+            "co2": "119",
+            "top": "154",
+            "acc": "14.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

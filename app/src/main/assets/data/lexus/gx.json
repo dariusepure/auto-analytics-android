@@ -1,0 +1,263 @@
+{
+  "brand": "lexus",
+  "model": "GX",
+  "generations": {
+    "Mk4 (2024+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "354",
+            "kw": "260",
+            "cc": "3500",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (2020-2024)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "4.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "301",
+            "kw": "221",
+            "cc": "4600",
+            "tq": "446",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2010-2019)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4879",
+        "width": "1885",
+        "height": "1885",
+        "wheelbase": "2789",
+        "weight": "2326",
+        "bootSpace": "328",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "265/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "4.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "305",
+            "kw": "224",
+            "cc": "4600",
+            "tq": "445",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2019",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "460": [
+          {
+            "engineCode": "",
+            "hp": "301",
+            "kw": "221",
+            "cc": "4608",
+            "tq": "446",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "2013",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "177",
+            "acc": "8.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2003-2009)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4780",
+        "width": "1880",
+        "height": "1895",
+        "wheelbase": "2789",
+        "weight": "2150",
+        "bootSpace": "1407",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "265/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "470 V8": [
+          {
+            "engineCode": "",
+            "hp": "235",
+            "kw": "173",
+            "cc": "4664",
+            "tq": "434",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2009",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.8",
+            "co2": "373",
+            "top": "180",
+            "acc": "8.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

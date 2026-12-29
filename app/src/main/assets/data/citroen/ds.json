@@ -1,0 +1,455 @@
+{
+  "brand": "citroen",
+  "model": "DS",
+  "generations": {
+    "Mk1 (1974-1976)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.3L": [
+          {
+            "engineCode": "",
+            "hp": "117",
+            "kw": "86",
+            "cc": "2347",
+            "tq": "183",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1974",
+            "y1": "1976",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "179",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "132",
+            "kw": "97",
+            "cc": "2347",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1974",
+            "y1": "1976",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "188",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1973-1975)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.3L": [
+          {
+            "engineCode": "",
+            "hp": "117",
+            "kw": "86",
+            "cc": "2347",
+            "tq": "183",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1973",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "179",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "132",
+            "kw": "97",
+            "cc": "2347",
+            "tq": "195",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1973",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "188",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (1968-1971)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "engineCode": "",
+            "hp": "106",
+            "kw": "78",
+            "cc": "2175",
+            "tq": "167",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1971",
+            "comb": "12.6",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "161",
+            "acc": "14",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "106",
+            "kw": "78",
+            "cc": "2175",
+            "tq": "167",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1971",
+            "comb": "11.7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "177",
+            "acc": "13.3",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk4 (1968-1975)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "engineCode": "",
+            "hp": "101",
+            "kw": "74",
+            "cc": "2175",
+            "tq": "164",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "175",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "107",
+            "kw": "79",
+            "cc": "2175",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "178",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "127",
+            "kw": "93",
+            "cc": "2175",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "188",
+            "acc": "11.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk5 (1958-1973)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.9L": [
+          {
+            "engineCode": "",
+            "hp": "71",
+            "kw": "52",
+            "cc": "1911",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1958",
+            "y1": "1973",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "140",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk6 (1955-1975)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.9L": [
+          {
+            "engineCode": "",
+            "hp": "71",
+            "kw": "52",
+            "cc": "1911",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1955",
+            "y1": "1975",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "140",
+            "acc": "21.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

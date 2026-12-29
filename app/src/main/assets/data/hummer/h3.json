@@ -1,0 +1,121 @@
+{
+  "brand": "hummer",
+  "model": "H3",
+  "generations": {
+    "Mk1 (2005-2010)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4742",
+        "width": "2172",
+        "height": "1892",
+        "wheelbase": "2842",
+        "weight": "2026",
+        "bootSpace": "835",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "265/75 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.5L": [
+          {
+            "engineCode": "",
+            "hp": "223",
+            "kw": "164",
+            "cc": "3460",
+            "tq": "305",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2010",
+            "comb": "",
+            "city": "14.7",
+            "hwy": "11.8",
+            "co2": "369",
+            "top": "156",
+            "acc": "9.3",
+            "tank": ""
+          }
+        ],
+        "3.7L": [
+          {
+            "engineCode": "",
+            "hp": "245",
+            "kw": "180",
+            "cc": "3653",
+            "tq": "328",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2010",
+            "comb": "13.8",
+            "city": "18.5",
+            "hwy": "11",
+            "co2": "327",
+            "top": "158",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "5.3 V8": [
+          {
+            "engineCode": "",
+            "hp": "305",
+            "kw": "224",
+            "cc": "5328",
+            "tq": "434",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2010",
+            "comb": "16.8",
+            "city": "18.1",
+            "hwy": "14.7",
+            "co2": "",
+            "top": "159",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

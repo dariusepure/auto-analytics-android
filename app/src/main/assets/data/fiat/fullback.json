@@ -1,0 +1,142 @@
+{
+  "brand": "fiat",
+  "model": "Fullback",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "Thailand"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5194",
+        "width": "1786",
+        "height": "1781",
+        "wheelbase": "3000",
+        "weight": "1825",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "180",
+            "kw": "132",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "180",
+            "kw": "132",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "6.6",
+            "city": "",
+            "hwy": "",
+            "co2": "173",
+            "top": "179",
+            "acc": "13",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

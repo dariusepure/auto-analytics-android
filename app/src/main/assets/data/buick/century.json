@@ -1,0 +1,262 @@
+{
+  "brand": "buick",
+  "model": "Century",
+  "generations": {
+    "Mk3 (1996-2005)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4950",
+        "width": "1847",
+        "height": "1438",
+        "wheelbase": "2769",
+        "weight": "1526",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.1 V6": [
+          {
+            "engineCode": "",
+            "hp": "162",
+            "kw": "119",
+            "cc": "3136",
+            "tq": "251",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "2005",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.1",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "177",
+            "kw": "131",
+            "cc": "3136",
+            "tq": "264",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "2005",
+            "comb": "9.7",
+            "city": "11.7",
+            "hwy": "7.2",
+            "co2": "231",
+            "top": "195",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1989-1996)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4801",
+        "width": "1763",
+        "height": "1364",
+        "wheelbase": "2664",
+        "weight": "1301",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "75",
+            "diameter": "14",
+            "raw": "185/75 R14"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "engineCode": "",
+            "hp": "111",
+            "kw": "82",
+            "cc": "2471",
+            "tq": "183",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Single Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "",
+            "comb": "11.5",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "62.8"
+          }
+        ],
+        "3.3 V6": [
+          {
+            "engineCode": "",
+            "hp": "162",
+            "kw": "119",
+            "cc": "3340",
+            "tq": "251",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "",
+            "comb": "12.3",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "62.8"
+          },
+          {
+            "engineCode": "",
+            "hp": "162",
+            "kw": "119",
+            "cc": "3340",
+            "tq": "251",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9.4",
+            "co2": "280",
+            "top": "193",
+            "acc": "",
+            "tank": "62.8"
+          }
+        ]
+      }
+    },
+    "Mk1 (1939-1942)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5169",
+        "width": "1829",
+        "height": "",
+        "wheelbase": "3188",
+        "weight": "1780",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.2L": [
+          {
+            "engineCode": "",
+            "hp": "143",
+            "kw": "105",
+            "cc": "5231",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1939",
+            "y1": "1942",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

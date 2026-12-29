@@ -1,0 +1,131 @@
+{
+  "brand": "cadillac",
+  "model": "XLR",
+  "generations": {
+    "Mk1 (2004+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4514",
+        "width": "1836",
+        "height": "1280",
+        "wheelbase": "2685",
+        "weight": "1690",
+        "bootSpace": "125",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "235/45 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "255/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "4.4 V8": [
+          {
+            "engineCode": "",
+            "hp": "449",
+            "kw": "330",
+            "cc": "4371",
+            "tq": "561",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2011",
+            "comb": "14.7",
+            "city": "16.8",
+            "hwy": "11.2",
+            "co2": "",
+            "top": "249",
+            "acc": "4.9",
+            "tank": ""
+          }
+        ],
+        "4.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "325",
+            "kw": "239",
+            "cc": "4565",
+            "tq": "420",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "12.1",
+            "city": "15.7",
+            "hwy": "9.8",
+            "co2": "",
+            "top": "249",
+            "acc": "5.9",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "326",
+            "kw": "240",
+            "cc": "4565",
+            "tq": "420",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
+            "comb": "12.3",
+            "city": "18.2",
+            "hwy": "9",
+            "co2": "",
+            "top": "250",
+            "acc": "5.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

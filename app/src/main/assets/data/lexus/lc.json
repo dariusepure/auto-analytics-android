@@ -1,0 +1,141 @@
+{
+  "brand": "lexus",
+  "model": "LC",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4760",
+        "width": "1920",
+        "height": "1349",
+        "wheelbase": "2870",
+        "weight": "",
+        "bootSpace": "96",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "5.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "471",
+            "kw": "346",
+            "cc": "4998",
+            "tq": "540",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "13.1",
+            "city": "15.7",
+            "hwy": "9.4",
+            "co2": "",
+            "top": "270",
+            "acc": "4.8",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2017-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4760",
+        "width": "1920",
+        "height": "1346",
+        "wheelbase": "2870",
+        "weight": "1935",
+        "bootSpace": "198",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "500 V8": [
+          {
+            "engineCode": "",
+            "hp": "475",
+            "kw": "349",
+            "cc": "4968",
+            "tq": "530",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "11.5",
+            "city": "17.4",
+            "hwy": "8",
+            "co2": "263",
+            "top": "270",
+            "acc": "4.7",
+            "tank": ""
+          }
+        ],
+        "500h eCVT+4AT": [
+          {
+            "engineCode": "",
+            "hp": "300",
+            "kw": "221",
+            "cc": "3456",
+            "tq": "348",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "6.4",
+            "city": "7.2",
+            "hwy": "5.9",
+            "co2": "145",
+            "top": "249",
+            "acc": "5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

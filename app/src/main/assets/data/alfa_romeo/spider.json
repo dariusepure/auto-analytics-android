@@ -1,0 +1,807 @@
+{
+  "brand": "alfa_romeo",
+  "model": "Spider",
+  "generations": {
+    "Mk5 (2003+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4397",
+        "width": "1829",
+        "height": "1367",
+        "wheelbase": "2525",
+        "weight": "1380",
+        "bootSpace": "235",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "215/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "285/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "1.7 TBI": [
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1742",
+            "tq": "320",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "8.2",
+            "city": "11.9",
+            "hwy": "6.1",
+            "co2": "192",
+            "top": "235",
+            "acc": "7.8",
+            "tank": "70.0"
+          }
+        ],
+        "2.0 JTDm": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "1956",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "5.4",
+            "city": "7.1",
+            "hwy": "4.4",
+            "co2": "142",
+            "top": "217",
+            "acc": "9",
+            "tank": "70.0"
+          }
+        ],
+        "2.0 JTS": [
+          {
+            "engineCode": "",
+            "hp": "165",
+            "kw": "121",
+            "cc": "1979",
+            "tq": "206",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2006",
+            "comb": "9.2",
+            "city": "6.8",
+            "hwy": "13.4",
+            "co2": "220",
+            "top": "216",
+            "acc": "8.4",
+            "tank": "70.0"
+          }
+        ],
+        "2.0 TS": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1970",
+            "tq": "181",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2006",
+            "comb": "9.2",
+            "city": "13.3",
+            "hwy": "6.8",
+            "co2": "220",
+            "top": "210",
+            "acc": "8.5",
+            "tank": "70.0"
+          }
+        ],
+        "2.2 JTS": [
+          {
+            "engineCode": "939A5000",
+            "hp": "185",
+            "kw": "136",
+            "cc": "2198",
+            "tq": "230",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "9.1",
+            "city": "12.6",
+            "hwy": "7.1",
+            "co2": "214",
+            "top": "224",
+            "acc": "8.8",
+            "tank": "70.0"
+          }
+        ],
+        "2.4 JTDm": [
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "2387",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "7.9",
+            "city": "11.4",
+            "hwy": "5.8",
+            "co2": "208",
+            "top": "225",
+            "acc": "8.5",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "209",
+            "kw": "154",
+            "cc": "2387",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "6.8",
+            "city": "6.2",
+            "hwy": "5.4",
+            "co2": "179",
+            "top": "232",
+            "acc": "8.1",
+            "tank": "70.0"
+          }
+        ],
+        "3.2 JTS": [
+          {
+            "engineCode": "939A000",
+            "hp": "260",
+            "kw": "191",
+            "cc": "3195",
+            "tq": "323",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "12.1",
+            "city": "18.2",
+            "hwy": "8.5",
+            "co2": "286",
+            "top": "245",
+            "acc": "7",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "939A000",
+            "hp": "260",
+            "kw": "191",
+            "cc": "3195",
+            "tq": "323",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "11.4",
+            "city": "16.7",
+            "hwy": "8.3",
+            "co2": "270",
+            "top": "245",
+            "acc": "6.8",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "939A000",
+            "hp": "260",
+            "kw": "191",
+            "cc": "3195",
+            "tq": "323",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2010",
+            "comb": "11.1",
+            "city": "10.5",
+            "hwy": "7.9",
+            "co2": "262",
+            "top": "249",
+            "acc": "7.2",
+            "tank": "70.0"
+          }
+        ],
+        "3.2 V6 24V": [
+          {
+            "engineCode": "",
+            "hp": "239",
+            "kw": "176",
+            "cc": "3179",
+            "tq": "289",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2006",
+            "comb": "13.2",
+            "city": "9.3",
+            "hwy": "19.9",
+            "co2": "315",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "70.0"
+          }
+        ],
+        "4.7 V8": [
+          {
+            "engineCode": "",
+            "hp": "450",
+            "kw": "331",
+            "cc": "4691",
+            "tq": "470",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "",
+            "comb": "15.8",
+            "city": "",
+            "hwy": "",
+            "co2": "377",
+            "top": "290",
+            "acc": "4.4",
+            "tank": "87.8"
+          }
+        ]
+      }
+    },
+    "Mk4 (1995-2003)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4300",
+        "width": "1775",
+        "height": "1316",
+        "wheelbase": "2540",
+        "weight": "1325",
+        "bootSpace": "147",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "195/60 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "205/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 TS": [
+          {
+            "engineCode": "",
+            "hp": "144",
+            "kw": "106",
+            "cc": "1747",
+            "tq": "169",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "8.9",
+            "city": "",
+            "hwy": "",
+            "co2": "213",
+            "top": "205",
+            "acc": "9.3",
+            "tank": "70.0"
+          }
+        ],
+        "2.0 TS": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1970",
+            "tq": "186",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "9.2",
+            "city": "13.3",
+            "hwy": "6.8",
+            "co2": "220",
+            "top": "210",
+            "acc": "8.4",
+            "tank": "70.0"
+          }
+        ],
+        "2.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1997",
+            "tq": "280",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "",
+            "city": "16.6",
+            "hwy": "7.5",
+            "co2": "",
+            "top": "229",
+            "acc": "7.7",
+            "tank": "70.0"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "2959",
+            "tq": "260",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "9.5",
+            "city": "16.8",
+            "hwy": "7.6",
+            "co2": "263",
+            "top": "225",
+            "acc": "7.3",
+            "tank": "70.0"
+          }
+        ],
+        "3.0 V6 24V": [
+          {
+            "engineCode": "",
+            "hp": "218",
+            "kw": "160",
+            "cc": "2959",
+            "tq": "265",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "11.7",
+            "city": "16.8",
+            "hwy": "8.7",
+            "co2": "278",
+            "top": "235",
+            "acc": "6.8",
+            "tank": "70.0"
+          }
+        ]
+      }
+    },
+    "Mk3 (1990-1993)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4260",
+        "width": "1628",
+        "height": "1288",
+        "wheelbase": "2248",
+        "weight": "1120",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "195/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "120",
+            "kw": "88",
+            "cc": "1962",
+            "tq": "161",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1993",
+            "comb": "8.6",
+            "city": "",
+            "hwy": "",
+            "co2": "205",
+            "top": "190",
+            "acc": "9.4",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1983-1990)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4249",
+        "width": "1628",
+        "height": "1288",
+        "wheelbase": "2248",
+        "weight": "1040",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "128",
+            "kw": "94",
+            "cc": "1962",
+            "tq": "178",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1990",
+            "comb": "9.5",
+            "city": "",
+            "hwy": "",
+            "co2": "226",
+            "top": "190",
+            "acc": "9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1970-1983)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4120",
+        "width": "1628",
+        "height": "1288",
+        "wheelbase": "2248",
+        "weight": "1040",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.3L": [
+          {
+            "engineCode": "",
+            "hp": "87",
+            "kw": "64",
+            "cc": "1290",
+            "tq": "104",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1970",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "1.6L": [
+          {
+            "engineCode": "",
+            "hp": "109",
+            "kw": "80",
+            "cc": "1570",
+            "tq": "156",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1970",
+            "y1": "",
+            "comb": "11.4",
+            "city": "",
+            "hwy": "",
+            "co2": "271",
+            "top": "190",
+            "acc": "9.3",
+            "tank": ""
+          }
+        ],
+        "1.8L": [
+          {
+            "engineCode": "",
+            "hp": "113",
+            "kw": "83",
+            "cc": "1798",
+            "tq": "185",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1970",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "126",
+            "kw": "93",
+            "cc": "1962",
+            "tq": "177",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1970",
+            "y1": "",
+            "comb": "",
+            "city": "13.3",
+            "hwy": "8.6",
+            "co2": "",
+            "top": "190",
+            "acc": "10.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

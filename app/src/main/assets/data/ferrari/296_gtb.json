@@ -1,0 +1,73 @@
+{
+  "brand": "ferrari",
+  "model": "296 GTB",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4564",
+        "width": "1598",
+        "height": "1186",
+        "wheelbase": "2601",
+        "weight": "1470",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "305/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6 PHEV": [
+          {
+            "engineCode": "",
+            "hp": "663",
+            "kw": "488",
+            "cc": "2992",
+            "tq": "740",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "6.4",
+            "city": "",
+            "hwy": "",
+            "co2": "149",
+            "top": "330",
+            "acc": "2.9",
+            "tank": "65.1"
+          }
+        ]
+      }
+    }
+  }
+}

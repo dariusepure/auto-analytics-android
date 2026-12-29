@@ -1,0 +1,95 @@
+{
+  "brand": "honda",
+  "model": "Concerto",
+  "generations": {
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4260",
+        "width": "1689",
+        "height": "1400",
+        "wheelbase": "2550",
+        "weight": "1021",
+        "bootSpace": "368",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.5i": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1493",
+            "tq": "119",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1994",
+            "comb": "7.9",
+            "city": "",
+            "hwy": "",
+            "co2": "188",
+            "top": "172",
+            "acc": "12",
+            "tank": ""
+          }
+        ],
+        "1.6i": [
+          {
+            "engineCode": "",
+            "hp": "112",
+            "kw": "82",
+            "cc": "1590",
+            "tq": "137",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1994",
+            "comb": "8.7",
+            "city": "",
+            "hwy": "",
+            "co2": "214",
+            "top": "185",
+            "acc": "9.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

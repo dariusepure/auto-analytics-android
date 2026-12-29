@@ -1,0 +1,61 @@
+{
+  "brand": "citroen",
+  "model": "Dyane",
+  "generations": {
+    "Mk1 (1969-1983)": {
+      "manufacturingCountries": [
+        "France",
+        "Spain"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3871",
+        "width": "1501",
+        "height": "1539",
+        "wheelbase": "2400",
+        "weight": "600",
+        "bootSpace": "343",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "0.7L": [
+          {
+            "engineCode": "",
+            "hp": "32",
+            "kw": "23",
+            "cc": "602",
+            "tq": "40",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "2",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1969",
+            "y1": "1983",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "120",
+            "acc": "34",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

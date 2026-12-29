@@ -1,0 +1,112 @@
+{
+  "brand": "lotus",
+  "model": "Emira",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4412",
+        "width": "1895",
+        "height": "1224",
+        "wheelbase": "2576",
+        "weight": "1446",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "365",
+            "kw": "269",
+            "cc": "1991",
+            "tq": "430",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "290",
+            "acc": "4.4",
+            "tank": "52.6"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "400",
+            "kw": "294",
+            "cc": "3456",
+            "tq": "430",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "290",
+            "acc": "4.2",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "400",
+            "kw": "294",
+            "cc": "3456",
+            "tq": "420",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "290",
+            "acc": "4.3",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "brand": "mclaren",
+  "model": "Artura",
+  "generations": {
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4539",
+        "width": "1976",
+        "height": "1194",
+        "wheelbase": "2639",
+        "weight": "1560",
+        "bootSpace": "161",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6 PHEV": [
+          {
+            "engineCode": "",
+            "hp": "605",
+            "kw": "445",
+            "cc": "2993",
+            "tq": "585",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "330",
+            "acc": "3",
+            "tank": "65.1"
+          }
+        ]
+      }
+    },
+    "Mk1 (2021-2025)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4539",
+        "width": "1976",
+        "height": "1194",
+        "wheelbase": "2639",
+        "weight": "",
+        "bootSpace": "161",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "585",
+            "kw": "430",
+            "cc": "2993",
+            "tq": "585",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "330",
+            "acc": "3.1",
+            "tank": "71.9"
+          }
+        ]
+      }
+    }
+  }
+}

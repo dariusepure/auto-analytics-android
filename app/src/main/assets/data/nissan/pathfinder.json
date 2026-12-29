@@ -1,0 +1,556 @@
+{
+  "brand": "nissan",
+  "model": "Pathfinder",
+  "generations": {
+    "Mk5 (2021+)": {
+      "manufacturingCountries": [
+        "Spain",
+        "United States",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "284",
+            "kw": "209",
+            "cc": "3498",
+            "tq": "351",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk4 (2016-2021)": {
+      "manufacturingCountries": [
+        "Spain",
+        "United States",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "288",
+            "kw": "212",
+            "cc": "3498",
+            "tq": "351",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2021",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "288",
+            "kw": "212",
+            "cc": "3498",
+            "tq": "351",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2021",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (2012-2016)": {
+      "manufacturingCountries": [
+        "Spain",
+        "United States",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5009",
+        "width": "1961",
+        "height": "1768",
+        "wheelbase": "2901",
+        "weight": "1998",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "264",
+            "kw": "194",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2016",
+            "comb": "11.2",
+            "city": "12.4",
+            "hwy": "9.4",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "264",
+            "kw": "194",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2016",
+            "comb": "10.7",
+            "city": "11.8",
+            "hwy": "9",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2005-2012)": {
+      "manufacturingCountries": [
+        "Spain",
+        "United States",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4740",
+        "width": "1849",
+        "height": "1783",
+        "wheelbase": "2850",
+        "weight": "2116",
+        "bootSpace": "515",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "235/70 R16"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "255/65 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "255/60 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "265/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 dCi": [
+          {
+            "engineCode": "",
+            "hp": "171",
+            "kw": "126",
+            "cc": "2488",
+            "tq": "403",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "10.5",
+            "city": "12.9",
+            "hwy": "9.1",
+            "co2": "283",
+            "top": "175",
+            "acc": "11.8",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "171",
+            "kw": "126",
+            "cc": "2488",
+            "tq": "403",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "9.8",
+            "city": "12",
+            "hwy": "8.5",
+            "co2": "264",
+            "top": "175",
+            "acc": "11.9",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "190",
+            "kw": "140",
+            "cc": "2488",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "9",
+            "city": "11.7",
+            "hwy": "7.5",
+            "co2": "238",
+            "top": "185",
+            "acc": "10.7",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "190",
+            "kw": "140",
+            "cc": "2488",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "8.5",
+            "city": "11",
+            "hwy": "7.1",
+            "co2": "224",
+            "top": "185",
+            "acc": "11",
+            "tank": "79.9"
+          }
+        ],
+        "3.0 dCi": [
+          {
+            "engineCode": "",
+            "hp": "231",
+            "kw": "170",
+            "cc": "2488",
+            "tq": "550",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "9.5",
+            "city": "12.4",
+            "hwy": "7.7",
+            "co2": "250",
+            "top": "200",
+            "acc": "8.9",
+            "tank": "79.9"
+          }
+        ],
+        "4.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "269",
+            "kw": "198",
+            "cc": "3954",
+            "tq": "390",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "13.5",
+            "city": "18.7",
+            "hwy": "10.5",
+            "co2": "327",
+            "top": "190",
+            "acc": "8.9",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "269",
+            "kw": "198",
+            "cc": "3954",
+            "tq": "385",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2007",
+            "comb": "13.5",
+            "city": "18.7",
+            "hwy": "10.5",
+            "co2": "327",
+            "top": "190",
+            "acc": "8.9",
+            "tank": "79.9"
+          }
+        ],
+        "5.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "314",
+            "kw": "231",
+            "cc": "5552",
+            "tq": "526",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2012",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "13.1",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "79.9"
+          }
+        ]
+      }
+    },
+    "Mk1 (2001-2005)": {
+      "manufacturingCountries": [
+        "Spain",
+        "United States",
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4641",
+        "width": "1819",
+        "height": "1750",
+        "wheelbase": "2700",
+        "weight": "1950",
+        "bootSpace": "433",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "255/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.3 V6": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "3274",
+            "tq": "266",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2005",
+            "comb": "13.9",
+            "city": "18.2",
+            "hwy": "11.5",
+            "co2": "331",
+            "top": "166",
+            "acc": "11.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "brand": "volvo",
+  "model": "960",
+  "generations": {
+    "Mk2 (1994-1997)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4870",
+        "width": "1750",
+        "height": "1440",
+        "wheelbase": "2770",
+        "weight": "1477",
+        "bootSpace": "490",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "2473",
+            "tq": "233",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "10.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "204",
+            "acc": "10",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "2473",
+            "tq": "233",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "10.5",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "210",
+            "acc": "9.7",
+            "tank": ""
+          }
+        ],
+        "3.0L": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "2922",
+            "tq": "267",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "11.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "210",
+            "acc": "9.1",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4870",
+        "width": "1750",
+        "height": "1410",
+        "wheelbase": "2770",
+        "weight": "1500",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4 TD": [
+          {
+            "engineCode": "",
+            "hp": "122",
+            "kw": "90",
+            "cc": "2383",
+            "tq": "235",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Injection Pump",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "8.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "13",
+            "tank": ""
+          }
+        ],
+        "3.0L": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "2922",
+            "tq": "267",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "11",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "210",
+            "acc": "9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

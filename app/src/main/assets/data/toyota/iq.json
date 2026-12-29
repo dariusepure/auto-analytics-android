@@ -1,0 +1,146 @@
+{
+  "brand": "toyota",
+  "model": "IQ",
+  "generations": {
+    "Mk1 (2009+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "2985",
+        "width": "1679",
+        "height": "1501",
+        "wheelbase": "1999",
+        "weight": "845",
+        "bootSpace": "31",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "175/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 VVT-i": [
+          {
+            "engineCode": "1KR-FE",
+            "hp": "68",
+            "kw": "50",
+            "cc": "998",
+            "tq": "91",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "",
+            "comb": "5.1",
+            "city": "4.4",
+            "hwy": "4",
+            "co2": "99",
+            "top": "150",
+            "acc": "14.7",
+            "tank": "32.2"
+          }
+        ],
+        "1.3 VVT-i": [
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1329",
+            "tq": "123",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "",
+            "comb": "6.4",
+            "city": "5.2",
+            "hwy": "4.5",
+            "co2": "119",
+            "top": "171",
+            "acc": "11.6",
+            "tank": "32.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1329",
+            "tq": "123",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "",
+            "comb": "6.4",
+            "city": "5.2",
+            "hwy": "4.5",
+            "co2": "120",
+            "top": "171",
+            "acc": "11.6",
+            "tank": "32.2"
+          }
+        ],
+        "1.4 D-4D": [
+          {
+            "engineCode": "1ND-TV",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1364",
+            "tq": "190",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "",
+            "comb": "4",
+            "city": "4.8",
+            "hwy": "3.5",
+            "co2": "104",
+            "top": "170",
+            "acc": "11.7",
+            "tank": "32.2"
+          }
+        ]
+      }
+    }
+  }
+}

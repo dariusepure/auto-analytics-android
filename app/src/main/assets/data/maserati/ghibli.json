@@ -1,0 +1,512 @@
+{
+  "brand": "maserati",
+  "model": "Ghibli",
+  "generations": {
+    "Mk3 (2017+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4971",
+        "width": "1946",
+        "height": "1461",
+        "wheelbase": "2997",
+        "weight": "1810",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "275/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 eBooster": [
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "1998",
+            "tq": "450",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "8.5",
+            "city": "",
+            "hwy": "",
+            "co2": "192",
+            "top": "254",
+            "acc": "5.7",
+            "tank": "79.9"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "350",
+            "kw": "257",
+            "cc": "2979",
+            "tq": "500",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "8.9",
+            "city": "12.6",
+            "hwy": "6.8",
+            "co2": "207",
+            "top": "267",
+            "acc": "5.5",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "430",
+            "kw": "316",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "9.6",
+            "city": "13.8",
+            "hwy": "7.1",
+            "co2": "223",
+            "top": "286",
+            "acc": "4.9",
+            "tank": ""
+          }
+        ],
+        "3.0d V6": [
+          {
+            "engineCode": "",
+            "hp": "250",
+            "kw": "184",
+            "cc": "2987",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "5.9",
+            "city": "7.7",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "240",
+            "acc": "6.7",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "275",
+            "kw": "202",
+            "cc": "2987",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "5.9",
+            "city": "7.7",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "70.0"
+          }
+        ],
+        "3.8 V8": [
+          {
+            "engineCode": "",
+            "hp": "580",
+            "kw": "427",
+            "cc": "3799",
+            "tq": "730",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "303",
+            "acc": "4.3",
+            "tank": ""
+          }
+        ],
+        "S 3.0L": [
+          {
+            "engineCode": "",
+            "hp": "430",
+            "kw": "316",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "11",
+            "city": "15.4",
+            "hwy": "8.4",
+            "co2": "223",
+            "top": "286",
+            "acc": "4.9",
+            "tank": ""
+          }
+        ],
+        "S Q4": [
+          {
+            "engineCode": "",
+            "hp": "430",
+            "kw": "316",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2020",
+            "comb": "11.9",
+            "city": "15",
+            "hwy": "9.7",
+            "co2": "226",
+            "top": "286",
+            "acc": "4.7",
+            "tank": "79.9"
+          }
+        ]
+      }
+    },
+    "Mk2 (2013-2017)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4971",
+        "width": "1946",
+        "height": "1461",
+        "wheelbase": "2997",
+        "weight": "1810",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "275/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "2979",
+            "tq": "500",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2017",
+            "comb": "9.6",
+            "city": "14",
+            "hwy": "7.1",
+            "co2": "223",
+            "top": "262",
+            "acc": "5.6",
+            "tank": "79.9"
+          }
+        ],
+        "3.0d V6": [
+          {
+            "engineCode": "",
+            "hp": "250",
+            "kw": "184",
+            "cc": "2987",
+            "tq": "569",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2017",
+            "comb": "6",
+            "city": "7.8",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "240",
+            "acc": "6.7",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "275",
+            "kw": "202",
+            "cc": "2987",
+            "tq": "569",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2017",
+            "comb": "6",
+            "city": "7.8",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "70.0"
+          }
+        ],
+        "S 3.0L": [
+          {
+            "engineCode": "",
+            "hp": "410",
+            "kw": "302",
+            "cc": "2979",
+            "tq": "550",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2017",
+            "comb": "10.4",
+            "city": "15",
+            "hwy": "7.7",
+            "co2": "242",
+            "top": "285",
+            "acc": "5",
+            "tank": "79.9"
+          }
+        ],
+        "S Q4": [
+          {
+            "engineCode": "",
+            "hp": "410",
+            "kw": "302",
+            "cc": "2979",
+            "tq": "550",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2017",
+            "comb": "10.5",
+            "city": "15.2",
+            "hwy": "7.8",
+            "co2": "246",
+            "top": "283",
+            "acc": "4.8",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1967-1974)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4582",
+        "width": "1788",
+        "height": "1158",
+        "wheelbase": "2550",
+        "weight": "1520",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.7 V8": [
+          {
+            "engineCode": "",
+            "hp": "330",
+            "kw": "243",
+            "cc": "4719",
+            "tq": "393",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1967",
+            "y1": "1974",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "248",
+            "acc": "7.4",
+            "tank": ""
+          }
+        ],
+        "4.9 V8": [
+          {
+            "engineCode": "",
+            "hp": "335",
+            "kw": "246",
+            "cc": "4930",
+            "tq": "480",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1967",
+            "y1": "1974",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "257",
+            "acc": "6.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

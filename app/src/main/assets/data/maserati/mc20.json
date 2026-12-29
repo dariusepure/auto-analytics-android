@@ -1,0 +1,98 @@
+{
+  "brand": "maserati",
+  "model": "MC20",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4669",
+        "width": "1966",
+        "height": "1219",
+        "wheelbase": "2700",
+        "weight": "1540",
+        "bootSpace": "150",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "630",
+            "kw": "463",
+            "cc": "2998",
+            "tq": "730",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "320",
+            "acc": "3",
+            "tank": "60.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "630",
+            "kw": "463",
+            "cc": "3000",
+            "tq": "730",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "11.6",
+            "city": "",
+            "hwy": "",
+            "co2": "262",
+            "top": "325",
+            "acc": "2.9",
+            "tank": "60.2"
+          }
+        ]
+      }
+    }
+  }
+}

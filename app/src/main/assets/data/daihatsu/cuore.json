@@ -1,0 +1,92 @@
+{
+  "brand": "daihatsu",
+  "model": "Cuore",
+  "generations": {
+    "Mk1 (2007+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3470",
+        "width": "1473",
+        "height": "1529",
+        "wheelbase": "2489",
+        "weight": "750",
+        "bootSpace": "210",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "80",
+            "diameter": "13",
+            "raw": "145/80 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.0L": [
+          {
+            "engineCode": "",
+            "hp": "69",
+            "kw": "51",
+            "cc": "998",
+            "tq": "94",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "",
+            "comb": "5.5",
+            "city": "6.6",
+            "hwy": "4.8",
+            "co2": "129",
+            "top": "150",
+            "acc": "14.1",
+            "tank": "36.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "69",
+            "kw": "51",
+            "cc": "998",
+            "tq": "94",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "",
+            "comb": "4.4",
+            "city": "5.5",
+            "hwy": "3.8",
+            "co2": "104",
+            "top": "159",
+            "acc": "11.1",
+            "tank": "36.0"
+          }
+        ]
+      }
+    }
+  }
+}

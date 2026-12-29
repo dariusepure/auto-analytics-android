@@ -1,0 +1,114 @@
+{
+  "brand": "rolls_royce",
+  "model": "Corniche",
+  "generations": {
+    "Mk2 (2000-2003)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5405",
+        "width": "1908",
+        "height": "1476",
+        "wheelbase": "3043",
+        "weight": "2735",
+        "bootSpace": "374",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "engineCode": "",
+            "hp": "325",
+            "kw": "239",
+            "cc": "6750",
+            "tq": "738",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2000",
+            "y1": "2003",
+            "comb": "19",
+            "city": "27.4",
+            "hwy": "14.2",
+            "co2": "452.2",
+            "top": "225",
+            "acc": "8.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1971-1996)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5197",
+        "width": "1836",
+        "height": "1519",
+        "wheelbase": "3061",
+        "weight": "2430",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "engineCode": "",
+            "hp": "218",
+            "kw": "160",
+            "cc": "6750",
+            "tq": "440",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1971",
+            "y1": "1996",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "10",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

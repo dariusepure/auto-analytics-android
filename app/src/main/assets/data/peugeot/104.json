@@ -1,0 +1,114 @@
+{
+  "brand": "peugeot",
+  "model": "104",
+  "generations": {
+    "Mk1 (1972+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3371",
+        "width": "1341",
+        "height": "1519",
+        "wheelbase": "2230",
+        "weight": "740",
+        "bootSpace": "156",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.0L": [
+          {
+            "engineCode": "TU9",
+            "hp": "45",
+            "kw": "33",
+            "cc": "954",
+            "tq": "63",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "",
+            "comb": "6.6",
+            "city": "6.8",
+            "hwy": "5.3",
+            "co2": "",
+            "top": "135",
+            "acc": "19.3",
+            "tank": ""
+          }
+        ],
+        "1.1L": [
+          {
+            "engineCode": "",
+            "hp": "50",
+            "kw": "36",
+            "cc": "1124",
+            "tq": "83",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "",
+            "comb": "6.5",
+            "city": "7.3",
+            "hwy": "5.2",
+            "co2": "147.6",
+            "top": "138",
+            "acc": "17",
+            "tank": ""
+          }
+        ],
+        "1.4L": [
+          {
+            "engineCode": "TU3JP",
+            "hp": "72",
+            "kw": "52",
+            "cc": "1360",
+            "tq": "105",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1972",
+            "y1": "",
+            "comb": "7.3",
+            "city": "9.2",
+            "hwy": "8",
+            "co2": "173.7",
+            "top": "158",
+            "acc": "14",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

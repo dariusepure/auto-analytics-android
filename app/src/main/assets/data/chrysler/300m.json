@@ -1,0 +1,94 @@
+{
+  "brand": "chrysler",
+  "model": "300M",
+  "generations": {
+    "Mk1 (1998-2004)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5001",
+        "width": "1892",
+        "height": "1415",
+        "wheelbase": "2870",
+        "weight": "1640",
+        "bootSpace": "530",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.7 V6": [
+          {
+            "engineCode": "",
+            "hp": "203",
+            "kw": "149",
+            "cc": "2736",
+            "tq": "255",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "10.5",
+            "city": "14.7",
+            "hwy": "8",
+            "co2": "",
+            "top": "211",
+            "acc": "10.2",
+            "tank": ""
+          }
+        ],
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "252",
+            "kw": "185",
+            "cc": "3518",
+            "tq": "340",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "11.5",
+            "city": "16.1",
+            "hwy": "8.7",
+            "co2": "",
+            "top": "230",
+            "acc": "8.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "brand": "infiniti",
+  "model": "QX4",
+  "generations": {
+    "Mk2 (2001-2003)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4651",
+        "width": "1839",
+        "height": "1796",
+        "wheelbase": "2700",
+        "weight": "1974",
+        "bootSpace": "2421",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "245/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "243",
+            "kw": "179",
+            "cc": "3507",
+            "tq": "3559",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2003",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.8",
+            "co2": "373",
+            "top": "177",
+            "acc": "9.1",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1997-2001)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4529",
+        "width": "1745",
+        "height": "1704",
+        "wheelbase": "2700",
+        "weight": "1940",
+        "bootSpace": "2407",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "245/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.3 V6": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "3294",
+            "tq": "266",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2001",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "13.8",
+            "co2": "373",
+            "top": "177",
+            "acc": "11.2",
+            "tank": "79.9"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "243",
+            "kw": "179",
+            "cc": "3498",
+            "tq": "359",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2001",
+            "comb": "",
+            "city": "15.7",
+            "hwy": "12.4",
+            "co2": "",
+            "top": "177",
+            "acc": "9.1",
+            "tank": "79.9"
+          }
+        ]
+      }
+    }
+  }
+}

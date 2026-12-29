@@ -1,0 +1,231 @@
+{
+  "brand": "seat",
+  "model": "Tarraco",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4735",
+        "width": "1839",
+        "height": "1659",
+        "wheelbase": "2789",
+        "weight": "1559",
+        "bootSpace": "759",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "215/65 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "235/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "1.4 TSI": [
+          {
+            "engineCode": "",
+            "hp": "245",
+            "kw": "180",
+            "cc": "1398",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "217",
+            "acc": "7.4",
+            "tank": ""
+          }
+        ],
+        "1.5 TSI": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "150",
+            "top": "201",
+            "acc": "9.7",
+            "tank": "57.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "150",
+            "top": "198",
+            "acc": "9.5",
+            "tank": "57.9"
+          }
+        ],
+        "2.0 TDI": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1968",
+            "tq": "340",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "198",
+            "acc": "9.8",
+            "tank": "60.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1968",
+            "tq": "400",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
+          }
+        ],
+        "2.0 TDl": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1968",
+            "tq": "340",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "203",
+            "acc": "9.8",
+            "tank": "57.9"
+          }
+        ],
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "190",
+            "kw": "140",
+            "cc": "1968",
+            "tq": "400",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "8",
+            "tank": "60.2"
+          }
+        ]
+      }
+    }
+  }
+}

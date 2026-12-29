@@ -1,0 +1,254 @@
+{
+  "brand": "mitsubishi",
+  "model": "3000 GT",
+  "generations": {
+    "Mk2 (1994-2001)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4564",
+        "width": "1839",
+        "height": "1245",
+        "wheelbase": "2469",
+        "weight": "1730",
+        "bootSpace": "311",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "286",
+            "kw": "210",
+            "cc": "2972",
+            "tq": "407",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2001",
+            "comb": "11.1",
+            "city": "14.2",
+            "hwy": "10.7",
+            "co2": "311",
+            "top": "249",
+            "acc": "5.9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4559",
+        "width": "1839",
+        "height": "1280",
+        "wheelbase": "2469",
+        "weight": "1719",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "225/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "223",
+            "kw": "164",
+            "cc": "2972",
+            "tq": "273",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1994",
+            "comb": "",
+            "city": "15",
+            "hwy": "9",
+            "co2": "",
+            "top": "256",
+            "acc": "6",
+            "tank": "75.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "224",
+            "kw": "165",
+            "cc": "2972",
+            "tq": "273",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1993",
+            "comb": "",
+            "city": "15",
+            "hwy": "9",
+            "co2": "",
+            "top": "230",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "224",
+            "kw": "165",
+            "cc": "2972",
+            "tq": "273",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1993",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9.8",
+            "co2": "281",
+            "top": "230",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "286",
+            "kw": "210",
+            "cc": "2972",
+            "tq": "407",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1993",
+            "comb": "11.1",
+            "city": "14.2",
+            "hwy": "8.5",
+            "co2": "264",
+            "top": "249",
+            "acc": "5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "300",
+            "kw": "221",
+            "cc": "2972",
+            "tq": "415",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1994",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "256",
+            "acc": "6",
+            "tank": "75.0"
+          }
+        ],
+        "SOHC 12v": [
+          {
+            "engineCode": "",
+            "hp": "162",
+            "kw": "119",
+            "cc": "2972",
+            "tq": "249",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1994",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

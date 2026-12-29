@@ -1,0 +1,60 @@
+{
+  "brand": "lexus",
+  "model": "HS",
+  "generations": {
+    "Mk1 (2009-2013)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4694",
+        "width": "1786",
+        "height": "1506",
+        "wheelbase": "2700",
+        "weight": "1660",
+        "bootSpace": "343",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "2362",
+            "tq": "187",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "2013",
+            "comb": "6.7",
+            "city": "6.7",
+            "hwy": "6.9",
+            "co2": "",
+            "top": "180",
+            "acc": "8.7",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

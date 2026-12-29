@@ -1,0 +1,93 @@
+{
+  "brand": "aston_martin",
+  "model": "Cygnet",
+  "generations": {
+    "Mk1 (2011-2013)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3000",
+        "width": "1699",
+        "height": "1501",
+        "wheelbase": "1999",
+        "weight": "988",
+        "bootSpace": "31",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "175/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.3L": [
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1329",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2013",
+            "comb": "5",
+            "city": "5.8",
+            "hwy": "4.5",
+            "co2": "116",
+            "top": "171",
+            "acc": "11.8",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1329",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2013",
+            "comb": "5.2",
+            "city": "6.1",
+            "hwy": "4.6",
+            "co2": "120",
+            "top": "171",
+            "acc": "11.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

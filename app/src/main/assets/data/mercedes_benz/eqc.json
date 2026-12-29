@@ -1,0 +1,73 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQC",
+  "generations": {
+    "Mk1 (2019+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4760",
+        "width": "1885",
+        "height": "1623",
+        "wheelbase": "2873",
+        "weight": "2425",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "235/50 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "255/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "400": [
+          {
+            "engineCode": "",
+            "hp": "407",
+            "kw": "299",
+            "cc": "",
+            "tq": "765",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "5.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "brand": "vauxhall",
+  "model": "Senator",
+  "generations": {
+    "Mk2 (1987-1993)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.5i": [
+          {
+            "engineCode": "",
+            "hp": "140",
+            "kw": "103",
+            "cc": "2490",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1993",
+            "comb": "9.8",
+            "city": "",
+            "hwy": "",
+            "co2": "233.2",
+            "top": "210",
+            "acc": "11",
+            "tank": "75.0"
+          }
+        ],
+        "2.6i": [
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "2594",
+            "tq": "220",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1993",
+            "comb": "10.2",
+            "city": "",
+            "hwy": "",
+            "co2": "242.8",
+            "top": "212",
+            "acc": "10.3",
+            "tank": "75.0"
+          }
+        ],
+        "3.0i": [
+          {
+            "engineCode": "",
+            "hp": "156",
+            "kw": "115",
+            "cc": "2948",
+            "tq": "230",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1993",
+            "comb": "10.9",
+            "city": "15.5",
+            "hwy": "7.8",
+            "co2": "259.4",
+            "top": "216",
+            "acc": "10",
+            "tank": "75.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "177",
+            "kw": "130",
+            "cc": "2969",
+            "tq": "240",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1993",
+            "comb": "10.2",
+            "city": "",
+            "hwy": "",
+            "co2": "390.2",
+            "top": "220",
+            "acc": "9",
+            "tank": "75.0"
+          }
+        ],
+        "3.0i 24V": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "2948",
+            "tq": "270",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1993",
+            "comb": "10.4",
+            "city": "",
+            "hwy": "",
+            "co2": "247",
+            "top": "235",
+            "acc": "7.8",
+            "tank": "75.0"
+          }
+        ]
+      }
+    },
+    "Mk1 (1983-1987)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.2i": [
+          {
+            "engineCode": "",
+            "hp": "116",
+            "kw": "85",
+            "cc": "2197",
+            "tq": "182",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1987",
+            "comb": "9.1",
+            "city": "",
+            "hwy": "",
+            "co2": "216.6",
+            "top": "180",
+            "acc": "12",
+            "tank": "75.0"
+          }
+        ],
+        "2.3 TD": [
+          {
+            "engineCode": "",
+            "hp": "86",
+            "kw": "63",
+            "cc": "2260",
+            "tq": "189",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1987",
+            "comb": "7.6",
+            "city": "",
+            "hwy": "",
+            "co2": "201.4",
+            "top": "167",
+            "acc": "16.5",
+            "tank": "75.0"
+          }
+        ],
+        "2.5i": [
+          {
+            "engineCode": "",
+            "hp": "140",
+            "kw": "103",
+            "cc": "2490",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1987",
+            "comb": "10.2",
+            "city": "",
+            "hwy": "",
+            "co2": "242.8",
+            "top": "198",
+            "acc": "11",
+            "tank": "75.0"
+          }
+        ],
+        "3.0i": [
+          {
+            "engineCode": "",
+            "hp": "179",
+            "kw": "132",
+            "cc": "2969",
+            "tq": "248",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1983",
+            "y1": "1987",
+            "comb": "10.6",
+            "city": "",
+            "hwy": "",
+            "co2": "252.3",
+            "top": "210",
+            "acc": "9",
+            "tank": "75.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "brand": "abarth",
+  "model": "695",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.4 T-Jet": [
+          {
+            "engineCode": "",
+            "hp": "180",
+            "kw": "132",
+            "cc": "1368",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2014",
+            "y1": "2024",
+            "comb": "6.9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "225",
+            "acc": "6.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "190",
+            "kw": "140",
+            "cc": "1368",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2014",
+            "y1": "2017",
+            "comb": "6.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "230",
+            "acc": "5.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

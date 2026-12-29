@@ -1,0 +1,198 @@
+{
+  "brand": "lincoln",
+  "model": "Aviator",
+  "generations": {
+    "Mk2 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5062",
+        "width": "2022",
+        "height": "1773",
+        "wheelbase": "3025",
+        "weight": "",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "400",
+            "kw": "294",
+            "cc": "3000",
+            "tq": "542",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "76.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "400",
+            "kw": "294",
+            "cc": "3000",
+            "tq": "542",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "76.1"
+          }
+        ],
+        "3.0 V6 PHEV": [
+          {
+            "engineCode": "",
+            "hp": "399",
+            "kw": "294",
+            "cc": "3000",
+            "tq": "563",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "68.1"
+          }
+        ]
+      }
+    },
+    "Mk1 (2003-2020)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4910",
+        "width": "1877",
+        "height": "1801",
+        "wheelbase": "2888",
+        "weight": "2193",
+        "bootSpace": "351",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "4.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "306",
+            "kw": "225",
+            "cc": "4605",
+            "tq": "407",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "",
+            "comb": "16.8",
+            "city": "19.6",
+            "hwy": "13.8",
+            "co2": "400",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "306",
+            "kw": "225",
+            "cc": "4605",
+            "tq": "407",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "",
+            "comb": "18.1",
+            "city": "21.4",
+            "hwy": "14.7",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

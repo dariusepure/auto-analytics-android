@@ -1,0 +1,152 @@
+{
+  "brand": "citroen",
+  "model": "C6",
+  "generations": {
+    "Mk1 (2005+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4910",
+        "width": "1859",
+        "height": "1461",
+        "wheelbase": "2901",
+        "weight": "1791",
+        "bootSpace": "419",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.2 HDiF": [
+          {
+            "engineCode": "DW12BTED4",
+            "hp": "170",
+            "kw": "125",
+            "cc": "2179",
+            "tq": "370",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "",
+            "comb": "6.6",
+            "city": "8.7",
+            "hwy": "5.4",
+            "co2": "175",
+            "top": "217",
+            "acc": "10.3",
+            "tank": "71.9"
+          }
+        ],
+        "2.7 HDiF": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "2720",
+            "tq": "440",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "",
+            "comb": "8.7",
+            "city": "12",
+            "hwy": "6.8",
+            "co2": "230",
+            "top": "230",
+            "acc": "9.3",
+            "tank": "71.9"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "engineCode": "ES9J4S",
+            "hp": "211",
+            "kw": "155",
+            "cc": "2946",
+            "tq": "290",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "",
+            "comb": "11.2",
+            "city": "16.3",
+            "hwy": "8.2",
+            "co2": "266",
+            "top": "230",
+            "acc": "10",
+            "tank": "71.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "241",
+            "kw": "177",
+            "cc": "2993",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "",
+            "comb": "7.4",
+            "city": "10.2",
+            "hwy": "5.8",
+            "co2": "195",
+            "top": "235",
+            "acc": "8.5",
+            "tank": "71.9"
+          }
+        ]
+      }
+    }
+  }
+}

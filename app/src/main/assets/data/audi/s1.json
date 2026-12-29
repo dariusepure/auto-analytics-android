@@ -1,0 +1,67 @@
+{
+  "brand": "audi",
+  "model": "S1",
+  "generations": {
+    "Mk1 (2014-2018)": {
+      "manufacturingCountries": [
+        "Belgium"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3957",
+        "width": "1905",
+        "height": "1417",
+        "wheelbase": "2469",
+        "weight": "1390",
+        "bootSpace": "210",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "215/40 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "231",
+            "kw": "170",
+            "cc": "1984",
+            "tq": "370",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "2018",
+            "comb": "7",
+            "city": "9.1",
+            "hwy": "5.8",
+            "co2": "162",
+            "top": "249",
+            "acc": "5.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

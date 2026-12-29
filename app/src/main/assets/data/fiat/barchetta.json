@@ -1,0 +1,114 @@
+{
+  "brand": "fiat",
+  "model": "Barchetta",
+  "generations": {
+    "Mk2 (2003-2005)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3889",
+        "width": "1641",
+        "height": "1260",
+        "wheelbase": "2281",
+        "weight": "1048",
+        "bootSpace": "164",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.8 16V": [
+          {
+            "engineCode": "",
+            "hp": "130",
+            "kw": "96",
+            "cc": "1747",
+            "tq": "96",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2005",
+            "comb": "8.4",
+            "city": "11.6",
+            "hwy": "6.5",
+            "co2": "198",
+            "top": "200",
+            "acc": "8.9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1995-2003)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3919",
+        "width": "1641",
+        "height": "1260",
+        "wheelbase": "2281",
+        "weight": "1060",
+        "bootSpace": "164",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.8 16V": [
+          {
+            "engineCode": "",
+            "hp": "130",
+            "kw": "96",
+            "cc": "1747",
+            "tq": "164",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2003",
+            "comb": "8.5",
+            "city": "11.8",
+            "hwy": "6.6",
+            "co2": "201",
+            "top": "200",
+            "acc": "8.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

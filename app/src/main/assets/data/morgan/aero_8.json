@@ -1,0 +1,238 @@
+{
+  "brand": "morgan",
+  "model": "Aero 8",
+  "generations": {
+    "Mk3 (2015+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4148",
+        "width": "1750",
+        "height": "1247",
+        "wheelbase": "",
+        "weight": "1100",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.8 V8": [
+          {
+            "engineCode": "",
+            "hp": "367",
+            "kw": "270",
+            "cc": "4799",
+            "tq": "489",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
+            "comb": "11",
+            "city": "16.4",
+            "hwy": "7.9",
+            "co2": "256",
+            "top": "249",
+            "acc": "4.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "367",
+            "kw": "270",
+            "cc": "4799",
+            "tq": "489",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
+            "comb": "12.1",
+            "city": "18.2",
+            "hwy": "8.7",
+            "co2": "282",
+            "top": "274",
+            "acc": "4.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2009)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4120",
+        "width": "1770",
+        "height": "1199",
+        "wheelbase": "2530",
+        "weight": "1145",
+        "bootSpace": "210",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "4.8 V8": [
+          {
+            "engineCode": "",
+            "hp": "368",
+            "kw": "270",
+            "cc": "4799",
+            "tq": "502",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "11.2",
+            "city": "16.6",
+            "hwy": "8.2",
+            "co2": "269",
+            "top": "274",
+            "acc": "4.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2001-2008)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4120",
+        "width": "1770",
+        "height": "1199",
+        "wheelbase": "2525",
+        "weight": "1130",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "4.4 V8": [
+          {
+            "engineCode": "",
+            "hp": "286",
+            "kw": "210",
+            "cc": "4398",
+            "tq": "440",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "12.4",
+            "city": "18.4",
+            "hwy": "8.9",
+            "co2": "264",
+            "top": "257",
+            "acc": "5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "325",
+            "kw": "239",
+            "cc": "4398",
+            "tq": "447",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2008",
+            "comb": "12.4",
+            "city": "18.5",
+            "hwy": "8.9",
+            "co2": "295",
+            "top": "257",
+            "acc": "5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

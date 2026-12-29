@@ -1,0 +1,230 @@
+{
+  "brand": "bentley",
+  "model": "Azure",
+  "generations": {
+    "Mk2 (2006-2011)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5400",
+        "width": "1900",
+        "height": "1491",
+        "wheelbase": "3117",
+        "weight": "2695",
+        "bootSpace": "309",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "255/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "engineCode": "",
+            "hp": "456",
+            "kw": "336",
+            "cc": "6761",
+            "tq": "875",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2009",
+            "comb": "19.6",
+            "city": "28.7",
+            "hwy": "14.1",
+            "co2": "",
+            "top": "270",
+            "acc": "6.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "507",
+            "kw": "373",
+            "cc": "6750",
+            "tq": "1000",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2009",
+            "comb": "19.6",
+            "city": "28.7",
+            "hwy": "14.1",
+            "co2": "",
+            "top": "288",
+            "acc": "5.4",
+            "tank": ""
+          }
+        ],
+        "6.8 V8": [
+          {
+            "engineCode": "",
+            "hp": "507",
+            "kw": "373",
+            "cc": "6761",
+            "tq": "1001",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2011",
+            "comb": "19.6",
+            "city": "28.8",
+            "hwy": "14.2",
+            "co2": "465",
+            "top": "288",
+            "acc": "5.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1995-2002)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5349",
+        "width": "1877",
+        "height": "1476",
+        "wheelbase": "3061",
+        "weight": "2610",
+        "bootSpace": "193",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "255/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "engineCode": "",
+            "hp": "390",
+            "kw": "287",
+            "cc": "6750",
+            "tq": "835",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2002",
+            "comb": "17.8",
+            "city": "25.8",
+            "hwy": "13.1",
+            "co2": "424",
+            "top": "240",
+            "acc": "6.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "408",
+            "kw": "300",
+            "cc": "6750",
+            "tq": "800",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2002",
+            "comb": "17.8",
+            "city": "25.8",
+            "hwy": "13.1",
+            "co2": "424",
+            "top": "240",
+            "acc": "6.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "426",
+            "kw": "313",
+            "cc": "6750",
+            "tq": "875",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "2002",
+            "comb": "18.7",
+            "city": "28",
+            "hwy": "13.2",
+            "co2": "444",
+            "top": "245",
+            "acc": "6.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

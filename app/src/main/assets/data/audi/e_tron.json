@@ -1,0 +1,171 @@
+{
+  "brand": "audi",
+  "model": "e-tron",
+  "generations": {
+    "Mk1 (2019+)": {
+      "manufacturingCountries": [
+        "Belgium"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4902",
+        "width": "1935",
+        "height": "1615",
+        "wheelbase": "2929",
+        "weight": "2490",
+        "bootSpace": "614",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "255/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "50": [
+          {
+            "engineCode": "",
+            "hp": "313",
+            "kw": "230",
+            "cc": "",
+            "tq": "540",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "190",
+            "acc": "7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "313",
+            "kw": "230",
+            "cc": "",
+            "tq": "540",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "190",
+            "acc": "6.8",
+            "tank": ""
+          }
+        ],
+        "55": [
+          {
+            "engineCode": "",
+            "hp": "355",
+            "kw": "261",
+            "cc": "",
+            "tq": "561",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "200",
+            "acc": "6.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "200",
+            "acc": "6.6",
+            "tank": ""
+          }
+        ],
+        "S 370": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "4.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

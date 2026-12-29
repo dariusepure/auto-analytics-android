@@ -1,0 +1,94 @@
+{
+  "brand": "dacia",
+  "model": "1325 Liberta",
+  "generations": {
+    "Mk1 (1990-1996)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4150",
+        "width": "1636",
+        "height": "1430",
+        "wheelbase": "2441",
+        "weight": "935",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "165/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "engineCode": "",
+            "hp": "62",
+            "kw": "46",
+            "cc": "1397",
+            "tq": "100",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1996",
+            "comb": "8.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "145",
+            "acc": "17.5",
+            "tank": ""
+          }
+        ],
+        "1.6L": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1579",
+            "tq": "120",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "1996",
+            "comb": "9.3",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "13",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

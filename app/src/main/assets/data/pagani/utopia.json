@@ -1,0 +1,73 @@
+{
+  "brand": "pagani",
+  "model": "Utopia",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "1280",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "265/35 R21"
+          },
+          {
+            "width": "325",
+            "aspectRatio": "30",
+            "diameter": "22",
+            "raw": "325/30 R22"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "engineCode": "",
+            "hp": "864",
+            "kw": "636",
+            "cc": "5980",
+            "tq": "1100",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "AMT",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

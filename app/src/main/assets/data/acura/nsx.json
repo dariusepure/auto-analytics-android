@@ -1,0 +1,237 @@
+{
+  "brand": "acura",
+  "model": "NSX",
+  "generations": {
+    "Mk3 (2016+)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4470",
+        "width": "2217",
+        "height": "1214",
+        "wheelbase": "2629",
+        "weight": "1725",
+        "bootSpace": "125",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "245/35 R19"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "507",
+            "kw": "373",
+            "cc": "3493",
+            "tq": "550",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "11.2",
+            "city": "11.8",
+            "hwy": "10.7",
+            "co2": "",
+            "top": "307",
+            "acc": "3.6",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2001-2005)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4425",
+        "width": "1811",
+        "height": "1171",
+        "wheelbase": "2530",
+        "weight": "1390",
+        "bootSpace": "142",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "40",
+            "diameter": "16",
+            "raw": "215/40 R16"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "16",
+            "raw": "215/45 R16"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "245/40 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "252",
+            "kw": "185",
+            "cc": "2977",
+            "tq": "285",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2005",
+            "comb": "12.3",
+            "city": "18.4",
+            "hwy": "8.8",
+            "co2": "287",
+            "top": "260",
+            "acc": "7.5",
+            "tank": ""
+          }
+        ],
+        "3.2 V6": [
+          {
+            "engineCode": "",
+            "hp": "290",
+            "kw": "213",
+            "cc": "3179",
+            "tq": "304",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2005",
+            "comb": "12.4",
+            "city": "18",
+            "hwy": "9.1",
+            "co2": "291",
+            "top": "270",
+            "acc": "5.7",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1991-2001)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4404",
+        "width": "1811",
+        "height": "1171",
+        "wheelbase": "2530",
+        "weight": "1365",
+        "bootSpace": "142",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "225/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "270",
+            "kw": "201",
+            "cc": "2977",
+            "tq": "285",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "2001",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "10.7",
+            "co2": "311",
+            "top": "270",
+            "acc": "5.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

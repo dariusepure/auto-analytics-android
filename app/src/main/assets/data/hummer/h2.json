@@ -1,0 +1,85 @@
+{
+  "brand": "hummer",
+  "model": "H2",
+  "generations": {
+    "Mk1 (2002-2009)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5169",
+        "width": "2062",
+        "height": "1994",
+        "wheelbase": "3119",
+        "weight": "2903",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "322",
+            "kw": "237",
+            "cc": "5967",
+            "tq": "488",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2009",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "105",
+            "acc": "20.2",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "329",
+            "kw": "242",
+            "cc": "5967",
+            "tq": "495",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2009",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "brand": "porsche",
+  "model": "Carrera GT",
+  "generations": {
+    "Mk1 (2004+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4613",
+        "width": "1920",
+        "height": "1161",
+        "wheelbase": "2731",
+        "weight": "1380",
+        "bootSpace": "76",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "335/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "5.7 V10": [
+          {
+            "engineCode": "",
+            "hp": "612",
+            "kw": "450",
+            "cc": "5733",
+            "tq": "590",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
+            "comb": "17.8",
+            "city": "28",
+            "hwy": "11.7",
+            "co2": "429",
+            "top": "330",
+            "acc": "3.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

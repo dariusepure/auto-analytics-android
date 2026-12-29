@@ -1,0 +1,87 @@
+{
+  "brand": "mazda",
+  "model": "CX-80",
+  "generations": {
+    "Mk1 (2024+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4996",
+        "width": "1890",
+        "height": "1709",
+        "wheelbase": "3119",
+        "weight": "2165",
+        "bootSpace": "258",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5 E-SKYACTIV PHEV": [
+          {
+            "engineCode": "",
+            "hp": "191",
+            "kw": "141",
+            "cc": "2488",
+            "tq": "261",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "195",
+            "acc": "6.8",
+            "tank": ""
+          }
+        ],
+        "3.3 E-SKYACTIV": [
+          {
+            "engineCode": "",
+            "hp": "254",
+            "kw": "187",
+            "cc": "3283",
+            "tq": "550",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "219",
+            "acc": "8.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

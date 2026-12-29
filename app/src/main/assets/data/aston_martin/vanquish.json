@@ -1,0 +1,271 @@
+{
+  "brand": "aston_martin",
+  "model": "Vanquish",
+  "generations": {
+    "Mk3 (2025+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "5.2 V12": [
+          {
+            "engineCode": "",
+            "hp": "835",
+            "kw": "614",
+            "cc": "5200",
+            "tq": "1000",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2012-2018)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4729",
+        "width": "2068",
+        "height": "1295",
+        "wheelbase": "2741",
+        "weight": "1739",
+        "bootSpace": "368",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "5.9 V12": [
+          {
+            "engineCode": "",
+            "hp": "573",
+            "kw": "421",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2018",
+            "comb": "12",
+            "city": "17.8",
+            "hwy": "8.5",
+            "co2": "335",
+            "top": "295",
+            "acc": "4.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "588",
+            "kw": "433",
+            "cc": "5935",
+            "tq": "630",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2018",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "295",
+            "acc": "3.5",
+            "tank": ""
+          }
+        ],
+        "6.0 V12": [
+          {
+            "engineCode": "",
+            "hp": "572",
+            "kw": "421",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2018",
+            "comb": "14.4",
+            "city": "21.4",
+            "hwy": "10.2",
+            "co2": "335",
+            "top": "295",
+            "acc": "4.1",
+            "tank": "78.0"
+          }
+        ]
+      }
+    },
+    "Mk1 (2001-2007)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4666",
+        "width": "1923",
+        "height": "1318",
+        "wheelbase": "2690",
+        "weight": "1875",
+        "bootSpace": "241",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "255/40 R19"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "285/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "5.9 V12": [
+          {
+            "engineCode": "",
+            "hp": "457",
+            "kw": "336",
+            "cc": "5935",
+            "tq": "556",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "2006",
+            "comb": "16.7",
+            "city": "",
+            "hwy": "",
+            "co2": "397",
+            "top": "306",
+            "acc": "4.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "530",
+            "kw": "388",
+            "cc": "5935",
+            "tq": "578",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2007",
+            "comb": "21",
+            "city": "28.3",
+            "hwy": "19",
+            "co2": "448",
+            "top": "321",
+            "acc": "4.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

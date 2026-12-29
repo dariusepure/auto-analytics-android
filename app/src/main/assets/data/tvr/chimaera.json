@@ -1,0 +1,181 @@
+{
+  "brand": "tvr",
+  "model": "Chimaera",
+  "generations": {
+    "Mk1 (1992-2001)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4016",
+        "width": "1720",
+        "height": "1214",
+        "wheelbase": "2286",
+        "weight": "1060",
+        "bootSpace": "309",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "225/55 R15"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "16",
+            "raw": "245/45 R16"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 HC": [
+          {
+            "engineCode": "",
+            "hp": "279",
+            "kw": "205",
+            "cc": "3950",
+            "tq": "414",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2001",
+            "comb": "15",
+            "city": "19",
+            "hwy": "11",
+            "co2": "357",
+            "top": "254",
+            "acc": "4.7",
+            "tank": "57.2"
+          }
+        ],
+        "4.0L": [
+          {
+            "engineCode": "",
+            "hp": "243",
+            "kw": "179",
+            "cc": "3950",
+            "tq": "366",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2001",
+            "comb": "12",
+            "city": "",
+            "hwy": "",
+            "co2": "285.6",
+            "top": "245",
+            "acc": "5.2",
+            "tank": "57.2"
+          }
+        ],
+        "430 V8": [
+          {
+            "engineCode": "",
+            "hp": "284",
+            "kw": "209",
+            "cc": "4250",
+            "tq": "414",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2001",
+            "comb": "15",
+            "city": "19",
+            "hwy": "11",
+            "co2": "357",
+            "top": "254",
+            "acc": "4.6",
+            "tank": "57.2"
+          }
+        ],
+        "450 V8": [
+          {
+            "engineCode": "",
+            "hp": "289",
+            "kw": "213",
+            "cc": "4546",
+            "tq": "420",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2001",
+            "comb": "14",
+            "city": "18",
+            "hwy": "10",
+            "co2": "333.2",
+            "top": "261",
+            "acc": "4.7",
+            "tank": "57.2"
+          }
+        ],
+        "500 V8": [
+          {
+            "engineCode": "",
+            "hp": "345",
+            "kw": "254",
+            "cc": "4988",
+            "tq": "434",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2001",
+            "comb": "15",
+            "city": "19",
+            "hwy": "11",
+            "co2": "357",
+            "top": "282",
+            "acc": "4.1",
+            "tank": "57.2"
+          }
+        ]
+      }
+    }
+  }
+}

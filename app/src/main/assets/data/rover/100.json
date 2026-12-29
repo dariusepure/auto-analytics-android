@@ -1,0 +1,112 @@
+{
+  "brand": "rover",
+  "model": "100",
+  "generations": {
+    "Mk1 (1994-2000)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "111": [
+          {
+            "engineCode": "",
+            "hp": "60",
+            "kw": "44",
+            "cc": "1398",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "114 1.4L": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1396",
+            "tq": "117",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "6.6",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "12.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "12",
+            "kw": "9",
+            "cc": "1396",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

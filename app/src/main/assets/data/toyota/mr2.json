@@ -1,0 +1,333 @@
+{
+  "brand": "toyota",
+  "model": "MR2",
+  "generations": {
+    "Mk3 (2000-2005)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3899",
+        "width": "1699",
+        "height": "1240",
+        "wheelbase": "2451",
+        "weight": "965",
+        "bootSpace": "91",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "15",
+            "raw": "205/50 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "16",
+            "raw": "215/45 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 VVT-i": [
+          {
+            "engineCode": "",
+            "hp": "138",
+            "kw": "102",
+            "cc": "1794",
+            "tq": "170",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2005",
+            "comb": "7.4",
+            "city": "10.1",
+            "hwy": "5.9",
+            "co2": "178",
+            "top": "210",
+            "acc": "8",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "140",
+            "kw": "103",
+            "cc": "1794",
+            "tq": "170",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2000",
+            "y1": "2002",
+            "comb": "7.4",
+            "city": "10.1",
+            "hwy": "5.9",
+            "co2": "176.1",
+            "top": "210",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1990-2000)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4181",
+        "width": "1699",
+        "height": "1240",
+        "wheelbase": "2400",
+        "weight": "1206",
+        "bootSpace": "218",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "156",
+            "kw": "115",
+            "cc": "1998",
+            "tq": "186",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "7.8",
+            "city": "10.3",
+            "hwy": "6",
+            "co2": "",
+            "top": "220",
+            "acc": "7.9",
+            "tank": "54.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "156",
+            "kw": "115",
+            "cc": "1998",
+            "tq": "186",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "8",
+            "city": "",
+            "hwy": "",
+            "co2": "190.4",
+            "top": "220",
+            "acc": "7.8",
+            "tank": "54.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "175",
+            "kw": "129",
+            "cc": "1998",
+            "tq": "186",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "9.1",
+            "city": "12.8",
+            "hwy": "7",
+            "co2": "217",
+            "top": "225",
+            "acc": "7.5",
+            "tank": "54.1"
+          }
+        ],
+        "2.2i 16V": [
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "2166",
+            "tq": "196",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "9.5",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "54.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "2166",
+            "tq": "196",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "54.1"
+          }
+        ]
+      }
+    },
+    "Mk1 (1985-1990)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3919",
+        "width": "1661",
+        "height": "1250",
+        "wheelbase": "2319",
+        "weight": "1034",
+        "bootSpace": "142",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "engineCode": "",
+            "hp": "116",
+            "kw": "85",
+            "cc": "1587",
+            "tq": "138",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1985",
+            "y1": "1990",
+            "comb": "7.5",
+            "city": "",
+            "hwy": "",
+            "co2": "173.4",
+            "top": "190",
+            "acc": "9",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "124",
+            "kw": "91",
+            "cc": "1587",
+            "tq": "142",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1985",
+            "y1": "1990",
+            "comb": "7.3",
+            "city": "",
+            "hwy": "",
+            "co2": "178.5",
+            "top": "200",
+            "acc": "8.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

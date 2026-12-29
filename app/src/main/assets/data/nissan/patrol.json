@@ -1,0 +1,729 @@
+{
+  "brand": "nissan",
+  "model": "Patrol",
+  "generations": {
+    "Mk6 (2025+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "425",
+            "kw": "313",
+            "cc": "3500",
+            "tq": "700",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "316",
+            "kw": "232",
+            "cc": "3800",
+            "tq": "386",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk5 (2015-2025)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5141",
+        "width": "1994",
+        "height": "1941",
+        "wheelbase": "3076",
+        "weight": "2610",
+        "bootSpace": "549",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "18",
+            "raw": "265/70 R18"
+          }
+        ]
+      },
+      "engines": {
+        "5.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "321",
+            "kw": "236",
+            "cc": "5552",
+            "tq": "527",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
+            "comb": "19",
+            "city": "23.5",
+            "hwy": "15",
+            "co2": "",
+            "top": "216",
+            "acc": "7.9",
+            "tank": "140.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "321",
+            "kw": "236",
+            "cc": "5552",
+            "tq": "527",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
+            "comb": "23.1",
+            "city": "28",
+            "hwy": "18",
+            "co2": "",
+            "top": "220",
+            "acc": "7",
+            "tank": "140.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "405",
+            "kw": "298",
+            "cc": "5552",
+            "tq": "560",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
+            "comb": "14.5",
+            "city": "19.9",
+            "hwy": "1",
+            "co2": "",
+            "top": "209",
+            "acc": "6.6",
+            "tank": "140.1"
+          }
+        ]
+      }
+    },
+    "Mk4 (2010-2014)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5141",
+        "width": "1941",
+        "height": "1994",
+        "wheelbase": "3076",
+        "weight": "2600",
+        "bootSpace": "549",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "18",
+            "raw": "265/70 R18"
+          }
+        ]
+      },
+      "engines": {
+        "5.6 V8": [
+          {
+            "engineCode": "",
+            "hp": "321",
+            "kw": "236",
+            "cc": "5552",
+            "tq": "527",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "2014",
+            "comb": "19",
+            "city": "24",
+            "hwy": "15",
+            "co2": "",
+            "top": "220",
+            "acc": "7.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "321",
+            "kw": "236",
+            "cc": "5552",
+            "tq": "527",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "2014",
+            "comb": "19.9",
+            "city": "27",
+            "hwy": "18",
+            "co2": "",
+            "top": "225",
+            "acc": "7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "405",
+            "kw": "298",
+            "cc": "5552",
+            "tq": "560",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "2014",
+            "comb": "14.5",
+            "city": "20.6",
+            "hwy": "11",
+            "co2": "",
+            "top": "386",
+            "acc": "6.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (2004-2010)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5044",
+        "width": "1839",
+        "height": "1839",
+        "wheelbase": "2969",
+        "weight": "2350",
+        "bootSpace": "668",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "80",
+            "diameter": "16",
+            "raw": "235/80 R16"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "265/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 Di": [
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "2953",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "10.8",
+            "city": "13.9",
+            "hwy": "9.1",
+            "co2": "",
+            "top": "159",
+            "acc": "16.3",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "2953",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "10.8",
+            "city": "14.3",
+            "hwy": "8.8",
+            "co2": "288",
+            "top": "159",
+            "acc": "15.2",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "2953",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
+            "comb": "10.8",
+            "city": "14.3",
+            "hwy": "8.8",
+            "co2": "288",
+            "top": "160",
+            "acc": "14.8",
+            "tank": ""
+          }
+        ],
+        "4.2d": [
+          {
+            "engineCode": "",
+            "hp": "145",
+            "kw": "107",
+            "cc": "4169",
+            "tq": "331",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "146",
+            "acc": "14",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "145",
+            "kw": "107",
+            "cc": "4169",
+            "tq": "331",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "",
+            "city": "19.9",
+            "hwy": "11",
+            "co2": "",
+            "top": "150",
+            "acc": "",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "4169",
+            "tq": "330",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "145",
+            "acc": "",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "4169",
+            "tq": "330",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "150",
+            "acc": "14",
+            "tank": "95.0"
+          }
+        ],
+        "4.8L": [
+          {
+            "engineCode": "",
+            "hp": "245",
+            "kw": "180",
+            "cc": "4759",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2010",
+            "comb": "18.2",
+            "city": "25",
+            "hwy": "14.3",
+            "co2": "",
+            "top": "190",
+            "acc": "10.8",
+            "tank": "95.0"
+          }
+        ]
+      }
+    },
+    "Mk2 (1998-2004)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4961",
+        "width": "1839",
+        "height": "1859",
+        "wheelbase": "2969",
+        "weight": "2175",
+        "bootSpace": "303",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "80",
+            "diameter": "16",
+            "raw": "235/80 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.8 TD": [
+          {
+            "engineCode": "",
+            "hp": "129",
+            "kw": "95",
+            "cc": "2825",
+            "tq": "252",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "11.2",
+            "city": "14.5",
+            "hwy": "9.5",
+            "co2": "310",
+            "top": "155",
+            "acc": "18.4",
+            "tank": "95.0"
+          }
+        ],
+        "3.0 Di": [
+          {
+            "engineCode": "",
+            "hp": "158",
+            "kw": "116",
+            "cc": "2953",
+            "tq": "354",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "10.8",
+            "city": "14.3",
+            "hwy": "8.8",
+            "co2": "288",
+            "top": "160",
+            "acc": "15.4",
+            "tank": "95.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "158",
+            "kw": "116",
+            "cc": "2953",
+            "tq": "354",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2004",
+            "comb": "10.8",
+            "city": "14.3",
+            "hwy": "8.8",
+            "co2": "288",
+            "top": "160",
+            "acc": "15",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1988-1998)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4249",
+        "width": "1801",
+        "height": "1801",
+        "wheelbase": "2400",
+        "weight": "1920",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "80",
+            "diameter": "16",
+            "raw": "215/80 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.8 TD": [
+          {
+            "engineCode": "",
+            "hp": "116",
+            "kw": "85",
+            "cc": "2826",
+            "tq": "235",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "",
+            "comb": "11.6",
+            "city": "",
+            "hwy": "",
+            "co2": "276",
+            "top": "145",
+            "acc": "16.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

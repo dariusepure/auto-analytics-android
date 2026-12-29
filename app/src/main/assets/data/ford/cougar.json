@@ -1,0 +1,87 @@
+{
+  "brand": "ford",
+  "model": "Cougar",
+  "generations": {
+    "Mk1 (1998-2001)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4699",
+        "width": "1770",
+        "height": "1321",
+        "wheelbase": "2700",
+        "weight": "1291",
+        "bootSpace": "348",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0i": [
+          {
+            "engineCode": "",
+            "hp": "130",
+            "kw": "96",
+            "cc": "1998",
+            "tq": "176",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "8.3",
+            "city": "11.7",
+            "hwy": "6.3",
+            "co2": "196",
+            "top": "209",
+            "acc": "10.3",
+            "tank": ""
+          }
+        ],
+        "2.5i": [
+          {
+            "engineCode": "",
+            "hp": "170",
+            "kw": "125",
+            "cc": "2544",
+            "tq": "220",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "2001",
+            "comb": "9.5",
+            "city": "13.4",
+            "hwy": "7.3",
+            "co2": "227",
+            "top": "225",
+            "acc": "8.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

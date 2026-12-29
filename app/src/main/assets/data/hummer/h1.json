@@ -1,0 +1,85 @@
+{
+  "brand": "hummer",
+  "model": "H1",
+  "generations": {
+    "Mk1 (1992-2006)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4686",
+        "width": "2197",
+        "height": "1905",
+        "wheelbase": "3302",
+        "weight": "2977",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "2",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.5 V8": [
+          {
+            "engineCode": "",
+            "hp": "197",
+            "kw": "145",
+            "cc": "6489",
+            "tq": "583",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2006",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "134",
+            "acc": "20.2",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "207",
+            "kw": "152",
+            "cc": "6489",
+            "tq": "597",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "2006",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "105",
+            "acc": "20.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

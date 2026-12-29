@@ -1,0 +1,60 @@
+{
+  "brand": "mclaren",
+  "model": "750S",
+  "generations": {
+    "Mk1 (2024+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4569",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "1389",
+        "bootSpace": "360",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "750",
+            "kw": "552",
+            "cc": "4000",
+            "tq": "800",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "12.2",
+            "city": "",
+            "hwy": "",
+            "co2": "276",
+            "top": "332",
+            "acc": "2.8",
+            "tank": "71.9"
+          }
+        ]
+      }
+    }
+  }
+}

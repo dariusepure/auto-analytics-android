@@ -1,0 +1,146 @@
+{
+  "brand": "renault",
+  "model": "Fuego",
+  "generations": {
+    "Mk1 (1980-1985)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4361",
+        "width": "1689",
+        "height": "1321",
+        "wheelbase": "2441",
+        "weight": "934",
+        "bootSpace": "337",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "185/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "engineCode": "",
+            "hp": "64",
+            "kw": "47",
+            "cc": "1397",
+            "tq": "101",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1980",
+            "y1": "1985",
+            "comb": "7",
+            "city": "",
+            "hwy": "",
+            "co2": "166.6",
+            "top": "160",
+            "acc": "15",
+            "tank": "57.2"
+          }
+        ],
+        "1.7L": [
+          {
+            "engineCode": "",
+            "hp": "73",
+            "kw": "54",
+            "cc": "1647",
+            "tq": "128",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1980",
+            "y1": "1985",
+            "comb": "6.7",
+            "city": "",
+            "hwy": "",
+            "co2": "159.5",
+            "top": "163",
+            "acc": "15",
+            "tank": "57.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "97",
+            "kw": "71",
+            "cc": "1647",
+            "tq": "130",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1980",
+            "y1": "1985",
+            "comb": "8.3",
+            "city": "",
+            "hwy": "",
+            "co2": "197.5",
+            "top": "180",
+            "acc": "12.1",
+            "tank": "57.2"
+          }
+        ],
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "110",
+            "kw": "81",
+            "cc": "1995",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1980",
+            "y1": "1985",
+            "comb": "8.2",
+            "city": "",
+            "hwy": "",
+            "co2": "195.2",
+            "top": "192",
+            "acc": "11",
+            "tank": "57.2"
+          }
+        ]
+      }
+    }
+  }
+}

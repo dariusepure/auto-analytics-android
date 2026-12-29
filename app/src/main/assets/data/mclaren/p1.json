@@ -1,0 +1,73 @@
+{
+  "brand": "mclaren",
+  "model": "P1",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4587",
+        "width": "1946",
+        "height": "1189",
+        "wheelbase": "2670",
+        "weight": "1395",
+        "bootSpace": "119",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "245/35 R19"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "315/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V8": [
+          {
+            "engineCode": "",
+            "hp": "737",
+            "kw": "542",
+            "cc": "3799",
+            "tq": "720",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
+            "comb": "",
+            "city": "14.7",
+            "hwy": "11.2",
+            "co2": "200",
+            "top": "349",
+            "acc": "2.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

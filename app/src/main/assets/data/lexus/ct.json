@@ -1,0 +1,188 @@
+{
+  "brand": "lexus",
+  "model": "CT",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "1385",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "200h": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "3.8",
+            "city": "3.8",
+            "hwy": "3.8",
+            "co2": "88",
+            "top": "180",
+            "acc": "10.3",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2011-2017)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4321",
+        "width": "1765",
+        "height": "1455",
+        "wheelbase": "2601",
+        "weight": "1385",
+        "bootSpace": "275",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 e-CVT": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "2017",
+            "comb": "3.8",
+            "city": "3.8",
+            "hwy": "3.8",
+            "co2": "88",
+            "top": "182",
+            "acc": "10.1",
+            "tank": "45.0"
+          }
+        ],
+        "200h e-CVT": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2014",
+            "comb": "3.8",
+            "city": "3.7",
+            "hwy": "3.7",
+            "co2": "87",
+            "top": "182",
+            "acc": "10.3",
+            "tank": ""
+          }
+        ],
+        "200h F": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2014",
+            "comb": "4.1",
+            "city": "4.1",
+            "hwy": "4",
+            "co2": "94",
+            "top": "182",
+            "acc": "10.3",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

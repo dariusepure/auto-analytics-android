@@ -1,0 +1,156 @@
+{
+  "brand": "byd",
+  "model": "ATTO 2",
+  "generations": {
+    "Mk1 (2025+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {},
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "45.12 KWh": [
+          {
+            "engineCode": "",
+            "hp": "177",
+            "kw": "130",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ],
+        "51.1 KWh": [
+          {
+            "engineCode": "",
+            "hp": "177",
+            "kw": "130",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ],
+        "64.8 KWh": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "7.9",
+            "tank": ""
+          }
+        ],
+        "DM-i 1.5L": [
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1498",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "5.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "7.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "98",
+            "kw": "72",
+            "cc": "1498",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "5.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "9.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

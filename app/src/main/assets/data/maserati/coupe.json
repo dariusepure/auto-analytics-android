@@ -1,0 +1,123 @@
+{
+  "brand": "maserati",
+  "model": "Coupe",
+  "generations": {
+    "Mk1 (2002-2004)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4524",
+        "width": "1821",
+        "height": "1306",
+        "wheelbase": "2659",
+        "weight": "1570",
+        "bootSpace": "218",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "265/35 R18"
+          }
+        ]
+      },
+      "engines": {
+        "4.2 V8": [
+          {
+            "engineCode": "",
+            "hp": "390",
+            "kw": "287",
+            "cc": "4244",
+            "tq": "451",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2004",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "430",
+            "top": "285",
+            "acc": "5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "390",
+            "kw": "287",
+            "cc": "4244",
+            "tq": "451",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2004",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "430",
+            "top": "285",
+            "acc": "4.9",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "400",
+            "kw": "294",
+            "cc": "4244",
+            "tq": "452",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "2004",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "430",
+            "top": "290",
+            "acc": "4.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

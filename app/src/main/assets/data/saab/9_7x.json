@@ -1,0 +1,177 @@
+{
+  "brand": "saab",
+  "model": "9-7X",
+  "generations": {
+    "Mk1 (2005-2009)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4907",
+        "width": "1915",
+        "height": "1740",
+        "wheelbase": "2870",
+        "weight": "1900",
+        "bootSpace": "1127",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "255/55 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "255/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.2L": [
+          {
+            "engineCode": "",
+            "hp": "290",
+            "kw": "213",
+            "cc": "4160",
+            "tq": "373",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "11.8",
+            "co2": "398",
+            "top": "190",
+            "acc": "8.9",
+            "tank": "82.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "290",
+            "kw": "213",
+            "cc": "4195",
+            "tq": "376",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2008",
+            "comb": "13.5",
+            "city": "15.7",
+            "hwy": "10.8",
+            "co2": "398",
+            "top": "188",
+            "acc": "8.9",
+            "tank": ""
+          }
+        ],
+        "5.3 V8": [
+          {
+            "engineCode": "",
+            "hp": "300",
+            "kw": "223",
+            "cc": "5328",
+            "tq": "447",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2008",
+            "comb": "14.1",
+            "city": "16.4",
+            "hwy": "11.4",
+            "co2": "363",
+            "top": "190",
+            "acc": "7.8",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "305",
+            "kw": "224",
+            "cc": "5328",
+            "tq": "435",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "15.5",
+            "city": "20.6",
+            "hwy": "12.5",
+            "co2": "363",
+            "top": "190",
+            "acc": "7.8",
+            "tank": "82.9"
+          }
+        ],
+        "6.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "390",
+            "kw": "287",
+            "cc": "5967",
+            "tq": "542",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "16.8",
+            "city": "19.6",
+            "hwy": "14.7",
+            "co2": "",
+            "top": "200",
+            "acc": "6",
+            "tank": "82.9"
+          }
+        ]
+      }
+    }
+  }
+}

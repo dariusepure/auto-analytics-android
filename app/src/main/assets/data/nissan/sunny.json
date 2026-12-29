@@ -1,0 +1,271 @@
+{
+  "brand": "nissan",
+  "model": "Sunny",
+  "generations": {
+    "Mk2 (2010+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4425",
+        "width": "1694",
+        "height": "1506",
+        "wheelbase": "2601",
+        "weight": "998",
+        "bootSpace": "490",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 dCi": [
+          {
+            "engineCode": "K9K",
+            "hp": "86",
+            "kw": "63",
+            "cc": "1461",
+            "tq": "201",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "1.5L": [
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1498",
+            "tq": "134",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "99",
+            "kw": "73",
+            "cc": "1498",
+            "tq": "134",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1993-1996)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3980",
+        "width": "1669",
+        "height": "1400",
+        "wheelbase": "2431",
+        "weight": "1030",
+        "bootSpace": "280",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "13",
+            "raw": "175/65 R13"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.4 16V": [
+          {
+            "engineCode": "",
+            "hp": "87",
+            "kw": "64",
+            "cc": "1392",
+            "tq": "116",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "1995",
+            "comb": "6.3",
+            "city": "",
+            "hwy": "",
+            "co2": "150",
+            "top": "171",
+            "acc": "12.5",
+            "tank": "50.0"
+          }
+        ],
+        "1.6 16V": [
+          {
+            "engineCode": "",
+            "hp": "102",
+            "kw": "75",
+            "cc": "1597",
+            "tq": "136",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "1995",
+            "comb": "6.8",
+            "city": "",
+            "hwy": "",
+            "co2": "162",
+            "top": "180",
+            "acc": "10.7",
+            "tank": "50.0"
+          }
+        ],
+        "2.0d": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1974",
+            "tq": "132",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "1995",
+            "comb": "5.9",
+            "city": "6.9",
+            "hwy": "4.5",
+            "co2": "156",
+            "top": "159",
+            "acc": "16.1",
+            "tank": "50.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "78",
+            "kw": "57",
+            "cc": "1974",
+            "tq": "132",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "1995",
+            "comb": "5.9",
+            "city": "6.9",
+            "hwy": "4.5",
+            "co2": "156",
+            "top": "159",
+            "acc": "16.1",
+            "tank": "50.0"
+          }
+        ]
+      }
+    }
+  }
+}

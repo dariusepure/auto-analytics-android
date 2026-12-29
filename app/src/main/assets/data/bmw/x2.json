@@ -1,0 +1,127 @@
+{
+  "brand": "bmw",
+  "model": "X2",
+  "generations": {
+    "U10 (2023+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4554",
+        "width": "1844",
+        "height": "1575",
+        "wheelbase": "1692",
+        "weight": "1770",
+        "bootSpace": "561",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "225/55 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "245/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "M35i": [
+          {
+            "engineCode": "",
+            "hp": "300",
+            "kw": "221",
+            "cc": "1998",
+            "tq": "400",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "8",
+            "city": "",
+            "hwy": "",
+            "co2": "181",
+            "top": "249",
+            "acc": "5.4",
+            "tank": "54.1"
+          }
+        ],
+        "sDrive18d": [
+          {
+            "engineCode": "B47D20",
+            "hp": "150",
+            "kw": "110",
+            "cc": "1995",
+            "tq": "360",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "5.5",
+            "city": "",
+            "hwy": "",
+            "co2": "145",
+            "top": "209",
+            "acc": "8.9",
+            "tank": "45.0"
+          }
+        ],
+        "sDrive20i": [
+          {
+            "engineCode": "",
+            "hp": "156",
+            "kw": "115",
+            "cc": "1499",
+            "tq": "240",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "6.5",
+            "city": "",
+            "hwy": "",
+            "co2": "148",
+            "top": "212",
+            "acc": "8.3",
+            "tank": "45.0"
+          }
+        ]
+      }
+    }
+  }
+}

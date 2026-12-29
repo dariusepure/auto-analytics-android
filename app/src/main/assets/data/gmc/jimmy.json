@@ -1,0 +1,92 @@
+{
+  "brand": "gmc",
+  "model": "Jimmy",
+  "generations": {
+    "Mk1 (1997-2001)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4503",
+        "width": "1722",
+        "height": "1648",
+        "wheelbase": "2532",
+        "weight": "1678",
+        "bootSpace": "1877",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "235/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "4.3 V6": [
+          {
+            "engineCode": "",
+            "hp": "194",
+            "kw": "142",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2001",
+            "comb": "14.3",
+            "city": "19.9",
+            "hwy": "11.2",
+            "co2": "341",
+            "top": "160",
+            "acc": "10.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "194",
+            "kw": "142",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2001",
+            "comb": "13.7",
+            "city": "19.1",
+            "hwy": "10.5",
+            "co2": "325",
+            "top": "180",
+            "acc": "10.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

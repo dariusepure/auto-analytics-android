@@ -1,0 +1,570 @@
+{
+  "brand": "lotus",
+  "model": "Elise",
+  "generations": {
+    "Mk4 (2016+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3825",
+        "width": "1720",
+        "height": "1118",
+        "wheelbase": "",
+        "weight": "917",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "195/50 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "engineCode": "",
+            "hp": "250",
+            "kw": "184",
+            "cc": "1796",
+            "tq": "250",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "7.5",
+            "city": "10.1",
+            "hwy": "6",
+            "co2": "175",
+            "top": "248",
+            "acc": "4.3",
+            "tank": "48.1"
+          }
+        ]
+      }
+    },
+    "Mk3 (2008-2016)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3785",
+        "width": "1717",
+        "height": "1115",
+        "wheelbase": "2299",
+        "weight": "870",
+        "bootSpace": "112",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "175/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 S": [
+          {
+            "engineCode": "",
+            "hp": "134",
+            "kw": "100",
+            "cc": "1598",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "6.3",
+            "city": "8.3",
+            "hwy": "5",
+            "co2": "149",
+            "top": "204",
+            "acc": "6.5",
+            "tank": ""
+          }
+        ],
+        "1.8 R": [
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "1796",
+            "tq": "180",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "8.2",
+            "city": "11.6",
+            "hwy": "6.2",
+            "co2": "196",
+            "top": "241",
+            "acc": "5.4",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "1796",
+            "tq": "180",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "",
+            "comb": "8.2",
+            "city": "11.6",
+            "hwy": "6.2",
+            "co2": "196",
+            "top": "222",
+            "acc": "5.4",
+            "tank": "40.1"
+          }
+        ],
+        "1.8 S": [
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1794",
+            "tq": "172",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "",
+            "comb": "7.6",
+            "city": "10.6",
+            "hwy": "5.8",
+            "co2": "179",
+            "top": "208",
+            "acc": "6.1",
+            "tank": "40.1"
+          }
+        ],
+        "1.8 SC": [
+          {
+            "engineCode": "",
+            "hp": "217",
+            "kw": "160",
+            "cc": "1796",
+            "tq": "212",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
+            "comb": "8.5",
+            "city": "11.8",
+            "hwy": "6.4",
+            "co2": "202",
+            "top": "233",
+            "acc": "4.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "218",
+            "kw": "160",
+            "cc": "1796",
+            "tq": "212",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "",
+            "comb": "8.5",
+            "city": "11.8",
+            "hwy": "6.4",
+            "co2": "199",
+            "top": "233",
+            "acc": "4.6",
+            "tank": "40.1"
+          }
+        ],
+        "1.8L": [
+          {
+            "engineCode": "",
+            "hp": "121",
+            "kw": "89",
+            "cc": "1796",
+            "tq": "168",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "",
+            "comb": "7.4",
+            "city": "9.7",
+            "hwy": "6.1",
+            "co2": "170",
+            "top": "200",
+            "acc": "5.7",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (2001-2008)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3780",
+        "width": "1720",
+        "height": "1140",
+        "wheelbase": "2301",
+        "weight": "710",
+        "bootSpace": "116",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "engineCode": "",
+            "hp": "120",
+            "kw": "88",
+            "cc": "1796",
+            "tq": "165",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "7.3",
+            "city": "9.4",
+            "hwy": "6.1",
+            "co2": "170",
+            "top": "200",
+            "acc": "5.9",
+            "tank": "37.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "122",
+            "kw": "90",
+            "cc": "1796",
+            "tq": "168",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "7.4",
+            "city": "9.7",
+            "hwy": "6.1",
+            "co2": "170",
+            "top": "200",
+            "acc": "5.7",
+            "tank": "37.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1796",
+            "tq": "172",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "8.3",
+            "city": "11.3",
+            "hwy": "6.5",
+            "co2": "196",
+            "top": "205",
+            "acc": "6.4",
+            "tank": "37.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "160",
+            "kw": "118",
+            "cc": "1796",
+            "tq": "175",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "6.9",
+            "city": "9.4",
+            "hwy": "5.4",
+            "co2": "164",
+            "top": "212",
+            "acc": "5.1",
+            "tank": "37.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "1796",
+            "tq": "181",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2001",
+            "y1": "",
+            "comb": "6.9",
+            "city": "9.4",
+            "hwy": "5.4",
+            "co2": "164",
+            "top": "241",
+            "acc": "5.2",
+            "tank": "37.9"
+          }
+        ]
+      }
+    },
+    "Mk1 (1997-2001)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3731",
+        "width": "1699",
+        "height": "1199",
+        "wheelbase": "2301",
+        "weight": "699",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "16",
+            "raw": "225/45 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "engineCode": "",
+            "hp": "120",
+            "kw": "88",
+            "cc": "1796",
+            "tq": "165",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "170",
+            "top": "202",
+            "acc": "5.9",
+            "tank": "36.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "145",
+            "kw": "107",
+            "cc": "1796",
+            "tq": "174",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "",
+            "comb": "7.3",
+            "city": "9.9",
+            "hwy": "5.9",
+            "co2": "174",
+            "top": "213",
+            "acc": "5.4",
+            "tank": "36.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "179",
+            "kw": "132",
+            "cc": "1796",
+            "tq": "171",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "203",
+            "acc": "4.6",
+            "tank": "36.0"
+          }
+        ]
+      }
+    }
+  }
+}

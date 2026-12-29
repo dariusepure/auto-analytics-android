@@ -1,0 +1,254 @@
+{
+  "brand": "ford",
+  "model": "Maverick",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan",
+        "Mexico"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5072",
+        "width": "1979",
+        "height": "1745",
+        "wheelbase": "3076",
+        "weight": "1692",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 EcoBoost": [
+          {
+            "engineCode": "",
+            "hp": "250",
+            "kw": "184",
+            "cc": "1999",
+            "tq": "376",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "62.5"
+          }
+        ],
+        "2.5 FHEV": [
+          {
+            "engineCode": "",
+            "hp": "162",
+            "kw": "119",
+            "cc": "2490",
+            "tq": "210",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "52.2"
+          }
+        ]
+      }
+    },
+    "Mk1 (1993-2022)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan",
+        "Mexico"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4661",
+        "width": "1760",
+        "height": "1849",
+        "wheelbase": "2649",
+        "weight": "1720",
+        "bootSpace": "113",
+        "numberOfSeats": "",
+        "numberOfDoors": "5",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.4i": [
+          {
+            "engineCode": "",
+            "hp": "116",
+            "kw": "85",
+            "cc": "2389",
+            "tq": "191",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "",
+            "comb": "11.9",
+            "city": "15.2",
+            "hwy": "10.1",
+            "co2": "283",
+            "top": "160",
+            "acc": "13.7",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "118",
+            "kw": "87",
+            "cc": "2389",
+            "tq": "191",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "",
+            "comb": "12.3",
+            "city": "15.8",
+            "hwy": "10.3",
+            "co2": "293",
+            "top": "160",
+            "acc": "14.3",
+            "tank": "79.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "124",
+            "kw": "91",
+            "cc": "2389",
+            "tq": "197",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "",
+            "comb": "11.4",
+            "city": "13",
+            "hwy": "9",
+            "co2": "271",
+            "top": "160",
+            "acc": "14",
+            "tank": "71.9"
+          }
+        ],
+        "2.7 TD": [
+          {
+            "engineCode": "",
+            "hp": "101",
+            "kw": "74",
+            "cc": "2663",
+            "tq": "221",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "",
+            "comb": "10.1",
+            "city": "",
+            "hwy": "",
+            "co2": "268",
+            "top": "145",
+            "acc": "19.9",
+            "tank": "71.9"
+          },
+          {
+            "engineCode": "",
+            "hp": "125",
+            "kw": "92",
+            "cc": "2664",
+            "tq": "278",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "",
+            "comb": "10.5",
+            "city": "12.5",
+            "hwy": "9.3",
+            "co2": "262",
+            "top": "155",
+            "acc": "16.7",
+            "tank": "79.9"
+          }
+        ]
+      }
+    }
+  }
+}

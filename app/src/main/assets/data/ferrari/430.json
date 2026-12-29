@@ -1,0 +1,60 @@
+{
+  "brand": "ferrari",
+  "model": "430",
+  "generations": {
+    "Mk1 (2007-2009)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4511",
+        "width": "1923",
+        "height": "1214",
+        "wheelbase": "2601",
+        "weight": "1350",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.3 V8": [
+          {
+            "engineCode": "",
+            "hp": "510",
+            "kw": "375",
+            "cc": "4308",
+            "tq": "470",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2009",
+            "comb": "15.7",
+            "city": "23.5",
+            "hwy": "11",
+            "co2": "360",
+            "top": "320",
+            "acc": "3.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

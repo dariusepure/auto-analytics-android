@@ -1,0 +1,206 @@
+{
+  "brand": "ford",
+  "model": "B-Max",
+  "generations": {
+    "Mk1 (2012+)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4059",
+        "width": "1549",
+        "height": "1600",
+        "wheelbase": "2489",
+        "weight": "1279",
+        "bootSpace": "317",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "195/60 R15"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "195/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 EcoBoost": [
+          {
+            "engineCode": "",
+            "hp": "101",
+            "kw": "74",
+            "cc": "999",
+            "tq": "169",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "4.9",
+            "city": "6",
+            "hwy": "4.3",
+            "co2": "112",
+            "top": "175",
+            "acc": "13.2",
+            "tank": "48.1"
+          },
+          {
+            "engineCode": "",
+            "hp": "120",
+            "kw": "88",
+            "cc": "999",
+            "tq": "201",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "4.9",
+            "city": "6",
+            "hwy": "4.3",
+            "co2": "112",
+            "top": "188",
+            "acc": "11.2",
+            "tank": "48.1"
+          }
+        ],
+        "1.4 Duratec": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1388",
+            "tq": "127",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "6",
+            "city": "7.8",
+            "hwy": "4.9",
+            "co2": "139",
+            "top": "171",
+            "acc": "13.8",
+            "tank": "48.1"
+          }
+        ],
+        "1.5 Duratorq TDCi": [
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1498",
+            "tq": "190",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "4.1",
+            "city": "4.8",
+            "hwy": "3.8",
+            "co2": "109",
+            "top": "158",
+            "acc": "16.5",
+            "tank": "48.1"
+          }
+        ],
+        "1.6 Duratec Ti-VCT": [
+          {
+            "engineCode": "",
+            "hp": "105",
+            "kw": "77",
+            "cc": "1388",
+            "tq": "150",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "6.4",
+            "city": "8.7",
+            "hwy": "5.1",
+            "co2": "149",
+            "top": "180",
+            "acc": "12.1",
+            "tank": "48.1"
+          }
+        ],
+        "1.6 Duratorq TDCi": [
+          {
+            "engineCode": "",
+            "hp": "97",
+            "kw": "71",
+            "cc": "1560",
+            "tq": "216",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
+            "comb": "4",
+            "city": "4.7",
+            "hwy": "3.6",
+            "co2": "104",
+            "top": "172",
+            "acc": "13.9",
+            "tank": "48.1"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "brand": "triumph",
+  "model": "TR6",
+  "generations": {
+    "Mk1 (1968-1976)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.5 PI": [
+          {
+            "engineCode": "",
+            "hp": "125",
+            "kw": "93",
+            "cc": "2498",
+            "tq": "197",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1973",
+            "y1": "1976",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "185",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "150",
+            "kw": "110",
+            "cc": "2498",
+            "tq": "197",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1968",
+            "y1": "1972",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "192",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

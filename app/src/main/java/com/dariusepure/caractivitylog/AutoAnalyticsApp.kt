@@ -43,6 +43,7 @@ class AutoAnalyticsApp : Application(), Configuration.Provider {
         AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(savedLanguage))
 
         CoroutineScope(Dispatchers.IO).launch {
+            com.dariusepure.caractivitylog.features.add_edit_car.CarEngines.clearCache(applicationContext)
             NotificationHelper.createNotificationChannel(applicationContext)
             scheduleExpiryChecks()
             scheduleCarSync()

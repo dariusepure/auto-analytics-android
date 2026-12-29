@@ -1,0 +1,264 @@
+{
+  "brand": "subaru",
+  "model": "BRZ",
+  "generations": {
+    "Mk3 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4265",
+        "width": "1775",
+        "height": "1311",
+        "wheelbase": "2576",
+        "weight": "1288",
+        "bootSpace": "195",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "engineCode": "",
+            "hp": "231",
+            "kw": "170",
+            "cc": "2487",
+            "tq": "249",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "8.7",
+            "city": "9.8",
+            "hwy": "7.1",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "50.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "231",
+            "kw": "170",
+            "cc": "2387",
+            "tq": "249",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "50.0"
+          }
+        ]
+      }
+    },
+    "Mk2 (2016-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4234",
+        "width": "1775",
+        "height": "1285",
+        "wheelbase": "2570",
+        "weight": "1286",
+        "bootSpace": "195",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2021",
+            "comb": "8.7",
+            "city": "9.8",
+            "hwy": "7.1",
+            "co2": "",
+            "top": "209",
+            "acc": "8.2",
+            "tank": "50.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "212",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2021",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "co2": "180",
+            "top": "225",
+            "acc": "7.6",
+            "tank": "50.0"
+          }
+        ]
+      }
+    },
+    "Mk1 (2012-2016)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4239",
+        "width": "1775",
+        "height": "1300",
+        "wheelbase": "2570",
+        "weight": "1253",
+        "bootSpace": "244",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2016",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "164",
+            "top": "209",
+            "acc": "8.2",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2016",
+            "comb": "7.8",
+            "city": "10.4",
+            "hwy": "6.4",
+            "co2": "181",
+            "top": "225",
+            "acc": "7.6",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

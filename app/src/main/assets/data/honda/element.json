@@ -1,0 +1,92 @@
+{
+  "brand": "honda",
+  "model": "Element",
+  "generations": {
+    "Mk1 (2003-2011)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4229",
+        "width": "1816",
+        "height": "1765",
+        "wheelbase": "2576",
+        "weight": "1520",
+        "bootSpace": "2093",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "215/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.4 i-VTEC": [
+          {
+            "engineCode": "",
+            "hp": "154",
+            "kw": "113",
+            "cc": "2354",
+            "tq": "218",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2011",
+            "comb": "",
+            "city": "10.2",
+            "hwy": "9",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "166",
+            "kw": "124",
+            "cc": "2354",
+            "tq": "218",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2011",
+            "comb": "",
+            "city": "10.2",
+            "hwy": "9",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

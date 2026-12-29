@@ -1,0 +1,138 @@
+{
+  "brand": "daewoo",
+  "model": "Cielo",
+  "generations": {
+    "Mk1 (1994-1997)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.5 CNG": [
+          {
+            "engineCode": "",
+            "hp": "71",
+            "kw": "52",
+            "cc": "1498",
+            "tq": "110",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "145",
+            "acc": "13",
+            "tank": ""
+          }
+        ],
+        "1.5L": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1498",
+            "tq": "137",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "7.7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "171",
+            "acc": "14.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1498",
+            "tq": "124",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "6.3",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "163",
+            "acc": "12.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1498",
+            "tq": "137",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "1997",
+            "comb": "6.5",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "170",
+            "acc": "12.2",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

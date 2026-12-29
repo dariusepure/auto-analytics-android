@@ -1,0 +1,139 @@
+{
+  "brand": "daihatsu",
+  "model": "Rocky",
+  "generations": {
+    "Mk1 (1988-1994)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3790",
+        "width": "1580",
+        "height": "1829",
+        "wheelbase": "2200",
+        "weight": "1438",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "88",
+            "kw": "65",
+            "cc": "1998",
+            "tq": "157",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1994",
+            "comb": "13.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "130",
+            "acc": "26.4",
+            "tank": "60.2"
+          }
+        ],
+        "2.8 D": [
+          {
+            "engineCode": "",
+            "hp": "73",
+            "kw": "54",
+            "cc": "2765",
+            "tq": "170",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1994",
+            "comb": "10.8",
+            "city": "",
+            "hwy": "",
+            "co2": "286",
+            "top": "120",
+            "acc": "25.7",
+            "tank": "60.2"
+          }
+        ],
+        "2.8 Turbo": [
+          {
+            "engineCode": "",
+            "hp": "91",
+            "kw": "67",
+            "cc": "2765",
+            "tq": "223",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1994",
+            "comb": "10.5",
+            "city": "",
+            "hwy": "",
+            "co2": "278",
+            "top": "135",
+            "acc": "18.1",
+            "tank": "60.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "102",
+            "kw": "75",
+            "cc": "2765",
+            "tq": "234",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Injection Pump",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1994",
+            "comb": "10.5",
+            "city": "",
+            "hwy": "",
+            "co2": "278",
+            "top": "135",
+            "acc": "18.1",
+            "tank": "60.2"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "brand": "infiniti",
+  "model": "I",
+  "generations": {
+    "Mk1 (1999-2004)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "227",
+            "kw": "167",
+            "cc": "2988",
+            "tq": "295",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "2004",
+            "comb": "10",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "8.3",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "227",
+            "kw": "167",
+            "cc": "2988",
+            "tq": "295",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "2004",
+            "comb": "10",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "8.3",
+            "tank": ""
+          }
+        ],
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "258",
+            "kw": "190",
+            "cc": "3490",
+            "tq": "330",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "2004",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "209",
+            "acc": "8.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1995-1999)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "2988",
+            "tq": "278",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "1999",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "204",
+            "acc": "7.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "192",
+            "kw": "141",
+            "cc": "2988",
+            "tq": "278",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "1999",
+            "comb": "11.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "204",
+            "acc": "7.7",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

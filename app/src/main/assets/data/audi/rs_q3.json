@@ -1,0 +1,124 @@
+{
+  "brand": "audi",
+  "model": "RS Q3",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "Hungary",
+        "Spain"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4409",
+        "width": "1839",
+        "height": "1580",
+        "wheelbase": "5603",
+        "weight": "1630",
+        "bootSpace": "357",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "310",
+            "kw": "228",
+            "cc": "2480",
+            "tq": "420",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
+            "comb": "8.8",
+            "city": "12.2",
+            "hwy": "6.9",
+            "co2": "206",
+            "top": "249",
+            "acc": "5.5",
+            "tank": ""
+          },
+          {
+            "engineCode": "CEPA",
+            "hp": "340",
+            "kw": "250",
+            "cc": "2480",
+            "tq": "450",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "8.4",
+            "city": "11.6",
+            "hwy": "6.6",
+            "co2": "198",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "64.0"
+          },
+          {
+            "engineCode": "CZGB",
+            "hp": "367",
+            "kw": "270",
+            "cc": "2480",
+            "tq": "465",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "8.6",
+            "city": "11.8",
+            "hwy": "6.8",
+            "co2": "203",
+            "top": "270",
+            "acc": "4.4",
+            "tank": "64.0"
+          }
+        ]
+      }
+    }
+  }
+}

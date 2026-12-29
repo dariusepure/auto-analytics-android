@@ -1,0 +1,216 @@
+{
+  "brand": "audi",
+  "model": "RS7",
+  "generations": {
+    "Mk3 (2023+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5009",
+        "width": "1951",
+        "height": "1425",
+        "wheelbase": "2931",
+        "weight": "2065",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "275/35 R21"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "600",
+            "kw": "441",
+            "cc": "3996",
+            "tq": "800",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2023",
+            "y1": "",
+            "comb": "11.4",
+            "city": "16.1",
+            "hwy": "8.7",
+            "co2": "261",
+            "top": "249",
+            "acc": "3.6",
+            "tank": "73.1"
+          }
+        ],
+        "Performance 4.0L": [
+          {
+            "engineCode": "",
+            "hp": "630",
+            "kw": "463",
+            "cc": "3996",
+            "tq": "850",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2023",
+            "y1": "",
+            "comb": "11.4",
+            "city": "16.1",
+            "hwy": "8.7",
+            "co2": "261",
+            "top": "280",
+            "acc": "3.4",
+            "tank": "73.1"
+          }
+        ]
+      }
+    },
+    "Mk2 (2019-2023)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5009",
+        "width": "1951",
+        "height": "1425",
+        "wheelbase": "2931",
+        "weight": "2065",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "275/35 R21"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8 TFSI": [
+          {
+            "engineCode": "",
+            "hp": "600",
+            "kw": "441",
+            "cc": "3996",
+            "tq": "800",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "11.6",
+            "city": "16.3",
+            "hwy": "8.9",
+            "co2": "265",
+            "top": "249",
+            "acc": "3.6",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2013-2019)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "5011",
+        "width": "1910",
+        "height": "1420",
+        "wheelbase": "2916",
+        "weight": "1995",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "275/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "engineCode": "",
+            "hp": "560",
+            "kw": "412",
+            "cc": "3993",
+            "tq": "700",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "2019",
+            "comb": "9.8",
+            "city": "13.9",
+            "hwy": "7.5",
+            "co2": "229",
+            "top": "280",
+            "acc": "3.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

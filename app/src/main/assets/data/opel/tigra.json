@@ -1,0 +1,279 @@
+{
+  "brand": "opel",
+  "model": "Tigra",
+  "generations": {
+    "Mk2 (2005-2009)": {
+      "manufacturingCountries": [
+        "Spain",
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3919",
+        "width": "1679",
+        "height": "1359",
+        "wheelbase": "2489",
+        "weight": "1235",
+        "bootSpace": "278",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "185/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.3 CDTI": [
+          {
+            "engineCode": "",
+            "hp": "69",
+            "kw": "51",
+            "cc": "1248",
+            "tq": "170",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2009",
+            "comb": "4.6",
+            "city": "5.8",
+            "hwy": "3.9",
+            "co2": "121.9",
+            "top": "167",
+            "acc": "15.5",
+            "tank": "45.0"
+          }
+        ],
+        "1.4 16V": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1364",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2009",
+            "comb": "6",
+            "city": "8",
+            "hwy": "4.9",
+            "co2": "",
+            "top": "179",
+            "acc": "13.4",
+            "tank": "45.0"
+          },
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1364",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2009",
+            "comb": "6.1",
+            "city": "8.1",
+            "hwy": "5",
+            "co2": "146",
+            "top": "180",
+            "acc": "12.4",
+            "tank": "45.0"
+          }
+        ],
+        "1.8 16V": [
+          {
+            "engineCode": "Z18XE",
+            "hp": "125",
+            "kw": "92",
+            "cc": "1796",
+            "tq": "165",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2009",
+            "comb": "7.7",
+            "city": "10.9",
+            "hwy": "5.8",
+            "co2": "185",
+            "top": "204",
+            "acc": "9.4",
+            "tank": "45.0"
+          }
+        ]
+      }
+    },
+    "Mk1 (1994-2000)": {
+      "manufacturingCountries": [
+        "Spain",
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3919",
+        "width": "1600",
+        "height": "1341",
+        "wheelbase": "2431",
+        "weight": "955",
+        "bootSpace": "215",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.4 16V": [
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1389",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "",
+            "city": "11.4",
+            "hwy": "6.4",
+            "co2": "",
+            "top": "182",
+            "acc": "14",
+            "tank": "46.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1389",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "7.3",
+            "city": "10.5",
+            "hwy": "5.5",
+            "co2": "174",
+            "top": "190",
+            "acc": "11.5",
+            "tank": "46.2"
+          }
+        ],
+        "1.6i 16V": [
+          {
+            "engineCode": "",
+            "hp": "106",
+            "kw": "78",
+            "cc": "1598",
+            "tq": "148",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "7.7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "46.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "106",
+            "kw": "78",
+            "cc": "1598",
+            "tq": "148",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
+            "y0": "1994",
+            "y1": "2000",
+            "comb": "7.7",
+            "city": "10.9",
+            "hwy": "5.9",
+            "co2": "181",
+            "top": "203",
+            "acc": "10.5",
+            "tank": "46.2"
+          }
+        ]
+      }
+    }
+  }
+}

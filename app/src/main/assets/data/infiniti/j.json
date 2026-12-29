@@ -1,0 +1,60 @@
+{
+  "brand": "infiniti",
+  "model": "J",
+  "generations": {
+    "Mk1 (1993-1997)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "engineCode": "",
+            "hp": "213",
+            "kw": "157",
+            "cc": "2960",
+            "tq": "262",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
+            "y0": "1993",
+            "y1": "1997",
+            "comb": "13.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "204",
+            "acc": "8.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

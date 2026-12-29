@@ -1,0 +1,453 @@
+{
+  "brand": "honda",
+  "model": "Legend",
+  "generations": {
+    "Mk5 (2014+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4981",
+        "width": "1890",
+        "height": "1466",
+        "wheelbase": "2850",
+        "weight": "1956",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "310",
+            "kw": "228",
+            "cc": "3471",
+            "tq": "314",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
+            "comb": "7.8",
+            "city": "8.4",
+            "hwy": "7.4",
+            "co2": "",
+            "top": "249",
+            "acc": "5.2",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk4 (2009-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4986",
+        "width": "1844",
+        "height": "1455",
+        "wheelbase": "2799",
+        "weight": "1854",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.7 V6": [
+          {
+            "engineCode": "",
+            "hp": "295",
+            "kw": "217",
+            "cc": "3664",
+            "tq": "371",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "2012",
+            "comb": "11.6",
+            "city": "16.3",
+            "hwy": "8.9",
+            "co2": "269",
+            "top": "249",
+            "acc": "7.1",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (2004-2008)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4917",
+        "width": "1847",
+        "height": "1453",
+        "wheelbase": "2799",
+        "weight": "1807",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Saloon"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "235/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "engineCode": "",
+            "hp": "295",
+            "kw": "217",
+            "cc": "3471",
+            "tq": "353",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "2008",
+            "comb": "12",
+            "city": "17.2",
+            "hwy": "8.9",
+            "co2": "282",
+            "top": "250",
+            "acc": "7.3",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1996-2005)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4981",
+        "width": "1811",
+        "height": "1430",
+        "wheelbase": "2901",
+        "weight": "1725",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Saloon"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5i V6": [
+          {
+            "engineCode": "",
+            "hp": "205",
+            "kw": "151",
+            "cc": "3474",
+            "tq": "297",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "2005",
+            "comb": "12.2",
+            "city": "17",
+            "hwy": "9.4",
+            "co2": "290",
+            "top": "215",
+            "acc": "9.1",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1987-1996)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4811",
+        "width": "1740",
+        "height": "1389",
+        "wheelbase": "2761",
+        "weight": "1590",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Saloon"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "205/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.5i V6": [
+          {
+            "engineCode": "",
+            "hp": "173",
+            "kw": "127",
+            "cc": "2493",
+            "tq": "219",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1991",
+            "comb": "9.5",
+            "city": "",
+            "hwy": "",
+            "co2": "226",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "173",
+            "kw": "127",
+            "cc": "2493",
+            "tq": "219",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1991",
+            "comb": "9.5",
+            "city": "",
+            "hwy": "",
+            "co2": "226",
+            "top": "210",
+            "acc": "8",
+            "tank": ""
+          }
+        ],
+        "2.7i": [
+          {
+            "engineCode": "",
+            "hp": "169",
+            "kw": "124",
+            "cc": "2675",
+            "tq": "225",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1988",
+            "y1": "1991",
+            "comb": "10.1",
+            "city": "",
+            "hwy": "",
+            "co2": "240",
+            "top": "213",
+            "acc": "8.8",
+            "tank": ""
+          }
+        ],
+        "2.7i V6": [
+          {
+            "engineCode": "",
+            "hp": "169",
+            "kw": "124",
+            "cc": "2675",
+            "tq": "225",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1991",
+            "comb": "10.1",
+            "city": "",
+            "hwy": "",
+            "co2": "240",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "169",
+            "kw": "124",
+            "cc": "2675",
+            "tq": "225",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1987",
+            "y1": "1991",
+            "comb": "10.1",
+            "city": "",
+            "hwy": "",
+            "co2": "240",
+            "top": "205",
+            "acc": "8.8",
+            "tank": ""
+          }
+        ],
+        "3.2i V6": [
+          {
+            "engineCode": "",
+            "hp": "205",
+            "kw": "151",
+            "cc": "3206",
+            "tq": "293",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1996",
+            "comb": "10.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "223",
+            "acc": "8.1",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "205",
+            "kw": "151",
+            "cc": "3206",
+            "tq": "293",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1996",
+            "comb": "10.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "223",
+            "acc": "8.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

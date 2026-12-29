@@ -1,0 +1,60 @@
+{
+  "brand": "koenigsegg",
+  "model": "Gemera",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4976",
+        "width": "1989",
+        "height": "1295",
+        "wheelbase": "3000",
+        "weight": "1715",
+        "bootSpace": "201",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "2000",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "401",
+            "acc": "1.9",
+            "tank": "75.0"
+          }
+        ]
+      }
+    }
+  }
+}

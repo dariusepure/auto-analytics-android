@@ -1,0 +1,73 @@
+{
+  "brand": "ferrari",
+  "model": "FF",
+  "generations": {
+    "Mk1 (2011-2016)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4907",
+        "width": "1953",
+        "height": "1379",
+        "wheelbase": "2990",
+        "weight": "1880",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "295/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.3 V12": [
+          {
+            "engineCode": "",
+            "hp": "660",
+            "kw": "485",
+            "cc": "6262",
+            "tq": "683",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "2016",
+            "comb": "15.4",
+            "city": "21.4",
+            "hwy": "14.7",
+            "co2": "360",
+            "top": "335",
+            "acc": "3.7",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

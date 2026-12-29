@@ -1,0 +1,87 @@
+{
+  "brand": "caterham",
+  "model": "Seven",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "490",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "0.66": [
+          {
+            "engineCode": "",
+            "hp": "81",
+            "kw": "60",
+            "cc": "660",
+            "tq": "107",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
+            "comb": "4.9",
+            "city": "",
+            "hwy": "",
+            "co2": "114",
+            "top": "161",
+            "acc": "6.7",
+            "tank": ""
+          }
+        ],
+        "R 2.0": [
+          {
+            "engineCode": "",
+            "hp": "314",
+            "kw": "231",
+            "cc": "1998",
+            "tq": "297",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "249",
+            "acc": "2.9",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

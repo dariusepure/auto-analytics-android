@@ -1,0 +1,218 @@
+{
+  "brand": "fiat",
+  "model": "600",
+  "generations": {
+    "Mk3 (2005-2007)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3338",
+        "width": "1509",
+        "height": "1420",
+        "wheelbase": "2200",
+        "weight": "735",
+        "bootSpace": "170",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "engineCode": "187A1000",
+            "hp": "54",
+            "kw": "40",
+            "cc": "1108",
+            "tq": "88",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "2007",
+            "comb": "6",
+            "city": "8.3",
+            "hwy": "4.7",
+            "co2": "143",
+            "top": "150",
+            "acc": "14.5",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1964-1969)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3294",
+        "width": "1379",
+        "height": "1405",
+        "wheelbase": "1999",
+        "weight": "605",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "0.8L": [
+          {
+            "engineCode": "",
+            "hp": "25",
+            "kw": "18",
+            "cc": "767",
+            "tq": "46",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1964",
+            "y1": "1969",
+            "comb": "5.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "109",
+            "acc": "40",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1955-1965)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3536",
+        "width": "1450",
+        "height": "1580",
+        "wheelbase": "1999",
+        "weight": "740",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "0.6L": [
+          {
+            "engineCode": "",
+            "hp": "19",
+            "kw": "14",
+            "cc": "633",
+            "tq": "39",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1955",
+            "y1": "1960",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "90",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "20",
+            "kw": "15",
+            "cc": "633",
+            "tq": "40",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1955",
+            "y1": "1960",
+            "comb": "7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "95",
+            "acc": "",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "21",
+            "kw": "15",
+            "cc": "633",
+            "tq": "39",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1955",
+            "y1": "1969",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "97",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

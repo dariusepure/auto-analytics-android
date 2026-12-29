@@ -1,0 +1,191 @@
+{
+  "brand": "pagani",
+  "model": "Zonda",
+  "generations": {
+    "Mk1 (2002+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "3495",
+        "width": "2055",
+        "height": "1151",
+        "wheelbase": "2731",
+        "weight": "1210",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "345/35 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "345/30 R19"
+          },
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "335/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "7.3 V12": [
+          {
+            "engineCode": "",
+            "hp": "555",
+            "kw": "408",
+            "cc": "7291",
+            "tq": "750",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2006",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "3.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "602",
+            "kw": "443",
+            "cc": "7291",
+            "tq": "760",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2005",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "344",
+            "acc": "3.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "650",
+            "kw": "478",
+            "cc": "7291",
+            "tq": "780",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "2009",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "344",
+            "acc": "3.6",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "678",
+            "kw": "499",
+            "cc": "7291",
+            "tq": "780",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "2010",
+            "comb": "16",
+            "city": "19.9",
+            "hwy": "10",
+            "co2": "",
+            "top": "349",
+            "acc": "3.4",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "678",
+            "kw": "499",
+            "cc": "7291",
+            "tq": "780",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2009",
+            "comb": "16",
+            "city": "19.9",
+            "hwy": "10",
+            "co2": "",
+            "top": "349",
+            "acc": "3.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

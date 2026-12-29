@@ -1,0 +1,67 @@
+{
+  "brand": "acura",
+  "model": "EL",
+  "generations": {
+    "Mk1 (1997-2000)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4481",
+        "width": "1704",
+        "height": "1394",
+        "wheelbase": "2619",
+        "weight": "1145",
+        "bootSpace": "374",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 16V": [
+          {
+            "engineCode": "",
+            "hp": "107",
+            "kw": "79",
+            "cc": "1590",
+            "tq": "139",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2000",
+            "comb": "",
+            "city": "7.1",
+            "hwy": "6.2",
+            "co2": "",
+            "top": "175",
+            "acc": "9.4",
+            "tank": "45.0"
+          }
+        ]
+      }
+    }
+  }
+}

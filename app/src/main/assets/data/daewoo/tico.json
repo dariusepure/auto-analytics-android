@@ -1,0 +1,69 @@
+{
+  "brand": "daewoo",
+  "model": "Tico",
+  "generations": {
+    "Mk1 (1991-2001)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Romania",
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "3340",
+        "width": "1400",
+        "height": "1394",
+        "wheelbase": "2334",
+        "weight": "680",
+        "bootSpace": "1042",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "155",
+            "aspectRatio": "70",
+            "diameter": "12",
+            "raw": "155/70 R12"
+          }
+        ]
+      },
+      "engines": {
+        "0.8L": [
+          {
+            "engineCode": "",
+            "hp": "41",
+            "kw": "30",
+            "cc": "796",
+            "tq": "59",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "2001",
+            "comb": "6.2",
+            "city": "6.9",
+            "hwy": "5.5",
+            "co2": "148",
+            "top": "143",
+            "acc": "17.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

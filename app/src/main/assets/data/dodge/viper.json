@@ -1,0 +1,374 @@
+{
+  "brand": "dodge",
+  "model": "Viper",
+  "generations": {
+    "Mk4 (2007-2010)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4460",
+        "width": "1910",
+        "height": "1209",
+        "wheelbase": "2510",
+        "weight": "1560",
+        "bootSpace": "241",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "275/35 R18"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "345/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "8.4 V10": [
+          {
+            "engineCode": "",
+            "hp": "608",
+            "kw": "447",
+            "cc": "8382",
+            "tq": "759",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2010",
+            "comb": "",
+            "city": "19.6",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "325",
+            "acc": "3.9",
+            "tank": ""
+          }
+        ],
+        "8.4L": [
+          {
+            "engineCode": "",
+            "hp": "608",
+            "kw": "447",
+            "cc": "8382",
+            "tq": "759",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "2010",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk3 (2003-2007)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4460",
+        "width": "1910",
+        "height": "1209",
+        "wheelbase": "2510",
+        "weight": "1536",
+        "bootSpace": "193",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "275/35 R18"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "345/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "8.3 V10": [
+          {
+            "engineCode": "",
+            "hp": "506",
+            "kw": "372",
+            "cc": "8285",
+            "tq": "712",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2007",
+            "comb": "19.4",
+            "city": "34.6",
+            "hwy": "13.2",
+            "co2": "",
+            "top": "314",
+            "acc": "3.9",
+            "tank": ""
+          }
+        ],
+        "8.3L": [
+          {
+            "engineCode": "",
+            "hp": "506",
+            "kw": "372",
+            "cc": "8285",
+            "tq": "712",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
+            "y0": "2003",
+            "y1": "2007",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "4",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk2 (1996-2002)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4488",
+        "width": "1923",
+        "height": "1194",
+        "wheelbase": "2443",
+        "weight": "1562",
+        "bootSpace": "258",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "275/35 R18"
+          },
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "18",
+            "raw": "335/30 R18"
+          }
+        ]
+      },
+      "engines": {
+        "8": [
+          {
+            "engineCode": "",
+            "hp": "455",
+            "kw": "335",
+            "cc": "7990",
+            "tq": "664",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1996",
+            "y1": "2002",
+            "comb": "",
+            "city": "21.4",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "290",
+            "acc": "4.5",
+            "tank": ""
+          }
+        ],
+        "8.0 V10": [
+          {
+            "engineCode": "",
+            "hp": "460",
+            "kw": "338",
+            "cc": "7990",
+            "tq": "678",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "290",
+            "acc": "4.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "466",
+            "kw": "343",
+            "cc": "7990",
+            "tq": "678",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "290",
+            "acc": "4.7",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1990-1996)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4475",
+        "width": "1923",
+        "height": "1118",
+        "wheelbase": "2443",
+        "weight": "1560",
+        "bootSpace": "193",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "18",
+            "raw": "335/30 R18"
+          }
+        ]
+      },
+      "engines": {
+        "8": [
+          {
+            "engineCode": "",
+            "hp": "455",
+            "kw": "335",
+            "cc": "7990",
+            "tq": "664",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1990",
+            "y1": "",
+            "comb": "",
+            "city": "21.4",
+            "hwy": "11.8",
+            "co2": "",
+            "top": "290",
+            "acc": "4.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

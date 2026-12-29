@@ -1,0 +1,148 @@
+{
+  "brand": "buick",
+  "model": "Park Avenue",
+  "generations": {
+    "Mk2 (1997-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5253",
+        "width": "1897",
+        "height": "1458",
+        "wheelbase": "2891",
+        "weight": "1713",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8 Supercharged V6": [
+          {
+            "engineCode": "",
+            "hp": "243",
+            "kw": "179",
+            "cc": "3791",
+            "tq": "380",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2005",
+            "comb": "11.1",
+            "city": "13.4",
+            "hwy": "8.2",
+            "co2": "264",
+            "top": "220",
+            "acc": "",
+            "tank": "70.0"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "208",
+            "kw": "153",
+            "cc": "3791",
+            "tq": "312",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1997",
+            "y1": "2005",
+            "comb": "9.8",
+            "city": "11.9",
+            "hwy": "7.3",
+            "co2": "233",
+            "top": "200",
+            "acc": "9.5",
+            "tank": "68.1"
+          }
+        ]
+      }
+    },
+    "Mk1 (1991-1996)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5215",
+        "width": "1869",
+        "height": "1400",
+        "wheelbase": "2812",
+        "weight": "1650",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.8L": [
+          {
+            "engineCode": "",
+            "hp": "208",
+            "kw": "153",
+            "cc": "3791",
+            "tq": "260",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1996",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

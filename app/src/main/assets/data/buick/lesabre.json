@@ -1,0 +1,128 @@
+{
+  "brand": "buick",
+  "model": "LeSabre",
+  "generations": {
+    "Mk2 (1999-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5080",
+        "width": "1867",
+        "height": "1448",
+        "wheelbase": "2850",
+        "weight": "1621",
+        "bootSpace": "507",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "215/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "208",
+            "kw": "153",
+            "cc": "3791",
+            "tq": "312",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
+            "y0": "1999",
+            "y1": "2005",
+            "comb": "9.8",
+            "city": "11.9",
+            "hwy": "7.3",
+            "co2": "233",
+            "top": "200",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (1991-1999)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5080",
+        "width": "1867",
+        "height": "1415",
+        "wheelbase": "2814",
+        "weight": "1564",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "215/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "engineCode": "",
+            "hp": "173",
+            "kw": "127",
+            "cc": "3791",
+            "tq": "305",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "1999",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

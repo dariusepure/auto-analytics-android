@@ -1,0 +1,98 @@
+{
+  "brand": "maserati",
+  "model": "3200 GT",
+  "generations": {
+    "Mk1 (1998+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4511",
+        "width": "1821",
+        "height": "1306",
+        "wheelbase": "2659",
+        "weight": "1620",
+        "bootSpace": "218",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "265/35 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.2 V8": [
+          {
+            "engineCode": "",
+            "hp": "370",
+            "kw": "272",
+            "cc": "3217",
+            "tq": "491",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "",
+            "comb": "17.3",
+            "city": "26.1",
+            "hwy": "12.2",
+            "co2": "",
+            "top": "270",
+            "acc": "5.7",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "370",
+            "kw": "272",
+            "cc": "3217",
+            "tq": "491",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 2",
+            "y0": "1998",
+            "y1": "",
+            "comb": "16.2",
+            "city": "24.5",
+            "hwy": "11.3",
+            "co2": "396",
+            "top": "280",
+            "acc": "5.1",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

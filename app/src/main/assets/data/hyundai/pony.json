@@ -1,0 +1,119 @@
+{
+  "brand": "hyundai",
+  "model": "Pony",
+  "generations": {
+    "Mk1 (1989-1994)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4100",
+        "width": "1610",
+        "height": "1379",
+        "wheelbase": "2380",
+        "weight": "970",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.5i": [
+          {
+            "engineCode": "",
+            "hp": "84",
+            "kw": "62",
+            "cc": "1468",
+            "tq": "121",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1994",
+            "comb": "8.3",
+            "city": "",
+            "hwy": "",
+            "co2": "198",
+            "top": "170",
+            "acc": "11",
+            "tank": ""
+          },
+          {
+            "engineCode": "",
+            "hp": "84",
+            "kw": "62",
+            "cc": "1468",
+            "tq": "120",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1994",
+            "comb": "6.4",
+            "city": "",
+            "hwy": "",
+            "co2": "152",
+            "top": "170",
+            "acc": "12",
+            "tank": ""
+          }
+        ],
+        "1.5L": [
+          {
+            "engineCode": "",
+            "hp": "72",
+            "kw": "53",
+            "cc": "1468",
+            "tq": "119",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "1989",
+            "y1": "1994",
+            "comb": "7.6",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "160",
+            "acc": "12.8",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

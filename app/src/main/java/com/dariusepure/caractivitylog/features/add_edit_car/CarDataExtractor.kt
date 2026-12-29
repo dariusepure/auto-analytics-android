@@ -24,11 +24,11 @@ class CarDataExtractor(private val context: Context) {
         if (slug.isEmpty()) return null
 
         val rawText = try {
-            val cacheFile = File(context.applicationContext.filesDir, "engines/$slug.json")
+            val cacheFile = File(context.applicationContext.filesDir, "data/$slug.json")
             if (cacheFile.exists()) {
                 cacheFile.readText(Charsets.UTF_8)
             } else {
-                context.assets.open("engines/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+                context.assets.open("data/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
             }
         } catch (_: Exception) {
             return null

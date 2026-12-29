@@ -1,0 +1,60 @@
+{
+  "brand": "ferrari",
+  "model": "Testarossa",
+  "generations": {
+    "Mk1 (1984-1991)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "dimensions": {
+        "length": "4486",
+        "width": "1976",
+        "height": "1130",
+        "wheelbase": "2550",
+        "weight": "1506",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.9 B12": [
+          {
+            "engineCode": "",
+            "hp": "390",
+            "kw": "287",
+            "cc": "4942",
+            "tq": "490",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1984",
+            "y1": "1991",
+            "comb": "15.1",
+            "city": "",
+            "hwy": "",
+            "co2": "371",
+            "top": "291",
+            "acc": "5.4",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}

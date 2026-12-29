@@ -1,0 +1,139 @@
+{
+  "brand": "cadillac",
+  "model": "XT4",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4600",
+        "width": "2121",
+        "height": "1628",
+        "wheelbase": "2779",
+        "weight": "1660",
+        "bootSpace": "637",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.0 Turbocharged": [
+          {
+            "engineCode": "",
+            "hp": "238",
+            "kw": "175",
+            "cc": "2000",
+            "tq": "350",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ]
+      }
+    },
+    "Mk1 (2019-2024)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4597",
+        "width": "1882",
+        "height": "1628",
+        "wheelbase": "2779",
+        "weight": "1740",
+        "bootSpace": "637",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "engineCode": "",
+            "hp": "241",
+            "kw": "177",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
+          },
+          {
+            "engineCode": "",
+            "hp": "241",
+            "kw": "177",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "8.7",
+            "city": "9.4",
+            "hwy": "7.8",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "brand": "lexus",
+  "model": "UX",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "4496",
+        "width": "1839",
+        "height": "1519",
+        "wheelbase": "2639",
+        "weight": "1500",
+        "bootSpace": "371",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "200 2.0L": [
+          {
+            "engineCode": "",
+            "hp": "169",
+            "kw": "124",
+            "cc": "1987",
+            "tq": "205",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "7.1",
+            "city": "8.1",
+            "hwy": "6.4",
+            "co2": "",
+            "top": "190",
+            "acc": "9.2",
+            "tank": ""
+          }
+        ],
+        "250h 2.0L": [
+          {
+            "engineCode": "",
+            "hp": "181",
+            "kw": "133",
+            "cc": "1987",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "7.1",
+            "city": "8.1",
+            "hwy": "6.4",
+            "co2": "",
+            "top": "177",
+            "acc": "8.7",
+            "tank": ""
+          }
+        ],
+        "300e 150": [
+          {
+            "engineCode": "",
+            "hp": "204",
+            "kw": "150",
+            "cc": "",
+            "tq": "300",
+            "fuel": "Electric",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "54.3 KWh": [
+          {
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "7.5",
+            "tank": ""
+          }
+        ]
+      }
+    }
+  }
+}
