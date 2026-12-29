@@ -64,6 +64,8 @@ jobs:
 
       - name: Auto-Bump Version from Commit Message
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           COMMIT_MSG="${{ github.event.head_commit.message }}"
           echo "Commit message: $COMMIT_MSG"
           LOWER_MSG=$(echo "$COMMIT_MSG" | tr '[:upper:]' '[:lower:]')
@@ -74,9 +76,6 @@ jobs:
           else
             python release.py patch
           fi
-          
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git push origin HEAD:main || true
 
       - name: Configure Credentials
