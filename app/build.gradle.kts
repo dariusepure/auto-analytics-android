@@ -31,8 +31,8 @@ android {
         applicationId = "com.dariusepure.caractivitylog"
         minSdk = 29
         targetSdk = 37
-        versionCode = 65
-        versionName = "1.3.12"
+        versionCode = 66
+        versionName = "1.4.0"
 
         multiDexEnabled = true
 
