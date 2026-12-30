@@ -1,0 +1,293 @@
+{
+  "brand": "infiniti",
+  "model": "Q45",
+  "generations": {
+    "Mk3 (2001-2006)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4996",
+            "width": "1844",
+            "height": "1491",
+            "wheelbase": "2870",
+            "bootSpace": "357"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "225/60 R16"
+              }
+            ]
+          },
+          "engines": {
+            "4.5 V8": [
+              {
+                "engineCode": [],
+                "hp": "280",
+                "kw": "206",
+                "cc": "4494",
+                "tq": "451",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2006",
+                "comb": "12.5",
+                "city": "",
+                "hwy": "",
+                "co2": "298",
+                "top": "230",
+                "acc": "",
+                "tank": "85.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1770"
+              },
+              {
+                "engineCode": [],
+                "hp": "340",
+                "kw": "250",
+                "cc": "4494",
+                "tq": "446",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2006",
+                "comb": "12.5",
+                "city": "",
+                "hwy": "",
+                "co2": "298",
+                "top": "230",
+                "acc": "",
+                "tank": "85.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1770"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (1996-2000)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5060",
+            "width": "1821",
+            "height": "1445",
+            "wheelbase": "2830",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "215/60 R16"
+              }
+            ]
+          },
+          "engines": {
+            "4.1L": [
+              {
+                "engineCode": [],
+                "hp": "269",
+                "kw": "198",
+                "cc": "4130",
+                "tq": "377",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2000",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "85.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1759"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (1989-1996)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5075",
+            "width": "1826",
+            "height": "1430",
+            "wheelbase": "2880",
+            "bootSpace": "425"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "245/70 R16"
+              }
+            ]
+          },
+          "engines": {
+            "4.5 V8": [
+              {
+                "engineCode": [],
+                "hp": "278",
+                "kw": "205",
+                "cc": "4494",
+                "tq": "396",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1989",
+                "y1": "1996",
+                "comb": "13.8",
+                "city": "15.7",
+                "hwy": "11.8",
+                "co2": "329",
+                "top": "241",
+                "acc": "",
+                "tank": "85.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1750"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

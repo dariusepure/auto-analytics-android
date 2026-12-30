@@ -1,0 +1,203 @@
+{
+  "brand": "fiat",
+  "model": "Albea",
+  "generations": {
+    "Mk1 (2005+)": {
+      "manufacturingCountries": [
+        "Turkey"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4186",
+            "width": "1702",
+            "height": "1491",
+            "wheelbase": "2438",
+            "bootSpace": "510"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "175/70 R14"
+              },
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "185/65 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.2L": [
+              {
+                "engineCode": [],
+                "hp": "82",
+                "kw": "60",
+                "cc": "1242",
+                "tq": "102",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "7.1",
+                "city": "9.1",
+                "hwy": "6",
+                "co2": "",
+                "top": "150",
+                "acc": "16.9",
+                "tank": "48.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.3 CRDI": [
+              {
+                "engineCode": [
+                  "199B1000"
+                ],
+                "hp": "95",
+                "kw": "70",
+                "cc": "1248",
+                "tq": "180",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "4.7",
+                "city": "6",
+                "hwy": "3.9",
+                "co2": "",
+                "top": "160",
+                "acc": "14.5",
+                "tank": "48.1",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.4L": [
+              {
+                "engineCode": [
+                  "350A1000"
+                ],
+                "hp": "77",
+                "kw": "57",
+                "cc": "1368",
+                "tq": "115",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "6.2",
+                "city": "8.2",
+                "hwy": "5",
+                "co2": "",
+                "top": "162",
+                "acc": "13.5",
+                "tank": "48.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "103",
+                "kw": "76",
+                "cc": "1596",
+                "tq": "145",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "8.3",
+                "city": "11.5",
+                "hwy": "6.5",
+                "co2": "",
+                "top": "180",
+                "acc": "10.8",
+                "tank": "48.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

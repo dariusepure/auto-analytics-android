@@ -1,0 +1,84 @@
+{
+  "brand": "rover",
+  "model": "Montego",
+  "generations": {
+    "Mk1 (1984-1995)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "117",
+                "kw": "86",
+                "cc": "1994",
+                "tq": "175",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1984",
+                "y1": "1995",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

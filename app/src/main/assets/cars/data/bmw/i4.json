@@ -1,0 +1,273 @@
+{
+  "brand": "bmw",
+  "model": "i4",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4783",
+            "width": "1852",
+            "height": "1448",
+            "wheelbase": "2855",
+            "bootSpace": "470"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "225/55 R17"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "245/45 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "255/45 R18"
+              }
+            ]
+          },
+          "engines": {
+            "eDrive 40": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "5.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "eDrive35": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "eDrive40": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "5.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "M50": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "M50 84": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "xDrive40": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "5.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 4,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "brand": "dacia",
+  "model": "1300",
+  "generations": {
+    "Mk1 (1969+)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4399",
+            "width": "1636",
+            "height": "1455",
+            "wheelbase": "2441",
+            "bootSpace": "561"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "155/65 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.3L": [
+              {
+                "engineCode": [
+                  "810-99"
+                ],
+                "hp": "54",
+                "kw": "38",
+                "cc": "1289",
+                "tq": "88",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1972",
+                "y1": "1980",
+                "comb": "9",
+                "city": "10.6",
+                "hwy": "8.5",
+                "co2": "",
+                "top": "140",
+                "acc": "19.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "960"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

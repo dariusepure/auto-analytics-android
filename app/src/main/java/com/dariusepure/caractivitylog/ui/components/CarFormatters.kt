@@ -138,7 +138,7 @@ object CarFormatters {
     fun getBrandLogoPath(make: String, context: android.content.Context? = null): Any? {
         if (make.isBlank()) return null
         val slug = make.lowercase().replace(" ", "_").replace("ë", "e")
-        val assetUri = "file:///android_asset/logos/$slug.png"
+        val assetUri = "file:///android_asset/cars/logos/$slug.png"
         if (context == null) return assetUri
 
         val updateTime = try {

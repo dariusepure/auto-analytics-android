@@ -1,0 +1,157 @@
+{
+  "brand": "morgan",
+  "model": "Roadster",
+  "generations": {
+    "Mk1 (2004+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4011",
+            "width": "1610",
+            "height": "1219",
+            "wheelbase": "2441",
+            "bootSpace": "139"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "3.0 V6": [
+              {
+                "engineCode": [],
+                "hp": "226",
+                "kw": "166",
+                "cc": "2987",
+                "tq": "280",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "",
+                "comb": "9.7",
+                "city": "13.9",
+                "hwy": "7.4",
+                "co2": "231",
+                "top": "215",
+                "acc": "5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1000"
+              }
+            ],
+            "3.7 V6": [
+              {
+                "engineCode": [],
+                "hp": "280",
+                "kw": "206",
+                "cc": "3721",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "",
+                "comb": "9.8",
+                "city": "14.7",
+                "hwy": "6.9",
+                "co2": "230",
+                "top": "217",
+                "acc": "6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1000"
+              },
+              {
+                "engineCode": [],
+                "hp": "284",
+                "kw": "209",
+                "cc": "3721",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "",
+                "comb": "9.8",
+                "city": "14.7",
+                "hwy": "6.9",
+                "co2": "230",
+                "top": "225",
+                "acc": "5.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1000"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

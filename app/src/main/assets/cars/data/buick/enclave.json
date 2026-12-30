@@ -1,0 +1,487 @@
+{
+  "brand": "buick",
+  "model": "Enclave",
+  "generations": {
+    "Mk4 (2022+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "2.5 Turbo": [
+              {
+                "engineCode": [],
+                "hp": "333",
+                "kw": "245",
+                "cc": "2500",
+                "tq": "442",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              },
+              {
+                "engineCode": [],
+                "hp": "333",
+                "kw": "245",
+                "cc": "2500",
+                "tq": "442",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "310",
+                "kw": "228",
+                "cc": "3649",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk3 (2018-2022)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": "668"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "305",
+                "kw": "225",
+                "cc": "3649",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "11.8",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (2012-2017)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5128",
+            "width": "2007",
+            "height": "1786",
+            "wheelbase": "3020",
+            "bootSpace": "3262"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "262",
+                "kw": "192",
+                "cc": "3556",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2017",
+                "comb": "13.1",
+                "city": "14.7",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2233"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2007-2012)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5126",
+            "width": "2007",
+            "height": "1847",
+            "wheelbase": "3020",
+            "bootSpace": "3262"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "65",
+                "diameter": "18",
+                "raw": "255/65 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "275",
+                "kw": "202",
+                "cc": "3564",
+                "tq": "340",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2168"
+              },
+              {
+                "engineCode": [],
+                "hp": "275",
+                "kw": "202",
+                "cc": "3564",
+                "tq": "340",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2168"
+              },
+              {
+                "engineCode": [],
+                "hp": "288",
+                "kw": "212",
+                "cc": "3564",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2168"
+              },
+              {
+                "engineCode": [],
+                "hp": "288",
+                "kw": "212",
+                "cc": "3564",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "",
+                "city": "13.8",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2168"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

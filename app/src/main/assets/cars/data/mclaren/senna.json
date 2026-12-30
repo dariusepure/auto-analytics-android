@@ -1,0 +1,97 @@
+{
+  "brand": "mclaren",
+  "model": "Senna",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "315/30 R20"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "800",
+                "kw": "588",
+                "cc": "3999",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "340",
+                "acc": "2.8",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1198"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "brand": "seat",
+  "model": "Marbella",
+  "generations": {
+    "Mk1 (1986-1998)": {
+      "manufacturingCountries": [
+        "Spain"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3480",
+            "width": "1461",
+            "height": "1440",
+            "wheelbase": "2159",
+            "bootSpace": "272"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "0.9L": [
+              {
+                "engineCode": [],
+                "hp": "41",
+                "kw": "30",
+                "cc": "903",
+                "tq": "60",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1986",
+                "y1": "1998",
+                "comb": "6.6",
+                "city": "7.3",
+                "hwy": "4.9",
+                "co2": "157.1",
+                "top": "135",
+                "acc": "19.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "710"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

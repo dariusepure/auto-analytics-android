@@ -1,0 +1,361 @@
+{
+  "brand": "chrysler",
+  "model": "Pacifica",
+  "generations": {
+    "Mk3 (2021+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5177",
+            "width": "2022",
+            "height": "1775",
+            "wheelbase": "3089",
+            "bootSpace": "915"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "235/60 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "287",
+                "kw": "211",
+                "cc": "3605",
+                "tq": "355",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2262"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (2016-2020)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5177",
+            "width": "2022",
+            "height": "1775",
+            "wheelbase": "3089",
+            "bootSpace": "915"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "235/60 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "287",
+                "kw": "211",
+                "cc": "3604",
+                "tq": "355",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "2020",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "229",
+                "acc": "7.5",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1964"
+              },
+              {
+                "engineCode": [],
+                "hp": "291",
+                "kw": "214",
+                "cc": "3605",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "2020",
+                "comb": "",
+                "city": "13.1",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1964"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2003-2006)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5052",
+            "width": "2014",
+            "height": "1689",
+            "wheelbase": "2954",
+            "bootSpace": "2597"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "65",
+                "diameter": "17",
+                "raw": "235/65 R17"
+              }
+            ]
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "253",
+                "kw": "186",
+                "cc": "3518",
+                "tq": "339",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2006",
+                "comb": "",
+                "city": "13.8",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "87.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1967"
+              }
+            ],
+            "3.8 V6": [
+              {
+                "engineCode": [],
+                "hp": "218",
+                "kw": "160",
+                "cc": "3778",
+                "tq": "323",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2006",
+                "comb": "",
+                "city": "13.1",
+                "hwy": "9.4",
+                "co2": "",
+                "top": "",
+                "acc": "10",
+                "tank": "87.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1967"
+              }
+            ],
+            "4.0 V6": [
+              {
+                "engineCode": [],
+                "hp": "256",
+                "kw": "188",
+                "cc": "3952",
+                "tq": "355",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2006",
+                "comb": "13.8",
+                "city": "16.8",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "190",
+                "acc": "",
+                "tank": "87.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1967"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

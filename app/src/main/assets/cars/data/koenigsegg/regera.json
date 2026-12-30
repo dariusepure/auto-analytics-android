@@ -1,0 +1,97 @@
+{
+  "brand": "koenigsegg",
+  "model": "Regera",
+  "generations": {
+    "Mk1 (2015+)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4559",
+            "width": "2050",
+            "height": "1110",
+            "wheelbase": "2662",
+            "bootSpace": "150"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "275/35 R19"
+              },
+              {
+                "width": "345",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "345/30 R20"
+              }
+            ]
+          },
+          "engines": {
+            "5.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "1115",
+                "kw": "820",
+                "cc": "5065",
+                "tq": "1001",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1628"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

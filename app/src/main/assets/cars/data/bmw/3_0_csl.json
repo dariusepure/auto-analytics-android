@@ -1,0 +1,148 @@
+{
+  "brand": "bmw",
+  "model": "3.0 CSL",
+  "generations": {
+    "Mk1 (1971-1975)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4630",
+            "width": "1811",
+            "height": "1369",
+            "wheelbase": "2624",
+            "bootSpace": "450"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "3.0L": [
+              {
+                "engineCode": [],
+                "hp": "180",
+                "kw": "132",
+                "cc": "3003",
+                "tq": "255",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1971",
+                "y1": "1975",
+                "comb": "11.2",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "212",
+                "acc": "7.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1165"
+              },
+              {
+                "engineCode": [],
+                "hp": "200",
+                "kw": "147",
+                "cc": "3003",
+                "tq": "272",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1971",
+                "y1": "1975",
+                "comb": "10.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "220",
+                "acc": "6.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1165"
+              },
+              {
+                "engineCode": [],
+                "hp": "205",
+                "kw": "151",
+                "cc": "3153",
+                "tq": "286",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1971",
+                "y1": "1975",
+                "comb": "10.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "222",
+                "acc": "7.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1165"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

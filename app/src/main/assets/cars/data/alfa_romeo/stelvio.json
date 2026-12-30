@@ -1,0 +1,360 @@
+{
+  "brand": "alfa_romeo",
+  "model": "Stelvio",
+  "generations": {
+    "Mk2 (2023+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4686",
+            "width": "1902",
+            "height": "1694",
+            "wheelbase": "2817",
+            "bootSpace": "524"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "55",
+                "diameter": "19",
+                "raw": "235/55 R19"
+              }
+            ]
+          },
+          "engines": {
+            "2.0 Turbo": [
+              {
+                "engineCode": [
+                  "55273835"
+                ],
+                "hp": "280",
+                "kw": "206",
+                "cc": "1995",
+                "tq": "400",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "8.4",
+                "city": "",
+                "hwy": "",
+                "co2": "191",
+                "top": "230",
+                "acc": "5.7",
+                "tank": "64.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1680"
+              }
+            ],
+            "2.2 MultiJet": [
+              {
+                "engineCode": [],
+                "hp": "210",
+                "kw": "155",
+                "cc": "2143",
+                "tq": "470",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "6.4",
+                "city": "",
+                "hwy": "",
+                "co2": "158",
+                "top": "216",
+                "acc": "6.6",
+                "tank": "64.0",
+                "particulateFilter": "DPF",
+                "adBlue": true,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1680"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2017-2022)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4686",
+            "width": "1902",
+            "height": "1648",
+            "wheelbase": "2817",
+            "bootSpace": "524"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "235/60 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "285/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "2.0L": [
+              {
+                "engineCode": [
+                  "55273835"
+                ],
+                "hp": "200",
+                "kw": "147",
+                "cc": "1995",
+                "tq": "330",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2022",
+                "comb": "7",
+                "city": "8.9",
+                "hwy": "5.9",
+                "co2": "161",
+                "top": "216",
+                "acc": "7.2",
+                "tank": "64.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
+              },
+              {
+                "engineCode": [
+                  "55273835"
+                ],
+                "hp": "280",
+                "kw": "206",
+                "cc": "1995",
+                "tq": "400",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2022",
+                "comb": "7",
+                "city": "8.9",
+                "hwy": "5.9",
+                "co2": "161",
+                "top": "230",
+                "acc": "5.7",
+                "tank": "64.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
+              }
+            ],
+            "2.2L": [
+              {
+                "engineCode": [],
+                "hp": "180",
+                "kw": "132",
+                "cc": "2143",
+                "tq": "450",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2022",
+                "comb": "4.7",
+                "city": "5.5",
+                "hwy": "4.3",
+                "co2": "124",
+                "top": "209",
+                "acc": "7.6",
+                "tank": "64.0",
+                "particulateFilter": "DPF",
+                "adBlue": null,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
+              },
+              {
+                "engineCode": [],
+                "hp": "210",
+                "kw": "154",
+                "cc": "2143",
+                "tq": "470",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2022",
+                "comb": "4.8",
+                "city": "5.5",
+                "hwy": "4.4",
+                "co2": "127",
+                "top": "216",
+                "acc": "6.6",
+                "tank": "64.0",
+                "particulateFilter": "DPF",
+                "adBlue": null,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
+              }
+            ],
+            "2.9 V6": [
+              {
+                "engineCode": [],
+                "hp": "510",
+                "kw": "375",
+                "cc": "2891",
+                "tq": "600",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "9",
+                "city": "11.7",
+                "hwy": "7.5",
+                "co2": "210",
+                "top": "285",
+                "acc": "3.8",
+                "tank": "64.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "brand": "buick",
+  "model": "Terraza",
+  "generations": {
+    "Mk1 (2005-2007)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5207",
+            "width": "1829",
+            "height": "1829",
+            "wheelbase": "3076",
+            "bootSpace": "3831"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "60",
+                "diameter": "17",
+                "raw": "225/60 R17"
+              }
+            ]
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "203",
+                "kw": "149",
+                "cc": "3498",
+                "tq": "298",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2007",
+                "comb": "",
+                "city": "13.8",
+                "hwy": "10.8",
+                "co2": "",
+                "top": "180",
+                "acc": "11",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2028"
+              },
+              {
+                "engineCode": [],
+                "hp": "203",
+                "kw": "149",
+                "cc": "3498",
+                "tq": "298",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2007",
+                "comb": "",
+                "city": "13.1",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "180",
+                "acc": "11",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2028"
+              }
+            ],
+            "3.9 V6": [
+              {
+                "engineCode": [],
+                "hp": "237",
+                "kw": "174",
+                "cc": "3880",
+                "tq": "324",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2007",
+                "comb": "",
+                "city": "13.1",
+                "hwy": "9.4",
+                "co2": "",
+                "top": "175",
+                "acc": "",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2028"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

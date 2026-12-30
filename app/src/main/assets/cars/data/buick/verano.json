@@ -1,0 +1,150 @@
+{
+  "brand": "buick",
+  "model": "Verano",
+  "generations": {
+    "Mk1 (2012-2017)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4671",
+            "width": "1814",
+            "height": "1483",
+            "wheelbase": "2685",
+            "bootSpace": "405"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.0 Turbo": [
+              {
+                "engineCode": [],
+                "hp": "254",
+                "kw": "187",
+                "cc": "1998",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2017",
+                "comb": "",
+                "city": "11.2",
+                "hwy": "7.8",
+                "co2": "",
+                "top": "190",
+                "acc": "6.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1500"
+              },
+              {
+                "engineCode": [],
+                "hp": "254",
+                "kw": "187",
+                "cc": "1998",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "190",
+                "acc": "6.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1500"
+              }
+            ],
+            "2.4 EcoTec": [
+              {
+                "engineCode": [],
+                "hp": "182",
+                "kw": "134",
+                "cc": "2384",
+                "tq": "232",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2017",
+                "comb": "",
+                "city": "11.2",
+                "hwy": "7.4",
+                "co2": "",
+                "top": "190",
+                "acc": "8.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1500"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

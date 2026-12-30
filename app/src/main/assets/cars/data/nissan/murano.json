@@ -1,0 +1,599 @@
+{
+  "brand": "nissan",
+  "model": "Murano",
+  "generations": {
+    "Mk5 (2025+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "2.0 VC-Turbo": [
+              {
+                "engineCode": [],
+                "hp": "244",
+                "kw": "180",
+                "cc": "2000",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              },
+              {
+                "engineCode": [],
+                "hp": "244",
+                "kw": "180",
+                "cc": "2000",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk4 (2019-2025)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4897",
+            "width": "1915",
+            "height": "1722",
+            "wheelbase": "2824",
+            "bootSpace": "881"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "260",
+                "kw": "191",
+                "cc": "3498",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "10.2",
+                "city": "11.8",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              },
+              {
+                "engineCode": [],
+                "hp": "260",
+                "kw": "191",
+                "cc": "3498",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "10.2",
+                "city": "11.8",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk3 (2015-2018)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4887",
+            "width": "1915",
+            "height": "1692",
+            "wheelbase": "2824",
+            "bootSpace": "1121"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.5L": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "2488",
+                "tq": "329",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2018",
+                "comb": "8.4",
+                "city": "9",
+                "hwy": "7.8",
+                "co2": "",
+                "top": "209",
+                "acc": "8.3",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1778"
+              }
+            ],
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "264",
+                "kw": "194",
+                "cc": "3498",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2018",
+                "comb": "9.8",
+                "city": "11.2",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1778"
+              },
+              {
+                "engineCode": [],
+                "hp": "264",
+                "kw": "194",
+                "cc": "3498",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2018",
+                "comb": "9.8",
+                "city": "11.2",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1778"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (2008-2015)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4788",
+            "width": "1882",
+            "height": "1702",
+            "wheelbase": "2824",
+            "bootSpace": "895"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "65",
+                "diameter": "18",
+                "raw": "235/65 R18"
+              }
+            ]
+          },
+          "engines": {
+            "2.5L": [
+              {
+                "engineCode": [],
+                "hp": "190",
+                "kw": "140",
+                "cc": "2488",
+                "tq": "450",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "8",
+                "city": "10.1",
+                "hwy": "6.8",
+                "co2": "210",
+                "top": "196",
+                "acc": "10.5",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1865"
+              }
+            ],
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "256",
+                "kw": "188",
+                "cc": "3498",
+                "tq": "334",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "10.6",
+                "city": "14.8",
+                "hwy": "8.3",
+                "co2": "248",
+                "top": "209",
+                "acc": "8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1865"
+              },
+              {
+                "engineCode": [],
+                "hp": "256",
+                "kw": "188",
+                "cc": "3498",
+                "tq": "334",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "",
+                "city": "13.1",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1865"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2003-2007)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4770",
+            "width": "1880",
+            "height": "1699",
+            "wheelbase": "2819",
+            "bootSpace": "439"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "248",
+                "kw": "182",
+                "cc": "3498",
+                "tq": "333",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2007",
+                "comb": "12.3",
+                "city": "17.2",
+                "hwy": "9.5",
+                "co2": "295",
+                "top": "200",
+                "acc": "8.4",
+                "tank": "82.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1870"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

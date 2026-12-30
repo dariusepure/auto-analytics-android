@@ -1,0 +1,222 @@
+{
+  "brand": "maybach",
+  "model": "57",
+  "generations": {
+    "Mk2 (2006-2012)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5728",
+            "width": "1979",
+            "height": "1572",
+            "wheelbase": "3388",
+            "bootSpace": "603"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "275/45 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "612",
+                "kw": "450",
+                "cc": "5980",
+                "tq": "1000",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "2012",
+                "comb": "16.4",
+                "city": "24.5",
+                "hwy": "11.8",
+                "co2": "391",
+                "top": "250",
+                "acc": "5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2735"
+              }
+            ],
+            "6.0 V12 Biturbo": [
+              {
+                "engineCode": [],
+                "hp": "640",
+                "kw": "471",
+                "cc": "5980",
+                "tq": "1001",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2012",
+                "comb": "16.4",
+                "city": "24.8",
+                "hwy": "11.8",
+                "co2": "390",
+                "top": "277",
+                "acc": "4.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2735"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2002-2007)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5728",
+            "width": "1981",
+            "height": "1572",
+            "wheelbase": "3391",
+            "bootSpace": "606"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "50",
+                "diameter": "19",
+                "raw": "255/50 R19"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "50",
+                "diameter": "19",
+                "raw": "275/50 R19"
+              }
+            ]
+          },
+          "engines": {
+            "5.5 V12": [
+              {
+                "engineCode": [],
+                "hp": "550",
+                "kw": "405",
+                "cc": "5513",
+                "tq": "900",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2012",
+                "comb": "15.9",
+                "city": "24",
+                "hwy": "11",
+                "co2": "378",
+                "top": "250",
+                "acc": "5.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2660"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

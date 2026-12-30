@@ -660,6 +660,7 @@ fun DocumentSnapshot.toCar(): Car {
         numberOfSeats = safeInt("numberOfSeats", safeInt("number_of_seats")),
         numberOfCylinders = safeInt("numberOfCylinders", safeInt("number_of_cylinders")),
         valvesPerCylinder = safeInt("valvesPerCylinder", safeInt("valves_per_cylinder")),
+        valvetrain = safeString("valvetrain"),
         numberOfDoors = safeInt("numberOfDoors", safeInt("number_of_doors")),
         bootSpace = safeInt("bootSpace", safeInt("boot_space")),
         tireWidth = safeInt("tireWidth", safeInt("tire_width")),

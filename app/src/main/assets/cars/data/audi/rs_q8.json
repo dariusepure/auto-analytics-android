@@ -1,0 +1,91 @@
+{
+  "brand": "audi",
+  "model": "RS Q8",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Slovakia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5011",
+            "width": "1999",
+            "height": "1694",
+            "wheelbase": "",
+            "bootSpace": "85"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "295",
+                "aspectRatio": "40",
+                "diameter": "22",
+                "raw": "295/40 R22"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 TFSIV8": [
+              {
+                "engineCode": [],
+                "hp": "600",
+                "kw": "441",
+                "cc": "3993",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "270",
+                "top": "249",
+                "acc": "3.8",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

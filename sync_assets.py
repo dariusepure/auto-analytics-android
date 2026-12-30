@@ -6,7 +6,7 @@ import stat
 
 REPO_URL = "https://github.com/dariusepure/car-specs-dataset.git"
 TEMP_REPO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".tmp_car_dataset_repo")
-ASSETS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app", "src", "main", "assets")
+ASSETS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app", "src", "main", "assets", "cars")
 
 ALLOWED_TOP_FOLDERS = ["data", "logos"]
 ALLOWED_TOP_FILES = ["manifest.json", "index.json"]
@@ -20,7 +20,7 @@ def remove_readonly(func, path, exc_info):
 
 def sync_repo():
     print("=" * 60)
-    print("🚗 Auto Analytics Dataset Sync Tool")
+    print("Auto Analytics Dataset Sync Tool")
     print("=" * 60)
 
     # Step 1: Clone or Pull latest dataset repo
@@ -39,7 +39,7 @@ def sync_repo():
     if not os.path.exists(ASSETS_DIR):
         os.makedirs(ASSETS_DIR)
 
-    # Step 2: Clean up stray folders in assets (e.g. legacy 'brands' or 'engines' folders)
+    # Step 2: Clean up stray folders/files inside assets/cars/
     for item in os.listdir(ASSETS_DIR):
         item_path = os.path.join(ASSETS_DIR, item)
         if os.path.isdir(item_path):

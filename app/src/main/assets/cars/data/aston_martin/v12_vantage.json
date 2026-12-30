@@ -1,0 +1,421 @@
+{
+  "brand": "aston_martin",
+  "model": "V12 Vantage",
+  "generations": {
+    "Mk4 (2022+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4514",
+            "width": "1981",
+            "height": "1275",
+            "wheelbase": "2705",
+            "bootSpace": "201"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "35",
+                "diameter": "21",
+                "raw": "275/35 R21"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "30",
+                "diameter": "21",
+                "raw": "315/30 R21"
+              }
+            ]
+          },
+          "engines": {
+            "5.2 V12": [
+              {
+                "engineCode": [],
+                "hp": "690",
+                "kw": "508",
+                "cc": "5204",
+                "tq": "753",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "322",
+                "acc": "3.5",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1855"
+              },
+              {
+                "engineCode": [],
+                "hp": "700",
+                "kw": "515",
+                "cc": "5204",
+                "tq": "753",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "13.9",
+                "city": "",
+                "hwy": "",
+                "co2": "315",
+                "top": "322",
+                "acc": "3.6",
+                "tank": "73.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1855"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk3 (2018-2022)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "Coupe",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4465",
+            "width": "1943",
+            "height": "1273",
+            "wheelbase": "2705",
+            "bootSpace": "255"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "592",
+                "kw": "435",
+                "cc": "5935",
+                "tq": "620",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "10.5",
+                "city": "14.9",
+                "hwy": "8.2",
+                "co2": "245",
+                "top": "314",
+                "acc": "4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1530"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (2013-2018)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4384",
+            "width": "1864",
+            "height": "1260",
+            "wheelbase": "2601",
+            "bootSpace": "144"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ceramic Discs",
+            "rearBrakes": "Ceramic Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "255/35 R19"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "30",
+                "diameter": "19",
+                "raw": "295/30 R19"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "573",
+                "kw": "421",
+                "cc": "5935",
+                "tq": "620",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "",
+                "comb": "14.7",
+                "city": "25.6",
+                "hwy": "10.2",
+                "co2": "343",
+                "top": "232",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1745"
+              },
+              {
+                "engineCode": [],
+                "hp": "573",
+                "kw": "421",
+                "cc": "5935",
+                "tq": "620",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "2018",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "327",
+                "acc": "3.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1745"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2009-2013)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4382",
+            "width": "1867",
+            "height": "1245",
+            "wheelbase": "2741",
+            "bootSpace": "300"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "255/35 R19"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "30",
+                "diameter": "19",
+                "raw": "295/30 R19"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "517",
+                "kw": "380",
+                "cc": "5935",
+                "tq": "570",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2013",
+                "comb": "13.6",
+                "city": "20.3",
+                "hwy": "9.8",
+                "co2": "388",
+                "top": "306",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1680"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

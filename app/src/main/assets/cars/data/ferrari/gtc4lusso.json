@@ -1,0 +1,131 @@
+{
+  "brand": "ferrari",
+  "model": "GTC4Lusso",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4991",
+            "width": "1981",
+            "height": "1382",
+            "wheelbase": "2990",
+            "bootSpace": "450"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "245/35 R20"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "295/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "3.9 V8": [
+              {
+                "engineCode": [],
+                "hp": "610",
+                "kw": "449",
+                "cc": "3855",
+                "tq": "760",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "11.6",
+                "city": "",
+                "hwy": "",
+                "co2": "265",
+                "top": "320",
+                "acc": "3.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1790"
+              }
+            ],
+            "6.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "690",
+                "kw": "508",
+                "cc": "6262",
+                "tq": "697",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "15.3",
+                "city": "",
+                "hwy": "",
+                "co2": "350",
+                "top": "335",
+                "acc": "3.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1790"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

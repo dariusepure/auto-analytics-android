@@ -1,0 +1,189 @@
+{
+  "brand": "mg",
+  "model": "MG6",
+  "generations": {
+    "Mk1 (2011+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4651",
+            "width": "1826",
+            "height": "1473",
+            "wheelbase": "2705",
+            "bootSpace": "498"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "225/45 R18"
+              }
+            ]
+          },
+          "engines": {
+            "1.8 TCI": [
+              {
+                "engineCode": [],
+                "hp": "160",
+                "kw": "118",
+                "cc": "1796",
+                "tq": "216",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "7",
+                "city": "8.5",
+                "hwy": "4.8",
+                "co2": "174",
+                "top": "193",
+                "acc": "8.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1485"
+              },
+              {
+                "engineCode": [],
+                "hp": "160",
+                "kw": "118",
+                "cc": "1796",
+                "tq": "216",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "6.2",
+                "city": "8.5",
+                "hwy": "4.8",
+                "co2": "174",
+                "top": "193",
+                "acc": "8.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1485"
+              }
+            ],
+            "1.9 DTi": [
+              {
+                "engineCode": [],
+                "hp": "150",
+                "kw": "110",
+                "cc": "1849",
+                "tq": "350",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "4.4",
+                "city": "5.1",
+                "hwy": "4",
+                "co2": "139",
+                "top": "193",
+                "acc": "8.9",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1485"
+              },
+              {
+                "engineCode": [],
+                "hp": "150",
+                "kw": "110",
+                "cc": "1849",
+                "tq": "350",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "4.4",
+                "city": "5.1",
+                "hwy": "4",
+                "co2": "139",
+                "top": "193",
+                "acc": "8.9",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1485"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

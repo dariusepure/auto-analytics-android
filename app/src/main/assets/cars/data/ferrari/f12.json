@@ -1,0 +1,97 @@
+{
+  "brand": "ferrari",
+  "model": "F12",
+  "generations": {
+    "Mk1 (2012+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4818",
+            "width": "1943",
+            "height": "1273",
+            "wheelbase": "2720",
+            "bootSpace": "320"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ceramic Discs",
+            "rearBrakes": "Ceramic Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "255/35 R20"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "315/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "740",
+                "kw": "544",
+                "cc": "6262",
+                "tq": "690",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "",
+                "comb": "15",
+                "city": "",
+                "hwy": "",
+                "co2": "350",
+                "top": "340",
+                "acc": "3.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1630"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

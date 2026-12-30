@@ -1,0 +1,129 @@
+{
+  "brand": "infiniti",
+  "model": "QX",
+  "generations": {
+    "Mk1 (2010-2014)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5291",
+            "width": "2029",
+            "height": "1925",
+            "wheelbase": "3076",
+            "bootSpace": "470"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "60",
+                "diameter": "20",
+                "raw": "275/60 R20"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "50",
+                "diameter": "22",
+                "raw": "275/50 R22"
+              }
+            ]
+          },
+          "engines": {
+            "5.6 V8": [
+              {
+                "engineCode": [],
+                "hp": "400",
+                "kw": "294",
+                "cc": "5552",
+                "tq": "560",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "",
+                "city": "16.8",
+                "hwy": "11.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2538"
+              },
+              {
+                "engineCode": [],
+                "hp": "400",
+                "kw": "294",
+                "cc": "5552",
+                "tq": "560",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "",
+                "city": "16.8",
+                "hwy": "11.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2538"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

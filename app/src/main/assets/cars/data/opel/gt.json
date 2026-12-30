@@ -1,0 +1,205 @@
+{
+  "brand": "opel",
+  "model": "GT",
+  "generations": {
+    "Mk2 (2007-2009)": {
+      "manufacturingCountries": [
+        "United States",
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4100",
+            "width": "1811",
+            "height": "1270",
+            "wheelbase": "2421",
+            "bootSpace": "142"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "245/45 R18"
+              }
+            ]
+          },
+          "engines": {
+            "2.0 16V": [
+              {
+                "engineCode": [],
+                "hp": "264",
+                "kw": "194",
+                "cc": "1998",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2009",
+                "comb": "9.2",
+                "city": "13",
+                "hwy": "6.9",
+                "co2": "218",
+                "top": "229",
+                "acc": "5.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1306"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (1968-1973)": {
+      "manufacturingCountries": [
+        "United States",
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4112",
+            "width": "1580",
+            "height": "1224",
+            "wheelbase": "2431",
+            "bootSpace": "110"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.1L": [
+              {
+                "engineCode": [],
+                "hp": "60",
+                "kw": "44",
+                "cc": "1078",
+                "tq": "85",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1968",
+                "y1": "1973",
+                "comb": "9.2",
+                "city": "9.5",
+                "hwy": "7.4",
+                "co2": "",
+                "top": "158",
+                "acc": "17.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "845"
+              }
+            ],
+            "1.9L": [
+              {
+                "engineCode": [],
+                "hp": "90",
+                "kw": "66",
+                "cc": "1897",
+                "tq": "149",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1968",
+                "y1": "1973",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "187",
+                "acc": "11",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "845"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

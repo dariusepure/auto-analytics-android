@@ -1,0 +1,123 @@
+{
+  "brand": "infiniti",
+  "model": "QX56",
+  "generations": {
+    "Mk1 (2004-2010)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5255",
+            "width": "2002",
+            "height": "1976",
+            "wheelbase": "3129",
+            "bootSpace": "566"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "70",
+                "diameter": "18",
+                "raw": "265/70 R18"
+              }
+            ]
+          },
+          "engines": {
+            "5.6 V8": [
+              {
+                "engineCode": [],
+                "hp": "315",
+                "kw": "232",
+                "cc": "5552",
+                "tq": "390",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2010",
+                "comb": "15.3",
+                "city": "22",
+                "hwy": "11.5",
+                "co2": "373",
+                "top": "",
+                "acc": "",
+                "tank": "106.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2431"
+              },
+              {
+                "engineCode": [],
+                "hp": "315",
+                "kw": "232",
+                "cc": "5552",
+                "tq": "390",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2010",
+                "comb": "15.7",
+                "city": "18.1",
+                "hwy": "12.4",
+                "co2": "373",
+                "top": "",
+                "acc": "",
+                "tank": "106.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2431"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

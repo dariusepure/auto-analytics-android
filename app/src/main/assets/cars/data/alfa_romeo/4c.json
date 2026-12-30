@@ -1,0 +1,131 @@
+{
+  "brand": "alfa_romeo",
+  "model": "4C",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3988",
+            "width": "1864",
+            "height": "1184",
+            "wheelbase": "2380",
+            "bootSpace": "105"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "205/45 R17"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              }
+            ]
+          },
+          "engines": {
+            "1.7 VVT": [
+              {
+                "engineCode": [],
+                "hp": "240",
+                "kw": "177",
+                "cc": "1749",
+                "tq": "350",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "8.4",
+                "city": "9.8",
+                "hwy": "6.9",
+                "co2": "",
+                "top": "257",
+                "acc": "4.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "940"
+              }
+            ],
+            "1.8 Turbo": [
+              {
+                "engineCode": [],
+                "hp": "240",
+                "kw": "177",
+                "cc": "1742",
+                "tq": "320",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "",
+                "comb": "6.8",
+                "city": "9.8",
+                "hwy": "5",
+                "co2": "157",
+                "top": "257",
+                "acc": "4.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "940"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

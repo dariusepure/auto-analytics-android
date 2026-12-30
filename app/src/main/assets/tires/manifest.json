@@ -1,0 +1,43 @@
+{
+  "name": "car-tires-dataset",
+  "version": "1.0.0",
+  "stats": {
+    "brands": 28,
+    "models": 118,
+    "uniqueSizes": 66,
+    "entries": 3034
+  },
+  "layout": "data/<brand>/<model_slug>.json",
+  "logos": "logos/<brand>.png",
+  "index": "index.json",
+  "brands": [
+    "barum",
+    "bfgoodrich",
+    "bridgestone",
+    "continental",
+    "debica",
+    "dunlop",
+    "falken",
+    "firestone",
+    "fulda",
+    "goodyear",
+    "hankook",
+    "kleber",
+    "kormoran",
+    "kumho",
+    "laufenn",
+    "matador",
+    "michelin",
+    "nexen",
+    "nokian",
+    "pirelli",
+    "sailun",
+    "sava",
+    "semperit",
+    "tigar",
+    "toyo",
+    "uniroyal",
+    "vredestein",
+    "yokohama"
+  ]
+}

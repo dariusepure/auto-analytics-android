@@ -1,0 +1,20 @@
+{
+  "brand": "pirelli",
+  "brandName": "Pirelli",
+  "country": "Italy",
+  "tier": "Premium",
+  "model": "Scorpion",
+  "season": "Summer",
+  "categories": [
+    "SUV"
+  ],
+  "sizes": [
+    "215/65 R16",
+    "225/65 R17",
+    "235/55 R18",
+    "235/50 R19",
+    "245/45 R19",
+    "255/50 R19",
+    "275/45 R20"
+  ]
+}

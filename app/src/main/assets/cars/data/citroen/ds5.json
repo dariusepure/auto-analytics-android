@@ -1,0 +1,319 @@
+{
+  "brand": "citroen",
+  "model": "DS5",
+  "generations": {
+    "Mk1 (2011+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4529",
+            "width": "1872",
+            "height": "1504",
+            "wheelbase": "2728",
+            "bootSpace": "464"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "215/60 R16"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "215/55 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "225/50 R17"
+              }
+            ]
+          },
+          "engines": {
+            "110 e-HDi": [
+              {
+                "engineCode": [
+                  "DV6C"
+                ],
+                "hp": "114",
+                "kw": "84",
+                "cc": "1560",
+                "tq": "270",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 2,
+                "valvetrain": "SOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "3.7",
+                "city": "4",
+                "hwy": "3.5",
+                "co2": "114",
+                "top": "192",
+                "acc": "12",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ],
+            "115 e-HDI": [
+              {
+                "engineCode": [
+                  "DV6C"
+                ],
+                "hp": "114",
+                "kw": "84",
+                "cc": "1560",
+                "tq": "270",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 2,
+                "valvetrain": "SOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "4.3",
+                "city": "4.5",
+                "hwy": "4.1",
+                "co2": "112",
+                "top": "192",
+                "acc": "12",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ],
+            "155 THP": [
+              {
+                "engineCode": [
+                  "EP6DT"
+                ],
+                "hp": "156",
+                "kw": "115",
+                "cc": "1598",
+                "tq": "240",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "7.1",
+                "city": "9.9",
+                "hwy": "5.6",
+                "co2": "165",
+                "top": "203",
+                "acc": "9.7",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ],
+            "160 HDi": [
+              {
+                "engineCode": [
+                  "DW10CTED4"
+                ],
+                "hp": "163",
+                "kw": "120",
+                "cc": "1997",
+                "tq": "340",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "5.9",
+                "city": "7.7",
+                "hwy": "4.9",
+                "co2": "154",
+                "top": "212",
+                "acc": "9.8",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              },
+              {
+                "engineCode": [
+                  "DW10CTED4"
+                ],
+                "hp": "163",
+                "kw": "120",
+                "cc": "1997",
+                "tq": "340",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "4.8",
+                "city": "5.9",
+                "hwy": "4.1",
+                "co2": "125",
+                "top": "216",
+                "acc": "8.5",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ],
+            "160 HDi/Hybrid4": [
+              {
+                "engineCode": [
+                  "DW10CTED4"
+                ],
+                "hp": "163",
+                "kw": "120",
+                "cc": "1997",
+                "tq": "300",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "3.4",
+                "city": "3.1",
+                "hwy": "3.6",
+                "co2": "88",
+                "top": "211",
+                "acc": "8.6",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ],
+            "200 THP": [
+              {
+                "engineCode": [
+                  "EP6CDTX"
+                ],
+                "hp": "200",
+                "kw": "147",
+                "cc": "1598",
+                "tq": "275",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "6.7",
+                "city": "8.9",
+                "hwy": "5.5",
+                "co2": "155",
+                "top": "235",
+                "acc": "8.5",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "brand": "lamborghini",
+  "model": "Urus",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5136",
+            "width": "2027",
+            "height": "1618",
+            "wheelbase": "3005",
+            "bootSpace": "617"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "285",
+                "aspectRatio": "45",
+                "diameter": "21",
+                "raw": "285/45 R21"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "40",
+                "diameter": "21",
+                "raw": "315/40 R21"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "40",
+                "diameter": "22",
+                "raw": "285/40 R22"
+              },
+              {
+                "width": "325",
+                "aspectRatio": "35",
+                "diameter": "22",
+                "raw": "325/35 R22"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "666",
+                "kw": "490",
+                "cc": "3996",
+                "tq": "850",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "306",
+                "acc": "3.3",
+                "tank": "85.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2150"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2018-2022)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5113",
+            "width": "2017",
+            "height": "1638",
+            "wheelbase": "3002",
+            "bootSpace": "617"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "285",
+                "aspectRatio": "45",
+                "diameter": "21",
+                "raw": "285/45 R21"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "40",
+                "diameter": "21",
+                "raw": "315/40 R21"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "650",
+                "kw": "478",
+                "cc": "3996",
+                "tq": "850",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "12.7",
+                "city": "",
+                "hwy": "",
+                "co2": "290",
+                "top": "306",
+                "acc": "3.6",
+                "tank": "85.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2200"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

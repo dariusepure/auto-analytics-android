@@ -148,22 +148,19 @@ fun AddCarScreen(
     val unitSystem by viewModel.unitSystem.collectAsStateWithLifecycle()
     val context = LocalContext.current
 
-    val fuelTypes = listOf("Petrol", "Diesel", "Electric", "Hybrid", "LPG", "CNG", "Hydrogen")
-    val enginePositions = listOf("Front", "Middle", "Rear")
-    val engineLayouts = listOf("Transverse", "Longitudinal")
-    val cylinderLayouts = listOf("Inline", "V", "W", "Boxer")
-    val aspirationOptions = listOf("Naturally Aspirated", "Turbocharged", "Supercharged")
-    val emissionStandards = listOf("Non-Euro", "Euro 1", "Euro 2", "Euro 3", "Euro 4", "Euro 5", "Euro 6", "Euro 6d")
-    val gearboxTypes = listOf("Manual", "Automatic", "CVT", "DCT", "AMT")
-    val brakeOptions = listOf("Ventilated Discs", "Solid Discs", "Drums", "Ceramic Discs")
-    val frontSuspensionOptions = listOf("MacPherson", "Double Wishbone", "Multi-link")
-    val rearSuspensionOptions = listOf("Torsion Beam", "Multi-link", "Solid Axle")
-    val drivetrainOptions = listOf("FWD", "RWD", "AWD")
-    val vehicleTypes = listOf(
-        "Saloon", "Estate", "Hatchback", "Liftback", "MPV", "SUV", "Crossover", "Coupe", "Convertible", "Van", "Pickup",
-        "Fastback", "Targa", "Roadster", "Spider", "Coupe-Cabriolet", "Shooting Brake", "Minivan",
-    )
-    val carColors = listOf("White", "Black", "Silver", "Gray", "Blue", "Red", "Brown", "Green", "Yellow", "Orange")
+    val fuelTypes = CarOptions.fuelTypes
+    val enginePositions = CarOptions.enginePositions
+    val engineLayouts = CarOptions.engineLayouts
+    val cylinderLayouts = CarOptions.cylinderLayouts
+    val aspirationOptions = CarOptions.aspirationOptions
+    val emissionStandards = CarOptions.emissionStandards
+    val gearboxTypes = CarOptions.gearboxTypes
+    val brakeOptions = CarOptions.brakeOptions
+    val frontSuspensionOptions = CarOptions.frontSuspensionOptions
+    val rearSuspensionOptions = CarOptions.rearSuspensionOptions
+    val drivetrainOptions = CarOptions.drivetrainOptions
+    val vehicleTypes = CarOptions.vehicleTypes
+    val carColors = CarOptions.carColors
 
     val sortedColors = remember(context) {
         carColors.sortedBy { CarTranslations.getColorLabel(context, it) }
@@ -204,6 +201,10 @@ fun AddCarScreen(
     var aspiration by remember { mutableStateOf("") }
     var numberOfCylinders by remember { mutableStateOf("") }
     var valvesPerCylinder by remember { mutableStateOf("") }
+    var totalValvesInput by remember { mutableStateOf("") }
+    var valvetrain by remember { mutableStateOf("") }
+    val valvetrainOptions = CarOptions.valvetrainOptions
+    var valvetrainExpanded by remember { mutableStateOf(false) }
     var acceleration0to100 by remember { mutableStateOf("") }
     var fuelConsumptionCombined by remember { mutableStateOf("") }
     var fuelConsumptionUrban by remember { mutableStateOf("") }
@@ -498,6 +499,9 @@ fun AddCarScreen(
         torque = ""
         cylinderLayout = ""
         numberOfCylinders = ""
+        valvesPerCylinder = ""
+        totalValvesInput = ""
+        valvetrain = ""
         emissionStandard = ""
         topSpeed = ""
         acceleration0to100 = ""
@@ -592,6 +596,12 @@ fun AddCarScreen(
             CarEngines.uniqueValue(specs) { it.mappedCylinderCount }?.let { numberOfCylinders = it }
                 ?: if (resetAmbiguous) numberOfCylinders = "" else Unit
 
+            CarEngines.uniqueValue(specs) { it.valvesPerCylinder }?.let { valvesPerCylinder = it }
+                ?: if (resetAmbiguous) valvesPerCylinder = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.valvetrain }?.let { valvetrain = it }
+                ?: if (resetAmbiguous) valvetrain = "" else Unit
+
             CarEngines.uniqueValue(specs) { it.euroStandard }?.takeIf { it in emissionStandards }?.let { emissionStandard = it }
                 ?: if (resetAmbiguous) emissionStandard = "" else Unit
 
@@ -630,7 +640,7 @@ fun AddCarScreen(
             CarEngines.uniqueValue(specs) { it.particulateFilter }?.let { particulateFilter = it }
                 ?: if (resetAmbiguous) particulateFilter = "" else Unit
 
-            val distinctAdBlue = specs.map { it.adBlue }.distinct()
+            val distinctAdBlue = specs.mapNotNull { it.adBlue }.distinct()
             if (distinctAdBlue.size == 1) adBlue = distinctAdBlue.first()
             else if (resetAmbiguous) adBlue = false
 
@@ -691,6 +701,18 @@ fun AddCarScreen(
         val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedDrivetrain }.filter { it in drivetrainOptions }
         matched.ifEmpty { drivetrainOptions }
     }
+    val aspirationCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.aspiration }.filter { it in aspirationOptions }
+        matched.ifEmpty { aspirationOptions }
+    }
+    val valvetrainCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.valvetrain }
+        matched.ifEmpty { valvetrainOptions }
+    }
+    val cylinderLayoutCatalogOptions = remember(variantsForBadge) {
+        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedCylinderLayout }.filter { it in cylinderLayouts }
+        matched.ifEmpty { cylinderLayouts }
+    }
 
 
     val currentSnapshot: () -> List<Any?> = {
@@ -699,7 +721,7 @@ fun AddCarScreen(
             engineVariant, particulateFilter, adBlue, facelift, faceliftName, vin, year,
             engineSize, fuelType, color, power, powerUnit, torque, engineCode, enginePosition,
             engineLayout, cylinderLayout, emissionStandard, topSpeed, aspiration, numberOfCylinders,
-            valvesPerCylinder, acceleration0to100, fuelConsumptionCombined, fuelConsumptionUrban,
+            valvesPerCylinder, valvetrain, acceleration0to100, fuelConsumptionCombined, fuelConsumptionUrban,
             fuelConsumptionExtraUrban, co2Emissions, length, width, height, wheelbase, weight,
             numberOfSeats, numberOfDoors, bootSpace, tireWidth, tireAspectRatio, tireDiameter,
             tireRows, fuelTankCapacity, batteryCapacity, drivetrain, gearboxType, gears,
@@ -788,6 +810,7 @@ fun AddCarScreen(
 
                 numberOfCylinders = car.numberOfCylinders.takeIf { it != 0 }?.toString() ?: ""
                 valvesPerCylinder = car.valvesPerCylinder.takeIf { it != 0 }?.toString() ?: ""
+                valvetrain = car.valvetrain
                 
                 length = car.length.takeIf { it != 0 }?.toString() ?: ""
                 width = car.width.takeIf { it != 0 }?.toString() ?: ""
@@ -948,6 +971,7 @@ fun AddCarScreen(
                                     numberOfSeats = numberOfSeats,
                                     numberOfCylinders = numberOfCylinders,
                                     valvesPerCylinder = valvesPerCylinder,
+                                    valvetrain = valvetrain,
                                     numberOfDoors = numberOfDoors,
                                     bootSpace = bootSpace,
                                     tireWidth = tireWidth,
@@ -1977,10 +2001,11 @@ fun AddCarScreen(
 
                 if (fuelType == "Petrol" || fuelType == "LPG" || fuelType == "Diesel") {
                     var fuelSystemExpanded by remember { mutableStateOf(false) }
-                    val fuelSystemOptions = when (fuelType) {
-                        "Petrol", "LPG" -> listOf("Carburetor", "Single Point Injection", "Multi Point Injection", "Direct Injection")
-                        "Diesel" -> listOf("Injection Pump", "Pumpe Duse", "Common Rail")
-                        else -> emptyList()
+                    val baseFuelSystemOptions = CarOptions.fuelSystemsFor(fuelType)
+                    val fuelSystemOptions = remember(variantsForBadge, fuelType) {
+                        val matched = CarSpecsRepository.distinctValues(variantsForBadge) { it.mappedFuelSystem }
+                            .filter { it in baseFuelSystemOptions }
+                        matched.ifEmpty { baseFuelSystemOptions }
                     }
 
                     ExposedDropdownMenuBox(
@@ -2075,7 +2100,7 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    aspirationOptions.forEach { option ->
+                                    aspirationCatalogOptions.forEach { option ->
                                         DropdownMenuItem(
                                             text = { Text(getAspirationLabel(context, option)) },
                                             onClick = {
@@ -2357,9 +2382,28 @@ fun AddCarScreen(
                     fontWeight = FontWeight.SemiBold,
                     modifier = Modifier.fillMaxWidth()
                 )
+                LaunchedEffect(numberOfCylinders, valvesPerCylinder) {
+                    val cyl = numberOfCylinders.toIntOrNull() ?: 0
+                    val vpc = valvesPerCylinder.toIntOrNull() ?: 0
+                    if (cyl > 0 && vpc > 0) {
+                        totalValvesInput = (cyl * vpc).toString()
+                    }
+                }
                 OutlinedTextField(
                     value = numberOfCylinders,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) numberOfCylinders = it },
+                    onValueChange = { input ->
+                        if (input.all { char -> char.isDigit() }) {
+                            numberOfCylinders = input
+                            val cyl = input.toIntOrNull() ?: 0
+                            val vpc = valvesPerCylinder.toIntOrNull() ?: 0
+                            val tot = totalValvesInput.toIntOrNull() ?: 0
+                            if (cyl > 0 && vpc > 0) {
+                                totalValvesInput = (cyl * vpc).toString()
+                            } else if (cyl > 0 && tot > 0 && tot % cyl == 0) {
+                                valvesPerCylinder = (tot / cyl).toString()
+                            }
+                        }
+                    },
                     label = { Text(stringResource(R.string.car_cylinders_label)) },
                     modifier = Modifier.fillMaxWidth(),
                     singleLine = true,
@@ -2374,7 +2418,19 @@ fun AddCarScreen(
                 )
                 OutlinedTextField(
                     value = valvesPerCylinder,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) valvesPerCylinder = it },
+                    onValueChange = { input ->
+                        if (input.all { char -> char.isDigit() }) {
+                            valvesPerCylinder = input
+                            val cyl = numberOfCylinders.toIntOrNull() ?: 0
+                            val vpc = input.toIntOrNull() ?: 0
+                            val tot = totalValvesInput.toIntOrNull() ?: 0
+                            if (cyl > 0 && vpc > 0) {
+                                totalValvesInput = (cyl * vpc).toString()
+                            } else if (vpc > 0 && tot > 0 && tot % vpc == 0) {
+                                numberOfCylinders = (tot / vpc).toString()
+                            }
+                        }
+                    },
                     label = { Text(stringResource(R.string.car_valves_per_cyl_label)) },
                     modifier = Modifier.fillMaxWidth(),
                     singleLine = true,
@@ -2387,6 +2443,71 @@ fun AddCarScreen(
                         }
                     } else null
                 )
+                OutlinedTextField(
+                    value = totalValvesInput,
+                    onValueChange = { input ->
+                        if (input.all { char -> char.isDigit() }) {
+                            totalValvesInput = input
+                            val tot = input.toIntOrNull() ?: 0
+                            val cyl = numberOfCylinders.toIntOrNull() ?: 0
+                            val vpc = valvesPerCylinder.toIntOrNull() ?: 0
+                            if (tot > 0 && cyl > 0 && tot % cyl == 0) {
+                                valvesPerCylinder = (tot / cyl).toString()
+                            } else if (tot > 0 && vpc > 0 && tot % vpc == 0) {
+                                numberOfCylinders = (tot / vpc).toString()
+                            }
+                        }
+                    },
+                    label = { Text(stringResource(R.string.car_valves_label)) },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                    trailingIcon = if (totalValvesInput.isNotEmpty()) {
+                        {
+                            IconButton(onClick = { totalValvesInput = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            }
+                        }
+                    } else null
+                )
+                ExposedDropdownMenuBox(
+                    expanded = valvetrainExpanded,
+                    onExpandedChange = { valvetrainExpanded = it },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    OutlinedTextField(
+                        value = valvetrain,
+                        onValueChange = { valvetrain = it },
+                        label = { Text(stringResource(R.string.car_valvetrain_label)) },
+                        trailingIcon = {
+                            if (valvetrain.isNotEmpty()) {
+                                IconButton(onClick = { valvetrain = "" }) {
+                                    Icon(Icons.Default.Clear, contentDescription = "Clear")
+                                }
+                            } else {
+                                ExposedDropdownMenuDefaults.TrailingIcon(expanded = valvetrainExpanded)
+                            }
+                        },
+                        singleLine = true,
+                        modifier = Modifier
+                            .menuAnchor(MenuAnchorType.PrimaryEditable)
+                            .fillMaxWidth()
+                    )
+                    ExposedDropdownMenu(
+                        expanded = valvetrainExpanded,
+                        onDismissRequest = { valvetrainExpanded = false }
+                    ) {
+                        valvetrainCatalogOptions.forEach { option ->
+                            DropdownMenuItem(
+                                text = { Text(option) },
+                                onClick = {
+                                    valvetrain = option
+                                    valvetrainExpanded = false
+                                }
+                            )
+                        }
+                    }
+                }
 
 
                 // Cylinder Configuration
@@ -2427,7 +2548,7 @@ fun AddCarScreen(
                                 shadowElevation = 3.dp
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                                    cylinderLayouts.forEach { layout ->
+                                    cylinderLayoutCatalogOptions.forEach { layout ->
                                         DropdownMenuItem(
                                             text = { Text(getCylinderLayoutLabel(context, layout)) },
                                             onClick = {

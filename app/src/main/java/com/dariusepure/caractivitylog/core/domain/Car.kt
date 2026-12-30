@@ -51,6 +51,7 @@ data class Car(
     val numberOfSeats: Int = 0,
     val numberOfCylinders: Int = 0,
     val valvesPerCylinder: Int = 0,
+    val valvetrain: String = "",
     val numberOfDoors: Int = 0,
     val bootSpace: Int = 0,
     val tireWidth: Int = 0,

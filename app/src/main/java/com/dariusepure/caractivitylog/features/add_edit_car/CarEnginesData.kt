@@ -38,6 +38,10 @@ data class CarEnginesData(
                         fuel = o.optString("fuel", ""),
                         cylinderLayout = o.optString("cylinderLayout", ""),
                         numberOfCylinders = o.optString("numberOfCylinders", ""),
+                        valvesPerCylinder = if (!o.isNull("valvesPerCylinder")) {
+                            o.optInt("valvesPerCylinder", 0).takeIf { it > 0 }?.toString().orEmpty()
+                        } else "",
+                        valvetrain = if (!o.isNull("valvetrain")) o.optString("valvetrain", "") else "",
                         cylinders = o.optString("cyl", ""),
                         aspiration = o.optString("aspiration", ""),
                         gearboxType = o.optString("gearboxType", ""),
@@ -56,7 +60,7 @@ data class CarEnginesData(
                         fuelTankCapacityL = o.optString("tank", ""),
                         fuelSystem = o.optString("fsys", ""),
                         particulateFilter = o.optString("particulateFilter", ""),
-                        adBlue = o.optBoolean("adBlue", false),
+                        adBlue = if (!o.isNull("adBlue")) o.optBoolean("adBlue") else null,
                         facelift = o.optBoolean("facelift", false),
                         faceliftName = o.optString("faceliftName", ""),
                         weight = o.optString("weight", ""),

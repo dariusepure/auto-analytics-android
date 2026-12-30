@@ -1,0 +1,268 @@
+{
+  "brand": "aston_martin",
+  "model": "Rapide",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Austria",
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5019",
+            "width": "2141",
+            "height": "1349",
+            "wheelbase": "2990",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "21",
+                "raw": "245/35 R21"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "30",
+                "diameter": "21",
+                "raw": "295/30 R21"
+              }
+            ]
+          },
+          "engines": {
+            "450 Kw": [
+              {
+                "engineCode": [],
+                "hp": "610",
+                "kw": "449",
+                "cc": "",
+                "tq": "970",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "249",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2140"
+              }
+            ],
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "603",
+                "kw": "444",
+                "cc": "5935",
+                "tq": "630",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "330",
+                "acc": "4.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2140"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2010-2018)": {
+      "manufacturingCountries": [
+        "Austria",
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5019",
+            "width": "2141",
+            "height": "1349",
+            "wheelbase": "2990",
+            "bootSpace": "314"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "245/35 R20"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "245/40 R20"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "295/30 R20"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "295/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "476",
+                "kw": "350",
+                "cc": "5935",
+                "tq": "601",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2013",
+                "comb": "14.9",
+                "city": "22.6",
+                "hwy": "10.4",
+                "co2": "355",
+                "top": "303",
+                "acc": "5.3",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1990"
+              },
+              {
+                "engineCode": [],
+                "hp": "558",
+                "kw": "410",
+                "cc": "5935",
+                "tq": "620",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "2018",
+                "comb": "14.3",
+                "city": "21.4",
+                "hwy": "10.1",
+                "co2": "332",
+                "top": "306",
+                "acc": "4.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1990"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

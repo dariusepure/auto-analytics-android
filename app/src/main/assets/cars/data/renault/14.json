@@ -1,0 +1,116 @@
+{
+  "brand": "renault",
+  "model": "14",
+  "generations": {
+    "Mk1 (1976-1983)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4026",
+            "width": "1623",
+            "height": "1405",
+            "wheelbase": "2530",
+            "bootSpace": "374"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.4L": [
+              {
+                "engineCode": [],
+                "hp": "60",
+                "kw": "44",
+                "cc": "1361",
+                "tq": "102",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1976",
+                "y1": "1983",
+                "comb": "8.1",
+                "city": "9.3",
+                "hwy": "8.5",
+                "co2": "176.1",
+                "top": "148",
+                "acc": "14.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "836"
+              },
+              {
+                "engineCode": [],
+                "hp": "70",
+                "kw": "51",
+                "cc": "1361",
+                "tq": "104",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1976",
+                "y1": "1983",
+                "comb": "8.1",
+                "city": "9.1",
+                "hwy": "8.7",
+                "co2": "185.6",
+                "top": "156",
+                "acc": "13",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "836"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

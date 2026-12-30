@@ -1,0 +1,766 @@
+{
+  "barum": [
+    {
+      "model": "Bravuris",
+      "slug": "bravuris",
+      "path": "data/barum/bravuris.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Brillantis",
+      "slug": "brillantis",
+      "path": "data/barum/brillantis.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Polaris",
+      "slug": "polaris",
+      "path": "data/barum/polaris.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Quartaris",
+      "slug": "quartaris",
+      "path": "data/barum/quartaris.json",
+      "season": "All-Season"
+    }
+  ],
+  "bfgoodrich": [
+    {
+      "model": "Advantage",
+      "slug": "advantage",
+      "path": "data/bfgoodrich/advantage.json",
+      "season": "Summer"
+    },
+    {
+      "model": "g-Force Winter",
+      "slug": "g_force_winter",
+      "path": "data/bfgoodrich/g_force_winter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "g-Grip All Season",
+      "slug": "g_grip_all_season",
+      "path": "data/bfgoodrich/g_grip_all_season.json",
+      "season": "All-Season"
+    },
+    {
+      "model": "All-Terrain",
+      "slug": "all_terrain",
+      "path": "data/bfgoodrich/all_terrain.json",
+      "season": "All-Season"
+    }
+  ],
+  "bridgestone": [
+    {
+      "model": "Turanza",
+      "slug": "turanza",
+      "path": "data/bridgestone/turanza.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Potenza",
+      "slug": "potenza",
+      "path": "data/bridgestone/potenza.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Blizzak",
+      "slug": "blizzak",
+      "path": "data/bridgestone/blizzak.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Weather Control",
+      "slug": "weather_control",
+      "path": "data/bridgestone/weather_control.json",
+      "season": "All-Season"
+    }
+  ],
+  "continental": [
+    {
+      "model": "EcoContact",
+      "slug": "ecocontact",
+      "path": "data/continental/ecocontact.json",
+      "season": "Summer"
+    },
+    {
+      "model": "PremiumContact",
+      "slug": "premiumcontact",
+      "path": "data/continental/premiumcontact.json",
+      "season": "Summer"
+    },
+    {
+      "model": "SportContact",
+      "slug": "sportcontact",
+      "path": "data/continental/sportcontact.json",
+      "season": "Summer"
+    },
+    {
+      "model": "WinterContact",
+      "slug": "wintercontact",
+      "path": "data/continental/wintercontact.json",
+      "season": "Winter"
+    },
+    {
+      "model": "AllSeasonContact",
+      "slug": "allseasoncontact",
+      "path": "data/continental/allseasoncontact.json",
+      "season": "All-Season"
+    }
+  ],
+  "debica": [
+    {
+      "model": "Passio",
+      "slug": "passio",
+      "path": "data/debica/passio.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Presto",
+      "slug": "presto",
+      "path": "data/debica/presto.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Frigo",
+      "slug": "frigo",
+      "path": "data/debica/frigo.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Navigator",
+      "slug": "navigator",
+      "path": "data/debica/navigator.json",
+      "season": "All-Season"
+    }
+  ],
+  "dunlop": [
+    {
+      "model": "Sport BluResponse",
+      "slug": "sport_bluresponse",
+      "path": "data/dunlop/sport_bluresponse.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Sport Maxx",
+      "slug": "sport_maxx",
+      "path": "data/dunlop/sport_maxx.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Winter Sport",
+      "slug": "winter_sport",
+      "path": "data/dunlop/winter_sport.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Sport All Season",
+      "slug": "sport_all_season",
+      "path": "data/dunlop/sport_all_season.json",
+      "season": "All-Season"
+    }
+  ],
+  "falken": [
+    {
+      "model": "Sincera",
+      "slug": "sincera",
+      "path": "data/falken/sincera.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ziex",
+      "slug": "ziex",
+      "path": "data/falken/ziex.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Azenis",
+      "slug": "azenis",
+      "path": "data/falken/azenis.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Eurowinter",
+      "slug": "eurowinter",
+      "path": "data/falken/eurowinter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Euroall Season",
+      "slug": "euroall_season",
+      "path": "data/falken/euroall_season.json",
+      "season": "All-Season"
+    }
+  ],
+  "firestone": [
+    {
+      "model": "Roadhawk",
+      "slug": "roadhawk",
+      "path": "data/firestone/roadhawk.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Winterhawk",
+      "slug": "winterhawk",
+      "path": "data/firestone/winterhawk.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Multiseason",
+      "slug": "multiseason",
+      "path": "data/firestone/multiseason.json",
+      "season": "All-Season"
+    }
+  ],
+  "fulda": [
+    {
+      "model": "EcoControl",
+      "slug": "ecocontrol",
+      "path": "data/fulda/ecocontrol.json",
+      "season": "Summer"
+    },
+    {
+      "model": "SportControl",
+      "slug": "sportcontrol",
+      "path": "data/fulda/sportcontrol.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Kristall Control",
+      "slug": "kristall_control",
+      "path": "data/fulda/kristall_control.json",
+      "season": "Winter"
+    },
+    {
+      "model": "MultiControl",
+      "slug": "multicontrol",
+      "path": "data/fulda/multicontrol.json",
+      "season": "All-Season"
+    }
+  ],
+  "goodyear": [
+    {
+      "model": "EfficientGrip",
+      "slug": "efficientgrip",
+      "path": "data/goodyear/efficientgrip.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Eagle F1",
+      "slug": "eagle_f1",
+      "path": "data/goodyear/eagle_f1.json",
+      "season": "Summer"
+    },
+    {
+      "model": "UltraGrip",
+      "slug": "ultragrip",
+      "path": "data/goodyear/ultragrip.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Vector 4Seasons",
+      "slug": "vector_4seasons",
+      "path": "data/goodyear/vector_4seasons.json",
+      "season": "All-Season"
+    }
+  ],
+  "hankook": [
+    {
+      "model": "Kinergy Eco",
+      "slug": "kinergy_eco",
+      "path": "data/hankook/kinergy_eco.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ventus Prime",
+      "slug": "ventus_prime",
+      "path": "data/hankook/ventus_prime.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ventus evo",
+      "slug": "ventus_evo",
+      "path": "data/hankook/ventus_evo.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Winter i*cept",
+      "slug": "winter_i_cept",
+      "path": "data/hankook/winter_i_cept.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Kinergy 4S",
+      "slug": "kinergy_4s",
+      "path": "data/hankook/kinergy_4s.json",
+      "season": "All-Season"
+    }
+  ],
+  "kleber": [
+    {
+      "model": "Dynaxer",
+      "slug": "dynaxer",
+      "path": "data/kleber/dynaxer.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Krisalp",
+      "slug": "krisalp",
+      "path": "data/kleber/krisalp.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Quadraxer",
+      "slug": "quadraxer",
+      "path": "data/kleber/quadraxer.json",
+      "season": "All-Season"
+    }
+  ],
+  "kormoran": [
+    {
+      "model": "Road",
+      "slug": "road",
+      "path": "data/kormoran/road.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Road Performance",
+      "slug": "road_performance",
+      "path": "data/kormoran/road_performance.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Snow",
+      "slug": "snow",
+      "path": "data/kormoran/snow.json",
+      "season": "Winter"
+    },
+    {
+      "model": "All Season",
+      "slug": "all_season",
+      "path": "data/kormoran/all_season.json",
+      "season": "All-Season"
+    }
+  ],
+  "kumho": [
+    {
+      "model": "Ecowing",
+      "slug": "ecowing",
+      "path": "data/kumho/ecowing.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ecsta",
+      "slug": "ecsta",
+      "path": "data/kumho/ecsta.json",
+      "season": "Summer"
+    },
+    {
+      "model": "WinterCraft",
+      "slug": "wintercraft",
+      "path": "data/kumho/wintercraft.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Solus 4S",
+      "slug": "solus_4s",
+      "path": "data/kumho/solus_4s.json",
+      "season": "All-Season"
+    }
+  ],
+  "laufenn": [
+    {
+      "model": "G FIT EQ",
+      "slug": "g_fit_eq",
+      "path": "data/laufenn/g_fit_eq.json",
+      "season": "Summer"
+    },
+    {
+      "model": "S FIT EQ",
+      "slug": "s_fit_eq",
+      "path": "data/laufenn/s_fit_eq.json",
+      "season": "Summer"
+    },
+    {
+      "model": "I FIT",
+      "slug": "i_fit",
+      "path": "data/laufenn/i_fit.json",
+      "season": "Winter"
+    },
+    {
+      "model": "G FIT 4S",
+      "slug": "g_fit_4s",
+      "path": "data/laufenn/g_fit_4s.json",
+      "season": "All-Season"
+    }
+  ],
+  "matador": [
+    {
+      "model": "Hectorra",
+      "slug": "hectorra",
+      "path": "data/matador/hectorra.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Nordicca",
+      "slug": "nordicca",
+      "path": "data/matador/nordicca.json",
+      "season": "Winter"
+    },
+    {
+      "model": "All Weather Evo",
+      "slug": "all_weather_evo",
+      "path": "data/matador/all_weather_evo.json",
+      "season": "All-Season"
+    }
+  ],
+  "michelin": [
+    {
+      "model": "Energy Saver",
+      "slug": "energy_saver",
+      "path": "data/michelin/energy_saver.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Primacy",
+      "slug": "primacy",
+      "path": "data/michelin/primacy.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Pilot Sport",
+      "slug": "pilot_sport",
+      "path": "data/michelin/pilot_sport.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Alpin",
+      "slug": "alpin",
+      "path": "data/michelin/alpin.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Pilot Alpin",
+      "slug": "pilot_alpin",
+      "path": "data/michelin/pilot_alpin.json",
+      "season": "Winter"
+    },
+    {
+      "model": "CrossClimate",
+      "slug": "crossclimate",
+      "path": "data/michelin/crossclimate.json",
+      "season": "All-Season"
+    }
+  ],
+  "nexen": [
+    {
+      "model": "N'Blue",
+      "slug": "n_blue",
+      "path": "data/nexen/n_blue.json",
+      "season": "Summer"
+    },
+    {
+      "model": "N'Fera",
+      "slug": "n_fera",
+      "path": "data/nexen/n_fera.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Winguard",
+      "slug": "winguard",
+      "path": "data/nexen/winguard.json",
+      "season": "Winter"
+    },
+    {
+      "model": "N'Blue 4Season",
+      "slug": "n_blue_4season",
+      "path": "data/nexen/n_blue_4season.json",
+      "season": "All-Season"
+    }
+  ],
+  "nokian": [
+    {
+      "model": "Wetproof",
+      "slug": "wetproof",
+      "path": "data/nokian/wetproof.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Powerproof",
+      "slug": "powerproof",
+      "path": "data/nokian/powerproof.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Snowproof",
+      "slug": "snowproof",
+      "path": "data/nokian/snowproof.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Seasonproof",
+      "slug": "seasonproof",
+      "path": "data/nokian/seasonproof.json",
+      "season": "All-Season"
+    }
+  ],
+  "pirelli": [
+    {
+      "model": "Cinturato",
+      "slug": "cinturato",
+      "path": "data/pirelli/cinturato.json",
+      "season": "Summer"
+    },
+    {
+      "model": "P Zero",
+      "slug": "p_zero",
+      "path": "data/pirelli/p_zero.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Scorpion",
+      "slug": "scorpion",
+      "path": "data/pirelli/scorpion.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Cinturato Winter",
+      "slug": "cinturato_winter",
+      "path": "data/pirelli/cinturato_winter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Sottozero",
+      "slug": "sottozero",
+      "path": "data/pirelli/sottozero.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Scorpion Winter",
+      "slug": "scorpion_winter",
+      "path": "data/pirelli/scorpion_winter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Cinturato All Season",
+      "slug": "cinturato_all_season",
+      "path": "data/pirelli/cinturato_all_season.json",
+      "season": "All-Season"
+    },
+    {
+      "model": "Scorpion All Season",
+      "slug": "scorpion_all_season",
+      "path": "data/pirelli/scorpion_all_season.json",
+      "season": "All-Season"
+    }
+  ],
+  "sailun": [
+    {
+      "model": "Atrezzo",
+      "slug": "atrezzo",
+      "path": "data/sailun/atrezzo.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ice Blazer",
+      "slug": "ice_blazer",
+      "path": "data/sailun/ice_blazer.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Atrezzo 4Seasons",
+      "slug": "atrezzo_4seasons",
+      "path": "data/sailun/atrezzo_4seasons.json",
+      "season": "All-Season"
+    }
+  ],
+  "sava": [
+    {
+      "model": "Perfecta",
+      "slug": "perfecta",
+      "path": "data/sava/perfecta.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Intensa",
+      "slug": "intensa",
+      "path": "data/sava/intensa.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Eskimo",
+      "slug": "eskimo",
+      "path": "data/sava/eskimo.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Adapto",
+      "slug": "adapto",
+      "path": "data/sava/adapto.json",
+      "season": "All-Season"
+    }
+  ],
+  "semperit": [
+    {
+      "model": "Comfort-Life",
+      "slug": "comfort_life",
+      "path": "data/semperit/comfort_life.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Speed-Life",
+      "slug": "speed_life",
+      "path": "data/semperit/speed_life.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Master-Grip",
+      "slug": "master_grip",
+      "path": "data/semperit/master_grip.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Speed-Grip",
+      "slug": "speed_grip",
+      "path": "data/semperit/speed_grip.json",
+      "season": "Winter"
+    },
+    {
+      "model": "AllSeason-Grip",
+      "slug": "allseason_grip",
+      "path": "data/semperit/allseason_grip.json",
+      "season": "All-Season"
+    }
+  ],
+  "tigar": [
+    {
+      "model": "Touring",
+      "slug": "touring",
+      "path": "data/tigar/touring.json",
+      "season": "Summer"
+    },
+    {
+      "model": "High Performance",
+      "slug": "high_performance",
+      "path": "data/tigar/high_performance.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ultra High Performance",
+      "slug": "ultra_high_performance",
+      "path": "data/tigar/ultra_high_performance.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Winter",
+      "slug": "winter",
+      "path": "data/tigar/winter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "All Season",
+      "slug": "all_season",
+      "path": "data/tigar/all_season.json",
+      "season": "All-Season"
+    }
+  ],
+  "toyo": [
+    {
+      "model": "NanoEnergy",
+      "slug": "nanoenergy",
+      "path": "data/toyo/nanoenergy.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Proxes",
+      "slug": "proxes",
+      "path": "data/toyo/proxes.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Snowprox",
+      "slug": "snowprox",
+      "path": "data/toyo/snowprox.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Celsius",
+      "slug": "celsius",
+      "path": "data/toyo/celsius.json",
+      "season": "All-Season"
+    }
+  ],
+  "uniroyal": [
+    {
+      "model": "RainExpert",
+      "slug": "rainexpert",
+      "path": "data/uniroyal/rainexpert.json",
+      "season": "Summer"
+    },
+    {
+      "model": "RainSport",
+      "slug": "rainsport",
+      "path": "data/uniroyal/rainsport.json",
+      "season": "Summer"
+    },
+    {
+      "model": "WinterExpert",
+      "slug": "winterexpert",
+      "path": "data/uniroyal/winterexpert.json",
+      "season": "Winter"
+    },
+    {
+      "model": "AllSeasonExpert",
+      "slug": "allseasonexpert",
+      "path": "data/uniroyal/allseasonexpert.json",
+      "season": "All-Season"
+    }
+  ],
+  "vredestein": [
+    {
+      "model": "Ultrac",
+      "slug": "ultrac",
+      "path": "data/vredestein/ultrac.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Wintrac",
+      "slug": "wintrac",
+      "path": "data/vredestein/wintrac.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Quatrac",
+      "slug": "quatrac",
+      "path": "data/vredestein/quatrac.json",
+      "season": "All-Season"
+    }
+  ],
+  "yokohama": [
+    {
+      "model": "BluEarth",
+      "slug": "bluearth",
+      "path": "data/yokohama/bluearth.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Advan",
+      "slug": "advan",
+      "path": "data/yokohama/advan.json",
+      "season": "Summer"
+    },
+    {
+      "model": "BluEarth*Winter",
+      "slug": "bluearth_winter",
+      "path": "data/yokohama/bluearth_winter.json",
+      "season": "Winter"
+    },
+    {
+      "model": "BluEarth-4S",
+      "slug": "bluearth_4s",
+      "path": "data/yokohama/bluearth_4s.json",
+      "season": "All-Season"
+    }
+  ]
+}

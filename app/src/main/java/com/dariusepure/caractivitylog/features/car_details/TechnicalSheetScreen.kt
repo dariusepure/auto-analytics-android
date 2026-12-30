@@ -205,6 +205,7 @@ fun TechnicalSheetScreen(
                         SpecItem(stringResource(R.string.car_cylinders_label), car.numberOfCylinders.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.ViewStream),
                         SpecItem(stringResource(R.string.car_valves_per_cyl_label), car.valvesPerCylinder.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.FormatListNumbered),
                         SpecItem(stringResource(R.string.car_valves_label), (car.numberOfCylinders * car.valvesPerCylinder).takeIf { it > 0 }?.toString().orEmpty(), Icons.Default.FormatListNumbered),
+                        SpecItem(stringResource(R.string.car_valvetrain_label), car.valvetrain, Icons.Default.Route),
                         SpecItem(stringResource(R.string.car_cylinder_layout_label), CarTranslations.getCylinderLayoutLabel(context, car.cylinderLayout), Icons.Default.Route)
                     ).filter { it.value.isNotBlank() && it.value != "-" }
 

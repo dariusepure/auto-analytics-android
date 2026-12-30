@@ -1,0 +1,179 @@
+{
+  "brand": "porsche",
+  "model": "968",
+  "generations": {
+    "Mk1 (1991-1995)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4321",
+            "width": "1735",
+            "height": "1255",
+            "wheelbase": "2400",
+            "bootSpace": "249"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "225/50 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "225/45 R17"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "255/40 R17"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "265/35 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.0L": [
+              {
+                "engineCode": [],
+                "hp": "240",
+                "kw": "177",
+                "cc": "2990",
+                "tq": "305",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "1995",
+                "comb": "10.3",
+                "city": "",
+                "hwy": "",
+                "co2": "245.1",
+                "top": "254",
+                "acc": "6.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1370"
+              },
+              {
+                "engineCode": [],
+                "hp": "240",
+                "kw": "177",
+                "cc": "2990",
+                "tq": "305",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "1995",
+                "comb": "10.3",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "254",
+                "acc": "6.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1370"
+              },
+              {
+                "engineCode": [],
+                "hp": "305",
+                "kw": "224",
+                "cc": "2990",
+                "tq": "500",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1993",
+                "y1": "1994",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "282",
+                "acc": "4.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1370"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "brand": "rolls_royce",
+  "model": "Dawn",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5296",
+            "width": "1948",
+            "height": "1501",
+            "wheelbase": "3112",
+            "bootSpace": "320"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "285/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.6 V12": [
+              {
+                "engineCode": [],
+                "hp": "571",
+                "kw": "420",
+                "cc": "6592",
+                "tq": "820",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "14.3",
+                "city": "21.8",
+                "hwy": "9.9",
+                "co2": "326",
+                "top": "249",
+                "acc": "5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2560"
+              },
+              {
+                "engineCode": [],
+                "hp": "601",
+                "kw": "442",
+                "cc": "6592",
+                "tq": "840",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "14.7",
+                "city": "22.8",
+                "hwy": "10.1",
+                "co2": "337",
+                "top": "249",
+                "acc": "4.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2560"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

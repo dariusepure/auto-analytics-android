@@ -294,6 +294,7 @@
     <string name="car_engine_size_label">Capacitate cilindrică</string>
     <string name="car_cylinders_label">Cilindri</string>
     <string name="car_valves_per_cyl_label">Valve pe cilindru</string>
+    <string name="car_valvetrain_label">Distribuție</string>
     <string name="car_top_speed_label">Viteză maximă</string>
     <string name="car_acceleration_label">0-100 km/h</string>
     <string name="car_consumption_label">Consum mixt</string>

@@ -1,0 +1,161 @@
+{
+  "brand": "fiat",
+  "model": "Cinquecento",
+  "generations": {
+    "Mk1 (1991+)": {
+      "manufacturingCountries": [
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3231",
+            "width": "1491",
+            "height": "1440",
+            "wheelbase": "2200",
+            "bootSpace": "170"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "135",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "135/70 R13"
+              }
+            ]
+          },
+          "engines": {
+            "0.7L": [
+              {
+                "engineCode": [],
+                "hp": "30",
+                "kw": "22",
+                "cc": "704",
+                "tq": "47",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "2",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "",
+                "comb": "5.2",
+                "city": "6",
+                "hwy": "4.2",
+                "co2": "124",
+                "top": "126",
+                "acc": "30",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "690"
+              }
+            ],
+            "0.9L": [
+              {
+                "engineCode": [],
+                "hp": "39",
+                "kw": "29",
+                "cc": "899",
+                "tq": "65",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "",
+                "comb": "6.1",
+                "city": "7.9",
+                "hwy": "5.1",
+                "co2": "143",
+                "top": "140",
+                "acc": "18",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "690"
+              }
+            ],
+            "1.1L": [
+              {
+                "engineCode": [
+                  "187A1000"
+                ],
+                "hp": "54",
+                "kw": "40",
+                "cc": "1108",
+                "tq": "86",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Single Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "",
+                "comb": "6.2",
+                "city": "8.5",
+                "hwy": "4.9",
+                "co2": "147",
+                "top": "150",
+                "acc": "13.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "690"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

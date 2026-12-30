@@ -1,0 +1,91 @@
+{
+  "brand": "gmc",
+  "model": "Safari",
+  "generations": {
+    "Mk1 (1994-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4821",
+            "width": "1969",
+            "height": "1902",
+            "wheelbase": "2824",
+            "bootSpace": "4783"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "75",
+                "diameter": "15",
+                "raw": "215/75 R15"
+              }
+            ]
+          },
+          "engines": {
+            "4.3 V6": [
+              {
+                "engineCode": [],
+                "hp": "194",
+                "kw": "142",
+                "cc": "4300",
+                "tq": "339",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1994",
+                "y1": "2005",
+                "comb": "12.6",
+                "city": "14.6",
+                "hwy": "10.2",
+                "co2": "299",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1954"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

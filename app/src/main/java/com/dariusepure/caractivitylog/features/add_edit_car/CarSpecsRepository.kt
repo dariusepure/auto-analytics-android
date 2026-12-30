@@ -118,6 +118,8 @@ data class EngineSpec(
     val fuel: String = "",
     val cylinderLayout: String = "",
     val numberOfCylinders: String = "",
+    val valvesPerCylinder: String = "",
+    val valvetrain: String = "",
     val cylinders: String = "",
     val aspiration: String = "",
     val gearboxType: String = "",
@@ -136,7 +138,7 @@ data class EngineSpec(
     val fuelTankCapacityL: String = "",
     val fuelSystem: String = "",
     val particulateFilter: String = "",
-    val adBlue: Boolean = false,
+    val adBlue: Boolean? = null,
     val facelift: Boolean = false,
     val faceliftName: String = "",
     val weight: String = "",
@@ -258,14 +260,14 @@ object CarSpecsRepository {
 
         try {
             val assetManager = context.assets
-            val assetFiles = assetManager.list("data/$slug") ?: emptyArray()
+            val assetFiles = assetManager.list("cars/data/$slug") ?: emptyArray()
 
             if (assetFiles.isNotEmpty()) {
-                // Read from assets/data/$slug/<model>.json
+                // Read from assets/cars/data/$slug/<model>.json
                 for (fileName in assetFiles) {
                     if (!fileName.endsWith(".json")) continue
                     try {
-                        val raw = assetManager.open("data/$slug/$fileName").bufferedReader(Charsets.UTF_8).use { it.readText() }
+                        val raw = assetManager.open("cars/data/$slug/$fileName").bufferedReader(Charsets.UTF_8).use { it.readText() }
                         if (raw.trim().startsWith("{")) {
                             val modelObj = JSONObject(raw)
                             val modelName = modelObj.optString("model", "").ifBlank {
@@ -287,8 +289,8 @@ object CarSpecsRepository {
                     } catch (_: Exception) {}
                 }
             } else {
-                // Fallback to single brand file assets/data/$slug.json
-                val raw = assetManager.open("data/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+                // Fallback to single brand file assets/cars/data/$slug.json
+                val raw = assetManager.open("cars/data/$slug.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
                 if (raw.trim().startsWith("{")) {
                     val modelsObj = JSONObject(raw)
                     val modelKeys = modelsObj.keys()
@@ -312,11 +314,11 @@ object CarSpecsRepository {
         return modelMap
     }
 
-    /** Returns all available brand names directly from assets/index.json. */
+    /** Returns all available brand names directly from assets/cars/index.json. */
     fun getAvailableBrands(context: Context): List<String> {
         val brandsSet = LinkedHashSet<String>()
         try {
-            val text = context.assets.open("index.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            val text = context.assets.open("cars/index.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
             if (text.trim().startsWith("{")) {
                 val obj = JSONObject(text)
                 val keys = obj.keys()

@@ -294,6 +294,7 @@
     <string name="car_engine_size_label">Engine Size</string>
     <string name="car_cylinders_label">Cylinders</string>
     <string name="car_valves_per_cyl_label">Valves per Cylinder</string>
+    <string name="car_valvetrain_label">Valvetrain</string>
     <string name="car_top_speed_label">Top Speed</string>
     <string name="car_acceleration_label">0-100 km/h</string>
     <string name="car_consumption_label">Combined consumption</string>

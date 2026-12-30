@@ -1,0 +1,93 @@
+{
+  "brand": "dacia",
+  "model": "SupeRNova",
+  "generations": {
+    "Mk1 (1999-2003)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "Liftback",
+          "name": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4031",
+            "width": "1641",
+            "height": "1389",
+            "wheelbase": "2474",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "165/70 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.4L": [
+              {
+                "engineCode": [
+                  "E7J"
+                ],
+                "hp": "75",
+                "kw": "55",
+                "cc": "1390",
+                "tq": "114",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 2,
+                "valvetrain": "SOHC",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2003",
+                "comb": "6.7",
+                "city": "8.3",
+                "hwy": "5.6",
+                "co2": "",
+                "top": "162",
+                "acc": "14.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "950"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

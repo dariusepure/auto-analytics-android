@@ -1,0 +1,120 @@
+{
+  "brand": "opel",
+  "model": "Speedster",
+  "generations": {
+    "Mk1 (2001-2005)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3790",
+            "width": "1709",
+            "height": "1120",
+            "wheelbase": "2329",
+            "bootSpace": "207"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.0 16V": [
+              {
+                "engineCode": [],
+                "hp": "200",
+                "kw": "147",
+                "cc": "1998",
+                "tq": "249",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2005",
+                "comb": "8.5",
+                "city": "11.9",
+                "hwy": "6.5",
+                "co2": "202",
+                "top": "243",
+                "acc": "4.9",
+                "tank": "36.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "930"
+              }
+            ],
+            "2.2 16V": [
+              {
+                "engineCode": [
+                  "Z22SE"
+                ],
+                "hp": "147",
+                "kw": "108",
+                "cc": "2198",
+                "tq": "203",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2005",
+                "comb": "8.5",
+                "city": "12.3",
+                "hwy": "6.4",
+                "co2": "205",
+                "top": "217",
+                "acc": "5.9",
+                "tank": "36.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "930"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

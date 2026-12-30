@@ -1,0 +1,93 @@
+{
+  "brand": "renault",
+  "model": "Express",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Morocco"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "Van",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "2",
+          "dimensions": {
+            "length": "4393",
+            "width": "1775",
+            "height": "1843",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              }
+            ]
+          },
+          "engines": {
+            "1.5 dCi": [
+              {
+                "engineCode": [
+                  "K9K"
+                ],
+                "hp": "95",
+                "kw": "70",
+                "cc": "1461",
+                "tq": "240",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 2,
+                "valvetrain": "SOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "131",
+                "top": "166",
+                "acc": "",
+                "tank": "50.0",
+                "particulateFilter": "DPF",
+                "adBlue": true,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1378"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

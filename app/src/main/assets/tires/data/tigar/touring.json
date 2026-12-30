@@ -1,0 +1,25 @@
+{
+  "brand": "tigar",
+  "brandName": "Tigar",
+  "country": "Serbia",
+  "tier": "Budget",
+  "model": "Touring",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "155/70 R13",
+    "165/65 R14",
+    "165/70 R14",
+    "175/65 R14",
+    "185/60 R14",
+    "175/65 R15",
+    "185/55 R15",
+    "185/60 R15",
+    "185/65 R15",
+    "195/55 R15",
+    "195/60 R15",
+    "195/65 R15"
+  ]
+}
