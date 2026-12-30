@@ -216,16 +216,29 @@ class CarRepository @Inject constructor(
     suspend fun createCar(car: Car) {
         val item = if (car.id.isBlank()) car.copy(id = UUID.randomUUID().toString()) else car
         val uid = getUidSafe()
+        val updated = listOf(item) + carsCache.value.filterNot { it.id == item.id }
+        carsCache.value = updated
+
         if (isCloudUser()) {
-            withContext(Dispatchers.IO) {
-                val remoteCar = item.toRemote().copy(userId = uid)
-                firestore.collection("users").document(uid).collection("cars").document(remoteCar.id).set(remoteCar.toFirestoreMap()).await()
+            val remoteCar = item.toRemote().copy(userId = uid)
+            val data = remoteCar.toFirestoreMap()
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    firestore.collection("users").document(uid)
+                        .collection("cars").document(remoteCar.id)
+                        .set(data)
+                        .await()
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error saving car to cloud: ${e.message}")
+                }
             }
         } else {
-            val updated = (carsCache.value.filterNot { it.id == item.id } + item)
-            carsCache.value = updated
-            withContext(Dispatchers.IO) {
-                try { localStorageHelper.saveCars(uid, updated) } catch (e: Exception) {}
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    localStorageHelper.saveCars(uid, updated)
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error saving car locally: ${e.message}")
+                }
             }
         }
     }
@@ -236,15 +249,27 @@ class CarRepository @Inject constructor(
 
     suspend fun deleteCar(carId: String) {
         val uid = getUidSafe()
+        val updated = carsCache.value.filterNot { it.id == carId }
+        carsCache.value = updated
+
         if (isCloudUser()) {
-            withContext(Dispatchers.IO) {
-                firestore.collection("users").document(uid).collection("cars").document(carId).delete().await()
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    firestore.collection("users").document(uid)
+                        .collection("cars").document(carId)
+                        .delete()
+                        .await()
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error deleting car from cloud: ${e.message}")
+                }
             }
         } else {
-            val updated = carsCache.value.filterNot { it.id == carId }
-            carsCache.value = updated
-            withContext(Dispatchers.IO) {
-                try { localStorageHelper.saveCars(uid, updated) } catch (e: Exception) {}
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    localStorageHelper.saveCars(uid, updated)
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error deleting car locally: ${e.message}")
+                }
             }
         }
     }

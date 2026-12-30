@@ -52,6 +52,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.InsertDriveFile
 import androidx.compose.material.icons.filled.ArrowDropDown
+import androidx.compose.material.icons.filled.DocumentScanner
 import androidx.compose.material3.Button
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.CircularProgressIndicator
@@ -692,10 +693,31 @@ fun AddCarScreen(
     }
 
 
+    val currentSnapshot: () -> List<Any?> = {
+        listOf(
+            licensePlate, selectedCountry?.code, make, model, generation, bodyStyleName,
+            engineVariant, particulateFilter, adBlue, facelift, faceliftName, vin, year,
+            engineSize, fuelType, color, power, powerUnit, torque, engineCode, enginePosition,
+            engineLayout, cylinderLayout, emissionStandard, topSpeed, aspiration, numberOfCylinders,
+            valvesPerCylinder, acceleration0to100, fuelConsumptionCombined, fuelConsumptionUrban,
+            fuelConsumptionExtraUrban, co2Emissions, length, width, height, wheelbase, weight,
+            numberOfSeats, numberOfDoors, bootSpace, tireWidth, tireAspectRatio, tireDiameter,
+            tireRows, fuelTankCapacity, batteryCapacity, drivetrain, gearboxType, gears,
+            fuelSystem, frontSuspension, rearSuspension, frontBrakes, rearBrakes, vehicleType,
+            manufacturingCountry, airbags, euroNcapStars, selectedSafetySystems
+        )
+    }
+
+    var initialSnapshot by remember(carId) { mutableStateOf<List<Any?>?>(null) }
     var showDiscardDialog by remember { mutableStateOf(false) }
 
     val handleBack = {
-        showDiscardDialog = true
+        val base = initialSnapshot
+        if (base != null && currentSnapshot() != base) {
+            showDiscardDialog = true
+        } else {
+            onBack()
+        }
     }
 
     BackHandler(onBack = handleBack)
@@ -812,6 +834,7 @@ fun AddCarScreen(
                 faceliftName = car.faceliftName
             }
         }
+        initialSnapshot = currentSnapshot()
     }
 
     val haptic = LocalHapticFeedback.current
@@ -834,6 +857,49 @@ fun AddCarScreen(
                     }
                 },
                 actions = {
+                    var scanMenuExpanded by remember { mutableStateOf(false) }
+                    val isScanning = state is AddCarState.Scanning
+                    Box {
+                        IconButton(
+                            onClick = { scanMenuExpanded = true },
+                            enabled = !isScanning && state !is AddCarState.Pending
+                        ) {
+                            if (isScanning) {
+                                CircularProgressIndicator(
+                                    modifier = Modifier.size(20.dp),
+                                    strokeWidth = 2.dp,
+                                    color = MaterialTheme.colorScheme.primary
+                                )
+                            } else {
+                                Icon(
+                                    imageVector = Icons.Default.DocumentScanner,
+                                    contentDescription = stringResource(R.string.car_scan_photo),
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+                        DropdownMenu(
+                            expanded = scanMenuExpanded,
+                            onDismissRequest = { scanMenuExpanded = false }
+                        ) {
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.car_scan_photo)) },
+                                leadingIcon = { Icon(Icons.Default.CameraAlt, contentDescription = null) },
+                                onClick = {
+                                    scanMenuExpanded = false
+                                    photoPicker.launch("image/*")
+                                }
+                            )
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.car_scan_pdf)) },
+                                leadingIcon = { Icon(Icons.AutoMirrored.Filled.InsertDriveFile, contentDescription = null) },
+                                onClick = {
+                                    scanMenuExpanded = false
+                                    pdfPicker.launch("application/pdf")
+                                }
+                            )
+                        }
+                    }
                     val canSave by remember(make, model, state) { derivedStateOf { make.isNotBlank() && model.isNotBlank() && state !is AddCarState.Pending } }
                     if (state is AddCarState.Pending) {
                         CircularProgressIndicator(
@@ -924,9 +990,6 @@ fun AddCarScreen(
             )
         }
     ) { padding ->
-        val canSaveBottom by remember(make, model, state) {
-            derivedStateOf { make.isNotBlank() && model.isNotBlank() && state !is AddCarState.Pending }
-        }
         val tabItems = listOf(
             stringResource(R.string.car_tab_identity) to Icons.Default.DirectionsCar,
             stringResource(R.string.car_tab_engine) to com.dariusepure.caractivitylog.ui.components.CheckEngineIcon,
@@ -1007,40 +1070,6 @@ fun AddCarScreen(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-            if (page == 0) {
-                Surface(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(bottom = 4.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.3f),
-                    border = BorderStroke(
-                        1.dp,
-                        MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f)
-                    )
-                ) {
-                    Row(
-                        modifier = Modifier.padding(12.dp),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        ScanButton(
-                            onClick = { photoPicker.launch("image/*") },
-                            modifier = Modifier.weight(1f),
-                            state = state,
-                            label = stringResource(R.string.car_scan_photo),
-                            icon = Icons.Default.CameraAlt
-                        )
-                        ScanButton(
-                            onClick = { pdfPicker.launch("application/pdf") },
-                            modifier = Modifier.weight(1f),
-                            state = state,
-                            label = stringResource(R.string.car_scan_pdf),
-                            icon = Icons.AutoMirrored.Filled.InsertDriveFile
-                        )
-                    }
-                }
-            }
-
             // --- 1. IDENTITY ---
             if (page == 0) {
                 Text(
@@ -3419,164 +3448,6 @@ fun AddCarScreen(
                 }
             }
 
-            Surface(
-                modifier = Modifier.fillMaxWidth(),
-                tonalElevation = 3.dp,
-                shadowElevation = 4.dp
-            ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp, vertical = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    OutlinedButton(
-                        onClick = {
-                            if (pagerState.currentPage > 0) {
-                                coroutineScope.launch { pagerState.animateScrollToPage(pagerState.currentPage - 1) }
-                            }
-                        },
-                        enabled = pagerState.currentPage > 0
-                    ) {
-                        Text(stringResource(R.string.common_previous))
-                    }
-
-                    Text(
-                        text = "${pagerState.currentPage + 1} / ${tabTitles.size}",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-
-                    if (pagerState.currentPage < tabTitles.lastIndex) {
-                        Button(
-                            onClick = {
-                                coroutineScope.launch { pagerState.animateScrollToPage(pagerState.currentPage + 1) }
-                            }
-                        ) {
-                            Text(stringResource(R.string.common_next))
-                        }
-                    } else {
-                        Button(
-                            onClick = {
-                                viewModel.onAddOrUpdateCar(
-                                    licensePlate = licensePlate,
-                                    plateCountry = selectedCountry?.code ?: "",
-                                    make = make,
-                                    model = model,
-                                    generation = generation,
-                                    vin = vin,
-                                    year = year,
-                                    engineSize = engineSize,
-                                    fuelType = fuelType,
-                                    fuelSystem = fuelSystem,
-                                    color = color,
-                                    power = power,
-                                    powerUnit = powerUnit,
-                                    torque = torque,
-                                    engineCode = engineCode,
-                                    enginePosition = enginePosition,
-                                    engineLayout = engineLayout,
-                                    cylinderLayout = cylinderLayout,
-                                    emissionStandard = emissionStandard,
-                                    length = length,
-                                    width = width,
-                                    height = height,
-                                    wheelbase = wheelbase,
-                                    fuelTankCapacity = fuelTankCapacity,
-                                    batteryCapacity = batteryCapacity,
-                                    drivetrain = drivetrain,
-                                    gearboxType = gearboxType,
-                                    gears = gears,
-                                    frontSuspension = frontSuspension,
-                                    rearSuspension = rearSuspension,
-                                    vehicleType = vehicleType,
-                                    manufacturingCountry = manufacturingCountry,
-                                    topSpeed = topSpeed,
-                                    weight = weight,
-                                    numberOfSeats = numberOfSeats,
-                                    numberOfCylinders = numberOfCylinders,
-                                    valvesPerCylinder = valvesPerCylinder,
-                                    numberOfDoors = numberOfDoors,
-                                    bootSpace = bootSpace,
-                                    tireWidth = tireWidth,
-                                    tireAspectRatio = tireAspectRatio,
-                                    tireDiameter = tireDiameter,
-                                    engineVariant = engineVariant,
-                                    aspiration = aspiration,
-                                    frontBrakes = frontBrakes,
-                                    rearBrakes = rearBrakes,
-                                    acceleration0to100 = acceleration0to100,
-                                    fuelConsumptionCombined = fuelConsumptionCombined,
-                                    fuelConsumptionUrban = fuelConsumptionUrban,
-                                    fuelConsumptionExtraUrban = fuelConsumptionExtraUrban,
-                                    co2Emissions = co2Emissions,
-                                    airbags = airbags,
-                                    euroNcapStars = euroNcapStars,
-                                    equipments = selectedSafetySystems.toList(),
-                                    bodyStyleName = bodyStyleName,
-                                    particulateFilter = particulateFilter,
-                                    adBlue = adBlue,
-                                    facelift = facelift,
-                                    faceliftName = faceliftName,
-                                    approvedTires = tireRows
-                                        .filter { it.first.isNotBlank() && it.second.isNotBlank() && it.third.isNotBlank() }
-                                        .map { "${it.first}/${it.second} R${it.third}" }
-                                        .distinct()
-                                )
-                            },
-                            enabled = canSaveBottom
-                        ) {
-                            Text(stringResource(R.string.common_save))
-                        }
-                    }
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun ScanButton(
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-    state: AddCarState,
-    label: String,
-    icon: androidx.compose.ui.graphics.vector.ImageVector? = null,
-    loadingLabel: String? = null,
-    enabled: Boolean = true
-) {
-    FilledTonalButton(
-        onClick = onClick,
-        modifier = modifier.height(44.dp),
-        enabled = enabled && state !is AddCarState.Pending && state !is AddCarState.Scanning,
-        shape = RoundedCornerShape(12.dp),
-        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
-    ) {
-        if (state is AddCarState.Scanning) {
-            CircularProgressIndicator(
-                modifier = Modifier.size(18.dp),
-                strokeWidth = 2.dp,
-                color = MaterialTheme.colorScheme.primary
-            )
-            if (loadingLabel != null) {
-                Spacer(Modifier.width(8.dp))
-                Text(loadingLabel, style = MaterialTheme.typography.labelSmall)
-            }
-        } else {
-            if (icon != null) {
-                Icon(
-                    imageVector = icon,
-                    contentDescription = null,
-                    modifier = Modifier.size(18.dp)
-                )
-                Spacer(Modifier.width(8.dp))
-            }
-            Text(
-                text = label,
-                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
-                textAlign = TextAlign.Center
-            )
         }
     }
 }
