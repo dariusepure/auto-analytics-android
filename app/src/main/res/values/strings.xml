@@ -142,6 +142,7 @@
     <string name="emission_euro4">Euro 4</string>
     <string name="emission_euro5">Euro 5</string>
     <string name="emission_euro6">Euro 6</string>
+    <string name="emission_euro6d">Euro 6d</string>
 
     <!-- Fuel Systems -->
     <string name="fuel_system_carburetor">Carburetor</string>
@@ -731,4 +732,7 @@
     <string name="equip_tpms">TPMS</string>
     <string name="equip_aeb">AEB</string>
     <string name="car_euroncap_label">Euro NCAP</string>
+    <string name="discard_changes_title">Discard changes?</string>
+    <string name="discard_changes_message">Your changes will not be saved if you go back.</string>
+    <string name="discard_changes_confirm">Discard</string>
 </resources>

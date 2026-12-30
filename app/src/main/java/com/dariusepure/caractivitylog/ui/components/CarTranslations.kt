@@ -109,6 +109,7 @@ object CarTranslations {
         "Euro 4" -> context.getString(R.string.emission_euro4)
         "Euro 5" -> context.getString(R.string.emission_euro5)
         "Euro 6" -> context.getString(R.string.emission_euro6)
+        "Euro 6d" -> context.getString(R.string.emission_euro6d)
         else -> standard
     }
 

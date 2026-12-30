@@ -142,7 +142,7 @@ fun AddCarScreen(
     val engineLayouts = listOf("Transverse", "Longitudinal")
     val cylinderLayouts = listOf("Inline", "V", "W", "Boxer")
     val aspirationOptions = listOf("Naturally Aspirated", "Turbocharged", "Supercharged")
-    val emissionStandards = listOf("Non-Euro", "Euro 1", "Euro 2", "Euro 3", "Euro 4", "Euro 5", "Euro 6")
+    val emissionStandards = listOf("Non-Euro", "Euro 1", "Euro 2", "Euro 3", "Euro 4", "Euro 5", "Euro 6", "Euro 6d")
     val gearboxTypes = listOf("Manual", "Automatic", "CVT", "DCT", "AMT")
     val brakeOptions = listOf("Ventilated Discs", "Solid Discs", "Drums", "Ceramic Discs")
     val frontSuspensionOptions = listOf("MacPherson", "Double Wishbone", "Multi-link")
@@ -668,77 +668,39 @@ fun AddCarScreen(
     }
 
 
+    var showDiscardDialog by remember { mutableStateOf(false) }
+
     val handleBack = {
-        val hasRequiredData = make.isNotBlank() && model.isNotBlank()
-        
-        if (hasRequiredData) {
-            viewModel.onAddOrUpdateCar(
-                licensePlate = licensePlate,
-                plateCountry = selectedCountry?.code ?: "",
-                make = make,
-                model = model,
-                generation = generation,
-                vin = vin,
-                year = year,
-                engineSize = engineSize,
-                fuelType = fuelType,
-                fuelSystem = fuelSystem,
-                color = color,
-                power = power,
-                powerUnit = powerUnit,
-                torque = torque,
-                engineCode = engineCode,
-                enginePosition = enginePosition,
-                engineLayout = engineLayout,
-                cylinderLayout = cylinderLayout,
-                emissionStandard = emissionStandard,
-                length = length,
-                width = width,
-                height = height,
-                wheelbase = wheelbase,
-                fuelTankCapacity = fuelTankCapacity,
-                batteryCapacity = batteryCapacity,
-                drivetrain = drivetrain,
-                gearboxType = gearboxType,
-                gears = gears,
-                frontSuspension = frontSuspension,
-                rearSuspension = rearSuspension,
-                aspiration = aspiration,
-                frontBrakes = frontBrakes,
-                rearBrakes = rearBrakes,
-                vehicleType = vehicleType,
-                manufacturingCountry = manufacturingCountry,
-                topSpeed = topSpeed,
-                weight = weight,
-                numberOfSeats = numberOfSeats,
-                numberOfCylinders = numberOfCylinders,
-                valvesPerCylinder = valvesPerCylinder,
-                numberOfDoors = numberOfDoors,
-                bootSpace = bootSpace,
-                tireWidth = tireWidth,
-                tireAspectRatio = tireAspectRatio,
-                tireDiameter = tireDiameter,
-                engineVariant = engineVariant,
-                acceleration0to100 = acceleration0to100,
-                fuelConsumptionCombined = fuelConsumptionCombined,
-                fuelConsumptionUrban = fuelConsumptionUrban,
-                fuelConsumptionExtraUrban = fuelConsumptionExtraUrban,
-                co2Emissions = co2Emissions,
-                airbags = airbags,
-                euroNcapStars = euroNcapStars,
-                equipments = selectedSafetySystems.toList(),
-                bodyStyleName = bodyStyleName,
-                particulateFilter = particulateFilter,
-                adBlue = adBlue,
-                facelift = facelift,
-                faceliftName = faceliftName
-            )
-        } else {
-            onBack()
-        }
+        showDiscardDialog = true
     }
 
     BackHandler(onBack = handleBack)
+
+    if (showDiscardDialog) {
+        AlertDialog(
+            onDismissRequest = { showDiscardDialog = false },
+            title = { Text(stringResource(R.string.discard_changes_title)) },
+            text = { Text(stringResource(R.string.discard_changes_message)) },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        showDiscardDialog = false
+                        onBack()
+                    }
+                ) {
+                    Text(
+                        stringResource(R.string.discard_changes_confirm),
+                        color = MaterialTheme.colorScheme.error
+                    )
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDiscardDialog = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            }
+        )
+    }
 
     LaunchedEffect(carId) {
         if (carId != null) {
