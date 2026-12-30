@@ -1,5 +1,15 @@
 package com.dariusepure.caractivitylog.features.add_edit_car
 
+import kotlinx.coroutines.launch
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.DirectionsCar
+import androidx.compose.material.icons.filled.Eco
+import androidx.compose.material.icons.filled.Security
+import androidx.compose.material.icons.filled.Speed
+import androidx.compose.material.icons.filled.Straighten
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.ScrollableTabRow
+import androidx.compose.material3.Tab
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.shape.CircleShape
@@ -210,6 +220,7 @@ fun AddCarScreen(
     var tireWidth by remember { mutableStateOf("") }
     var tireAspectRatio by remember { mutableStateOf("") }
     var tireDiameter by remember { mutableStateOf("") }
+    var tireRows by remember { mutableStateOf(listOf(Triple("", "", ""))) }
 
     var fuelTankCapacity by remember { mutableStateOf("") }
     var batteryCapacity by remember { mutableStateOf("") }
@@ -362,10 +373,7 @@ fun AddCarScreen(
             }
     }
 
-    var identityExpanded by remember { mutableStateOf(value = true) }
-    var engineExpanded by remember { mutableStateOf(false) }
-    var dimensionsExpanded by remember { mutableStateOf(false) }
-    var safetyExpanded by remember { mutableStateOf(false) }
+
 
     var countryExpanded by remember { mutableStateOf(false) }
     var plateCountryQuery by remember { mutableStateOf("") }
@@ -524,9 +532,25 @@ fun AddCarScreen(
             if (meta.rearSuspension in rearSuspensionOptions) rearSuspension = meta.rearSuspension
             if (meta.frontBrakes in brakeOptions) frontBrakes = meta.frontBrakes
             if (meta.rearBrakes in brakeOptions) rearBrakes = meta.rearBrakes
-            if (meta.tireWidth.isNotBlank()) tireWidth = meta.tireWidth
-            if (meta.tireAspectRatio.isNotBlank()) tireAspectRatio = meta.tireAspectRatio
-            if (meta.tireDiameter.isNotBlank()) tireDiameter = meta.tireDiameter
+            if (meta.tires.isNotEmpty()) {
+                val mappedRows = meta.tires
+                    .map { Triple(it.width, it.aspectRatio, it.diameter) }
+                    .filter { it.first.isNotBlank() || it.second.isNotBlank() || it.third.isNotBlank() }
+                    .distinct()
+                if (mappedRows.isNotEmpty()) {
+                    tireRows = mappedRows
+                    tireWidth = mappedRows.first().first
+                    tireAspectRatio = mappedRows.first().second
+                    tireDiameter = mappedRows.first().third
+                }
+            } else {
+                if (meta.tireWidth.isNotBlank()) tireWidth = meta.tireWidth
+                if (meta.tireAspectRatio.isNotBlank()) tireAspectRatio = meta.tireAspectRatio
+                if (meta.tireDiameter.isNotBlank()) tireDiameter = meta.tireDiameter
+                if (meta.tireWidth.isNotBlank() || meta.tireAspectRatio.isNotBlank() || meta.tireDiameter.isNotBlank()) {
+                    tireRows = listOf(Triple(meta.tireWidth, meta.tireAspectRatio, meta.tireDiameter))
+                }
+            }
 
             if (meta.safety.airbags.isNotEmpty() && airbags.isBlank()) {
                 airbags = meta.safety.airbags.first().toString()
@@ -754,6 +778,17 @@ fun AddCarScreen(
                 tireWidth = car.tireWidth.takeIf { it != 0 }?.toString() ?: ""
                 tireAspectRatio = car.tireAspectRatio.takeIf { it != 0 }?.toString() ?: ""
                 tireDiameter = car.tireDiameter.takeIf { it != 0 }?.toString() ?: ""
+                val parsedTireRows = car.approvedTires.mapNotNull { raw ->
+                    val m = Regex("""(\d+)\s*/\s*(\d+)\s*[Rr]?\s*(\d+)""").find(raw)
+                    if (m != null) Triple(m.groupValues[1], m.groupValues[2], m.groupValues[3]) else null
+                }
+                tireRows = if (parsedTireRows.isNotEmpty()) {
+                    parsedTireRows
+                } else if (tireWidth.isNotEmpty() || tireAspectRatio.isNotEmpty() || tireDiameter.isNotEmpty()) {
+                    listOf(Triple(tireWidth, tireAspectRatio, tireDiameter))
+                } else {
+                    listOf(Triple("", "", ""))
+                }
                 
                 fuelTankCapacity = car.fuelTankCapacity.takeIf { it != 0.0 }?.toString() ?: ""
                 batteryCapacity = car.batteryCapacity.takeIf { it != 0.0 }?.toString() ?: ""
@@ -868,7 +903,11 @@ fun AddCarScreen(
                                     particulateFilter = particulateFilter,
                                     adBlue = adBlue,
                                     facelift = facelift,
-                                    faceliftName = faceliftName
+                                    faceliftName = faceliftName,
+                                    approvedTires = tireRows
+                                        .filter { it.first.isNotBlank() && it.second.isNotBlank() && it.third.isNotBlank() }
+                                        .map { "${it.first}/${it.second} R${it.third}" }
+                                        .distinct()
                                 )
                             },
                             enabled = canSave
@@ -885,12 +924,26 @@ fun AddCarScreen(
             )
         }
     ) { padding ->
+        val canSaveBottom by remember(make, model, state) {
+            derivedStateOf { make.isNotBlank() && model.isNotBlank() && state !is AddCarState.Pending }
+        }
+        val tabItems = listOf(
+            stringResource(R.string.car_tab_identity) to Icons.Default.DirectionsCar,
+            stringResource(R.string.car_tab_engine) to com.dariusepure.caractivitylog.ui.components.CheckEngineIcon,
+            stringResource(R.string.car_tab_emissions) to Icons.Default.Eco,
+            stringResource(R.string.car_tab_transmission) to Icons.Default.Speed,
+            stringResource(R.string.car_tab_dimensions) to Icons.Default.Straighten,
+            stringResource(R.string.car_tab_chassis) to com.dariusepure.caractivitylog.ui.components.DrivetrainChassisIcon,
+            stringResource(R.string.car_tab_safety) to Icons.Default.Security,
+        )
+        val tabTitles = tabItems.map { it.first }
+        val pagerState = androidx.compose.foundation.pager.rememberPagerState(pageCount = { tabItems.size })
+        val coroutineScope = androidx.compose.runtime.rememberCoroutineScope()
+
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(padding)
-                .verticalScroll(rememberScrollState())
-                .padding(16.dp),
+                .padding(padding),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             (state as? AddCarState.Error)?.let { error ->
@@ -900,7 +953,7 @@ fun AddCarScreen(
                     shape = MaterialTheme.shapes.medium,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(bottom = 16.dp)
+                        .padding(horizontal = 16.dp, vertical = 8.dp)
                 ) {
                     Text(
                         text = error.message,
@@ -910,44 +963,92 @@ fun AddCarScreen(
                 }
             }
 
-            Surface(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(bottom = 16.dp),
-                shape = RoundedCornerShape(16.dp),
-                color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.3f),
-                border = BorderStroke(
-                    1.dp,
-                    MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f)
-                )
+            ScrollableTabRow(
+                selectedTabIndex = pagerState.currentPage,
+                edgePadding = 12.dp,
+                containerColor = MaterialTheme.colorScheme.surface,
             ) {
-                Row(
-                    modifier = Modifier.padding(12.dp),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    ScanButton(
-                        onClick = { photoPicker.launch("image/*") },
-                        modifier = Modifier.weight(1f),
-                        state = state,
-                        label = stringResource(R.string.car_scan_photo),
-                        icon = Icons.Default.CameraAlt
-                    )
-                    ScanButton(
-                        onClick = { pdfPicker.launch("application/pdf") },
-                        modifier = Modifier.weight(1f),
-                        state = state,
-                        label = stringResource(R.string.car_scan_pdf),
-                        icon = Icons.AutoMirrored.Filled.InsertDriveFile
+                tabItems.forEachIndexed { index, (title, icon) ->
+                    Tab(
+                        selected = pagerState.currentPage == index,
+                        onClick = {
+                            coroutineScope.launch { pagerState.animateScrollToPage(index) }
+                        },
+                        icon = {
+                            Icon(
+                                imageVector = icon,
+                                contentDescription = title,
+                                modifier = Modifier.size(18.dp)
+                            )
+                        },
+                        text = {
+                            Text(
+                                text = title,
+                                maxLines = 1,
+                                fontWeight = if (pagerState.currentPage == index) FontWeight.Bold else FontWeight.Normal
+                            )
+                        }
                     )
                 }
             }
 
+            androidx.compose.foundation.pager.HorizontalPager(
+                state = pagerState,
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+                verticalAlignment = Alignment.Top
+            ) { page ->
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .verticalScroll(rememberScrollState())
+                        .padding(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+            if (page == 0) {
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(bottom = 4.dp),
+                    shape = RoundedCornerShape(16.dp),
+                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.3f),
+                    border = BorderStroke(
+                        1.dp,
+                        MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f)
+                    )
+                ) {
+                    Row(
+                        modifier = Modifier.padding(12.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        ScanButton(
+                            onClick = { photoPicker.launch("image/*") },
+                            modifier = Modifier.weight(1f),
+                            state = state,
+                            label = stringResource(R.string.car_scan_photo),
+                            icon = Icons.Default.CameraAlt
+                        )
+                        ScanButton(
+                            onClick = { pdfPicker.launch("application/pdf") },
+                            modifier = Modifier.weight(1f),
+                            state = state,
+                            label = stringResource(R.string.car_scan_pdf),
+                            icon = Icons.AutoMirrored.Filled.InsertDriveFile
+                        )
+                    }
+                }
+            }
+
             // --- 1. IDENTITY ---
-            CollapsibleSection(
-                title = stringResource(R.string.car_identity_section),
-                isExpanded = identityExpanded,
-                onToggle = { identityExpanded = !identityExpanded }
-            ) {
+            if (page == 0) {
+                Text(
+                    text = stringResource(R.string.car_section_vehicle),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 val availableBrands = remember(context) { CarSpecsRepository.getAvailableBrands(context) }
                 val filteredBrands = remember(make, showFullBrandList, availableBrands) {
                     if (showFullBrandList || make.isEmpty()) availableBrands
@@ -974,7 +1075,31 @@ fun AddCarScreen(
                             .onGloballyPositioned { makeWidth = with(density) { it.size.width.toDp() } },
                         singleLine = true,
                         leadingIcon = {
-                            Icon(Icons.Outlined.DirectionsCar, null, modifier = Modifier.size(24.dp))
+                            val matchedBrand = availableBrands.firstOrNull { it.equals(make.trim(), ignoreCase = true) }
+                            val selectedLogoModel = remember(matchedBrand, context) {
+                                matchedBrand?.let { CarFormatters.getBrandLogoPath(it, context) }
+                            }
+                            if (selectedLogoModel != null) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(28.dp)
+                                        .clip(CircleShape)
+                                        .background(MaterialTheme.colorScheme.surfaceVariant),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Image(
+                                        painter = coil.compose.rememberAsyncImagePainter(selectedLogoModel),
+                                        contentDescription = matchedBrand,
+                                        modifier = Modifier
+                                            .size(28.dp)
+                                            .padding(3.dp)
+                                            .clip(CircleShape),
+                                        contentScale = ContentScale.Fit
+                                    )
+                                }
+                            } else {
+                                Icon(Icons.Outlined.DirectionsCar, null, modifier = Modifier.size(24.dp))
+                            }
                         },
                         trailingIcon = {
                             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1420,6 +1545,12 @@ fun AddCarScreen(
                 }
 
 
+                Text(
+                    text = stringResource(R.string.car_section_registration),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = countryExpanded,
                     onExpandedChange = { 
@@ -1556,6 +1687,12 @@ fun AddCarScreen(
                     isError = (vin.isNotEmpty() && vin.length != 17) || showVinError
                 )
 
+                Text(
+                    text = stringResource(R.string.car_section_body),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = vehicleTypeExpanded,
                     onExpandedChange = { vehicleTypeExpanded = it },
@@ -1696,12 +1833,14 @@ fun AddCarScreen(
             }
 
 
-            // --- 2. ENGINE & TRANSMISSION ---
-            CollapsibleSection(
-                title = stringResource(R.string.car_engine_transmission_section),
-                isExpanded = engineExpanded,
-                onToggle = { engineExpanded = !engineExpanded }
-            ) {
+            // --- 2. ENGINE ---
+            if (page == 1) {
+                Text(
+                    text = stringResource(R.string.car_engine_section_general),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 // Engine Capacity (Full width)
                 ExposedDropdownMenuBox(
                     expanded = engineSizeExpanded && engineSizeCatalogOptions.size > 1,
@@ -1924,6 +2063,12 @@ fun AddCarScreen(
 
 
                 // Power & Torque
+                Text(
+                    text = stringResource(R.string.car_engine_section_output),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     ExposedDropdownMenuBox(
                         expanded = powerExpanded && powerCatalogOptions.size > 1,
@@ -2048,6 +2193,12 @@ fun AddCarScreen(
 
 
                 // Engine Code
+                Text(
+                    text = stringResource(R.string.car_engine_section_layout),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 OutlinedTextField(
                     value = engineCode,
                     onValueChange = { engineCode = it.uppercase() },
@@ -2171,6 +2322,12 @@ fun AddCarScreen(
                     }
 
 
+                Text(
+                    text = stringResource(R.string.car_engine_section_cylinders),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 OutlinedTextField(
                     value = numberOfCylinders,
                     onValueChange = { if (it.all { char -> char.isDigit() }) numberOfCylinders = it },
@@ -2256,7 +2413,14 @@ fun AddCarScreen(
                     }
                     }
 
-
+            }
+            if (page == 3) {
+                Text(
+                    text = stringResource(R.string.car_section_performance),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 OutlinedTextField(
                     value = acceleration0to100,
                     onValueChange = { if (it.all { char -> char.isDigit() || char == '.' }) acceleration0to100 = it },
@@ -2289,9 +2453,14 @@ fun AddCarScreen(
                         }
                     } else null
                 )
-
-
-
+            }
+            if (page == 2) {
+                Text(
+                    text = stringResource(R.string.car_tab_emissions),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = emissionStandardExpanded,
                     onExpandedChange = { emissionStandardExpanded = it },
@@ -2435,6 +2604,12 @@ fun AddCarScreen(
 
 
                 // Consumption Section
+                Text(
+                    text = stringResource(R.string.car_section_consumption),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 OutlinedTextField(
                     value = fuelConsumptionUrban,
                     onValueChange = { if (it.all { char -> char.isDigit() || char == '.' }) fuelConsumptionUrban = it },
@@ -2485,8 +2660,14 @@ fun AddCarScreen(
                         }
                     } else null
                 )
-
-    
+            }
+            if (page == 3) {
+                Text(
+                    text = stringResource(R.string.car_section_drivetrain),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = gearboxTypeExpanded,
                     onExpandedChange = { gearboxTypeExpanded = it },
@@ -2650,8 +2831,14 @@ fun AddCarScreen(
                         }
                     }
                     }
-
-
+            }
+            if (page == 5) {
+                Text(
+                    text = stringResource(R.string.car_section_suspensions),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = frontSuspensionExpanded,
                     onExpandedChange = { frontSuspensionExpanded = it },
@@ -2757,6 +2944,12 @@ fun AddCarScreen(
                 }
 
 
+                Text(
+                    text = stringResource(R.string.car_section_brakes),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 ExposedDropdownMenuBox(
                     expanded = frontBrakesExpanded,
                     onExpandedChange = { frontBrakesExpanded = it },
@@ -2863,63 +3056,129 @@ fun AddCarScreen(
             }
 
 
-            // --- 3. DIMENSIONS & CHASSIS ---
-            CollapsibleSection(
-                title = stringResource(R.string.car_dimensions_section),
-                isExpanded = dimensionsExpanded,
-                onToggle = { dimensionsExpanded = !dimensionsExpanded }
-            ) {
-                OutlinedTextField(
-                    value = tireWidth,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) tireWidth = it },
-                    label = { Text(stringResource(R.string.car_tire_width_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    suffix = { Text("mm") },
-                    trailingIcon = if (tireWidth.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { tireWidth = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+            // --- 6. CHASSIS & TIRES ---
+            if (page == 5) {
+                Text(
+                    text = stringResource(R.string.car_tire_size_label),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
+                tireRows.forEachIndexed { index, (rowW, rowR, rowD) ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        OutlinedTextField(
+                            value = rowW,
+                            onValueChange = { value ->
+                                if (value.all { char -> char.isDigit() }) {
+                                    val updated = tireRows.toMutableList()
+                                    updated[index] = updated[index].copy(first = value)
+                                    tireRows = updated
+                                    if (index == 0) tireWidth = value
+                                }
+                            },
+                            label = {
+                                Text(
+                                    stringResource(R.string.car_tire_width_short),
+                                    fontSize = 11.sp,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
+                            },
+                            modifier = Modifier.weight(1f),
+                            singleLine = true,
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                            suffix = { Text("mm") }
+                        )
+                        OutlinedTextField(
+                            value = rowR,
+                            onValueChange = { value ->
+                                if (value.all { char -> char.isDigit() }) {
+                                    val updated = tireRows.toMutableList()
+                                    updated[index] = updated[index].copy(second = value)
+                                    tireRows = updated
+                                    if (index == 0) tireAspectRatio = value
+                                }
+                            },
+                            label = {
+                                Text(
+                                    stringResource(R.string.car_tire_ratio_short),
+                                    fontSize = 11.sp,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
+                            },
+                            modifier = Modifier.weight(1f),
+                            singleLine = true,
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                            suffix = { Text("%") }
+                        )
+                        OutlinedTextField(
+                            value = rowD,
+                            onValueChange = { value ->
+                                if (value.all { char -> char.isDigit() }) {
+                                    val updated = tireRows.toMutableList()
+                                    updated[index] = updated[index].copy(third = value)
+                                    tireRows = updated
+                                    if (index == 0) tireDiameter = value
+                                }
+                            },
+                            label = {
+                                Text(
+                                    stringResource(R.string.car_tire_diameter_short),
+                                    fontSize = 11.sp,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
+                            },
+                            modifier = Modifier.weight(0.9f),
+                            singleLine = true,
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                            prefix = { Text("R") }
+                        )
+                        if (tireRows.size > 1) {
+                            IconButton(
+                                onClick = {
+                                    val updated = tireRows.toMutableList()
+                                    updated.removeAt(index)
+                                    tireRows = updated
+                                    tireWidth = updated.firstOrNull()?.first.orEmpty()
+                                    tireAspectRatio = updated.firstOrNull()?.second.orEmpty()
+                                    tireDiameter = updated.firstOrNull()?.third.orEmpty()
+                                }
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Clear,
+                                    contentDescription = "Remove tire size",
+                                    tint = MaterialTheme.colorScheme.error
+                                )
                             }
                         }
-                    } else null
+                    }
+                }
+                FilledTonalButton(
+                    onClick = { tireRows = tireRows + Triple("", "", "") },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Add,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp)
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    Text(stringResource(R.string.car_add_tire_size))
+                }
+            }
+            if (page == 4) {
+                Text(
+                    text = stringResource(R.string.car_section_exterior),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
                 )
-                OutlinedTextField(
-                    value = tireAspectRatio,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) tireAspectRatio = it },
-                    label = { Text(stringResource(R.string.car_tire_ratio_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    suffix = { Text("%") },
-                    trailingIcon = if (tireAspectRatio.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { tireAspectRatio = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
-                            }
-                        }
-                    } else null
-                )
-                OutlinedTextField(
-                    value = tireDiameter,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) tireDiameter = it },
-                    label = { Text(stringResource(R.string.car_tire_diam_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    suffix = { Text("\"") },
-                    trailingIcon = if (tireDiameter.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { tireDiameter = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
-                            }
-                        }
-                    } else null
-                )
-
-
-
                 OutlinedTextField(
                     value = length,
                     onValueChange = { if (it.all { char -> char.isDigit() }) length = it },
@@ -2988,6 +3247,49 @@ fun AddCarScreen(
                 )
 
 
+                Text(
+                    text = stringResource(R.string.car_section_interior),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
+                OutlinedTextField(
+                    value = numberOfSeats,
+                    onValueChange = { if (it.all { char -> char.isDigit() }) numberOfSeats = it },
+                    label = { Text(stringResource(R.string.car_seats_label)) },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                    trailingIcon = if (numberOfSeats.isNotEmpty()) {
+                        {
+                            IconButton(onClick = { numberOfSeats = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            }
+                        }
+                    } else null
+                )
+                OutlinedTextField(
+                    value = numberOfDoors,
+                    onValueChange = { if (it.all { char -> char.isDigit() }) numberOfDoors = it },
+                    label = { Text(stringResource(R.string.car_doors_label)) },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                    trailingIcon = if (numberOfDoors.isNotEmpty()) {
+                        {
+                            IconButton(onClick = { numberOfDoors = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            }
+                        }
+                    } else null
+                )
+
+                Text(
+                    text = stringResource(R.string.car_section_capacity),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 OutlinedTextField(
                     value = weight,
                     onValueChange = { if (it.all { char -> char.isDigit() }) weight = it },
@@ -3020,40 +3322,6 @@ fun AddCarScreen(
                         }
                     } else null
                 )
-
-
-                OutlinedTextField(
-                    value = numberOfSeats,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) numberOfSeats = it },
-                    label = { Text(stringResource(R.string.car_seats_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    trailingIcon = if (numberOfSeats.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { numberOfSeats = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
-                            }
-                        }
-                    } else null
-                )
-                OutlinedTextField(
-                    value = numberOfDoors,
-                    onValueChange = { if (it.all { char -> char.isDigit() }) numberOfDoors = it },
-                    label = { Text(stringResource(R.string.car_doors_label)) },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    trailingIcon = if (numberOfDoors.isNotEmpty()) {
-                        {
-                            IconButton(onClick = { numberOfDoors = "" }) {
-                                Icon(Icons.Default.Clear, contentDescription = "Clear")
-                            }
-                        }
-                    } else null
-                )
-
-
                 if (fuelType != "Electric") {
                     OutlinedTextField(
                         value = fuelTankCapacity,
@@ -3094,12 +3362,14 @@ fun AddCarScreen(
             }
 
 
-            // --- 4. SAFETY ---
-            CollapsibleSection(
-                title = stringResource(R.string.equip_cat_safety),
-                isExpanded = safetyExpanded,
-                onToggle = { safetyExpanded = !safetyExpanded }
-            ) {
+            // --- 7. SAFETY ---
+            if (page == 6) {
+                Text(
+                    text = stringResource(R.string.car_section_safety_overview),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 // Airbags stays at top of this section as numeric
                 OutlinedTextField(
                     value = airbags,
@@ -3136,10 +3406,132 @@ fun AddCarScreen(
 
                 Spacer(Modifier.height(8.dp))
 
+                Text(
+                    text = stringResource(R.string.car_section_safety_systems),
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 SafetyGrid(safetyEquipment, selectedSafetySystems, onToggleSafety)
             }
 
             Spacer(Modifier.height(24.dp))
+                }
+            }
+
+            Surface(
+                modifier = Modifier.fillMaxWidth(),
+                tonalElevation = 3.dp,
+                shadowElevation = 4.dp
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    OutlinedButton(
+                        onClick = {
+                            if (pagerState.currentPage > 0) {
+                                coroutineScope.launch { pagerState.animateScrollToPage(pagerState.currentPage - 1) }
+                            }
+                        },
+                        enabled = pagerState.currentPage > 0
+                    ) {
+                        Text(stringResource(R.string.common_previous))
+                    }
+
+                    Text(
+                        text = "${pagerState.currentPage + 1} / ${tabTitles.size}",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+
+                    if (pagerState.currentPage < tabTitles.lastIndex) {
+                        Button(
+                            onClick = {
+                                coroutineScope.launch { pagerState.animateScrollToPage(pagerState.currentPage + 1) }
+                            }
+                        ) {
+                            Text(stringResource(R.string.common_next))
+                        }
+                    } else {
+                        Button(
+                            onClick = {
+                                viewModel.onAddOrUpdateCar(
+                                    licensePlate = licensePlate,
+                                    plateCountry = selectedCountry?.code ?: "",
+                                    make = make,
+                                    model = model,
+                                    generation = generation,
+                                    vin = vin,
+                                    year = year,
+                                    engineSize = engineSize,
+                                    fuelType = fuelType,
+                                    fuelSystem = fuelSystem,
+                                    color = color,
+                                    power = power,
+                                    powerUnit = powerUnit,
+                                    torque = torque,
+                                    engineCode = engineCode,
+                                    enginePosition = enginePosition,
+                                    engineLayout = engineLayout,
+                                    cylinderLayout = cylinderLayout,
+                                    emissionStandard = emissionStandard,
+                                    length = length,
+                                    width = width,
+                                    height = height,
+                                    wheelbase = wheelbase,
+                                    fuelTankCapacity = fuelTankCapacity,
+                                    batteryCapacity = batteryCapacity,
+                                    drivetrain = drivetrain,
+                                    gearboxType = gearboxType,
+                                    gears = gears,
+                                    frontSuspension = frontSuspension,
+                                    rearSuspension = rearSuspension,
+                                    vehicleType = vehicleType,
+                                    manufacturingCountry = manufacturingCountry,
+                                    topSpeed = topSpeed,
+                                    weight = weight,
+                                    numberOfSeats = numberOfSeats,
+                                    numberOfCylinders = numberOfCylinders,
+                                    valvesPerCylinder = valvesPerCylinder,
+                                    numberOfDoors = numberOfDoors,
+                                    bootSpace = bootSpace,
+                                    tireWidth = tireWidth,
+                                    tireAspectRatio = tireAspectRatio,
+                                    tireDiameter = tireDiameter,
+                                    engineVariant = engineVariant,
+                                    aspiration = aspiration,
+                                    frontBrakes = frontBrakes,
+                                    rearBrakes = rearBrakes,
+                                    acceleration0to100 = acceleration0to100,
+                                    fuelConsumptionCombined = fuelConsumptionCombined,
+                                    fuelConsumptionUrban = fuelConsumptionUrban,
+                                    fuelConsumptionExtraUrban = fuelConsumptionExtraUrban,
+                                    co2Emissions = co2Emissions,
+                                    airbags = airbags,
+                                    euroNcapStars = euroNcapStars,
+                                    equipments = selectedSafetySystems.toList(),
+                                    bodyStyleName = bodyStyleName,
+                                    particulateFilter = particulateFilter,
+                                    adBlue = adBlue,
+                                    facelift = facelift,
+                                    faceliftName = faceliftName,
+                                    approvedTires = tireRows
+                                        .filter { it.first.isNotBlank() && it.second.isNotBlank() && it.third.isNotBlank() }
+                                        .map { "${it.first}/${it.second} R${it.third}" }
+                                        .distinct()
+                                )
+                            },
+                            enabled = canSaveBottom
+                        ) {
+                            Text(stringResource(R.string.common_save))
+                        }
+                    }
+                }
+            }
         }
     }
 }

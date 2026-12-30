@@ -94,7 +94,9 @@ fun TechnicalSheetScreen(
                 val displayTopSpeed = CarFormatters.fromCanonicalSpeed(car.topSpeed, usesMiles)
                 val topSpeedText = if (displayTopSpeed > 0) "${displayTopSpeed.roundToInt()}\u00A0$speedUnit" else ""
                 
-                val tireSizeText = if (car.tireWidth > 0 && car.tireAspectRatio > 0 && car.tireDiameter > 0) {
+                val tireSizeText = if (car.approvedTires.isNotEmpty()) {
+                    car.approvedTires.joinToString("\n")
+                } else if (car.tireWidth > 0 && car.tireAspectRatio > 0 && car.tireDiameter > 0) {
                     "${car.tireWidth}/${car.tireAspectRatio} R${car.tireDiameter}"
                 } else ""
 
@@ -189,7 +191,7 @@ fun TechnicalSheetScreen(
                         }
                     }
 
-                    // 3. ENGINE & TRANSMISSION (PERFORMANCE)
+                    // 3. ENGINE
                     val engineItems = listOf(
                         SpecItem(stringResource(R.string.car_engine_size_label), if (car.engineSize.isNotBlank()) context.getString(R.string.formatter_engine_size, car.engineSize) else "", CheckEngineIcon),
                         SpecItem(stringResource(R.string.car_fuel_type_label), CarTranslations.getFuelTypeLabel(context, car.fuelType), Icons.Default.LocalGasStation),
@@ -198,13 +200,25 @@ fun TechnicalSheetScreen(
                         SpecItem(stringResource(R.string.car_power_label), powerText, Icons.Default.Speed),
                         SpecItem(stringResource(R.string.car_torque_label), if (car.torque > 0) "${car.torque}\u00A0Nm" else "", Icons.Default.ElectricBolt),
                         SpecItem(stringResource(R.string.car_engine_code_label), car.engineCode, Icons.Default.Code),
+                        SpecItem(stringResource(R.string.car_engine_position_label), car.enginePosition, Icons.Default.Route),
                         SpecItem(stringResource(R.string.car_engine_layout_label), CarTranslations.getEngineLayoutLabel(context, car.engineLayout), Icons.Default.Route),
                         SpecItem(stringResource(R.string.car_cylinders_label), car.numberOfCylinders.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.ViewStream),
                         SpecItem(stringResource(R.string.car_valves_per_cyl_label), car.valvesPerCylinder.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.FormatListNumbered),
                         SpecItem(stringResource(R.string.car_valves_label), (car.numberOfCylinders * car.valvesPerCylinder).takeIf { it > 0 }?.toString().orEmpty(), Icons.Default.FormatListNumbered),
-                        SpecItem(stringResource(R.string.car_cylinder_layout_label), CarTranslations.getCylinderLayoutLabel(context, car.cylinderLayout), Icons.Default.Route),
-                        SpecItem(stringResource(R.string.car_acceleration_label), if (car.acceleration0to100 > 0) "${car.acceleration0to100}\u00A0sec" else "", Icons.Default.Timer),
-                        SpecItem(stringResource(R.string.car_top_speed_label), topSpeedText, Icons.Default.Speed),
+                        SpecItem(stringResource(R.string.car_cylinder_layout_label), CarTranslations.getCylinderLayoutLabel(context, car.cylinderLayout), Icons.Default.Route)
+                    ).filter { it.value.isNotBlank() && it.value != "-" }
+
+                    if (engineItems.isNotEmpty()) {
+                        TechnicalCategory(
+                            title = stringResource(R.string.car_tab_engine),
+                            icon = CheckEngineIcon
+                        ) {
+                            SpecificationCard(specItems = engineItems)
+                        }
+                    }
+
+                    // 4. EMISSIONS
+                    val emissionItems = listOf(
                         SpecItem(stringResource(R.string.car_emission_standard_label), CarTranslations.getEmissionStandardLabel(context, car.emissionStandard), Icons.Default.Eco),
                         SpecItem(stringResource(R.string.car_particulate_filter_label), car.particulateFilter.takeIf { it.isNotBlank() && !it.equals("None", ignoreCase = true) }.orEmpty(), Icons.Default.FilterAlt),
                         SpecItem(stringResource(R.string.car_adblue_label), if (car.adBlue) stringResource(R.string.common_yes) else "", Icons.Default.WaterDrop),
@@ -214,37 +228,47 @@ fun TechnicalSheetScreen(
                         SpecItem(stringResource(R.string.car_consumption_extra_urban_full), if (car.fuelConsumptionExtraUrban > 0) String.format(
                             Locale.US, "%.2f %s", CarFormatters.fromCanonicalConsumption(car.fuelConsumptionExtraUrban, usesMiles), consumptionUnit) else "", Icons.Default.LocalGasStation),
                         SpecItem(stringResource(R.string.car_consumption_mixed_full), if (car.fuelConsumptionCombined > 0) String.format(
-                            Locale.US, "%.2f %s", CarFormatters.fromCanonicalConsumption(car.fuelConsumptionCombined, usesMiles), consumptionUnit) else "", Icons.Default.LocalGasStation),
-                        SpecItem(stringResource(R.string.car_gearbox_type_label), CarTranslations.getGearboxTypeLabel(context, car.gearboxType), Icons.Default.Settings),
-                        SpecItem(stringResource(R.string.car_gears_count_label), car.gears, Icons.Default.FormatListNumbered),
-                        SpecItem(stringResource(R.string.car_drivetrain_label), CarTranslations.getDrivetrainLabel(context, car.drivetrain), DrivetrainChassisIcon),
-                        SpecItem(stringResource(R.string.car_front_suspension_label), CarTranslations.getSuspensionLabel(context, car.frontSuspension), Icons.Default.Tune),
-                        SpecItem(stringResource(R.string.car_rear_suspension_label), CarTranslations.getSuspensionLabel(context, car.rearSuspension), Icons.Default.Tune),
-                        SpecItem(stringResource(R.string.car_front_brakes_label), CarTranslations.getBrakesLabel(context, car.frontBrakes), Icons.Default.StopCircle),
-                        SpecItem(stringResource(R.string.car_rear_brakes_label), CarTranslations.getBrakesLabel(context, car.rearBrakes), Icons.Default.StopCircle)
+                            Locale.US, "%.2f %s", CarFormatters.fromCanonicalConsumption(car.fuelConsumptionCombined, usesMiles), consumptionUnit) else "", Icons.Default.LocalGasStation)
                     ).filter { it.value.isNotBlank() && it.value != "-" }
 
-                    if (engineItems.isNotEmpty()) {
+                    if (emissionItems.isNotEmpty()) {
                         TechnicalCategory(
-                            title = stringResource(R.string.car_engine_transmission_section),
-                            icon = CheckEngineIcon
+                            title = stringResource(R.string.car_tab_emissions),
+                            icon = Icons.Default.Eco
                         ) {
-                            SpecificationCard(specItems = engineItems)
+                            SpecificationCard(specItems = emissionItems)
                         }
                     }
 
-                    // 4. DIMENSIONS & CAPACITIES
+                    // 5. TRANSMISSION & PERFORMANCE
+                    val transmissionItems = listOf(
+                        SpecItem(stringResource(R.string.car_acceleration_label), if (car.acceleration0to100 > 0) "${car.acceleration0to100}\u00A0sec" else "", Icons.Default.Timer),
+                        SpecItem(stringResource(R.string.car_top_speed_label), topSpeedText, Icons.Default.Speed),
+                        SpecItem(stringResource(R.string.car_gearbox_type_label), CarTranslations.getGearboxTypeLabel(context, car.gearboxType), Icons.Default.Settings),
+                        SpecItem(stringResource(R.string.car_gears_count_label), car.gears, Icons.Default.FormatListNumbered),
+                        SpecItem(stringResource(R.string.car_drivetrain_label), CarTranslations.getDrivetrainLabel(context, car.drivetrain), DrivetrainChassisIcon)
+                    ).filter { it.value.isNotBlank() && it.value != "-" }
+
+                    if (transmissionItems.isNotEmpty()) {
+                        TechnicalCategory(
+                            title = stringResource(R.string.car_tab_transmission),
+                            icon = Icons.Default.Speed
+                        ) {
+                            SpecificationCard(specItems = transmissionItems)
+                        }
+                    }
+
+                    // 6. DIMENSIONS
                     val mm = stringResource(R.string.pdf_unit_mm)
                     val dimensionSpecs = mutableListOf(
-                        SpecItem(stringResource(R.string.car_tire_size_label), tireSizeText, Icons.Default.TireRepair),
                         SpecItem(stringResource(R.string.car_length_label), if (car.length > 0) "${car.length}\u00A0$mm" else "", Icons.Default.Straighten),
                         SpecItem(stringResource(R.string.car_width_label), if (car.width > 0) "${car.width}\u00A0$mm" else "", Icons.Default.Straighten),
                         SpecItem(stringResource(R.string.car_height_label), if (car.height > 0) "${car.height}\u00A0$mm" else "", Icons.Default.Straighten),
                         SpecItem(stringResource(R.string.car_wheelbase_label), if (car.wheelbase > 0) "${car.wheelbase}\u00A0$mm" else "", Icons.Default.Straighten),
-                        SpecItem(stringResource(R.string.car_weight_label), if (car.weight > 0) "${car.weight}\u00A0kg" else "", Icons.Default.Scale),
-                        SpecItem(stringResource(R.string.car_boot_label), if (car.bootSpace > 0) "${car.bootSpace}\u00A0L" else "", Icons.Default.Luggage),
                         SpecItem(stringResource(R.string.car_seats_label), car.numberOfSeats.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.EventSeat),
-                        SpecItem(stringResource(R.string.car_doors_label), car.numberOfDoors.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.DoorSliding)
+                        SpecItem(stringResource(R.string.car_doors_label), car.numberOfDoors.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.DoorSliding),
+                        SpecItem(stringResource(R.string.car_weight_label), if (car.weight > 0) "${car.weight}\u00A0kg" else "", Icons.Default.Scale),
+                        SpecItem(stringResource(R.string.car_boot_label), if (car.bootSpace > 0) "${car.bootSpace}\u00A0L" else "", Icons.Default.Luggage)
                     )
 
                     if (car.fuelType != "Electric" && car.fuelTankCapacity > 0) {
@@ -258,10 +282,28 @@ fun TechnicalSheetScreen(
 
                     if (validDimensionItems.isNotEmpty()) {
                         TechnicalCategory(
-                            title = stringResource(R.string.car_dimensions_section),
+                            title = stringResource(R.string.car_tab_dimensions),
                             icon = Icons.Default.Straighten
                         ) {
                             SpecificationCard(specItems = validDimensionItems)
+                        }
+                    }
+
+                    // 7. CHASSIS
+                    val chassisItems = listOf(
+                        SpecItem(stringResource(R.string.car_front_suspension_label), CarTranslations.getSuspensionLabel(context, car.frontSuspension), Icons.Default.Tune),
+                        SpecItem(stringResource(R.string.car_rear_suspension_label), CarTranslations.getSuspensionLabel(context, car.rearSuspension), Icons.Default.Tune),
+                        SpecItem(stringResource(R.string.car_front_brakes_label), CarTranslations.getBrakesLabel(context, car.frontBrakes), Icons.Default.StopCircle),
+                        SpecItem(stringResource(R.string.car_rear_brakes_label), CarTranslations.getBrakesLabel(context, car.rearBrakes), Icons.Default.StopCircle),
+                        SpecItem(stringResource(R.string.car_tire_size_label), tireSizeText, Icons.Default.TireRepair)
+                    ).filter { it.value.isNotBlank() && it.value != "-" }
+
+                    if (chassisItems.isNotEmpty()) {
+                        TechnicalCategory(
+                            title = stringResource(R.string.car_tab_chassis),
+                            icon = DrivetrainChassisIcon
+                        ) {
+                            SpecificationCard(specItems = chassisItems)
                         }
                     }
 

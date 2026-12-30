@@ -640,6 +640,7 @@ fun DocumentSnapshot.toCar(): Car {
         tireWidth = safeInt("tireWidth", safeInt("tire_width")),
         tireAspectRatio = safeInt("tireAspectRatio", safeInt("tire_aspect_ratio")),
         tireDiameter = safeInt("tireDiameter", safeInt("tire_diameter")),
+        approvedTires = safeStringList("approved_tires").ifEmpty { safeStringList("approvedTires") },
         equipments = safeStringList("equipments"),
         accentColor = safeLongOrNull("accentColor") ?: safeLongOrNull("accent_color"),
         createdAt = safeDate("createdAt", safeDate("created_at", Date())),

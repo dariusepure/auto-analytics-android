@@ -166,7 +166,8 @@ class AddCarViewModel @Inject constructor(
         particulateFilter: String = "",
         adBlue: Boolean = false,
         facelift: Boolean = false,
-        faceliftName: String = ""
+        faceliftName: String = "",
+        approvedTires: List<String> = emptyList()
     ) {
         _state.value = AddCarState.Pending
 
@@ -287,6 +288,7 @@ class AddCarViewModel @Inject constructor(
                     tireWidth = parseInt(tireWidth),
                     tireAspectRatio = parseInt(tireAspectRatio),
                     tireDiameter = parseInt(tireDiameter),
+                    approvedTires = approvedTires.map { it.trim() }.filter { it.isNotEmpty() }.distinct(),
                     acceleration0to100 = parseDouble(acceleration0to100),
                     fuelConsumptionCombined = CarFormatters.toCanonicalConsumption(parseDouble(fuelConsumptionCombined), usesMiles),
                     fuelConsumptionUrban = CarFormatters.toCanonicalConsumption(parseDouble(fuelConsumptionUrban), usesMiles),

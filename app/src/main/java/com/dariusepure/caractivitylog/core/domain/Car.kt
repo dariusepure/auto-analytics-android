@@ -56,6 +56,7 @@ data class Car(
     val tireWidth: Int = 0,
     val tireAspectRatio: Int = 0,
     val tireDiameter: Int = 0,
+    val approvedTires: List<String> = emptyList(),
     val equipments: List<String> = emptyList(),
     val accentColor: Long? = null,
     val createdAt: Date = Date(),
