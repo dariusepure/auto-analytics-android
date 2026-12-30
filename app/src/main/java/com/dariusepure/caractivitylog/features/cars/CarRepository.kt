@@ -347,6 +347,7 @@ class CarRepository @Inject constructor(
     }
 
     suspend fun addMileageLog(carId: String, log: MileageLog) {
+        if (log.km <= 0.0) return
         val item = if (log.id.isBlank()) log.copy(id = UUID.randomUUID().toString()) else log
         val uid = getUidSafe()
         if (isCloudUser()) {
