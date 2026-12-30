@@ -4,10 +4,10 @@
   "stats": {
     "brands": 81,
     "models": 1341,
-    "generations": 2543,
-    "engineBadges": 9843,
-    "engineVariants": 20401,
-    "approvedTireSizes": 3540
+    "generations": 2548,
+    "engineBadges": 9702,
+    "engineVariants": 20424,
+    "approvedTireSizes": 3603
   },
   "layout": "data/<brand>/<model_slug>.json",
   "domains": {

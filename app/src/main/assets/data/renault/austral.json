@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4511",
-        "width": "1524",
-        "height": "1643",
-        "wheelbase": "2667",
-        "weight": "",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "1.2 E-TECH": [
-          {
-            "engineCode": "",
-            "hp": "",
-            "kw": "",
-            "cc": "1200",
-            "tq": "",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "",
-            "euro": "Euro 6",
-            "y0": "2022",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4511",
+            "width": "1524",
+            "height": "1643",
+            "wheelbase": "2667",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "1.2 E-TECH": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "1200",
+                "tq": "",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

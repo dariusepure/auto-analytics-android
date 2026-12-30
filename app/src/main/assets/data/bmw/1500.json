@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4501",
-        "width": "1709",
-        "height": "1450",
-        "wheelbase": "2550",
-        "weight": "1050",
-        "bootSpace": "600",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "80",
-            "kw": "59",
-            "cc": "1499",
-            "tq": "118",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1962",
-            "y1": "1966",
-            "comb": "9.9",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "150",
-            "acc": "13.5",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4501",
+            "width": "1709",
+            "height": "1450",
+            "wheelbase": "2550",
+            "bootSpace": "600"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "80",
+                "kw": "59",
+                "cc": "1499",
+                "tq": "118",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1962",
+                "y1": "1966",
+                "comb": "9.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "150",
+                "acc": "13.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

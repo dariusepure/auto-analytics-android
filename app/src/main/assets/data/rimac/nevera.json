@@ -8,65 +8,87 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4750",
-        "width": "1986",
-        "height": "1209",
-        "wheelbase": "2746",
-        "weight": "2150",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "275",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "275/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4750",
+            "width": "1986",
+            "height": "1209",
+            "wheelbase": "2746",
+            "bootSpace": ""
           },
-          {
-            "width": "315",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "315/35 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "275/35 R20"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "315/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "120 KWh": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "2",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "1.97",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2150"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "120 KWh": [
-          {
-            "engineCode": "",
-            "hp": "",
-            "kw": "",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "2",
-            "drv": "AWD",
-            "euro": "Non-Euro",
-            "y0": "2021",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "1.97",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

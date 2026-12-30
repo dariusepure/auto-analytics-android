@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
-        "wheelbase": "",
-        "weight": "",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": []
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": "",
-            "hp": "600",
-            "kw": "441",
-            "cc": "3993",
-            "tq": "600",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2025",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "600",
+                "kw": "441",
+                "cc": "3993",
+                "tq": "600",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk3 (2020-2025)": {
@@ -62,92 +84,119 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5316",
-        "width": "1979",
-        "height": "1483",
-        "wheelbase": "3193",
-        "weight": "2437",
-        "bootSpace": "419",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "40",
-            "diameter": "21",
-            "raw": "265/40 R21"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5316",
+            "width": "1979",
+            "height": "1483",
+            "wheelbase": "3193",
+            "bootSpace": "419"
           },
-          {
-            "width": "305",
-            "aspectRatio": "35",
-            "diameter": "21",
-            "raw": "305/35 R21"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "40",
+                "diameter": "21",
+                "raw": "265/40 R21"
+              },
+              {
+                "width": "305",
+                "aspectRatio": "35",
+                "diameter": "21",
+                "raw": "305/35 R21"
+              }
+            ]
+          },
+          "engines": {
+            "2.9 V6": [
+              {
+                "engineCode": [],
+                "hp": "416",
+                "kw": "306",
+                "cc": "2900",
+                "tq": "550",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "19.1",
+                "city": "",
+                "hwy": "",
+                "co2": "337",
+                "top": "",
+                "acc": "4.1",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2437"
+              }
+            ],
+            "6.0 W12 TSI": [
+              {
+                "engineCode": [],
+                "hp": "635",
+                "kw": "467",
+                "cc": "5950",
+                "tq": "900",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "19.1",
+                "city": "",
+                "hwy": "",
+                "co2": "337",
+                "top": "333",
+                "acc": "",
+                "tank": "90.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2437"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "2.9 V6": [
-          {
-            "engineCode": "",
-            "hp": "416",
-            "kw": "306",
-            "cc": "2900",
-            "tq": "550",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "19.1",
-            "city": "",
-            "hwy": "",
-            "co2": "337",
-            "top": "",
-            "acc": "4.1",
-            "tank": ""
-          }
-        ],
-        "6.0 W12 TSI": [
-          {
-            "engineCode": "",
-            "hp": "635",
-            "kw": "467",
-            "cc": "5950",
-            "tq": "900",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "19.1",
-            "city": "",
-            "hwy": "",
-            "co2": "337",
-            "top": "333",
-            "acc": "",
-            "tank": "90.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk2 (2014-2019)": {
@@ -156,140 +205,177 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5298",
-        "width": "2207",
-        "height": "1488",
-        "wheelbase": "3066",
-        "weight": "2475",
-        "bootSpace": "470",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "275",
-            "aspectRatio": "45",
-            "diameter": "19",
-            "raw": "275/45 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5298",
+            "width": "2207",
+            "height": "1488",
+            "wheelbase": "3066",
+            "bootSpace": "470"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "45",
+                "diameter": "19",
+                "raw": "275/45 R19"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "507",
+                "kw": "373",
+                "cc": "3993",
+                "tq": "659",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "2019",
+                "comb": "10.9",
+                "city": "15.6",
+                "hwy": "8.1",
+                "co2": "254",
+                "top": "295",
+                "acc": "5.2",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2475"
+              }
+            ],
+            "6.0 W12": [
+              {
+                "engineCode": [],
+                "hp": "625",
+                "kw": "460",
+                "cc": "5998",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "2019",
+                "comb": "14.7",
+                "city": "22.4",
+                "hwy": "10.2",
+                "co2": "343",
+                "top": "322",
+                "acc": "4.6",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2475"
+              }
+            ],
+            "S 4.0L": [
+              {
+                "engineCode": [],
+                "hp": "528",
+                "kw": "388",
+                "cc": "3993",
+                "tq": "680",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "2019",
+                "comb": "10.9",
+                "city": "15.9",
+                "hwy": "8",
+                "co2": "254",
+                "top": "306",
+                "acc": "4.9",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2475"
+              }
+            ],
+            "S 6.0L": [
+              {
+                "engineCode": [],
+                "hp": "635",
+                "kw": "467",
+                "cc": "5998",
+                "tq": "820",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "2019",
+                "comb": "14.7",
+                "city": "22.2",
+                "hwy": "10.2",
+                "co2": "335",
+                "top": "325",
+                "acc": "4.5",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2475"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": "",
-            "hp": "507",
-            "kw": "373",
-            "cc": "3993",
-            "tq": "659",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "2019",
-            "comb": "10.9",
-            "city": "15.6",
-            "hwy": "8.1",
-            "co2": "254",
-            "top": "295",
-            "acc": "5.2",
-            "tank": "90.1"
-          }
-        ],
-        "6.0 W12": [
-          {
-            "engineCode": "",
-            "hp": "625",
-            "kw": "460",
-            "cc": "5998",
-            "tq": "800",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "2019",
-            "comb": "14.7",
-            "city": "22.4",
-            "hwy": "10.2",
-            "co2": "343",
-            "top": "322",
-            "acc": "4.6",
-            "tank": "90.1"
-          }
-        ],
-        "S 4.0L": [
-          {
-            "engineCode": "",
-            "hp": "528",
-            "kw": "388",
-            "cc": "3993",
-            "tq": "680",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "2019",
-            "comb": "10.9",
-            "city": "15.9",
-            "hwy": "8",
-            "co2": "254",
-            "top": "306",
-            "acc": "4.9",
-            "tank": "90.1"
-          }
-        ],
-        "S 6.0L": [
-          {
-            "engineCode": "",
-            "hp": "635",
-            "kw": "467",
-            "cc": "5998",
-            "tq": "820",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "2019",
-            "comb": "14.7",
-            "city": "22.2",
-            "hwy": "10.2",
-            "co2": "335",
-            "top": "325",
-            "acc": "4.5",
-            "tank": "90.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2009-2014)": {
@@ -298,59 +384,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5306",
-        "width": "1918",
-        "height": "1478",
-        "wheelbase": "3066",
-        "weight": "2475",
-        "bootSpace": "476",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "275",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "275/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5306",
+            "width": "1918",
+            "height": "1478",
+            "wheelbase": "3066",
+            "bootSpace": "476"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "275/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 W12": [
+              {
+                "engineCode": [],
+                "hp": "612",
+                "kw": "450",
+                "cc": "5998",
+                "tq": "750",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "",
+                "comb": "14.7",
+                "city": "22",
+                "hwy": "10.6",
+                "co2": "398",
+                "top": "322",
+                "acc": "4.8",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2475"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "6.0 W12": [
-          {
-            "engineCode": "",
-            "hp": "612",
-            "kw": "450",
-            "cc": "5998",
-            "tq": "750",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "",
-            "comb": "14.7",
-            "city": "22",
-            "hwy": "10.6",
-            "co2": "398",
-            "top": "322",
-            "acc": "4.8",
-            "tank": "90.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

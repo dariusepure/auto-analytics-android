@@ -9,138 +9,185 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4547",
-        "width": "1783",
-        "height": "1631",
-        "wheelbase": "2898",
-        "weight": "1223",
-        "bootSpace": "708",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "60",
-            "diameter": "16",
-            "raw": "205/60 R16"
-          }
-        ]
-      },
-      "engines": {
-        "1.0 TCe": [
-          {
-            "engineCode": "H4Dt",
-            "hp": "91",
-            "kw": "67",
-            "cc": "999",
-            "tq": "160",
-            "fuel": "LPG",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2023",
-            "y1": "",
-            "comb": "7.6",
-            "city": "",
-            "hwy": "",
-            "co2": "119",
-            "top": "175",
-            "acc": "12.5",
-            "tank": "50.0"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4547",
+            "width": "1783",
+            "height": "1631",
+            "wheelbase": "2898",
+            "bootSpace": "708"
           },
-          {
-            "engineCode": "H4Dt",
-            "hp": "110",
-            "kw": "81",
-            "cc": "999",
-            "tq": "200",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2021",
-            "y1": "",
-            "comb": "5.6",
-            "city": "",
-            "hwy": "",
-            "co2": "127",
-            "top": "183",
-            "acc": "10.5",
-            "tank": "50.0"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "205/60 R16"
+              }
+            ]
+          },
+          "engines": {
+            "1.0 TCe": [
+              {
+                "engineCode": [
+                  "H4Dt"
+                ],
+                "hp": "91",
+                "kw": "67",
+                "cc": "999",
+                "tq": "160",
+                "fuel": "LPG",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "7.6",
+                "city": "",
+                "hwy": "",
+                "co2": "119",
+                "top": "175",
+                "acc": "12.5",
+                "tank": "50.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1223"
+              },
+              {
+                "engineCode": [
+                  "H4Dt"
+                ],
+                "hp": "110",
+                "kw": "81",
+                "cc": "999",
+                "tq": "200",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "5.6",
+                "city": "",
+                "hwy": "",
+                "co2": "127",
+                "top": "183",
+                "acc": "10.5",
+                "tank": "50.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1223"
+              }
+            ],
+            "1.0 TCe ECO-G": [
+              {
+                "engineCode": [
+                  "H4Dt"
+                ],
+                "hp": "91",
+                "kw": "67",
+                "cc": "999",
+                "tq": "160",
+                "fuel": "LPG",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "6",
+                "city": "",
+                "hwy": "",
+                "co2": "135",
+                "top": "172",
+                "acc": "11.2",
+                "tank": "50.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1223"
+              }
+            ],
+            "1.6 FHEV": [
+              {
+                "engineCode": [
+                  "K7M"
+                ],
+                "hp": "94",
+                "kw": "69",
+                "cc": "1598",
+                "tq": "148",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "4.8",
+                "city": "",
+                "hwy": "",
+                "co2": "108",
+                "top": "167",
+                "acc": "9.8",
+                "tank": "50.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1223"
+              }
+            ]
           }
+        }
+      ],
+      "safety": {
+        "airbags": [
+          6
         ],
-        "1.0 TCe ECO-G": [
-          {
-            "engineCode": "H4Dt",
-            "hp": "91",
-            "kw": "67",
-            "cc": "999",
-            "tq": "160",
-            "fuel": "LPG",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2021",
-            "y1": "",
-            "comb": "6",
-            "city": "",
-            "hwy": "",
-            "co2": "135",
-            "top": "172",
-            "acc": "11.2",
-            "tank": "50.0"
-          }
-        ],
-        "1.6 FHEV": [
-          {
-            "engineCode": "K7M",
-            "hp": "94",
-            "kw": "69",
-            "cc": "1598",
-            "tq": "148",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2023",
-            "y1": "",
-            "comb": "4.8",
-            "city": "",
-            "hwy": "",
-            "co2": "108",
-            "top": "167",
-            "acc": "9.8",
-            "tank": "50.0"
-          }
-        ]
+        "euroncapStars": 1,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

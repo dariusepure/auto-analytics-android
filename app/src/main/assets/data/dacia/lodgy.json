@@ -8,138 +8,181 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4498",
-        "width": "1750",
-        "height": "1684",
-        "wheelbase": "2809",
-        "weight": "1280",
-        "bootSpace": "827",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "185/65 R15"
-          }
-        ]
-      },
-      "engines": {
-        "1.2 TCe": [
-          {
-            "engineCode": "",
-            "hp": "116",
-            "kw": "85",
-            "cc": "1198",
-            "tq": "190",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "",
-            "comb": "5.3",
-            "city": "6",
-            "hwy": "7.4",
-            "co2": "135",
-            "top": "179",
-            "acc": "10.6",
-            "tank": "50.0"
-          }
-        ],
-        "1.5 dCi": [
-          {
-            "engineCode": "K9K",
-            "hp": "90",
-            "kw": "66",
-            "cc": "1461",
-            "tq": "201",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "",
-            "comb": "3.8",
-            "city": "4.2",
-            "hwy": "4.9",
-            "co2": "109",
-            "top": "169",
-            "acc": "12.4",
-            "tank": "50.0"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4498",
+            "width": "1750",
+            "height": "1684",
+            "wheelbase": "2809",
+            "bootSpace": "827"
           },
-          {
-            "engineCode": "K9K",
-            "hp": "110",
-            "kw": "81",
-            "cc": "1461",
-            "tq": "240",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "",
-            "comb": "4",
-            "city": "4.4",
-            "hwy": "5.3",
-            "co2": "109",
-            "top": "175",
-            "acc": "11.6",
-            "tank": "50.0"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              }
+            ]
+          },
+          "engines": {
+            "1.2 TCe": [
+              {
+                "engineCode": [],
+                "hp": "116",
+                "kw": "85",
+                "cc": "1198",
+                "tq": "190",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "5.3",
+                "city": "6",
+                "hwy": "7.4",
+                "co2": "135",
+                "top": "179",
+                "acc": "10.6",
+                "tank": "50.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              }
+            ],
+            "1.5 dCi": [
+              {
+                "engineCode": [
+                  "K9K"
+                ],
+                "hp": "90",
+                "kw": "66",
+                "cc": "1461",
+                "tq": "201",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "3.8",
+                "city": "4.2",
+                "hwy": "4.9",
+                "co2": "109",
+                "top": "169",
+                "acc": "12.4",
+                "tank": "50.0",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              },
+              {
+                "engineCode": [
+                  "K9K"
+                ],
+                "hp": "110",
+                "kw": "81",
+                "cc": "1461",
+                "tq": "240",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "4",
+                "city": "4.4",
+                "hwy": "5.3",
+                "co2": "109",
+                "top": "175",
+                "acc": "11.6",
+                "tank": "50.0",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              }
+            ],
+            "1.6 MPI": [
+              {
+                "engineCode": [
+                  "K7M"
+                ],
+                "hp": "82",
+                "kw": "61",
+                "cc": "1598",
+                "tq": "134",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "5.7",
+                "city": "7.1",
+                "hwy": "9.4",
+                "co2": "165",
+                "top": "159",
+                "acc": "14.5",
+                "tank": "50.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              }
+            ]
           }
-        ],
-        "1.6 MPI": [
-          {
-            "engineCode": "K7M",
-            "hp": "82",
-            "kw": "61",
-            "cc": "1598",
-            "tq": "134",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "",
-            "comb": "5.7",
-            "city": "7.1",
-            "hwy": "9.4",
-            "co2": "165",
-            "top": "159",
-            "acc": "14.5",
-            "tank": "50.0"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 3,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

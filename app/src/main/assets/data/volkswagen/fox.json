@@ -8,119 +8,151 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3830",
-        "width": "1661",
-        "height": "1539",
-        "wheelbase": "2461",
-        "weight": "973",
-        "bootSpace": "261",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "60",
-            "diameter": "14",
-            "raw": "185/60 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3830",
+            "width": "1661",
+            "height": "1539",
+            "wheelbase": "2461",
+            "bootSpace": "261"
           },
-          {
-            "width": "185",
-            "aspectRatio": "60",
-            "diameter": "15",
-            "raw": "185/60 R15"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "60",
+                "diameter": "14",
+                "raw": "185/60 R14"
+              },
+              {
+                "width": "185",
+                "aspectRatio": "60",
+                "diameter": "15",
+                "raw": "185/60 R15"
+              }
+            ]
+          },
+          "engines": {
+            "1.2L": [
+              {
+                "engineCode": [],
+                "hp": "55",
+                "kw": "41",
+                "cc": "1198",
+                "tq": "106",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2009",
+                "comb": "6",
+                "city": "7.7",
+                "hwy": "5",
+                "co2": "144",
+                "top": "148",
+                "acc": "17.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "973"
+              }
+            ],
+            "1.4 TDI": [
+              {
+                "engineCode": [],
+                "hp": "70",
+                "kw": "52",
+                "cc": "1422",
+                "tq": "155",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "Pumpe Duse",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2009",
+                "comb": "4.9",
+                "city": "6.1",
+                "hwy": "4.2",
+                "co2": "132",
+                "top": "161",
+                "acc": "14.7",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "973"
+              }
+            ],
+            "1.4L": [
+              {
+                "engineCode": [],
+                "hp": "75",
+                "kw": "55",
+                "cc": "1390",
+                "tq": "124",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2009",
+                "comb": "6.7",
+                "city": "8.7",
+                "hwy": "5.6",
+                "co2": "161",
+                "top": "167",
+                "acc": "13",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "973"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.2L": [
-          {
-            "engineCode": "",
-            "hp": "55",
-            "kw": "41",
-            "cc": "1198",
-            "tq": "106",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2009",
-            "comb": "6",
-            "city": "7.7",
-            "hwy": "5",
-            "co2": "144",
-            "top": "148",
-            "acc": "17.5",
-            "tank": ""
-          }
-        ],
-        "1.4 TDI": [
-          {
-            "engineCode": "",
-            "hp": "70",
-            "kw": "52",
-            "cc": "1422",
-            "tq": "155",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "Pumpe Duse",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2009",
-            "comb": "4.9",
-            "city": "6.1",
-            "hwy": "4.2",
-            "co2": "132",
-            "top": "161",
-            "acc": "14.7",
-            "tank": ""
-          }
-        ],
-        "1.4L": [
-          {
-            "engineCode": "",
-            "hp": "75",
-            "kw": "55",
-            "cc": "1390",
-            "tq": "124",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2009",
-            "comb": "6.7",
-            "city": "8.7",
-            "hwy": "5.6",
-            "co2": "161",
-            "top": "167",
-            "acc": "13",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

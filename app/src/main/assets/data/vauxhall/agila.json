@@ -9,138 +9,175 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3739",
-        "width": "1928",
-        "height": "2360",
-        "wheelbase": "2362",
-        "weight": "1050",
-        "bootSpace": "227",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "165/70 R14"
-          }
-        ]
-      },
-      "engines": {
-        "1.0 ecoFLEX": [
-          {
-            "engineCode": "",
-            "hp": "68",
-            "kw": "50",
-            "cc": "996",
-            "tq": "89",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "5",
-            "city": "5.9",
-            "hwy": "4.4",
-            "co2": "120",
-            "top": "159",
-            "acc": "14.7",
-            "tank": "45.0"
-          }
-        ],
-        "1.2 ecoFLEX": [
-          {
-            "engineCode": "",
-            "hp": "94",
-            "kw": "69",
-            "cc": "1242",
-            "tq": "114",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "5.7",
-            "city": "5",
-            "hwy": "6.9",
-            "co2": "129",
-            "top": "171",
-            "acc": "14",
-            "tank": "45.0"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3739",
+            "width": "1928",
+            "height": "2360",
+            "wheelbase": "2362",
+            "bootSpace": "227"
           },
-          {
-            "engineCode": "",
-            "hp": "94",
-            "kw": "69",
-            "cc": "1242",
-            "tq": "114",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "5.5",
-            "city": "6.9",
-            "hwy": "4.7",
-            "co2": "131",
-            "top": "175",
-            "acc": "12",
-            "tank": "45.0"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "165/70 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.0 ecoFLEX": [
+              {
+                "engineCode": [],
+                "hp": "68",
+                "kw": "50",
+                "cc": "996",
+                "tq": "89",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "5",
+                "city": "5.9",
+                "hwy": "4.4",
+                "co2": "120",
+                "top": "159",
+                "acc": "14.7",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ],
+            "1.2 ecoFLEX": [
+              {
+                "engineCode": [],
+                "hp": "94",
+                "kw": "69",
+                "cc": "1242",
+                "tq": "114",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "5.7",
+                "city": "5",
+                "hwy": "6.9",
+                "co2": "129",
+                "top": "171",
+                "acc": "14",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              },
+              {
+                "engineCode": [],
+                "hp": "94",
+                "kw": "69",
+                "cc": "1242",
+                "tq": "114",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "5.5",
+                "city": "6.9",
+                "hwy": "4.7",
+                "co2": "131",
+                "top": "175",
+                "acc": "12",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ],
+            "1.3 CDTI": [
+              {
+                "engineCode": [],
+                "hp": "69",
+                "kw": "51",
+                "cc": "1248",
+                "tq": "169",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "4.5",
+                "city": "5.5",
+                "hwy": "4",
+                "co2": "131",
+                "top": "165",
+                "acc": "13.9",
+                "tank": "45.0",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ]
           }
-        ],
-        "1.3 CDTI": [
-          {
-            "engineCode": "",
-            "hp": "69",
-            "kw": "51",
-            "cc": "1248",
-            "tq": "169",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "4.5",
-            "city": "5.5",
-            "hwy": "4",
-            "co2": "131",
-            "top": "165",
-            "acc": "13.9",
-            "tank": "45.0"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2000-2007)": {
@@ -150,86 +187,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3536",
-        "width": "1621",
-        "height": "1661",
-        "wheelbase": "2360",
-        "weight": "945",
-        "bootSpace": "241",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "60",
-            "diameter": "14",
-            "raw": "165/60 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3536",
+            "width": "1621",
+            "height": "1661",
+            "wheelbase": "2360",
+            "bootSpace": "241"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "60",
+                "diameter": "14",
+                "raw": "165/60 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.0 12V": [
+              {
+                "engineCode": [],
+                "hp": "60",
+                "kw": "44",
+                "cc": "998",
+                "tq": "88",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2007",
+                "comb": "6.4",
+                "city": "7.7",
+                "hwy": "5.6",
+                "co2": "154",
+                "top": "142",
+                "acc": "17",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "945"
+              }
+            ],
+            "1.2 16V": [
+              {
+                "engineCode": [],
+                "hp": "80",
+                "kw": "59",
+                "cc": "1229",
+                "tq": "110",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2007",
+                "comb": "6.5",
+                "city": "8",
+                "hwy": "5.7",
+                "co2": "156",
+                "top": "154",
+                "acc": "12.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "945"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.0 12V": [
-          {
-            "engineCode": "",
-            "hp": "60",
-            "kw": "44",
-            "cc": "998",
-            "tq": "88",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2000",
-            "y1": "2007",
-            "comb": "6.4",
-            "city": "7.7",
-            "hwy": "5.6",
-            "co2": "154",
-            "top": "142",
-            "acc": "17",
-            "tank": ""
-          }
-        ],
-        "1.2 16V": [
-          {
-            "engineCode": "",
-            "hp": "80",
-            "kw": "59",
-            "cc": "1229",
-            "tq": "110",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2000",
-            "y1": "2007",
-            "comb": "6.5",
-            "city": "8",
-            "hwy": "5.7",
-            "co2": "156",
-            "top": "154",
-            "acc": "12.5",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

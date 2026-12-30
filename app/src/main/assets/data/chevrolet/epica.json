@@ -8,117 +8,149 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4803",
-        "width": "1806",
-        "height": "1448",
-        "wheelbase": "2700",
-        "weight": "1560",
-        "bootSpace": "476",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "215/50 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4803",
+            "width": "1806",
+            "height": "1448",
+            "wheelbase": "2700",
+            "bootSpace": "476"
           },
-          {
-            "width": "215",
-            "aspectRatio": "45",
-            "diameter": "18",
-            "raw": "215/45 R18"
-          }
-        ]
-      },
-      "engines": {
-        "2.0i": [
-          {
-            "engineCode": "",
-            "hp": "145",
-            "kw": "107",
-            "cc": "1991",
-            "tq": "320",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2006",
-            "y1": "2011",
-            "comb": "6.1",
-            "city": "7.5",
-            "hwy": "5.3",
-            "co2": "169",
-            "top": "200",
-            "acc": "9.7",
-            "tank": "65.1"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "215/50 R17"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "215/45 R18"
+              }
+            ]
           },
-          {
-            "engineCode": "",
-            "hp": "145",
-            "kw": "107",
-            "cc": "1993",
-            "tq": "187",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2006",
-            "y1": "2011",
-            "comb": "7.8",
-            "city": "11.4",
-            "hwy": "6.3",
-            "co2": "205",
-            "top": "207",
-            "acc": "9.9",
-            "tank": "65.1"
+          "engines": {
+            "2.0i": [
+              {
+                "engineCode": [],
+                "hp": "145",
+                "kw": "107",
+                "cc": "1991",
+                "tq": "320",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "2011",
+                "comb": "6.1",
+                "city": "7.5",
+                "hwy": "5.3",
+                "co2": "169",
+                "top": "200",
+                "acc": "9.7",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1560"
+              },
+              {
+                "engineCode": [],
+                "hp": "145",
+                "kw": "107",
+                "cc": "1993",
+                "tq": "187",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "2011",
+                "comb": "7.8",
+                "city": "11.4",
+                "hwy": "6.3",
+                "co2": "205",
+                "top": "207",
+                "acc": "9.9",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1560"
+              }
+            ],
+            "2.5L": [
+              {
+                "engineCode": [],
+                "hp": "156",
+                "kw": "115",
+                "cc": "2492",
+                "tq": "235",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "2011",
+                "comb": "9.7",
+                "city": "6.6",
+                "hwy": "13.8",
+                "co2": "221",
+                "top": "206",
+                "acc": "9.9",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1560"
+              }
+            ]
           }
-        ],
-        "2.5L": [
-          {
-            "engineCode": "",
-            "hp": "156",
-            "kw": "115",
-            "cc": "2492",
-            "tq": "235",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2006",
-            "y1": "2011",
-            "comb": "9.7",
-            "city": "6.6",
-            "hwy": "13.8",
-            "co2": "221",
-            "top": "206",
-            "acc": "9.9",
-            "tank": "65.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

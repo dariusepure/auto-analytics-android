@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4460",
-        "width": "1999",
-        "height": "1123",
-        "wheelbase": "",
-        "weight": "1680",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": []
-      },
-      "engines": {
-        "1471 KW": [
-          {
-            "engineCode": "",
-            "hp": "2000",
-            "kw": "1471",
-            "cc": "",
-            "tq": "1700",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "AWD",
-            "euro": "Non-Euro",
-            "y0": "2020",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "320",
-            "acc": "3",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4460",
+            "width": "1999",
+            "height": "1123",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "1471 KW": [
+              {
+                "engineCode": [],
+                "hp": "2000",
+                "kw": "1471",
+                "cc": "",
+                "tq": "1700",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "320",
+                "acc": "3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1680"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

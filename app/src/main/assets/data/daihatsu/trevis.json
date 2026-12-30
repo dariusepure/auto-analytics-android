@@ -8,84 +8,111 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3401",
-        "width": "1481",
-        "height": "1501",
-        "wheelbase": "2380",
-        "weight": "720",
-        "bootSpace": "167",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "145",
-            "aspectRatio": "80",
-            "diameter": "13",
-            "raw": "145/80 R13"
-          }
-        ]
-      },
-      "engines": {
-        "1.0L": [
-          {
-            "engineCode": "",
-            "hp": "58",
-            "kw": "43",
-            "cc": "989",
-            "tq": "91",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2004",
-            "y1": "2009",
-            "comb": "5.9",
-            "city": "7.3",
-            "hwy": "5.1",
-            "co2": "",
-            "top": "160",
-            "acc": "15",
-            "tank": "36.0"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3401",
+            "width": "1481",
+            "height": "1501",
+            "wheelbase": "2380",
+            "bootSpace": "167"
           },
-          {
-            "engineCode": "",
-            "hp": "58",
-            "kw": "43",
-            "cc": "989",
-            "tq": "91",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2004",
-            "y1": "2009",
-            "comb": "4.8",
-            "city": "6",
-            "hwy": "4.1",
-            "co2": "114",
-            "top": "160",
-            "acc": "12.2",
-            "tank": "36.0"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "145",
+                "aspectRatio": "80",
+                "diameter": "13",
+                "raw": "145/80 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.0L": [
+              {
+                "engineCode": [],
+                "hp": "58",
+                "kw": "43",
+                "cc": "989",
+                "tq": "91",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2009",
+                "comb": "5.9",
+                "city": "7.3",
+                "hwy": "5.1",
+                "co2": "",
+                "top": "160",
+                "acc": "15",
+                "tank": "36.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "720"
+              },
+              {
+                "engineCode": [],
+                "hp": "58",
+                "kw": "43",
+                "cc": "989",
+                "tq": "91",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2009",
+                "comb": "4.8",
+                "city": "6",
+                "hwy": "4.1",
+                "co2": "114",
+                "top": "160",
+                "acc": "12.2",
+                "tank": "36.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "720"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

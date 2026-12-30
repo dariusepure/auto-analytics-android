@@ -721,4 +721,15 @@
     <string name="toast_error_prefix">Eroare: %s</string>
     <string name="notification_channel_name">Alerte Auto Analytics</string>
     <string name="notification_channel_desc">Notificări pentru întreținerea și evenimentele mașinii</string>
+    <string name="car_body_style_label">Tip caroserie (catalog)</string>
+    <string name="car_body_style_name_label">Nume caroserie</string>
+    <string name="car_particulate_filter_label">Filtru particule</string>
+    <string name="car_adblue_label">AdBlue</string>
+    <string name="car_facelift_label">Facelift</string>
+    <string name="car_facelift_name_label">Nume facelift</string>
+    <string name="common_yes">Da</string>
+    <string name="common_no">Nu</string>
+    <string name="equip_tpms">TPMS</string>
+    <string name="equip_aeb">Frânare automată (AEB)</string>
+    <string name="car_euroncap_label">Euro NCAP</string>
 </resources>

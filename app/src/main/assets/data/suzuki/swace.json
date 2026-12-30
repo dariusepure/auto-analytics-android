@@ -8,59 +8,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4656",
-        "width": "1791",
-        "height": "1461",
-        "wheelbase": "2700",
-        "weight": "",
-        "bootSpace": "595",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4656",
+            "width": "1791",
+            "height": "1461",
+            "wheelbase": "2700",
+            "bootSpace": "595"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "1.8L": [
+              {
+                "engineCode": [],
+                "hp": "102",
+                "kw": "75",
+                "cc": "1798",
+                "tq": "142",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "180",
+                "acc": "11.1",
+                "tank": "43.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.8L": [
-          {
-            "engineCode": "",
-            "hp": "102",
-            "kw": "75",
-            "cc": "1798",
-            "tq": "142",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "180",
-            "acc": "11.1",
-            "tank": "43.2"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

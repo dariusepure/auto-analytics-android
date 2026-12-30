@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5405",
-        "width": "1908",
-        "height": "1476",
-        "wheelbase": "3043",
-        "weight": "2735",
-        "bootSpace": "374",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": "",
-            "hp": "325",
-            "kw": "239",
-            "cc": "6750",
-            "tq": "738",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2000",
-            "y1": "2003",
-            "comb": "19",
-            "city": "27.4",
-            "hwy": "14.2",
-            "co2": "452.2",
-            "top": "225",
-            "acc": "8.5",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5405",
+            "width": "1908",
+            "height": "1476",
+            "wheelbase": "3043",
+            "bootSpace": "374"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "325",
+                "kw": "239",
+                "cc": "6750",
+                "tq": "738",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2003",
+                "comb": "19",
+                "city": "27.4",
+                "hwy": "14.2",
+                "co2": "452.2",
+                "top": "225",
+                "acc": "8.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2735"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1971-1996)": {
@@ -62,52 +84,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5197",
-        "width": "1836",
-        "height": "1519",
-        "wheelbase": "3061",
-        "weight": "2430",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": "",
-            "hp": "218",
-            "kw": "160",
-            "cc": "6750",
-            "tq": "440",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "3",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1971",
-            "y1": "1996",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "209",
-            "acc": "10",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5197",
+            "width": "1836",
+            "height": "1519",
+            "wheelbase": "3061",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "218",
+                "kw": "160",
+                "cc": "6750",
+                "tq": "440",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "3",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1971",
+                "y1": "1996",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "209",
+                "acc": "10",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2430"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

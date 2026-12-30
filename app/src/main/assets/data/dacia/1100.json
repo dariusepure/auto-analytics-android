@@ -8,77 +8,108 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3990",
-        "width": "1486",
-        "height": "1359",
-        "wheelbase": "2271",
-        "weight": "765",
-        "bootSpace": "261",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.1L": [
-          {
-            "engineCode": "C1E",
-            "hp": "46",
-            "kw": "34",
-            "cc": "1108",
-            "tq": "77",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1968",
-            "y1": "",
-            "comb": "6.8",
-            "city": "7.5",
-            "hwy": "6.1",
-            "co2": "",
-            "top": "134",
-            "acc": "22.5",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3990",
+            "width": "1486",
+            "height": "1359",
+            "wheelbase": "2271",
+            "bootSpace": "261"
           },
-          {
-            "engineCode": "C1E",
-            "hp": "65",
-            "kw": "48",
-            "cc": "1108",
-            "tq": "80",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1968",
-            "y1": "",
-            "comb": "7",
-            "city": "8.2",
-            "hwy": "6.6",
-            "co2": "",
-            "top": "145",
-            "acc": "17",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.1L": [
+              {
+                "engineCode": [
+                  "C1E"
+                ],
+                "hp": "46",
+                "kw": "34",
+                "cc": "1108",
+                "tq": "77",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1968",
+                "y1": "",
+                "comb": "6.8",
+                "city": "7.5",
+                "hwy": "6.1",
+                "co2": "",
+                "top": "134",
+                "acc": "22.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "765"
+              },
+              {
+                "engineCode": [
+                  "C1E"
+                ],
+                "hp": "65",
+                "kw": "48",
+                "cc": "1108",
+                "tq": "80",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1968",
+                "y1": "",
+                "comb": "7",
+                "city": "8.2",
+                "hwy": "6.6",
+                "co2": "",
+                "top": "145",
+                "acc": "17",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "765"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

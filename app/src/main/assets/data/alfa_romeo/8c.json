@@ -8,59 +8,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4382",
-        "width": "1895",
-        "height": "1341",
-        "wheelbase": "2596",
-        "weight": "1510",
-        "bootSpace": "328",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "245/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4382",
+            "width": "1895",
+            "height": "1341",
+            "wheelbase": "2596",
+            "bootSpace": "328"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "245/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "4.7 V8": [
+              {
+                "engineCode": [],
+                "hp": "450",
+                "kw": "331",
+                "cc": "4691",
+                "tq": "470",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2009",
+                "comb": "15.8",
+                "city": "",
+                "hwy": "",
+                "co2": "377",
+                "top": "293",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1510"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "4.7 V8": [
-          {
-            "engineCode": "",
-            "hp": "450",
-            "kw": "331",
-            "cc": "4691",
-            "tq": "470",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 4",
-            "y0": "2007",
-            "y1": "2009",
-            "comb": "15.8",
-            "city": "",
-            "hwy": "",
-            "co2": "377",
-            "top": "293",
-            "acc": "4.2",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk2 (1936-1939)": {
@@ -69,52 +91,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4166",
-        "width": "1676",
-        "height": "",
-        "wheelbase": "2794",
-        "weight": "1195",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Drums",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "2.9L": [
-          {
-            "engineCode": "",
-            "hp": "182",
-            "kw": "134",
-            "cc": "2905",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "8",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1936",
-            "y1": "1939",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "185",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4166",
+            "width": "1676",
+            "height": "",
+            "wheelbase": "2794",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Drums",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "2.9L": [
+              {
+                "engineCode": [],
+                "hp": "182",
+                "kw": "134",
+                "cc": "2905",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "8",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1936",
+                "y1": "1939",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "185",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1195"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1931-1935)": {
@@ -123,52 +167,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
-        "wheelbase": "2741",
-        "weight": "991",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Drums",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "2.3L": [
-          {
-            "engineCode": "",
-            "hp": "180",
-            "kw": "133",
-            "cc": "2336",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "8",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1931",
-            "y1": "1935",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "185",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "2741",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Drums",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "2.3L": [
+              {
+                "engineCode": [],
+                "hp": "180",
+                "kw": "133",
+                "cc": "2336",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "8",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1931",
+                "y1": "1935",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "185",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "991"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

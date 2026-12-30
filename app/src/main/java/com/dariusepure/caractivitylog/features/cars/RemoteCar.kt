@@ -68,8 +68,14 @@ data class RemoteCar(
     @SerialName("updated_at") val updatedAt: String? = null,
     @SerialName("activity_count") val activityCount: Int = 0,
     @SerialName("airbags") val airbags: Int = 0,
+    @SerialName("euroncap_stars") val euroNcapStars: Int = 0,
     @SerialName("generation") val generation: String = "",
-    @SerialName("engine_variant") val engineVariant: String = ""
+    @SerialName("body_style_name") val bodyStyleName: String = "",
+    @SerialName("engine_variant") val engineVariant: String = "",
+    @SerialName("particulate_filter") val particulateFilter: String = "",
+    @SerialName("ad_blue") val adBlue: Boolean = false,
+    @SerialName("facelift") val facelift: Boolean = false,
+    @SerialName("facelift_name") val faceliftName: String = ""
 )
 
 private val isoFormat = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.ROOT).apply {
@@ -156,8 +162,14 @@ fun Car.toRemote(): RemoteCar {
         updatedAt = isoFormat.format(this.updatedAt),
         activityCount = this.activityCount,
         airbags = this.airbags,
+        euroNcapStars = this.euroNcapStars,
         generation = this.generation,
-        engineVariant = this.engineVariant
+        bodyStyleName = this.bodyStyleName,
+        engineVariant = this.engineVariant,
+        particulateFilter = this.particulateFilter,
+        adBlue = this.adBlue,
+        facelift = this.facelift,
+        faceliftName = this.faceliftName
     )
 }
 
@@ -225,8 +237,14 @@ fun RemoteCar.fromRemote(isPendingSync: Boolean = false): Car {
         updatedAt = updatedDate,
         activityCount = this.activityCount,
         airbags = this.airbags,
+        euroNcapStars = this.euroNcapStars,
         generation = this.generation,
+        bodyStyleName = this.bodyStyleName,
         engineVariant = this.engineVariant,
+        particulateFilter = this.particulateFilter,
+        adBlue = this.adBlue,
+        facelift = this.facelift,
+        faceliftName = this.faceliftName,
         isPendingSync = isPendingSync
     )
 }
@@ -288,8 +306,14 @@ fun RemoteCar.toFirestoreMap(): Map<String, Any> {
         "equipments" to equipments,
         "activity_count" to activityCount,
         "airbags" to airbags,
+        "euroncap_stars" to euroNcapStars,
         "generation" to generation,
-        "engine_variant" to engineVariant
+        "body_style_name" to bodyStyleName,
+        "engine_variant" to engineVariant,
+        "particulate_filter" to particulateFilter,
+        "ad_blue" to adBlue,
+        "facelift" to facelift,
+        "facelift_name" to faceliftName
     )
     accentColor?.let { map["accent_color"] = it }
     createdAt?.let { map["created_at"] = it }

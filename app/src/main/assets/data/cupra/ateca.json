@@ -8,59 +8,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4376",
-        "width": "1842",
-        "height": "1610",
-        "wheelbase": "2631",
-        "weight": "1615",
-        "bootSpace": "484",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "40",
-            "diameter": "19",
-            "raw": "245/40 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4376",
+            "width": "1842",
+            "height": "1610",
+            "wheelbase": "2631",
+            "bootSpace": "484"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "19",
+                "raw": "245/40 R19"
+              }
+            ]
+          },
+          "engines": {
+            "2.0 TSI": [
+              {
+                "engineCode": [],
+                "hp": "300",
+                "kw": "221",
+                "cc": "1984",
+                "tq": "400",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "7.4",
+                "city": "8.9",
+                "hwy": "6.5",
+                "co2": "168",
+                "top": "246",
+                "acc": "5.2",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1615"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "2.0 TSI": [
-          {
-            "engineCode": "",
-            "hp": "300",
-            "kw": "221",
-            "cc": "1984",
-            "tq": "400",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2018",
-            "y1": "",
-            "comb": "7.4",
-            "city": "8.9",
-            "hwy": "6.5",
-            "co2": "168",
-            "top": "246",
-            "acc": "5.2",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

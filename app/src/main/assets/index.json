@@ -800,22 +800,6 @@
       ]
     },
     {
-      "model": "RS Q3",
-      "slug": "rs_q3",
-      "path": "data/audi/rs_q3.json",
-      "generations": [
-        "Mk1 (2013+)"
-      ]
-    },
-    {
-      "model": "RS Q8",
-      "slug": "rs_q8",
-      "path": "data/audi/rs_q8.json",
-      "generations": [
-        "Mk1 (2020+)"
-      ]
-    },
-    {
       "model": "RS2",
       "slug": "rs2",
       "path": "data/audi/rs2.json",
@@ -869,6 +853,22 @@
         "Mk3 (2023+)",
         "Mk2 (2019-2023)",
         "Mk1 (2013-2019)"
+      ]
+    },
+    {
+      "model": "RS Q3",
+      "slug": "rs_q3",
+      "path": "data/audi/rs_q3.json",
+      "generations": [
+        "Mk1 (2013+)"
+      ]
+    },
+    {
+      "model": "RS Q8",
+      "slug": "rs_q8",
+      "path": "data/audi/rs_q8.json",
+      "generations": [
+        "Mk1 (2020+)"
       ]
     },
     {
@@ -1112,17 +1112,6 @@
   ],
   "bmw": [
     {
-      "model": "1 Series",
-      "slug": "1_series",
-      "path": "data/bmw/1_series.json",
-      "generations": [
-        "F70 (2024+)",
-        "F40 (2019-2024)",
-        "F20/F21 (2011-2019)",
-        "E87/E81/E82/E88 (2004-2013)"
-      ]
-    },
-    {
       "model": "1500",
       "slug": "1500",
       "path": "data/bmw/1500.json",
@@ -1155,12 +1144,14 @@
       ]
     },
     {
-      "model": "2 Series",
-      "slug": "2_series",
-      "path": "data/bmw/2_series.json",
+      "model": "1 Series",
+      "slug": "1_series",
+      "path": "data/bmw/1_series.json",
       "generations": [
-        "G42/U06 (2021+)",
-        "F22/F23/F45/F46 (2013-2021)"
+        "F70 (2024+)",
+        "F40 (2019-2024)",
+        "F20/F21 (2011-2019)",
+        "E87/E81/E82/E88 (2004-2013)"
       ]
     },
     {
@@ -1196,6 +1187,23 @@
       ]
     },
     {
+      "model": "2 Series",
+      "slug": "2_series",
+      "path": "data/bmw/2_series.json",
+      "generations": [
+        "G42/U06 (2021+)",
+        "F22/F23/F45/F46 (2013-2021)"
+      ]
+    },
+    {
+      "model": "3.0 CSL",
+      "slug": "3_0_csl",
+      "path": "data/bmw/3_0_csl.json",
+      "generations": [
+        "Mk1 (1971-1975)"
+      ]
+    },
+    {
       "model": "3 Series",
       "slug": "3_series",
       "path": "data/bmw/3_series.json",
@@ -1207,14 +1215,6 @@
         "E36 (1990-2000)",
         "E30 (1982-1994)",
         "E21 (1975-1983)"
-      ]
-    },
-    {
-      "model": "3.0 CSL",
-      "slug": "3_0_csl",
-      "path": "data/bmw/3_0_csl.json",
-      "generations": [
-        "Mk1 (1971-1975)"
       ]
     },
     {
@@ -1708,6 +1708,14 @@
   ],
   "byd": [
     {
+      "model": "ATTO 2",
+      "slug": "atto_2",
+      "path": "data/byd/atto_2.json",
+      "generations": [
+        "Mk1 (2025+)"
+      ]
+    },
+    {
       "model": "Atto 3",
       "slug": "atto_3",
       "path": "data/byd/atto_3.json",
@@ -1758,22 +1766,6 @@
       ]
     },
     {
-      "model": "Tang",
-      "slug": "tang",
-      "path": "data/byd/tang.json",
-      "generations": [
-        "Mk2 (2018+)"
-      ]
-    },
-    {
-      "model": "ATTO 2",
-      "slug": "atto_2",
-      "path": "data/byd/atto_2.json",
-      "generations": [
-        "Mk1 (2025+)"
-      ]
-    },
-    {
       "model": "Sealion 7",
       "slug": "sealion_7",
       "path": "data/byd/sealion_7.json",
@@ -1787,6 +1779,14 @@
       "path": "data/byd/shark.json",
       "generations": [
         "Mk1 (2026+)"
+      ]
+    },
+    {
+      "model": "Tang",
+      "slug": "tang",
+      "path": "data/byd/tang.json",
+      "generations": [
+        "Mk2 (2018+)"
       ]
     }
   ],
@@ -2581,30 +2581,6 @@
       ]
     },
     {
-      "model": "C-Crosser",
-      "slug": "c_crosser",
-      "path": "data/citroen/c_crosser.json",
-      "generations": [
-        "Mk1 (2007-2012)"
-      ]
-    },
-    {
-      "model": "C-Elysee",
-      "slug": "c_elysee",
-      "path": "data/citroen/c_elysee.json",
-      "generations": [
-        "Mk1 (2013+)"
-      ]
-    },
-    {
-      "model": "C-Zero",
-      "slug": "c_zero",
-      "path": "data/citroen/c_zero.json",
-      "generations": [
-        "Mk1"
-      ]
-    },
-    {
       "model": "C1",
       "slug": "c1",
       "path": "data/citroen/c1.json",
@@ -2667,6 +2643,30 @@
       "generations": [
         "Mk2 (2008+)",
         "Mk1 (2002-2008)"
+      ]
+    },
+    {
+      "model": "C-Crosser",
+      "slug": "c_crosser",
+      "path": "data/citroen/c_crosser.json",
+      "generations": [
+        "Mk1 (2007-2012)"
+      ]
+    },
+    {
+      "model": "C-Elysee",
+      "slug": "c_elysee",
+      "path": "data/citroen/c_elysee.json",
+      "generations": [
+        "Mk1 (2013+)"
+      ]
+    },
+    {
+      "model": "C-Zero",
+      "slug": "c_zero",
+      "path": "data/citroen/c_zero.json",
+      "generations": [
+        "Mk1"
       ]
     },
     {
@@ -8063,6 +8063,30 @@
       ]
     },
     {
+      "model": "2141 (Aleko)",
+      "slug": "2141_aleko",
+      "path": "data/moskvitch/2141_aleko.json",
+      "generations": [
+        "Mk1 (1986-2002)"
+      ]
+    },
+    {
+      "model": "3",
+      "slug": "3",
+      "path": "data/moskvitch/3.json",
+      "generations": [
+        "Mk1 (2022+)"
+      ]
+    },
+    {
+      "model": "3e",
+      "slug": "3e",
+      "path": "data/moskvitch/3e.json",
+      "generations": [
+        "Mk1 (2022+)"
+      ]
+    },
+    {
       "model": "401",
       "slug": "401",
       "path": "data/moskvitch/401.json",
@@ -8108,30 +8132,6 @@
       "path": "data/moskvitch/412.json",
       "generations": [
         "Mk1 (1967-1975)"
-      ]
-    },
-    {
-      "model": "2141 (Aleko)",
-      "slug": "2141_aleko",
-      "path": "data/moskvitch/2141_aleko.json",
-      "generations": [
-        "Mk1 (1986-2002)"
-      ]
-    },
-    {
-      "model": "3",
-      "slug": "3",
-      "path": "data/moskvitch/3.json",
-      "generations": [
-        "Mk1 (2022+)"
-      ]
-    },
-    {
-      "model": "3e",
-      "slug": "3e",
-      "path": "data/moskvitch/3e.json",
-      "generations": [
-        "Mk1 (2022+)"
       ]
     }
   ],
@@ -8763,7 +8763,8 @@
       "slug": "vivaro",
       "path": "data/opel/vivaro.json",
       "generations": [
-        "C (2019+)"
+        "C (2019+)",
+        "A (2001-2014)"
       ]
     },
     {
@@ -9721,7 +9722,8 @@
       "slug": "trafic",
       "path": "data/renault/trafic.json",
       "generations": [
-        "Mk3 (2014+)"
+        "Mk3 (2014+)",
+        "Mk2 (2001-2014)"
       ]
     },
     {
@@ -9968,6 +9970,31 @@
   ],
   "saab": [
     {
+      "model": "90",
+      "slug": "90",
+      "path": "data/saab/90.json",
+      "generations": [
+        "Mk1 (1984-1987)"
+      ]
+    },
+    {
+      "model": "900",
+      "slug": "900",
+      "path": "data/saab/900.json",
+      "generations": [
+        "Mk2 (1994+)",
+        "Mk1 (1986-1994)"
+      ]
+    },
+    {
+      "model": "9000",
+      "slug": "9000",
+      "path": "data/saab/9000.json",
+      "generations": [
+        "Mk1 (1991-1998)"
+      ]
+    },
+    {
       "model": "9-2X",
       "slug": "9_2x",
       "path": "data/saab/9_2x.json",
@@ -10010,31 +10037,6 @@
       "path": "data/saab/9_7x.json",
       "generations": [
         "Mk1 (2005-2009)"
-      ]
-    },
-    {
-      "model": "90",
-      "slug": "90",
-      "path": "data/saab/90.json",
-      "generations": [
-        "Mk1 (1984-1987)"
-      ]
-    },
-    {
-      "model": "900",
-      "slug": "900",
-      "path": "data/saab/900.json",
-      "generations": [
-        "Mk2 (1994+)",
-        "Mk1 (1986-1994)"
-      ]
-    },
-    {
-      "model": "9000",
-      "slug": "9000",
-      "path": "data/saab/9000.json",
-      "generations": [
-        "Mk1 (1991-1998)"
       ]
     }
   ],
@@ -10330,22 +10332,6 @@
   ],
   "smart": [
     {
-      "model": "#1",
-      "slug": "hash_1",
-      "path": "data/smart/hash_1.json",
-      "generations": [
-        "Mk1 (2023+)"
-      ]
-    },
-    {
-      "model": "#3",
-      "slug": "hash_3",
-      "path": "data/smart/hash_3.json",
-      "generations": [
-        "Mk1 (2023+)"
-      ]
-    },
-    {
       "model": "Forfour",
       "slug": "forfour",
       "path": "data/smart/forfour.json",
@@ -10361,6 +10347,22 @@
       "generations": [
         "Mk2 (2010+)",
         "Mk1 (2003-2011)"
+      ]
+    },
+    {
+      "model": "#1",
+      "slug": "hash_1",
+      "path": "data/smart/hash_1.json",
+      "generations": [
+        "Mk1 (2023+)"
+      ]
+    },
+    {
+      "model": "#3",
+      "slug": "hash_3",
+      "path": "data/smart/hash_3.json",
+      "generations": [
+        "Mk1 (2023+)"
       ]
     },
     {
@@ -10901,19 +10903,19 @@
       ]
     },
     {
-      "model": "GR Supra",
-      "slug": "gr_supra",
-      "path": "data/toyota/gr_supra.json",
-      "generations": [
-        "Mk1 (2022+)"
-      ]
-    },
-    {
       "model": "GR86",
       "slug": "gr86",
       "path": "data/toyota/gr86.json",
       "generations": [
         "Mk1 (2021+)"
+      ]
+    },
+    {
+      "model": "GR Supra",
+      "slug": "gr_supra",
+      "path": "data/toyota/gr_supra.json",
+      "generations": [
+        "Mk1 (2022+)"
       ]
     },
     {
@@ -11412,7 +11414,8 @@
       "slug": "vivaro",
       "path": "data/vauxhall/vivaro.json",
       "generations": [
-        "C (2019+)"
+        "C (2019+)",
+        "A (2001-2014)"
       ]
     },
     {
@@ -11553,14 +11556,6 @@
       ]
     },
     {
-      "model": "ID. Buzz",
-      "slug": "id_buzz",
-      "path": "data/volkswagen/id_buzz.json",
-      "generations": [
-        "Mk1 (2023+)"
-      ]
-    },
-    {
       "model": "ID.3",
       "slug": "id_3",
       "path": "data/volkswagen/id_3.json",
@@ -11591,6 +11586,14 @@
       "path": "data/volkswagen/id_7.json",
       "generations": [
         "Mk1 (2024+)"
+      ]
+    },
+    {
+      "model": "ID. Buzz",
+      "slug": "id_buzz",
+      "path": "data/volkswagen/id_buzz.json",
+      "generations": [
+        "Mk1 (2023+)"
       ]
     },
     {

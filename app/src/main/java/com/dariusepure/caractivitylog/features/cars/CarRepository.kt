@@ -646,8 +646,15 @@ fun DocumentSnapshot.toCar(): Car {
         updatedAt = safeDate("updatedAt", safeDate("updated_at", Date())),
         activityCount = safeInt("activityCount", safeInt("activity_count")),
         airbags = safeInt("airbags"),
+        euroNcapStars = safeInt("euroNcapStars", safeInt("euroncap_stars")),
+        enginePosition = safeString("enginePosition", safeString("engine_position")),
         generation = safeString("generation"),
+        bodyStyleName = safeString("bodyStyleName", safeString("body_style_name")),
         engineVariant = safeString("engineVariant", safeString("engine_variant")),
+        particulateFilter = safeString("particulateFilter", safeString("particulate_filter")),
+        adBlue = getBoolean("adBlue") ?: getBoolean("ad_blue") ?: false,
+        facelift = getBoolean("facelift") ?: false,
+        faceliftName = safeString("faceliftName", safeString("facelift_name")),
         isPendingSync = false
     )
 }

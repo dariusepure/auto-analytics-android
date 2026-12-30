@@ -187,6 +187,11 @@ object CarTranslations {
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ESP -> R.string.equip_esp
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ASR -> R.string.equip_asr
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ISOFIX -> R.string.equip_isofix
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.TPMS -> R.string.equip_tpms
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.LANE_ASSIST -> R.string.equip_lane_assist
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.AEB -> R.string.equip_aeb
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.BLIND_SPOT -> R.string.equip_blind_spot
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.ADAPTIVE_CRUISE -> R.string.equip_adaptive_cruise
             else -> null
         }
         return resId?.let { context.getString(it) } ?: id

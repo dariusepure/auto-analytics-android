@@ -8,65 +8,87 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4948",
-        "width": "2032",
-        "height": "1161",
-        "wheelbase": "2779",
-        "weight": "1772",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "265/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4948",
+            "width": "2032",
+            "height": "1161",
+            "wheelbase": "2779",
+            "bootSpace": ""
           },
-          {
-            "width": "345",
-            "aspectRatio": "30",
-            "diameter": "21",
-            "raw": "345/30 R21"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "265/35 R20"
+              },
+              {
+                "width": "345",
+                "aspectRatio": "30",
+                "diameter": "21",
+                "raw": "345/30 R21"
+              }
+            ]
+          },
+          "engines": {
+            "6.5 V12": [
+              {
+                "engineCode": [],
+                "hp": "825",
+                "kw": "607",
+                "cc": "6498",
+                "tq": "",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "DCT",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "349",
+                "acc": "2.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1772"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "6.5 V12": [
-          {
-            "engineCode": "",
-            "hp": "825",
-            "kw": "607",
-            "cc": "6498",
-            "tq": "",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "DCT",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "349",
-            "acc": "2.5",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

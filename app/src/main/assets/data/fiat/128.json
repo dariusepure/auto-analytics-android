@@ -8,79 +8,106 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3886",
-        "width": "1590",
-        "height": "1389",
-        "wheelbase": "2449",
-        "weight": "820",
-        "bootSpace": "371",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Saloon"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.1L": [
-          {
-            "engineCode": "",
-            "hp": "55",
-            "kw": "40",
-            "cc": "1116",
-            "tq": "77",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1969",
-            "y1": "1976",
-            "comb": "9.2",
-            "city": "10.8",
-            "hwy": "8.9",
-            "co2": "",
-            "top": "140",
-            "acc": "19.2",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "Saloon",
+          "name": "",
+          "numberOfDoors": "4",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3886",
+            "width": "1590",
+            "height": "1389",
+            "wheelbase": "2449",
+            "bootSpace": "371"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.1L": [
+              {
+                "engineCode": [],
+                "hp": "55",
+                "kw": "40",
+                "cc": "1116",
+                "tq": "77",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1969",
+                "y1": "1976",
+                "comb": "9.2",
+                "city": "10.8",
+                "hwy": "8.9",
+                "co2": "",
+                "top": "140",
+                "acc": "19.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "820"
+              }
+            ],
+            "1.3L": [
+              {
+                "engineCode": [],
+                "hp": "67",
+                "kw": "49",
+                "cc": "1290",
+                "tq": "88",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1972",
+                "y1": "1974",
+                "comb": "9.1",
+                "city": "9.3",
+                "hwy": "10.3",
+                "co2": "",
+                "top": "150",
+                "acc": "13.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "820"
+              }
+            ]
           }
-        ],
-        "1.3L": [
-          {
-            "engineCode": "",
-            "hp": "67",
-            "kw": "49",
-            "cc": "1290",
-            "tq": "88",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1972",
-            "y1": "1974",
-            "comb": "9.1",
-            "city": "9.3",
-            "hwy": "10.3",
-            "co2": "",
-            "top": "150",
-            "acc": "13.6",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

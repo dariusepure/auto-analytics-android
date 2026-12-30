@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4663",
-        "width": "1819",
-        "height": "1412",
-        "wheelbase": "2700",
-        "weight": "",
-        "bootSpace": "428",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": []
-      },
-      "engines": {
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "151",
-            "kw": "111",
-            "cc": "1499",
-            "tq": "134",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2018",
-            "y1": "",
-            "comb": "4.5",
-            "city": "4.3",
-            "hwy": "4.8",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4663",
+            "width": "1819",
+            "height": "1412",
+            "wheelbase": "2700",
+            "bootSpace": "428"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "151",
+                "kw": "111",
+                "cc": "1499",
+                "tq": "134",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "4.5",
+                "city": "4.3",
+                "hwy": "4.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk2 (2009-2014)": {
@@ -62,119 +84,151 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4394",
-        "width": "1694",
-        "height": "1425",
-        "wheelbase": "2545",
-        "weight": "1176",
-        "bootSpace": "340",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "175/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4394",
+            "width": "1694",
+            "height": "1425",
+            "wheelbase": "2545",
+            "bootSpace": "340"
           },
-          {
-            "width": "185",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "185/55 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "175/65 R15"
+              },
+              {
+                "width": "185",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "185/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "1.3L": [
+              {
+                "engineCode": [],
+                "hp": "88",
+                "kw": "65",
+                "cc": "1339",
+                "tq": "121",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2012",
+                "comb": "5.7",
+                "city": "5.9",
+                "hwy": "5.5",
+                "co2": "101",
+                "top": "182",
+                "acc": "12.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1176"
+              }
+            ],
+            "1.4L": [
+              {
+                "engineCode": [],
+                "hp": "88",
+                "kw": "65",
+                "cc": "1339",
+                "tq": "121",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2014",
+                "comb": "4.3",
+                "city": "4.5",
+                "hwy": "4.2",
+                "co2": "99",
+                "top": "182",
+                "acc": "12.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1176"
+              }
+            ],
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "112",
+                "kw": "82",
+                "cc": "1497",
+                "tq": "142",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2014",
+                "comb": "4.3",
+                "city": "4.5",
+                "hwy": "4.2",
+                "co2": "99",
+                "top": "",
+                "acc": "",
+                "tank": "40.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1176"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.3L": [
-          {
-            "engineCode": "",
-            "hp": "88",
-            "kw": "65",
-            "cc": "1339",
-            "tq": "121",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2012",
-            "comb": "5.7",
-            "city": "5.9",
-            "hwy": "5.5",
-            "co2": "101",
-            "top": "182",
-            "acc": "12.4",
-            "tank": ""
-          }
-        ],
-        "1.4L": [
-          {
-            "engineCode": "",
-            "hp": "88",
-            "kw": "65",
-            "cc": "1339",
-            "tq": "121",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2014",
-            "comb": "4.3",
-            "city": "4.5",
-            "hwy": "4.2",
-            "co2": "99",
-            "top": "182",
-            "acc": "12.5",
-            "tank": ""
-          }
-        ],
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "112",
-            "kw": "82",
-            "cc": "1497",
-            "tq": "142",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2014",
-            "comb": "4.3",
-            "city": "4.5",
-            "hwy": "4.2",
-            "co2": "99",
-            "top": "",
-            "acc": "",
-            "tank": "40.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1999-2006)": {
@@ -183,59 +237,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3945",
-        "width": "1694",
-        "height": "1354",
-        "wheelbase": "2400",
-        "weight": "820",
-        "bootSpace": "139",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "165/65 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3945",
+            "width": "1694",
+            "height": "1354",
+            "wheelbase": "2400",
+            "bootSpace": "139"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "165/65 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.0L": [
+              {
+                "engineCode": [],
+                "hp": "69",
+                "kw": "51",
+                "cc": "995",
+                "tq": "92",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2006",
+                "comb": "3.4",
+                "city": "4.1",
+                "hwy": "3",
+                "co2": "81",
+                "top": "180",
+                "acc": "12",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "820"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.0L": [
-          {
-            "engineCode": "",
-            "hp": "69",
-            "kw": "51",
-            "cc": "995",
-            "tq": "92",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 2",
-            "y0": "1999",
-            "y1": "2006",
-            "comb": "3.4",
-            "city": "4.1",
-            "hwy": "3",
-            "co2": "81",
-            "top": "180",
-            "acc": "12",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

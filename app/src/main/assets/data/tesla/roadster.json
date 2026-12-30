@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4501",
-        "width": "1951",
-        "height": "1199",
-        "wheelbase": "",
-        "weight": "",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "568 KW": [
-          {
-            "engineCode": "",
-            "hp": "772",
-            "kw": "568",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "1",
-            "drv": "AWD",
-            "euro": "Non-Euro",
-            "y0": "2018",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "401",
-            "acc": "2.1",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4501",
+            "width": "1951",
+            "height": "1199",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "568 KW": [
+              {
+                "engineCode": [],
+                "hp": "772",
+                "kw": "568",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "401",
+                "acc": "2.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2008-2012)": {
@@ -62,117 +84,149 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3947",
-        "width": "1852",
-        "height": "1125",
-        "wheelbase": "2352",
-        "weight": "1240",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "175/55 R16"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3947",
+            "width": "1852",
+            "height": "1125",
+            "wheelbase": "2352",
+            "bootSpace": ""
           },
-          {
-            "width": "225",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "225/45 R17"
-          }
-        ]
-      },
-      "engines": {
-        "AC induction": [
-          {
-            "engineCode": "",
-            "hp": "248",
-            "kw": "182",
-            "cc": "",
-            "tq": "370",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2009",
-            "y1": "2012",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "200",
-            "acc": "3.9",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "175/55 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "225/45 R17"
+              }
+            ]
           },
-          {
-            "engineCode": "",
-            "hp": "248",
-            "kw": "182",
-            "cc": "",
-            "tq": "374",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2008",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "209",
-            "acc": "4",
-            "tank": ""
+          "engines": {
+            "AC induction": [
+              {
+                "engineCode": [],
+                "hp": "248",
+                "kw": "182",
+                "cc": "",
+                "tq": "370",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2009",
+                "y1": "2012",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "200",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1240"
+              },
+              {
+                "engineCode": [],
+                "hp": "248",
+                "kw": "182",
+                "cc": "",
+                "tq": "374",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2008",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "209",
+                "acc": "4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1240"
+              }
+            ],
+            "SPORT AC": [
+              {
+                "engineCode": [],
+                "hp": "288",
+                "kw": "212",
+                "cc": "",
+                "tq": "400",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2009",
+                "y1": "2012",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "200",
+                "acc": "3.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1240"
+              }
+            ]
           }
-        ],
-        "SPORT AC": [
-          {
-            "engineCode": "",
-            "hp": "288",
-            "kw": "212",
-            "cc": "",
-            "tq": "400",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2009",
-            "y1": "2012",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "200",
-            "acc": "3.7",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

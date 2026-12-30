@@ -2,8 +2,16 @@ package com.dariusepure.caractivitylog.features.add_edit_car
 
 import org.json.JSONObject
 
+data class TireSizeSpec(
+    val width: String = "",
+    val aspectRatio: String = "",
+    val diameter: String = "",
+    val raw: String = "",
+)
+
 data class CarChassis(
     val manufacturingCountry: String = "",
+    val manufacturingCountries: List<String> = emptyList(),
     val enginePosition: String = "",
     val engineLayout: String = "",
     val frontSuspension: String = "",
@@ -13,26 +21,47 @@ data class CarChassis(
     val tireWidth: String = "",
     val tireAspectRatio: String = "",
     val tireDiameter: String = "",
+    val tires: List<TireSizeSpec> = emptyList(),
 ) {
     companion object {
         fun parse(chassisObj: JSONObject?, genObj: JSONObject): CarChassis {
-            val countries = genObj.optJSONArray("manufacturingCountries")
-            val firstCountry = if (countries != null && countries.length() > 0) countries.optString(0, "") else ""
+            val countriesArr = genObj.optJSONArray("manufacturingCountries")
+            val countries = if (countriesArr != null) {
+                List(countriesArr.length()) { idx -> countriesArr.optString(idx, "") }
+                    .filter { it.isNotBlank() }
+            } else {
+                emptyList()
+            }
 
-            val tires = chassisObj?.optJSONArray("tires")
-            val firstTire = if (tires != null && tires.length() > 0) tires.optJSONObject(0) else null
+            val tiresArr = chassisObj?.optJSONArray("tires")
+            val parsedTires = if (tiresArr != null) {
+                List(tiresArr.length()) { idx ->
+                    val t = tiresArr.optJSONObject(idx) ?: return@List null
+                    TireSizeSpec(
+                        width = t.optString("width", ""),
+                        aspectRatio = t.optString("aspectRatio", ""),
+                        diameter = t.optString("diameter", ""),
+                        raw = t.optString("raw", ""),
+                    )
+                }.filterNotNull()
+            } else {
+                emptyList()
+            }
+            val firstTire = parsedTires.firstOrNull()
 
             return CarChassis(
-                manufacturingCountry = firstCountry,
+                manufacturingCountry = countries.firstOrNull().orEmpty(),
+                manufacturingCountries = countries,
                 enginePosition = genObj.optString("enginePosition", ""),
                 engineLayout = genObj.optString("engineLayout", genObj.optString("engineOrientation", "")),
                 frontSuspension = chassisObj?.optString("frontSuspension", "") ?: "",
                 rearSuspension = chassisObj?.optString("rearSuspension", "") ?: "",
                 frontBrakes = chassisObj?.optString("frontBrakes", "") ?: "",
                 rearBrakes = chassisObj?.optString("rearBrakes", "") ?: "",
-                tireWidth = firstTire?.optString("width", "") ?: "",
-                tireAspectRatio = firstTire?.optString("aspectRatio", "") ?: "",
-                tireDiameter = firstTire?.optString("diameter", "") ?: "",
+                tireWidth = firstTire?.width.orEmpty(),
+                tireAspectRatio = firstTire?.aspectRatio.orEmpty(),
+                tireDiameter = firstTire?.diameter.orEmpty(),
+                tires = parsedTires,
             )
         }
     }

@@ -169,6 +169,8 @@ fun TechnicalSheetScreen(
                         SpecItem(stringResource(R.string.car_model_label), car.model, Icons.Default.Category),
                         SpecItem(stringResource(R.string.car_engine_variant_label), car.engineVariant, Icons.Default.LocalOffer),
                         SpecItem(stringResource(R.string.car_generation_label), car.generation, Icons.Default.Layers),
+                        SpecItem(stringResource(R.string.car_body_style_name_label), car.bodyStyleName, Icons.Default.DirectionsCar),
+                        SpecItem(stringResource(R.string.car_facelift_label), if (car.facelift) car.faceliftName.ifBlank { stringResource(R.string.common_yes) } else "", Icons.Default.AutoAwesome),
                         SpecItem(stringResource(R.string.car_year_label), car.year.takeIf { it != 0 }?.toString().orEmpty(), Icons.Default.CalendarMonth),
                         SpecItem(stringResource(R.string.car_color_label), CarTranslations.getColorLabel(context, car.color), Icons.Default.ColorLens),
                         SpecItem(stringResource(R.string.car_license_plate_label), car.licensePlate, Icons.Default.Badge),
@@ -204,6 +206,8 @@ fun TechnicalSheetScreen(
                         SpecItem(stringResource(R.string.car_acceleration_label), if (car.acceleration0to100 > 0) "${car.acceleration0to100}\u00A0sec" else "", Icons.Default.Timer),
                         SpecItem(stringResource(R.string.car_top_speed_label), topSpeedText, Icons.Default.Speed),
                         SpecItem(stringResource(R.string.car_emission_standard_label), CarTranslations.getEmissionStandardLabel(context, car.emissionStandard), Icons.Default.Eco),
+                        SpecItem(stringResource(R.string.car_particulate_filter_label), car.particulateFilter.takeIf { it.isNotBlank() && !it.equals("None", ignoreCase = true) }.orEmpty(), Icons.Default.FilterAlt),
+                        SpecItem(stringResource(R.string.car_adblue_label), if (car.adBlue) stringResource(R.string.common_yes) else "", Icons.Default.WaterDrop),
                         SpecItem(stringResource(R.string.car_co2_label), if (car.co2Emissions > 0) "${car.co2Emissions}\u00A0g/km" else "", Icons.Default.Cloud),
                         SpecItem(stringResource(R.string.car_consumption_urban_full), if (car.fuelConsumptionUrban > 0) String.format(
                             Locale.US, "%.2f %s", CarFormatters.fromCanonicalConsumption(car.fuelConsumptionUrban, usesMiles), consumptionUnit) else "", Icons.Default.LocalGasStation),
@@ -265,39 +269,73 @@ fun TechnicalSheetScreen(
                         CarEquipment.ABS,
                         CarEquipment.ESP,
                         CarEquipment.ASR,
-                        CarEquipment.ISOFIX
+                        CarEquipment.TPMS,
+                        CarEquipment.ISOFIX,
+                        CarEquipment.LANE_ASSIST,
+                        CarEquipment.AEB,
+                        CarEquipment.BLIND_SPOT,
+                        CarEquipment.ADAPTIVE_CRUISE
                     )
 
                     val safetyEquipments = car.equipments.filter { it in safetyIds }
 
-                    if (car.airbags > 0 || safetyEquipments.isNotEmpty()) {
+                    if (car.airbags > 0 || car.euroNcapStars > 0 || safetyEquipments.isNotEmpty()) {
                         TechnicalCategory(
                             title = stringResource(R.string.car_safety_section),
                             icon = Icons.Default.Security
                         ) {
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                if (car.airbags > 0) {
-                                    Surface(
-                                        shape = RoundedCornerShape(10.dp),
-                                        color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f),
-                                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.2f))
-                                    ) {
-                                        Row(
-                                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
-                                            verticalAlignment = Alignment.CenterVertically,
-                                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                                        ) {
-                                            Icon(
-                                                imageVector = Icons.Default.Security,
-                                                contentDescription = null,
-                                                tint = MaterialTheme.colorScheme.primary,
-                                                modifier = Modifier.size(16.dp)
-                                            )
-                                            Text(
-                                                text = "${stringResource(R.string.car_airbags_label)}: ${car.airbags}",
-                                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
-                                                color = MaterialTheme.colorScheme.onPrimaryContainer
-                                            )
+                                if (car.airbags > 0 || car.euroNcapStars > 0) {
+                                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                        if (car.airbags > 0) {
+                                            Surface(
+                                                shape = RoundedCornerShape(10.dp),
+                                                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f),
+                                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.2f))
+                                            ) {
+                                                Row(
+                                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                                                    verticalAlignment = Alignment.CenterVertically,
+                                                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                                                ) {
+                                                    Icon(
+                                                        imageVector = Icons.Default.Security,
+                                                        contentDescription = null,
+                                                        tint = MaterialTheme.colorScheme.primary,
+                                                        modifier = Modifier.size(16.dp)
+                                                    )
+                                                    Text(
+                                                        text = "${stringResource(R.string.car_airbags_label)}: ${car.airbags}",
+                                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                                        color = MaterialTheme.colorScheme.onPrimaryContainer
+                                                    )
+                                                }
+                                            }
+                                        }
+                                        if (car.euroNcapStars > 0) {
+                                            Surface(
+                                                shape = RoundedCornerShape(10.dp),
+                                                color = Color(0xFFFFC107).copy(alpha = 0.16f),
+                                                border = BorderStroke(1.dp, Color(0xFFFFC107).copy(alpha = 0.4f))
+                                            ) {
+                                                Row(
+                                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                                                    verticalAlignment = Alignment.CenterVertically,
+                                                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                                                ) {
+                                                    Icon(
+                                                        imageVector = Icons.Default.Star,
+                                                        contentDescription = null,
+                                                        tint = Color(0xFFF57C00),
+                                                        modifier = Modifier.size(16.dp)
+                                                    )
+                                                    Text(
+                                                        text = "${stringResource(R.string.car_euroncap_label)}: ${car.euroNcapStars}/5",
+                                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                                        color = Color(0xFFE65100)
+                                                    )
+                                                }
+                                            }
                                         }
                                     }
                                 }

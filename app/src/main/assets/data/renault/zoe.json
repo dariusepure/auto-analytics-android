@@ -8,104 +8,131 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4084",
-        "width": "1730",
-        "height": "1562",
-        "wheelbase": "2588",
-        "weight": "1502",
-        "bootSpace": "337",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "185/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4084",
+            "width": "1730",
+            "height": "1562",
+            "wheelbase": "2588",
+            "bootSpace": "337"
           },
-          {
-            "width": "195",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "195/55 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              },
+              {
+                "width": "195",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "195/55 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "205/45 R17"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "215/45 R17"
+              }
+            ]
           },
-          {
-            "width": "205",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "205/45 R17"
-          },
-          {
-            "width": "215",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "215/45 R17"
+          "engines": {
+            "R110 52": [
+              {
+                "engineCode": [],
+                "hp": "109",
+                "kw": "80",
+                "cc": "",
+                "tq": "225",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "135",
+                "acc": "11.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1502"
+              }
+            ],
+            "R135 100": [
+              {
+                "engineCode": [],
+                "hp": "136",
+                "kw": "100",
+                "cc": "",
+                "tq": "245",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "140",
+                "acc": "7.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1502"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "R110 52": [
-          {
-            "engineCode": "",
-            "hp": "109",
-            "kw": "80",
-            "cc": "",
-            "tq": "225",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "135",
-            "acc": "11.4",
-            "tank": ""
-          }
-        ],
-        "R135 100": [
-          {
-            "engineCode": "",
-            "hp": "136",
-            "kw": "100",
-            "cc": "",
-            "tq": "245",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "140",
-            "acc": "7.1",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 0,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2013-2019)": {
@@ -114,92 +141,119 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4084",
-        "width": "1730",
-        "height": "1562",
-        "wheelbase": "2588",
-        "weight": "1468",
-        "bootSpace": "337",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "185/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4084",
+            "width": "1730",
+            "height": "1562",
+            "wheelbase": "2588",
+            "bootSpace": "337"
           },
-          {
-            "width": "195",
-            "aspectRatio": "65",
-            "diameter": "16",
-            "raw": "195/65 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              },
+              {
+                "width": "195",
+                "aspectRatio": "65",
+                "diameter": "16",
+                "raw": "195/65 R16"
+              }
+            ]
+          },
+          "engines": {
+            "65 kW": [
+              {
+                "engineCode": [],
+                "hp": "88",
+                "kw": "65",
+                "cc": "",
+                "tq": "220",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2013",
+                "y1": "2019",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "135",
+                "acc": "13.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1468"
+              }
+            ],
+            "68 kW": [
+              {
+                "engineCode": [],
+                "hp": "92",
+                "kw": "68",
+                "cc": "",
+                "tq": "220",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2013",
+                "y1": "2019",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "84",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1468"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "65 kW": [
-          {
-            "engineCode": "",
-            "hp": "88",
-            "kw": "65",
-            "cc": "",
-            "tq": "220",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2013",
-            "y1": "2019",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "135",
-            "acc": "13.5",
-            "tank": ""
-          }
-        ],
-        "68 kW": [
-          {
-            "engineCode": "",
-            "hp": "92",
-            "kw": "68",
-            "cc": "",
-            "tq": "220",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2013",
-            "y1": "2019",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "84",
-            "acc": "",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

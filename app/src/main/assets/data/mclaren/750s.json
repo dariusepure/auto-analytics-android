@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4569",
-        "width": "",
-        "height": "",
-        "wheelbase": "",
-        "weight": "1389",
-        "bootSpace": "360",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": "",
-            "hp": "750",
-            "kw": "552",
-            "cc": "4000",
-            "tq": "800",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "12.2",
-            "city": "",
-            "hwy": "",
-            "co2": "276",
-            "top": "332",
-            "acc": "2.8",
-            "tank": "71.9"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4569",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": "360"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "750",
+                "kw": "552",
+                "cc": "4000",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "12.2",
+                "city": "",
+                "hwy": "",
+                "co2": "276",
+                "top": "332",
+                "acc": "2.8",
+                "tank": "71.9",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1389"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

@@ -1,11 +1,22 @@
 package com.dariusepure.caractivitylog.features.add_edit_car
 
+import org.json.JSONArray
 import org.json.JSONObject
 
 data class CarEnginesData(
     val badgeMap: Map<String, List<EngineSpec>> = emptyMap()
 ) {
     companion object {
+        private fun parseEngineCodes(obj: JSONObject): List<String> {
+            val raw = obj.opt("engineCode") ?: return emptyList()
+            return when (raw) {
+                is JSONArray -> List(raw.length()) { idx -> raw.optString(idx, "").trim() }
+                    .filter { it.isNotEmpty() }
+                is String -> raw.trim().takeIf { it.isNotEmpty() }?.let { listOf(it) } ?: emptyList()
+                else -> emptyList()
+            }
+        }
+
         fun parse(enginesObj: JSONObject?): CarEnginesData {
             if (enginesObj == null) return CarEnginesData()
             val badgeMap = LinkedHashMap<String, List<EngineSpec>>()
@@ -15,9 +26,11 @@ data class CarEnginesData(
                 val arr = enginesObj.optJSONArray(badge) ?: continue
                 val specs = List(arr.length()) { idx ->
                     val o = arr.getJSONObject(idx)
+                    val codes = parseEngineCodes(o)
                     EngineSpec(
                         name = o.optString("name", ""),
-                        engineCode = o.optString("engineCode", ""),
+                        engineCode = codes.joinToString(", "),
+                        engineCodes = codes,
                         powerHp = o.optString("hp", ""),
                         powerKw = o.optString("kw", ""),
                         displacementCc = o.optString("cc", ""),
@@ -42,6 +55,11 @@ data class CarEnginesData(
                         zeroToHundredS = o.optString("acc", ""),
                         fuelTankCapacityL = o.optString("tank", ""),
                         fuelSystem = o.optString("fsys", ""),
+                        particulateFilter = o.optString("particulateFilter", ""),
+                        adBlue = o.optBoolean("adBlue", false),
+                        facelift = o.optBoolean("facelift", false),
+                        faceliftName = o.optString("faceliftName", ""),
+                        weight = o.optString("weight", ""),
                     )
                 }
                 badgeMap[badge] = specs

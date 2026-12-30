@@ -62,8 +62,14 @@ data class Car(
     val updatedAt: Date = Date(),
     val activityCount: Int = 0,
     val airbags: Int = 0,
+    val euroNcapStars: Int = 0,
     val generation: String = "",
+    val bodyStyleName: String = "",
     val engineVariant: String = "",
+    val particulateFilter: String = "",
+    val adBlue: Boolean = false,
+    val facelift: Boolean = false,
+    val faceliftName: String = "",
     val isPendingSync: Boolean = false
 )
 
@@ -92,5 +98,10 @@ object CarEquipment {
     const val ESP = "safety_esp"
     const val ASR = "safety_asr"
     const val ISOFIX = "safety_isofix"
+    const val TPMS = "safety_tpms"
+    const val LANE_ASSIST = "safety_lane_assist"
+    const val AEB = "safety_aeb"
+    const val BLIND_SPOT = "safety_blind_spot"
+    const val ADAPTIVE_CRUISE = "safety_adaptive_cruise"
 }
 

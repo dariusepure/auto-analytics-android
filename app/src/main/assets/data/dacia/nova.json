@@ -8,119 +8,151 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4031",
-        "width": "1641",
-        "height": "1389",
-        "wheelbase": "2474",
-        "weight": "911",
-        "bootSpace": "238",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "65",
-            "diameter": "13",
-            "raw": "165/65 R13"
+      "bodyStyles": [
+        {
+          "type": "Liftback",
+          "name": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4031",
+            "width": "1641",
+            "height": "1389",
+            "wheelbase": "2474",
+            "bootSpace": "238"
           },
-          {
-            "width": "165",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "165/70 R13"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "165/65 R13"
+              },
+              {
+                "width": "165",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "165/70 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.4 SuperNova": [
+              {
+                "engineCode": [],
+                "hp": "75",
+                "kw": "55",
+                "cc": "1390",
+                "tq": "114",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 1",
+                "y0": "1995",
+                "y1": "",
+                "comb": "7.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "159",
+                "acc": "14.7",
+                "tank": "43.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "911"
+              }
+            ],
+            "1.4L": [
+              {
+                "engineCode": [],
+                "hp": "62",
+                "kw": "46",
+                "cc": "1397",
+                "tq": "99",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 1",
+                "y0": "1995",
+                "y1": "",
+                "comb": "7.1",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "150",
+                "acc": "18",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "911"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "72",
+                "kw": "53",
+                "cc": "1557",
+                "tq": "122",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 1",
+                "y0": "1995",
+                "y1": "",
+                "comb": "7.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "159",
+                "acc": "14.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "911"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.4 SuperNova": [
-          {
-            "engineCode": "",
-            "hp": "75",
-            "kw": "55",
-            "cc": "1390",
-            "tq": "114",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 1",
-            "y0": "1995",
-            "y1": "",
-            "comb": "7.9",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "159",
-            "acc": "14.7",
-            "tank": "43.9"
-          }
-        ],
-        "1.4L": [
-          {
-            "engineCode": "",
-            "hp": "62",
-            "kw": "46",
-            "cc": "1397",
-            "tq": "99",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 1",
-            "y0": "1995",
-            "y1": "",
-            "comb": "7.1",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "150",
-            "acc": "18",
-            "tank": "45.0"
-          }
-        ],
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "72",
-            "kw": "53",
-            "cc": "1557",
-            "tq": "122",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 1",
-            "y0": "1995",
-            "y1": "",
-            "comb": "7.9",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "159",
-            "acc": "14.7",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

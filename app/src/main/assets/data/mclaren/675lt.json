@@ -8,90 +8,117 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4547",
-        "width": "2096",
-        "height": "1191",
-        "wheelbase": "2670",
-        "weight": "1370",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "235/35 R19"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4547",
+            "width": "2096",
+            "height": "1191",
+            "wheelbase": "2670",
+            "bootSpace": ""
           },
-          {
-            "width": "305",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "305/30 R20"
-          }
-        ]
-      },
-      "engines": {
-        "3.8 V8": [
-          {
-            "engineCode": "",
-            "hp": "675",
-            "kw": "496",
-            "cc": "3799",
-            "tq": "700",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2015",
-            "y1": "2017",
-            "comb": "11.6",
-            "city": "",
-            "hwy": "",
-            "co2": "275",
-            "top": "330",
-            "acc": "2.9",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "235/35 R19"
+              },
+              {
+                "width": "305",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "305/30 R20"
+              }
+            ]
           },
-          {
-            "engineCode": "",
-            "hp": "675",
-            "kw": "497",
-            "cc": "3799",
-            "tq": "700",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2016",
-            "y1": "2017",
-            "comb": "11.6",
-            "city": "17.8",
-            "hwy": "8.2",
-            "co2": "275",
-            "top": "327",
-            "acc": "2.9",
-            "tank": "71.9"
+          "engines": {
+            "3.8 V8": [
+              {
+                "engineCode": [],
+                "hp": "675",
+                "kw": "496",
+                "cc": "3799",
+                "tq": "700",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2017",
+                "comb": "11.6",
+                "city": "",
+                "hwy": "",
+                "co2": "275",
+                "top": "330",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1370"
+              },
+              {
+                "engineCode": [],
+                "hp": "675",
+                "kw": "497",
+                "cc": "3799",
+                "tq": "700",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "2017",
+                "comb": "11.6",
+                "city": "17.8",
+                "hwy": "8.2",
+                "co2": "275",
+                "top": "327",
+                "acc": "2.9",
+                "tank": "71.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1370"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

@@ -65,8 +65,14 @@ data class CarEntity(
     val updatedAtTimestamp: Long = System.currentTimeMillis(),
     val activityCount: Int = 0,
     val airbags: Int = 0,
+    val euroNcapStars: Int = 0,
     val generation: String = "",
+    val bodyStyleName: String = "",
     val engineVariant: String = "",
+    val particulateFilter: String = "",
+    val adBlue: Boolean = false,
+    val facelift: Boolean = false,
+    val faceliftName: String = "",
     val isPendingSync: Boolean = false
 )
 
@@ -130,8 +136,14 @@ fun CarEntity.toDomain(): Car {
         updatedAt = Date(updatedAtTimestamp),
         activityCount = activityCount,
         airbags = airbags,
+        euroNcapStars = euroNcapStars,
         generation = generation,
+        bodyStyleName = bodyStyleName,
         engineVariant = engineVariant,
+        particulateFilter = particulateFilter,
+        adBlue = adBlue,
+        facelift = facelift,
+        faceliftName = faceliftName,
         isPendingSync = isPendingSync
     )
 }
@@ -196,8 +208,14 @@ fun Car.toEntity(userId: String = "guest"): CarEntity {
         updatedAtTimestamp = updatedAt.time,
         activityCount = activityCount,
         airbags = airbags,
+        euroNcapStars = euroNcapStars,
         generation = generation,
+        bodyStyleName = bodyStyleName,
         engineVariant = engineVariant,
+        particulateFilter = particulateFilter,
+        adBlue = adBlue,
+        facelift = facelift,
+        faceliftName = faceliftName,
         isPendingSync = isPendingSync
     )
 }

@@ -8,52 +8,74 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5039",
-        "width": "1999",
-        "height": "1679",
-        "wheelbase": "3061",
-        "weight": "2245",
-        "bootSpace": "631",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": "",
-            "hp": "550",
-            "kw": "405",
-            "cc": "3982",
-            "tq": "700",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "9",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "14.3",
-            "city": "",
-            "hwy": "",
-            "co2": "269",
-            "top": "291",
-            "acc": "4.5",
-            "tank": "85.2"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5039",
+            "width": "1999",
+            "height": "1679",
+            "wheelbase": "3061",
+            "bootSpace": "631"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "550",
+                "kw": "405",
+                "cc": "3982",
+                "tq": "700",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "14.3",
+                "city": "",
+                "hwy": "",
+                "co2": "269",
+                "top": "291",
+                "acc": "4.5",
+                "tank": "85.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2245"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

@@ -8,86 +8,115 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3957",
-        "width": "2019",
-        "height": "1720",
-        "wheelbase": "2512",
-        "weight": "1165",
-        "bootSpace": "360",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Estate"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "185/65 R15"
+      "bodyStyles": [
+        {
+          "type": "Estate",
+          "name": "Break",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3957",
+            "width": "2019",
+            "height": "1720",
+            "wheelbase": "2512",
+            "bootSpace": "360"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              }
+            ]
+          },
+          "engines": {
+            "1.4 HDi": [
+              {
+                "engineCode": [],
+                "hp": "70",
+                "kw": "50",
+                "cc": "1399",
+                "tq": "160",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "4.5",
+                "city": "5.7",
+                "hwy": "3.8",
+                "co2": "120",
+                "top": "151",
+                "acc": "18",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1165"
+              }
+            ],
+            "1.4L": [
+              {
+                "engineCode": [
+                  "TU3JP"
+                ],
+                "hp": "73",
+                "kw": "54",
+                "cc": "1360",
+                "tq": "118",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2015",
+                "comb": "6.6",
+                "city": "8.3",
+                "hwy": "5.6",
+                "co2": "155",
+                "top": "154",
+                "acc": "16.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1165"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.4 HDi": [
-          {
-            "engineCode": "",
-            "hp": "70",
-            "kw": "50",
-            "cc": "1399",
-            "tq": "160",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "4.5",
-            "city": "5.7",
-            "hwy": "3.8",
-            "co2": "120",
-            "top": "151",
-            "acc": "18",
-            "tank": ""
-          }
-        ],
-        "1.4L": [
-          {
-            "engineCode": "TU3JP",
-            "hp": "73",
-            "kw": "54",
-            "cc": "1360",
-            "tq": "118",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2015",
-            "comb": "6.6",
-            "city": "8.3",
-            "hwy": "5.6",
-            "co2": "155",
-            "top": "154",
-            "acc": "16.6",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

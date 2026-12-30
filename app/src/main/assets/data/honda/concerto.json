@@ -9,86 +9,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4260",
-        "width": "1689",
-        "height": "1400",
-        "wheelbase": "2550",
-        "weight": "1021",
-        "bootSpace": "368",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "175/65 R14"
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "name": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4260",
+            "width": "1689",
+            "height": "1400",
+            "wheelbase": "2550",
+            "bootSpace": "368"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "175/65 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.5i": [
+              {
+                "engineCode": [],
+                "hp": "90",
+                "kw": "66",
+                "cc": "1493",
+                "tq": "119",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1990",
+                "y1": "1994",
+                "comb": "7.9",
+                "city": "",
+                "hwy": "",
+                "co2": "188",
+                "top": "172",
+                "acc": "12",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1021"
+              }
+            ],
+            "1.6i": [
+              {
+                "engineCode": [],
+                "hp": "112",
+                "kw": "82",
+                "cc": "1590",
+                "tq": "137",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1990",
+                "y1": "1994",
+                "comb": "8.7",
+                "city": "",
+                "hwy": "",
+                "co2": "214",
+                "top": "185",
+                "acc": "9.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1021"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.5i": [
-          {
-            "engineCode": "",
-            "hp": "90",
-            "kw": "66",
-            "cc": "1493",
-            "tq": "119",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1990",
-            "y1": "1994",
-            "comb": "7.9",
-            "city": "",
-            "hwy": "",
-            "co2": "188",
-            "top": "172",
-            "acc": "12",
-            "tank": ""
-          }
-        ],
-        "1.6i": [
-          {
-            "engineCode": "",
-            "hp": "112",
-            "kw": "82",
-            "cc": "1590",
-            "tq": "137",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1990",
-            "y1": "1994",
-            "comb": "8.7",
-            "city": "",
-            "hwy": "",
-            "co2": "214",
-            "top": "185",
-            "acc": "9.5",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

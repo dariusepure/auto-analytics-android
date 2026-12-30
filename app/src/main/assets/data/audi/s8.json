@@ -8,86 +8,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5189",
-        "width": "1946",
-        "height": "1476",
-        "wheelbase": "2997",
-        "weight": "2220",
-        "bootSpace": "504",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "40",
-            "diameter": "20",
-            "raw": "265/40 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5189",
+            "width": "1946",
+            "height": "1476",
+            "wheelbase": "2997",
+            "bootSpace": "504"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "265/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 TFSI": [
+              {
+                "engineCode": [],
+                "hp": "571",
+                "kw": "420",
+                "cc": "3996",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "10.8",
+                "city": "15.1",
+                "hwy": "8.2",
+                "co2": "246",
+                "top": "249",
+                "acc": "3.8",
+                "tank": "82.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2220"
+              }
+            ],
+            "4.0 TSFI": [
+              {
+                "engineCode": [],
+                "hp": "571",
+                "kw": "420",
+                "cc": "3996",
+                "tq": "800",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "11.4",
+                "city": "",
+                "hwy": "",
+                "co2": "260",
+                "top": "249",
+                "acc": "3.8",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2220"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "4.0 TFSI": [
-          {
-            "engineCode": "",
-            "hp": "571",
-            "kw": "420",
-            "cc": "3996",
-            "tq": "800",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2021",
-            "y1": "",
-            "comb": "10.8",
-            "city": "15.1",
-            "hwy": "8.2",
-            "co2": "246",
-            "top": "249",
-            "acc": "3.8",
-            "tank": "82.1"
-          }
-        ],
-        "4.0 TSFI": [
-          {
-            "engineCode": "",
-            "hp": "571",
-            "kw": "420",
-            "cc": "3996",
-            "tq": "800",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "11.4",
-            "city": "",
-            "hwy": "",
-            "co2": "260",
-            "top": "249",
-            "acc": "3.8",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk3 (2012-2019)": {
@@ -96,111 +123,143 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5146",
-        "width": "1948",
-        "height": "1458",
-        "wheelbase": "2995",
-        "weight": "2050",
-        "bootSpace": "510",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "40",
-            "diameter": "20",
-            "raw": "265/40 R20"
-          }
-        ]
-      },
-      "engines": {
-        "4.0 TFSI": [
-          {
-            "engineCode": "",
-            "hp": "519",
-            "kw": "382",
-            "cc": "3993",
-            "tq": "649",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "",
-            "comb": "10.2",
-            "city": "14.7",
-            "hwy": "7.6",
-            "co2": "235",
-            "top": "249",
-            "acc": "4.2",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5146",
+            "width": "1948",
+            "height": "1458",
+            "wheelbase": "2995",
+            "bootSpace": "510"
           },
-          {
-            "engineCode": "",
-            "hp": "519",
-            "kw": "382",
-            "cc": "3993",
-            "tq": "649",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2013",
-            "comb": "9.6",
-            "city": "13.6",
-            "hwy": "7.3",
-            "co2": "225",
-            "top": "249",
-            "acc": "4.2",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "265/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 TFSI": [
+              {
+                "engineCode": [],
+                "hp": "519",
+                "kw": "382",
+                "cc": "3993",
+                "tq": "649",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "",
+                "comb": "10.2",
+                "city": "14.7",
+                "hwy": "7.6",
+                "co2": "235",
+                "top": "249",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              },
+              {
+                "engineCode": [],
+                "hp": "519",
+                "kw": "382",
+                "cc": "3993",
+                "tq": "649",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2013",
+                "comb": "9.6",
+                "city": "13.6",
+                "hwy": "7.3",
+                "co2": "225",
+                "top": "249",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ],
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "605",
+                "kw": "445",
+                "cc": "3993",
+                "tq": "700",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2019",
+                "comb": "10",
+                "city": "13.7",
+                "hwy": "7.9",
+                "co2": "231",
+                "top": "306",
+                "acc": "3.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2050"
+              }
+            ]
           }
-        ],
-        "4.0 V8": [
-          {
-            "engineCode": "",
-            "hp": "605",
-            "kw": "445",
-            "cc": "3993",
-            "tq": "700",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2015",
-            "y1": "2019",
-            "comb": "10",
-            "city": "13.7",
-            "hwy": "7.9",
-            "co2": "231",
-            "top": "306",
-            "acc": "3.8",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk2 (2006-2012)": {
@@ -209,59 +268,81 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5062",
-        "width": "1897",
-        "height": "1427",
-        "wheelbase": "2944",
-        "weight": "1940",
-        "bootSpace": "501",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "265/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5062",
+            "width": "1897",
+            "height": "1427",
+            "wheelbase": "2944",
+            "bootSpace": "501"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "265/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "5.2 V10 FSI": [
+              {
+                "engineCode": [],
+                "hp": "450",
+                "kw": "331",
+                "cc": "5204",
+                "tq": "540",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "10",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2006",
+                "y1": "",
+                "comb": "13.4",
+                "city": "19.8",
+                "hwy": "9.7",
+                "co2": "319",
+                "top": "250",
+                "acc": "5.1",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1940"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "5.2 V10 FSI": [
-          {
-            "engineCode": "",
-            "hp": "450",
-            "kw": "331",
-            "cc": "5204",
-            "tq": "540",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "10",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "AWD",
-            "euro": "Euro 4",
-            "y0": "2006",
-            "y1": "",
-            "comb": "13.4",
-            "city": "19.8",
-            "hwy": "9.7",
-            "co2": "319",
-            "top": "250",
-            "acc": "5.1",
-            "tank": "90.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1996-2003)": {
@@ -270,84 +351,111 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5034",
-        "width": "1880",
-        "height": "1417",
-        "wheelbase": "2883",
-        "weight": "1730",
-        "bootSpace": "521",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "245/40 R18"
-          }
-        ]
-      },
-      "engines": {
-        "4.2 V8": [
-          {
-            "engineCode": "",
-            "hp": "340",
-            "kw": "250",
-            "cc": "4172",
-            "tq": "410",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "AWD",
-            "euro": "Euro 2",
-            "y0": "1996",
-            "y1": "1999",
-            "comb": "13.7",
-            "city": "20.8",
-            "hwy": "9.7",
-            "co2": "325",
-            "top": "250",
-            "acc": "5.5",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5034",
+            "width": "1880",
+            "height": "1417",
+            "wheelbase": "2883",
+            "bootSpace": "521"
           },
-          {
-            "engineCode": "",
-            "hp": "360",
-            "kw": "265",
-            "cc": "4172",
-            "tq": "430",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "AWD",
-            "euro": "Euro 2",
-            "y0": "1999",
-            "y1": "2003",
-            "comb": "13.7",
-            "city": "20.8",
-            "hwy": "9.7",
-            "co2": "329",
-            "top": "250",
-            "acc": "5.4",
-            "tank": "90.1"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "245/40 R18"
+              }
+            ]
+          },
+          "engines": {
+            "4.2 V8": [
+              {
+                "engineCode": [],
+                "hp": "340",
+                "kw": "250",
+                "cc": "4172",
+                "tq": "410",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "1999",
+                "comb": "13.7",
+                "city": "20.8",
+                "hwy": "9.7",
+                "co2": "325",
+                "top": "250",
+                "acc": "5.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1730"
+              },
+              {
+                "engineCode": [],
+                "hp": "360",
+                "kw": "265",
+                "cc": "4172",
+                "tq": "430",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2003",
+                "comb": "13.7",
+                "city": "20.8",
+                "hwy": "9.7",
+                "co2": "329",
+                "top": "250",
+                "acc": "5.4",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1730"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

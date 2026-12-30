@@ -160,7 +160,13 @@ class AddCarViewModel @Inject constructor(
         fuelConsumptionExtraUrban: String = "",
         co2Emissions: String = "",
         airbags: String = "",
-        equipments: List<String> = emptyList()
+        euroNcapStars: String = "",
+        equipments: List<String> = emptyList(),
+        bodyStyleName: String = "",
+        particulateFilter: String = "",
+        adBlue: Boolean = false,
+        facelift: Boolean = false,
+        faceliftName: String = ""
     ) {
         _state.value = AddCarState.Pending
 
@@ -288,8 +294,18 @@ class AddCarViewModel @Inject constructor(
                     co2Emissions = parseInt(co2Emissions),
                     updatedAt = Date(),
                     airbags = parseInt(airbags),
+                    euroNcapStars = parseInt(euroNcapStars).coerceIn(0, 5),
                     equipments = equipments,
-                    engineVariant = engineVariant.trim()
+                    bodyStyleName = bodyStyleName.trim(),
+                    engineVariant = engineVariant.trim(),
+                    particulateFilter = when (fuelType.trim()) {
+                        "Diesel" -> if (particulateFilter.trim().equals("DPF", ignoreCase = true)) "DPF" else "None"
+                        "Petrol", "LPG" -> if (particulateFilter.trim().equals("GPF", ignoreCase = true)) "GPF" else "None"
+                        else -> ""
+                    },
+                    adBlue = if (fuelType.trim() == "Diesel") adBlue else false,
+                    facelift = facelift,
+                    faceliftName = faceliftName.trim()
                 )
 
                 carRepository.createCar(car)

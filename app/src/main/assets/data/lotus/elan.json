@@ -8,86 +8,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3802",
-        "width": "1735",
-        "height": "1229",
-        "wheelbase": "2250",
-        "weight": "997",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "50",
-            "diameter": "15",
-            "raw": "205/50 R15"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3802",
+            "width": "1735",
+            "height": "1229",
+            "wheelbase": "2250",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "50",
+                "diameter": "15",
+                "raw": "205/50 R15"
+              }
+            ]
+          },
+          "engines": {
+            "1.6i 16V": [
+              {
+                "engineCode": [],
+                "hp": "167",
+                "kw": "123",
+                "cc": "1588",
+                "tq": "201",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1989",
+                "y1": "1994",
+                "comb": "8.9",
+                "city": "10.8",
+                "hwy": "6.7",
+                "co2": "",
+                "top": "220",
+                "acc": "7.2",
+                "tank": "46.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "997"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "132",
+                "kw": "97",
+                "cc": "1588",
+                "tq": "142",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1989",
+                "y1": "1994",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "196",
+                "acc": "",
+                "tank": "46.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "997"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.6i 16V": [
-          {
-            "engineCode": "",
-            "hp": "167",
-            "kw": "123",
-            "cc": "1588",
-            "tq": "201",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1989",
-            "y1": "1994",
-            "comb": "8.9",
-            "city": "10.8",
-            "hwy": "6.7",
-            "co2": "",
-            "top": "220",
-            "acc": "7.2",
-            "tank": "46.2"
-          }
-        ],
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "132",
-            "kw": "97",
-            "cc": "1588",
-            "tq": "142",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1989",
-            "y1": "1994",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "196",
-            "acc": "",
-            "tank": "46.2"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1962-1973)": {
@@ -96,79 +123,106 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3688",
-        "width": "1422",
-        "height": "1105",
-        "wheelbase": "2134",
-        "weight": "585",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
-      "engines": {
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "102",
-            "kw": "75",
-            "cc": "1499",
-            "tq": "138",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1962",
-            "y1": "1973",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "45.0"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3688",
+            "width": "1422",
+            "height": "1105",
+            "wheelbase": "2134",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "102",
+                "kw": "75",
+                "cc": "1499",
+                "tq": "138",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1962",
+                "y1": "1973",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "585"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "106",
+                "kw": "78",
+                "cc": "1559",
+                "tq": "146",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1962",
+                "y1": "1973",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "185",
+                "acc": "9",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "585"
+              }
+            ]
           }
-        ],
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "106",
-            "kw": "78",
-            "cc": "1559",
-            "tq": "146",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1962",
-            "y1": "1973",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "185",
-            "acc": "9",
-            "tank": "45.0"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

@@ -14,7 +14,11 @@ data class CarDimensions(
     val vehicleType: String = "",
 ) {
     companion object {
-        fun parse(dimsObj: JSONObject?, genObj: JSONObject): CarDimensions {
+        fun parse(
+            dimsObj: JSONObject?,
+            genObj: JSONObject,
+            bodyStyleObj: JSONObject? = null,
+        ): CarDimensions {
             return CarDimensions(
                 length = dimsObj?.optString("length", "") ?: "",
                 width = dimsObj?.optString("width", "") ?: "",
@@ -22,9 +26,12 @@ data class CarDimensions(
                 wheelbase = dimsObj?.optString("wheelbase", "") ?: "",
                 weight = dimsObj?.optString("weight", "") ?: "",
                 bootSpace = dimsObj?.optString("bootSpace", "") ?: "",
-                numberOfSeats = dimsObj?.optString("numberOfSeats", "") ?: "",
-                numberOfDoors = dimsObj?.optString("numberOfDoors", "") ?: "",
-                vehicleType = dimsObj?.optString("vehicleType", genObj.optString("vehicleType", "")) ?: "",
+                numberOfSeats = bodyStyleObj?.optString("numberOfSeats", "")?.ifBlank { null }
+                    ?: dimsObj?.optString("numberOfSeats", "") ?: "",
+                numberOfDoors = bodyStyleObj?.optString("numberOfDoors", "")?.ifBlank { null }
+                    ?: dimsObj?.optString("numberOfDoors", "") ?: "",
+                vehicleType = bodyStyleObj?.optString("type", "")?.ifBlank { null }
+                    ?: dimsObj?.optString("vehicleType", genObj.optString("vehicleType", "")) ?: "",
             )
         }
     }

@@ -8,106 +8,138 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4379",
-        "width": "1699",
-        "height": "1367",
-        "wheelbase": "2581",
-        "weight": "1035",
-        "bootSpace": "311",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "67",
-            "kw": "49",
-            "cc": "1593",
-            "tq": "113",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1976",
-            "y1": "1979",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "148",
-            "acc": "15",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4379",
+            "width": "1699",
+            "height": "1367",
+            "wheelbase": "2581",
+            "bootSpace": "311"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "67",
+                "kw": "49",
+                "cc": "1593",
+                "tq": "113",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1976",
+                "y1": "1979",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "148",
+                "acc": "15",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1035"
+              }
+            ],
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "102",
+                "kw": "75",
+                "cc": "1993",
+                "tq": "153",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1976",
+                "y1": "1979",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1035"
+              }
+            ],
+            "2.3 V6": [
+              {
+                "engineCode": [],
+                "hp": "110",
+                "kw": "81",
+                "cc": "2294",
+                "tq": "176",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1976",
+                "y1": "1979",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1035"
+              }
+            ]
           }
-        ],
-        "2.0L": [
-          {
-            "engineCode": "",
-            "hp": "102",
-            "kw": "75",
-            "cc": "1993",
-            "tq": "153",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1976",
-            "y1": "1979",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
-          }
-        ],
-        "2.3 V6": [
-          {
-            "engineCode": "",
-            "hp": "110",
-            "kw": "81",
-            "cc": "2294",
-            "tq": "176",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1976",
-            "y1": "1979",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk3 (1970-1976)": {
@@ -116,113 +148,145 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4260",
-        "width": "1702",
-        "height": "1321",
-        "wheelbase": "2581",
-        "weight": "945",
-        "bootSpace": "481",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "155",
-            "aspectRatio": "80",
-            "diameter": "13",
-            "raw": "155/80 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4260",
+            "width": "1702",
+            "height": "1321",
+            "wheelbase": "2581",
+            "bootSpace": "481"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "80",
+                "diameter": "13",
+                "raw": "155/80 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.3L": [
+              {
+                "engineCode": [],
+                "hp": "58",
+                "kw": "43",
+                "cc": "1298",
+                "tq": "91",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1970",
+                "y1": "1976",
+                "comb": "10",
+                "city": "10.4",
+                "hwy": "8.3",
+                "co2": "",
+                "top": "137",
+                "acc": "23",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "945"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "69",
+                "kw": "51",
+                "cc": "1599",
+                "tq": "115",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1970",
+                "y1": "1976",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "148",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "945"
+              }
+            ],
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "99",
+                "kw": "73",
+                "cc": "1993",
+                "tq": "150",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1970",
+                "y1": "1976",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "169",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "945"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.3L": [
-          {
-            "engineCode": "",
-            "hp": "58",
-            "kw": "43",
-            "cc": "1298",
-            "tq": "91",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1970",
-            "y1": "1976",
-            "comb": "10",
-            "city": "10.4",
-            "hwy": "8.3",
-            "co2": "",
-            "top": "137",
-            "acc": "23",
-            "tank": ""
-          }
-        ],
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "69",
-            "kw": "51",
-            "cc": "1599",
-            "tq": "115",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1970",
-            "y1": "1976",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "148",
-            "acc": "",
-            "tank": ""
-          }
-        ],
-        "2.0L": [
-          {
-            "engineCode": "",
-            "hp": "99",
-            "kw": "73",
-            "cc": "1993",
-            "tq": "150",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1970",
-            "y1": "1976",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "169",
-            "acc": "",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk2 (1966-1970)": {
@@ -231,79 +295,106 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4267",
-        "width": "1646",
-        "height": "1392",
-        "wheelbase": "2489",
-        "weight": "864",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.3L": [
-          {
-            "engineCode": "",
-            "hp": "64",
-            "kw": "47",
-            "cc": "1298",
-            "tq": "98",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1966",
-            "y1": "1970",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "132",
-            "acc": "",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4267",
+            "width": "1646",
+            "height": "1392",
+            "wheelbase": "2489",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.3L": [
+              {
+                "engineCode": [],
+                "hp": "64",
+                "kw": "47",
+                "cc": "1298",
+                "tq": "98",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1966",
+                "y1": "1970",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "132",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "864"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "76",
+                "kw": "56",
+                "cc": "1599",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1966",
+                "y1": "1970",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "864"
+              }
+            ]
           }
-        ],
-        "1.6L": [
-          {
-            "engineCode": "",
-            "hp": "76",
-            "kw": "56",
-            "cc": "1599",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1966",
-            "y1": "1970",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (1962-1966)": {
@@ -312,79 +403,106 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4275",
-        "width": "1588",
-        "height": "1440",
-        "wheelbase": "2489",
-        "weight": "850",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Drums",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
-      "engines": {
-        "1.2L": [
-          {
-            "engineCode": "",
-            "hp": "49",
-            "kw": "36",
-            "cc": "1198",
-            "tq": "91",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1962",
-            "y1": "1966",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "122",
-            "acc": "22.9",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4275",
+            "width": "1588",
+            "height": "1440",
+            "wheelbase": "2489",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Drums",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "1.2L": [
+              {
+                "engineCode": [],
+                "hp": "49",
+                "kw": "36",
+                "cc": "1198",
+                "tq": "91",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1962",
+                "y1": "1966",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "122",
+                "acc": "22.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "850"
+              }
+            ],
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "60",
+                "kw": "44",
+                "cc": "1498",
+                "tq": "111",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1962",
+                "y1": "1966",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "850"
+              }
+            ]
           }
-        ],
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "60",
-            "kw": "44",
-            "cc": "1498",
-            "tq": "111",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1962",
-            "y1": "1966",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

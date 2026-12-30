@@ -8,123 +8,155 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4859",
-        "width": "2164",
-        "height": "1659",
-        "wheelbase": "2901",
-        "weight": "2027",
-        "bootSpace": "535",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "55",
-            "diameter": "19",
-            "raw": "235/55 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4859",
+            "width": "2164",
+            "height": "1659",
+            "wheelbase": "2901",
+            "bootSpace": "535"
           },
-          {
-            "width": "255",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "255/45 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "55",
+                "diameter": "19",
+                "raw": "235/55 R19"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "295/40 R20"
+              }
+            ]
           },
-          {
-            "width": "295",
-            "aspectRatio": "40",
-            "diameter": "20",
-            "raw": "295/40 R20"
+          "engines": {
+            "2.0 MHEV": [
+              {
+                "engineCode": [],
+                "hp": "296",
+                "kw": "218",
+                "cc": "1995",
+                "tq": "450",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "8.7",
+                "city": "",
+                "hwy": "",
+                "co2": "297",
+                "top": "240",
+                "acc": "5.6",
+                "tank": "64.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2027"
+              },
+              {
+                "engineCode": [],
+                "hp": "325",
+                "kw": "239",
+                "cc": "1995",
+                "tq": "450",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "240",
+                "acc": "5.3",
+                "tank": "64.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2027"
+              }
+            ],
+            "3.0 V6": [
+              {
+                "engineCode": [],
+                "hp": "530",
+                "kw": "390",
+                "cc": "3000",
+                "tq": "620",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2023",
+                "y1": "",
+                "comb": "11.2",
+                "city": "",
+                "hwy": "",
+                "co2": "254",
+                "top": "285",
+                "acc": "3.8",
+                "tank": "64.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2027"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "2.0 MHEV": [
-          {
-            "engineCode": "",
-            "hp": "296",
-            "kw": "218",
-            "cc": "1995",
-            "tq": "450",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2023",
-            "y1": "",
-            "comb": "8.7",
-            "city": "",
-            "hwy": "",
-            "co2": "297",
-            "top": "240",
-            "acc": "5.6",
-            "tank": "64.0"
-          },
-          {
-            "engineCode": "",
-            "hp": "325",
-            "kw": "239",
-            "cc": "1995",
-            "tq": "450",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2023",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "240",
-            "acc": "5.3",
-            "tank": "64.0"
-          }
-        ],
-        "3.0 V6": [
-          {
-            "engineCode": "",
-            "hp": "530",
-            "kw": "390",
-            "cc": "3000",
-            "tq": "620",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2023",
-            "y1": "",
-            "comb": "11.2",
-            "city": "",
-            "hwy": "",
-            "co2": "254",
-            "top": "285",
-            "acc": "3.8",
-            "tank": "64.0"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

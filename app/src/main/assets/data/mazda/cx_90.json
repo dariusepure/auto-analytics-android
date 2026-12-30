@@ -8,111 +8,143 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5121",
-        "width": "1971",
-        "height": "1745",
-        "wheelbase": "3119",
-        "weight": "2378",
-        "bootSpace": "422",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "275",
-            "aspectRatio": "45",
-            "diameter": "21",
-            "raw": "275/45 R21"
-          }
-        ]
-      },
-      "engines": {
-        "2.5 e-SKYACTIV-G PHEV": [
-          {
-            "engineCode": "",
-            "hp": "189",
-            "kw": "139",
-            "cc": "2488",
-            "tq": "260",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "306",
-            "acc": "",
-            "tank": "70.0"
-          }
-        ],
-        "3.3 e-SKYACTIV-G": [
-          {
-            "engineCode": "",
-            "hp": "280",
-            "kw": "206",
-            "cc": "3283",
-            "tq": "450",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "9.4",
-            "city": "9.8",
-            "hwy": "8.4",
-            "co2": "",
-            "top": "338",
-            "acc": "",
-            "tank": "70.0"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5121",
+            "width": "1971",
+            "height": "1745",
+            "wheelbase": "3119",
+            "bootSpace": "422"
           },
-          {
-            "engineCode": "",
-            "hp": "340",
-            "kw": "250",
-            "cc": "3283",
-            "tq": "500",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "9.4",
-            "city": "10.2",
-            "hwy": "8.4",
-            "co2": "",
-            "top": "338",
-            "acc": "",
-            "tank": "73.8"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "275",
+                "aspectRatio": "45",
+                "diameter": "21",
+                "raw": "275/45 R21"
+              }
+            ]
+          },
+          "engines": {
+            "2.5 e-SKYACTIV-G PHEV": [
+              {
+                "engineCode": [],
+                "hp": "189",
+                "kw": "139",
+                "cc": "2488",
+                "tq": "260",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "306",
+                "acc": "",
+                "tank": "70.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2378"
+              }
+            ],
+            "3.3 e-SKYACTIV-G": [
+              {
+                "engineCode": [],
+                "hp": "280",
+                "kw": "206",
+                "cc": "3283",
+                "tq": "450",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "9.4",
+                "city": "9.8",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "338",
+                "acc": "",
+                "tank": "70.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2378"
+              },
+              {
+                "engineCode": [],
+                "hp": "340",
+                "kw": "250",
+                "cc": "3283",
+                "tq": "500",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "9.4",
+                "city": "10.2",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "338",
+                "acc": "",
+                "tank": "73.8",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2378"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

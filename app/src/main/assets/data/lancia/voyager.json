@@ -8,111 +8,143 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "5217",
-        "width": "1999",
-        "height": "1750",
-        "wheelbase": "3078",
-        "weight": "2242",
-        "bootSpace": "934",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "225",
-            "aspectRatio": "65",
-            "diameter": "17",
-            "raw": "225/65 R17"
-          }
-        ]
-      },
-      "engines": {
-        "2.8L": [
-          {
-            "engineCode": "",
-            "hp": "163",
-            "kw": "120",
-            "cc": "2768",
-            "tq": "361",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2011",
-            "y1": "2015",
-            "comb": "7.9",
-            "city": "10.5",
-            "hwy": "6.3",
-            "co2": "207",
-            "top": "193",
-            "acc": "11.9",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5217",
+            "width": "1999",
+            "height": "1750",
+            "wheelbase": "3078",
+            "bootSpace": "934"
           },
-          {
-            "engineCode": "",
-            "hp": "178",
-            "kw": "131",
-            "cc": "2768",
-            "tq": "361",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2011",
-            "y1": "2015",
-            "comb": "7.9",
-            "city": "",
-            "hwy": "",
-            "co2": "207",
-            "top": "193",
-            "acc": "11.5",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "65",
+                "diameter": "17",
+                "raw": "225/65 R17"
+              }
+            ]
+          },
+          "engines": {
+            "2.8L": [
+              {
+                "engineCode": [],
+                "hp": "163",
+                "kw": "120",
+                "cc": "2768",
+                "tq": "361",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "2015",
+                "comb": "7.9",
+                "city": "10.5",
+                "hwy": "6.3",
+                "co2": "207",
+                "top": "193",
+                "acc": "11.9",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2242"
+              },
+              {
+                "engineCode": [],
+                "hp": "178",
+                "kw": "131",
+                "cc": "2768",
+                "tq": "361",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "2015",
+                "comb": "7.9",
+                "city": "",
+                "hwy": "",
+                "co2": "207",
+                "top": "193",
+                "acc": "11.5",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2242"
+              }
+            ],
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "283",
+                "kw": "208",
+                "cc": "3605",
+                "tq": "344",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "2015",
+                "comb": "10.8",
+                "city": "15.8",
+                "hwy": "7.9",
+                "co2": "251",
+                "top": "209",
+                "acc": "8.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2242"
+              }
+            ]
           }
-        ],
-        "3.6 V6": [
-          {
-            "engineCode": "",
-            "hp": "283",
-            "kw": "208",
-            "cc": "3605",
-            "tq": "344",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2011",
-            "y1": "2015",
-            "comb": "10.8",
-            "city": "15.8",
-            "hwy": "7.9",
-            "co2": "251",
-            "top": "209",
-            "acc": "8.5",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

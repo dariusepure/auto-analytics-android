@@ -10,113 +10,145 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4618",
-        "width": "1720",
-        "height": "1389",
-        "wheelbase": "2619",
-        "weight": "1088",
-        "bootSpace": "561",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "185/65 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4618",
+            "width": "1720",
+            "height": "1389",
+            "wheelbase": "2619",
+            "bootSpace": "561"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "185/65 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "90",
+                "kw": "66",
+                "cc": "1498",
+                "tq": "137",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1990",
+                "y1": "1997",
+                "comb": "7.5",
+                "city": "",
+                "hwy": "",
+                "co2": "178",
+                "top": "170",
+                "acc": "12.8",
+                "tank": "50.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1088"
+              }
+            ],
+            "1.8L": [
+              {
+                "engineCode": [],
+                "hp": "95",
+                "kw": "70",
+                "cc": "1796",
+                "tq": "145",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1990",
+                "y1": "1997",
+                "comb": "8.2",
+                "city": "",
+                "hwy": "",
+                "co2": "195",
+                "top": "180",
+                "acc": "11",
+                "tank": "50.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1088"
+              }
+            ],
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "105",
+                "kw": "77",
+                "cc": "1998",
+                "tq": "164",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1990",
+                "y1": "1997",
+                "comb": "7.9",
+                "city": "",
+                "hwy": "0",
+                "co2": "188",
+                "top": "185",
+                "acc": "10.8",
+                "tank": "50.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1088"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "1.5L": [
-          {
-            "engineCode": "",
-            "hp": "90",
-            "kw": "66",
-            "cc": "1498",
-            "tq": "137",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1990",
-            "y1": "1997",
-            "comb": "7.5",
-            "city": "",
-            "hwy": "",
-            "co2": "178",
-            "top": "170",
-            "acc": "12.8",
-            "tank": "50.0"
-          }
-        ],
-        "1.8L": [
-          {
-            "engineCode": "",
-            "hp": "95",
-            "kw": "70",
-            "cc": "1796",
-            "tq": "145",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1990",
-            "y1": "1997",
-            "comb": "8.2",
-            "city": "",
-            "hwy": "",
-            "co2": "195",
-            "top": "180",
-            "acc": "11",
-            "tank": "50.0"
-          }
-        ],
-        "2.0L": [
-          {
-            "engineCode": "",
-            "hp": "105",
-            "kw": "77",
-            "cc": "1998",
-            "tq": "164",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1990",
-            "y1": "1997",
-            "comb": "7.9",
-            "city": "",
-            "hwy": "0",
-            "co2": "188",
-            "top": "185",
-            "acc": "10.8",
-            "tank": "50.0"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

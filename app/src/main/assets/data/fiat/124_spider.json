@@ -8,84 +8,111 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4054",
-        "width": "1740",
-        "height": "1232",
-        "wheelbase": "2309",
-        "weight": "1125",
-        "bootSpace": "139",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "50",
-            "diameter": "16",
-            "raw": "195/50 R16"
-          }
-        ]
-      },
-      "engines": {
-        "1.4 MultiAir": [
-          {
-            "engineCode": "",
-            "hp": "140",
-            "kw": "103",
-            "cc": "1368",
-            "tq": "240",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2016",
-            "y1": "",
-            "comb": "6.6",
-            "city": "9.1",
-            "hwy": "5.2",
-            "co2": "153",
-            "top": "214",
-            "acc": "7.6",
-            "tank": "45.0"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4054",
+            "width": "1740",
+            "height": "1232",
+            "wheelbase": "2309",
+            "bootSpace": "139"
           },
-          {
-            "engineCode": "",
-            "hp": "140",
-            "kw": "103",
-            "cc": "1368",
-            "tq": "240",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2016",
-            "y1": "",
-            "comb": "7.8",
-            "city": "9",
-            "hwy": "0.7",
-            "co2": "148",
-            "top": "216",
-            "acc": "7.5",
-            "tank": "45.0"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "195/50 R16"
+              }
+            ]
+          },
+          "engines": {
+            "1.4 MultiAir": [
+              {
+                "engineCode": [],
+                "hp": "140",
+                "kw": "103",
+                "cc": "1368",
+                "tq": "240",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "6.6",
+                "city": "9.1",
+                "hwy": "5.2",
+                "co2": "153",
+                "top": "214",
+                "acc": "7.6",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1125"
+              },
+              {
+                "engineCode": [],
+                "hp": "140",
+                "kw": "103",
+                "cc": "1368",
+                "tq": "240",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "7.8",
+                "city": "9",
+                "hwy": "0.7",
+                "co2": "148",
+                "top": "216",
+                "acc": "7.5",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1125"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

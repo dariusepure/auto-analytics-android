@@ -8,86 +8,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5575",
-        "width": "1925",
-        "height": "1521",
-        "wheelbase": "3266",
-        "weight": "2711",
-        "bootSpace": "442",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "265/45 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5575",
+            "width": "1925",
+            "height": "1521",
+            "wheelbase": "3266",
+            "bootSpace": "442"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "265/45 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "512",
+                "kw": "377",
+                "cc": "6752",
+                "tq": "1020",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "18.1",
+                "city": "21.4",
+                "hwy": "13.1",
+                "co2": "342",
+                "top": "296",
+                "acc": "5.3",
+                "tank": "96.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2711"
+              }
+            ],
+            "Speed 6.75L V8 8AT R": [
+              {
+                "engineCode": [],
+                "hp": "537",
+                "kw": "395",
+                "cc": "6752",
+                "tq": "1100",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "18.1",
+                "city": "21.4",
+                "hwy": "13.1",
+                "co2": "342",
+                "top": "306",
+                "acc": "4.9",
+                "tank": "96.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2711"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": "",
-            "hp": "512",
-            "kw": "377",
-            "cc": "6752",
-            "tq": "1020",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2016",
-            "y1": "",
-            "comb": "18.1",
-            "city": "21.4",
-            "hwy": "13.1",
-            "co2": "342",
-            "top": "296",
-            "acc": "5.3",
-            "tank": "96.1"
-          }
-        ],
-        "Speed 6.75L V8 8AT R": [
-          {
-            "engineCode": "",
-            "hp": "537",
-            "kw": "395",
-            "cc": "6752",
-            "tq": "1100",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2016",
-            "y1": "",
-            "comb": "18.1",
-            "city": "21.4",
-            "hwy": "13.1",
-            "co2": "342",
-            "top": "306",
-            "acc": "4.9",
-            "tank": "96.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2009-2016)": {
@@ -96,86 +123,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5575",
-        "width": "2207",
-        "height": "1521",
-        "wheelbase": "3266",
-        "weight": "2685",
-        "bootSpace": "442",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "265/45 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5575",
+            "width": "2207",
+            "height": "1521",
+            "wheelbase": "3266",
+            "bootSpace": "442"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "265/45 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "513",
+                "kw": "377",
+                "cc": "6750",
+                "tq": "1020",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2016",
+                "comb": "14.6",
+                "city": "22.8",
+                "hwy": "9.9",
+                "co2": "342",
+                "top": "296",
+                "acc": "5.3",
+                "tank": "96.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2685"
+              }
+            ],
+            "Speed 6.75L V8 8AT R": [
+              {
+                "engineCode": [],
+                "hp": "537",
+                "kw": "395",
+                "cc": "6752",
+                "tq": "1100",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2016",
+                "comb": "14.6",
+                "city": "22.8",
+                "hwy": "9.9",
+                "co2": "342",
+                "top": "306",
+                "acc": "4.8",
+                "tank": "96.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2685"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": "",
-            "hp": "513",
-            "kw": "377",
-            "cc": "6750",
-            "tq": "1020",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2016",
-            "comb": "14.6",
-            "city": "22.8",
-            "hwy": "9.9",
-            "co2": "342",
-            "top": "296",
-            "acc": "5.3",
-            "tank": "96.1"
-          }
-        ],
-        "Speed 6.75L V8 8AT R": [
-          {
-            "engineCode": "",
-            "hp": "537",
-            "kw": "395",
-            "cc": "6752",
-            "tq": "1100",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2016",
-            "comb": "14.6",
-            "city": "22.8",
-            "hwy": "9.9",
-            "co2": "342",
-            "top": "306",
-            "acc": "4.8",
-            "tank": "96.1"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

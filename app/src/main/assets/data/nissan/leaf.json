@@ -10,79 +10,106 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4481",
-        "width": "1791",
-        "height": "1560",
-        "wheelbase": "2700",
-        "weight": "1557",
-        "bootSpace": "668",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
-      "engines": {
-        "40 Kw": [
-          {
-            "engineCode": "",
-            "hp": "150",
-            "kw": "110",
-            "cc": "",
-            "tq": "320",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2018",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "143",
-            "acc": "7.9",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4481",
+            "width": "1791",
+            "height": "1560",
+            "wheelbase": "2700",
+            "bootSpace": "668"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "40 Kw": [
+              {
+                "engineCode": [],
+                "hp": "150",
+                "kw": "110",
+                "cc": "",
+                "tq": "320",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "143",
+                "acc": "7.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1557"
+              }
+            ],
+            "e+ 62": [
+              {
+                "engineCode": [],
+                "hp": "218",
+                "kw": "160",
+                "cc": "",
+                "tq": "340",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "158",
+                "acc": "6.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1557"
+              }
+            ]
           }
-        ],
-        "e+ 62": [
-          {
-            "engineCode": "",
-            "hp": "218",
-            "kw": "160",
-            "cc": "",
-            "tq": "340",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2018",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "158",
-            "acc": "6.9",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2010-2017)": {
@@ -93,86 +120,113 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4445",
-        "width": "1770",
-        "height": "1549",
-        "wheelbase": "2690",
-        "weight": "1567",
-        "bootSpace": "330",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4445",
+            "width": "1770",
+            "height": "1549",
+            "wheelbase": "2690",
+            "bootSpace": "330"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "24 kW": [
+              {
+                "engineCode": [],
+                "hp": "109",
+                "kw": "80",
+                "cc": "",
+                "tq": "254",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2010",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "145",
+                "acc": "11.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1567"
+              }
+            ],
+            "30 kWh": [
+              {
+                "engineCode": [],
+                "hp": "109",
+                "kw": "80",
+                "cc": "",
+                "tq": "254",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2010",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "145",
+                "acc": "11.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1567"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "24 kW": [
-          {
-            "engineCode": "",
-            "hp": "109",
-            "kw": "80",
-            "cc": "",
-            "tq": "254",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2010",
-            "y1": "2017",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "145",
-            "acc": "11.9",
-            "tank": ""
-          }
-        ],
-        "30 kWh": [
-          {
-            "engineCode": "",
-            "hp": "109",
-            "kw": "80",
-            "cc": "",
-            "tq": "254",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2010",
-            "y1": "2017",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "145",
-            "acc": "11.5",
-            "tank": ""
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

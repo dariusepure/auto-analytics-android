@@ -8,9 +8,67 @@ import java.util.concurrent.ConcurrentHashMap
 
 typealias CarEngines = CarSpecsRepository
 
+data class GenerationSafety(
+    val airbags: List<Int> = emptyList(),
+    val euroNcapStars: Int? = null,
+    val equipmentIds: List<String> = emptyList(),
+) {
+    companion object {
+        fun parse(safetyObj: JSONObject?): GenerationSafety {
+            if (safetyObj == null) return GenerationSafety()
+            val airbagsArr = safetyObj.optJSONArray("airbags")
+            val airbagsList = if (airbagsArr != null) {
+                List(airbagsArr.length()) { idx -> airbagsArr.optInt(idx, 0) }
+                    .filter { it > 0 }
+                    .distinct()
+                    .sorted()
+            } else emptyList()
+
+            val stars = if (!safetyObj.isNull("euroncapStars")) {
+                safetyObj.optInt("euroncapStars", 0).takeIf { it in 1..5 }
+            } else null
+
+            val eq = mutableListOf<String>()
+            if (!safetyObj.isNull("abs") && safetyObj.optBoolean("abs", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.ABS)
+            }
+            if (!safetyObj.isNull("esp") && safetyObj.optBoolean("esp", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.ESP)
+            }
+            if (!safetyObj.isNull("tractionControl") && safetyObj.optBoolean("tractionControl", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.ASR)
+            }
+            if (!safetyObj.isNull("tpms") && safetyObj.optBoolean("tpms", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.TPMS)
+            }
+            if (!safetyObj.isNull("isofix") && safetyObj.optBoolean("isofix", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.ISOFIX)
+            }
+            if (!safetyObj.isNull("laneAssist") && safetyObj.optBoolean("laneAssist", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.LANE_ASSIST)
+            }
+            if (!safetyObj.isNull("aeb") && safetyObj.optBoolean("aeb", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.AEB)
+            }
+            if (!safetyObj.isNull("blindSpot") && safetyObj.optBoolean("blindSpot", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.BLIND_SPOT)
+            }
+            if (!safetyObj.isNull("adaptiveCruise") && safetyObj.optBoolean("adaptiveCruise", false)) {
+                eq.add(com.dariusepure.caractivitylog.core.domain.CarEquipment.ADAPTIVE_CRUISE)
+            }
+            return GenerationSafety(
+                airbags = airbagsList,
+                euroNcapStars = stars,
+                equipmentIds = eq,
+            )
+        }
+    }
+}
+
 data class GenerationMeta(
     val dimensions: CarDimensions = CarDimensions(),
     val chassis: CarChassis = CarChassis(),
+    val safety: GenerationSafety = GenerationSafety(),
 ) {
     val manufacturingCountry: String get() = chassis.manufacturingCountry
     val enginePosition: String get() = chassis.enginePosition
@@ -31,16 +89,28 @@ data class GenerationMeta(
     val tireWidth: String get() = chassis.tireWidth
     val tireAspectRatio: String get() = chassis.tireAspectRatio
     val tireDiameter: String get() = chassis.tireDiameter
+    val tires: List<TireSizeSpec> get() = chassis.tires
 }
+
+data class BodyStyleData(
+    val type: String = "",
+    val name: String = "",
+    val numberOfDoors: String = "",
+    val numberOfSeats: String = "",
+    val meta: GenerationMeta = GenerationMeta(),
+    val engines: Map<String, List<EngineSpec>> = emptyMap(),
+)
 
 data class GenerationData(
     val meta: GenerationMeta = GenerationMeta(),
     val engines: Map<String, List<EngineSpec>> = emptyMap(),
+    val bodyStyles: List<BodyStyleData> = emptyList(),
 )
 
 data class EngineSpec(
     val name: String,
     val engineCode: String = "",
+    val engineCodes: List<String> = emptyList(),
     val powerHp: String = "",
     val powerKw: String = "",
     val displacementCc: String = "",
@@ -65,6 +135,11 @@ data class EngineSpec(
     val zeroToHundredS: String = "",
     val fuelTankCapacityL: String = "",
     val fuelSystem: String = "",
+    val particulateFilter: String = "",
+    val adBlue: Boolean = false,
+    val facelift: Boolean = false,
+    val faceliftName: String = "",
+    val weight: String = "",
 ) {
     fun powerForUnit(powerUnit: String): String {
         val raw = if (powerUnit.equals("kw", ignoreCase = true)) powerKw else powerHp
@@ -102,6 +177,56 @@ object CarSpecsRepository {
     }
 
     private fun parseGeneration(genObj: JSONObject): GenerationData {
+        val safety = GenerationSafety.parse(genObj.optJSONObject("safety"))
+        val bodyStylesArr = genObj.optJSONArray("bodyStyles")
+        if (bodyStylesArr != null && bodyStylesArr.length() > 0) {
+            val bodyStyles = mutableListOf<BodyStyleData>()
+            val mergedEngines = LinkedHashMap<String, MutableList<EngineSpec>>()
+
+            for (i in 0 until bodyStylesArr.length()) {
+                val bsObj = bodyStylesArr.optJSONObject(i) ?: continue
+                val dimsObj = bsObj.optJSONObject("dimensions")
+                val chassisObj = bsObj.optJSONObject("chassis")
+                val enginesObj = bsObj.optJSONObject("engines")
+
+                val parsedDims = CarDimensions.parse(dimsObj, genObj, bsObj)
+                val chassis = CarChassis.parse(chassisObj, genObj)
+                val enginesData = CarEnginesData.parse(enginesObj)
+
+                val fallbackWeight = parsedDims.weight.ifBlank {
+                    enginesData.badgeMap.values.flatten().firstOrNull { it.weight.isNotBlank() }?.weight.orEmpty()
+                }
+                val dimensions = parsedDims.copy(weight = fallbackWeight)
+
+                val bsMeta = GenerationMeta(
+                    dimensions = dimensions,
+                    chassis = chassis,
+                    safety = safety,
+                )
+                bodyStyles.add(
+                    BodyStyleData(
+                        type = bsObj.optString("type", ""),
+                        name = bsObj.optString("name", ""),
+                        numberOfDoors = bsObj.optString("numberOfDoors", ""),
+                        numberOfSeats = bsObj.optString("numberOfSeats", ""),
+                        meta = bsMeta,
+                        engines = enginesData.badgeMap,
+                    )
+                )
+
+                for ((badge, specs) in enginesData.badgeMap) {
+                    mergedEngines.getOrPut(badge) { mutableListOf() }.addAll(specs)
+                }
+            }
+
+            return GenerationData(
+                meta = bodyStyles.firstOrNull()?.meta ?: GenerationMeta(safety = safety),
+                engines = mergedEngines,
+                bodyStyles = bodyStyles,
+            )
+        }
+
+        // Legacy fallback when bodyStyles is absent
         val enginesObj = genObj.optJSONObject("engines") ?: genObj
         val dimsObj = genObj.optJSONObject("dimensions")
         val chassisObj = genObj.optJSONObject("chassis")
@@ -113,6 +238,7 @@ object CarSpecsRepository {
         val meta = GenerationMeta(
             dimensions = dimensions,
             chassis = chassis,
+            safety = safety,
         )
         return GenerationData(
             meta = meta,
@@ -229,6 +355,15 @@ object CarSpecsRepository {
     fun getGenerations(context: Context, brand: String, model: String): List<String> {
         val entry = findModelEntry(context, brand, model) ?: return emptyList()
         return entry.keys.toList()
+    }
+
+    /** Returns all body styles for the given brand, model, and generation. */
+    fun getBodyStyles(context: Context, brand: String, model: String, generation: String): List<BodyStyleData> {
+        val entry = findModelEntry(context, brand, model) ?: return emptyList()
+        val genData = entry[generation.trim()]
+            ?: entry.entries.firstOrNull { it.key.equals(generation.trim(), ignoreCase = true) }?.value
+            ?: return emptyList()
+        return genData.bodyStyles
     }
 
     /** Returns generation-level metadata (dimensions, chassis, layout, tires). */

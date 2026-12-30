@@ -169,7 +169,12 @@ fun AddCarScreen(
     var make by remember { mutableStateOf("") }
     var model by remember { mutableStateOf("") }
     var generation by remember { mutableStateOf("") }
+    var bodyStyleName by remember { mutableStateOf("") }
     var engineVariant by remember { mutableStateOf("") }
+    var particulateFilter by remember { mutableStateOf("") }
+    var adBlue by remember { mutableStateOf(false) }
+    var facelift by remember { mutableStateOf(false) }
+    var faceliftName by remember { mutableStateOf("") }
     var vin by remember { mutableStateOf("") }
     var showVinError by remember { mutableStateOf(value = false) }
     var year by remember { mutableStateOf("") }
@@ -220,6 +225,7 @@ fun AddCarScreen(
     var manufacturingCountry by remember { mutableStateOf("") }
 
     var airbags by remember { mutableStateOf("") }
+    var euroNcapStars by remember { mutableStateOf("") }
     var selectedSafetySystems by remember { mutableStateOf(setOf<String>()) }
 
     val photoPicker = rememberLauncherForActivityResult(
@@ -424,7 +430,12 @@ fun AddCarScreen(
             CarEquipment.ABS to R.string.equip_abs,
             CarEquipment.ESP to R.string.equip_esp,
             CarEquipment.ASR to R.string.equip_asr,
-            CarEquipment.ISOFIX to R.string.equip_isofix
+            CarEquipment.TPMS to R.string.equip_tpms,
+            CarEquipment.ISOFIX to R.string.equip_isofix,
+            CarEquipment.LANE_ASSIST to R.string.equip_lane_assist,
+            CarEquipment.AEB to R.string.equip_aeb,
+            CarEquipment.BLIND_SPOT to R.string.equip_blind_spot,
+            CarEquipment.ADAPTIVE_CRUISE to R.string.equip_adaptive_cruise
         )
     }
 
@@ -489,6 +500,10 @@ fun AddCarScreen(
         drivetrain = ""
         gearboxType = ""
         gears = ""
+        particulateFilter = ""
+        adBlue = false
+        facelift = false
+        faceliftName = ""
     }
 
     val applyGenerationMeta: (GenerationMeta?) -> Unit = { meta ->
@@ -512,6 +527,14 @@ fun AddCarScreen(
             if (meta.tireWidth.isNotBlank()) tireWidth = meta.tireWidth
             if (meta.tireAspectRatio.isNotBlank()) tireAspectRatio = meta.tireAspectRatio
             if (meta.tireDiameter.isNotBlank()) tireDiameter = meta.tireDiameter
+
+            if (meta.safety.airbags.isNotEmpty() && airbags.isBlank()) {
+                airbags = meta.safety.airbags.first().toString()
+            }
+            meta.safety.euroNcapStars?.let { euroNcapStars = it.toString() }
+            if (meta.safety.equipmentIds.isNotEmpty()) {
+                selectedSafetySystems = selectedSafetySystems + meta.safety.equipmentIds
+            }
         }
     }
 
@@ -576,6 +599,22 @@ fun AddCarScreen(
 
             CarEngines.uniqueValue(specs) { it.mappedGears }?.let { gears = it }
                 ?: if (resetAmbiguous) gears = "" else Unit
+
+            CarEngines.uniqueValue(specs) { it.weight }?.let { weight = it }
+
+            CarEngines.uniqueValue(specs) { it.particulateFilter }?.let { particulateFilter = it }
+                ?: if (resetAmbiguous) particulateFilter = "" else Unit
+
+            val distinctAdBlue = specs.map { it.adBlue }.distinct()
+            if (distinctAdBlue.size == 1) adBlue = distinctAdBlue.first()
+            else if (resetAmbiguous) adBlue = false
+
+            val distinctFacelift = specs.map { it.facelift }.distinct()
+            if (distinctFacelift.size == 1) facelift = distinctFacelift.first()
+            else if (resetAmbiguous) facelift = false
+
+            CarEngines.uniqueValue(specs) { it.faceliftName }?.let { faceliftName = it }
+                ?: if (resetAmbiguous) faceliftName = "" else Unit
         }
     }
 
@@ -686,7 +725,13 @@ fun AddCarScreen(
                 fuelConsumptionExtraUrban = fuelConsumptionExtraUrban,
                 co2Emissions = co2Emissions,
                 airbags = airbags,
-                equipments = selectedSafetySystems.toList()
+                euroNcapStars = euroNcapStars,
+                equipments = selectedSafetySystems.toList(),
+                bodyStyleName = bodyStyleName,
+                particulateFilter = particulateFilter,
+                adBlue = adBlue,
+                facelift = facelift,
+                faceliftName = faceliftName
             )
         } else {
             onBack()
@@ -761,7 +806,13 @@ fun AddCarScreen(
                 manufacturingCountry = car.manufacturingCountry
 
                 airbags = car.airbags.takeIf { it != 0 }?.toString() ?: ""
+                euroNcapStars = car.euroNcapStars.takeIf { it in 1..5 }?.toString() ?: ""
                 selectedSafetySystems = car.equipments.toSet()
+                bodyStyleName = car.bodyStyleName
+                particulateFilter = car.particulateFilter
+                adBlue = car.adBlue
+                facelift = car.facelift
+                faceliftName = car.faceliftName
             }
         }
     }
@@ -849,7 +900,13 @@ fun AddCarScreen(
                                     fuelConsumptionExtraUrban = fuelConsumptionExtraUrban,
                                     co2Emissions = co2Emissions,
                                     airbags = airbags,
-                                    equipments = selectedSafetySystems.toList()
+                                    euroNcapStars = euroNcapStars,
+                                    equipments = selectedSafetySystems.toList(),
+                                    bodyStyleName = bodyStyleName,
+                                    particulateFilter = particulateFilter,
+                                    adBlue = adBlue,
+                                    facelift = facelift,
+                                    faceliftName = faceliftName
                                 )
                             },
                             enabled = canSave
@@ -2343,6 +2400,77 @@ fun AddCarScreen(
                     } else null
                 )
 
+                if (fuelType == "Petrol" || fuelType == "LPG") {
+                    val isGpf = particulateFilter.equals("GPF", ignoreCase = true)
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .clickable { particulateFilter = if (isGpf) "None" else "GPF" }
+                                .padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Checkbox(
+                                checked = isGpf,
+                                onCheckedChange = { checked ->
+                                    particulateFilter = if (checked) "GPF" else "None"
+                                }
+                            )
+                            Text(
+                                text = "GPF",
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                        }
+                        Spacer(Modifier.weight(1f))
+                    }
+                }
+
+                if (fuelType == "Diesel") {
+                    val isDpf = particulateFilter.equals("DPF", ignoreCase = true)
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .clickable { particulateFilter = if (isDpf) "None" else "DPF" }
+                                .padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Checkbox(
+                                checked = isDpf,
+                                onCheckedChange = { checked ->
+                                    particulateFilter = if (checked) "DPF" else "None"
+                                }
+                            )
+                            Text(
+                                text = "DPF",
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                        }
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .clickable { adBlue = !adBlue }
+                                .padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Checkbox(
+                                checked = adBlue,
+                                onCheckedChange = { adBlue = it }
+                            )
+                            Text(
+                                text = stringResource(R.string.car_adblue_label),
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                        }
+                    }
+                }
+
 
                 // Consumption Section
                 OutlinedTextField(
@@ -3021,6 +3149,23 @@ fun AddCarScreen(
                     trailingIcon = if (airbags.isNotEmpty()) {
                         {
                             IconButton(onClick = { airbags = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            }
+                        }
+                    } else null
+                )
+
+                OutlinedTextField(
+                    value = euroNcapStars,
+                    onValueChange = { if (it.isEmpty() || (it.length == 1 && it in "1".."5")) euroNcapStars = it },
+                    label = { Text(stringResource(R.string.car_euroncap_label)) },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    suffix = { Text("/ 5 ★") },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                    trailingIcon = if (euroNcapStars.isNotEmpty()) {
+                        {
+                            IconButton(onClick = { euroNcapStars = "" }) {
                                 Icon(Icons.Default.Clear, contentDescription = "Clear")
                             }
                         }

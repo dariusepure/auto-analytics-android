@@ -9,65 +9,87 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4382",
-        "width": "1852",
-        "height": "1430",
-        "wheelbase": "2631",
-        "weight": "1565",
-        "bootSpace": "283",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Saloon"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "245/35 R19"
+      "bodyStyles": [
+        {
+          "type": "Saloon",
+          "name": "",
+          "numberOfDoors": "4",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4382",
+            "width": "1852",
+            "height": "1430",
+            "wheelbase": "2631",
+            "bootSpace": "283"
           },
-          {
-            "width": "265",
-            "aspectRatio": "30",
-            "diameter": "19",
-            "raw": "265/30 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "30",
+                "diameter": "19",
+                "raw": "265/30 R19"
+              }
+            ]
+          },
+          "engines": {
+            "2.5 TFSI": [
+              {
+                "engineCode": [],
+                "hp": "400",
+                "kw": "294",
+                "cc": "2480",
+                "tq": "500",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "5",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2025",
+                "y1": "",
+                "comb": "9.3",
+                "city": "",
+                "hwy": "",
+                "co2": "211",
+                "top": "249",
+                "acc": "3.8",
+                "tank": "54.9",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1565"
+              }
+            ]
           }
-        ]
-      },
-      "engines": {
-        "2.5 TFSI": [
-          {
-            "engineCode": "",
-            "hp": "400",
-            "kw": "294",
-            "cc": "2480",
-            "tq": "500",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "5",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2025",
-            "y1": "",
-            "comb": "9.3",
-            "city": "",
-            "hwy": "",
-            "co2": "211",
-            "top": "249",
-            "acc": "3.8",
-            "tank": "54.9"
-          }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }

@@ -8,90 +8,117 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4463",
-        "width": "1999",
-        "height": "1158",
-        "wheelbase": "2710",
-        "weight": "1990",
-        "bootSpace": "37",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "265/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4463",
+            "width": "1999",
+            "height": "1158",
+            "wheelbase": "2710",
+            "bootSpace": "37"
           },
-          {
-            "width": "365",
-            "aspectRatio": "25",
-            "diameter": "21",
-            "raw": "365/25 R21"
-          }
-        ]
-      },
-      "engines": {
-        "8.0 W16": [
-          {
-            "engineCode": "",
-            "hp": "1001",
-            "kw": "736",
-            "cc": "7993",
-            "tq": "1250",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "16",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2015",
-            "comb": "26.1",
-            "city": "39.2",
-            "hwy": "15.7",
-            "co2": "574",
-            "top": "407",
-            "acc": "2.7",
-            "tank": ""
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "265/35 R20"
+              },
+              {
+                "width": "365",
+                "aspectRatio": "25",
+                "diameter": "21",
+                "raw": "365/25 R21"
+              }
+            ]
           },
-          {
-            "engineCode": "",
-            "hp": "1200",
-            "kw": "883",
-            "cc": "7993",
-            "tq": "1500",
-            "fuel": "Petrol",
-            "cylinderLayout": "",
-            "numberOfCylinders": "16",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2015",
-            "comb": "23.1",
-            "city": "37.3",
-            "hwy": "14.9",
-            "co2": "535",
-            "top": "410",
-            "acc": "2.6",
-            "tank": ""
+          "engines": {
+            "8.0 W16": [
+              {
+                "engineCode": [],
+                "hp": "1001",
+                "kw": "736",
+                "cc": "7993",
+                "tq": "1250",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "16",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2015",
+                "comb": "26.1",
+                "city": "39.2",
+                "hwy": "15.7",
+                "co2": "574",
+                "top": "407",
+                "acc": "2.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1990"
+              },
+              {
+                "engineCode": [],
+                "hp": "1200",
+                "kw": "883",
+                "cc": "7993",
+                "tq": "1500",
+                "fuel": "Petrol",
+                "cylinderLayout": "",
+                "numberOfCylinders": "16",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2015",
+                "comb": "23.1",
+                "city": "37.3",
+                "hwy": "14.9",
+                "co2": "535",
+                "top": "410",
+                "acc": "2.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1990"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     },
     "Mk1 (2005-2010)": {
@@ -100,52 +127,74 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4463",
-        "width": "1999",
-        "height": "1204",
-        "wheelbase": "2710",
-        "weight": "1888",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
-      "engines": {
-        "8.0 W16": [
-          {
-            "engineCode": "",
-            "hp": "1001",
-            "kw": "736",
-            "cc": "7993",
-            "tq": "1250",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "16",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2011",
-            "comb": "24.2",
-            "city": "40.6",
-            "hwy": "14.7",
-            "co2": "574",
-            "top": "407",
-            "acc": "3.2",
-            "tank": ""
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4463",
+            "width": "1999",
+            "height": "1204",
+            "wheelbase": "2710",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "8.0 W16": [
+              {
+                "engineCode": [],
+                "hp": "1001",
+                "kw": "736",
+                "cc": "7993",
+                "tq": "1250",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "16",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2011",
+                "comb": "24.2",
+                "city": "40.6",
+                "hwy": "14.7",
+                "co2": "574",
+                "top": "407",
+                "acc": "3.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1888"
+              }
+            ]
           }
-        ]
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       }
     }
   }
