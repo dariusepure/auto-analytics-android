@@ -1,0 +1,118 @@
+{
+  "brand": "mitsubishi",
+  "model": "Grandis",
+  "generations": {
+    "Mk1 (2005+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4760",
+            "width": "1801",
+            "height": "1659",
+            "wheelbase": "2830",
+            "bootSpace": "320"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.0 DI-D": [
+              {
+                "engineCode": [],
+                "hp": "136",
+                "kw": "100",
+                "cc": "1968",
+                "tq": "310",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "6.6",
+                "city": "8.4",
+                "hwy": "5.5",
+                "co2": "176",
+                "top": "195",
+                "acc": "10.8",
+                "tank": "65.1",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1620"
+              }
+            ],
+            "2.4L": [
+              {
+                "engineCode": [],
+                "hp": "165",
+                "kw": "121",
+                "cc": "2378",
+                "tq": "217",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "",
+                "comb": "9.4",
+                "city": "12.8",
+                "hwy": "7.4",
+                "co2": "223",
+                "top": "200",
+                "acc": "10",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1620"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

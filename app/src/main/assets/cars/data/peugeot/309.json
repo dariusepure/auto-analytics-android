@@ -1,0 +1,86 @@
+{
+  "brand": "peugeot",
+  "model": "309",
+  "generations": {
+    "Mk1 (1985-1993)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": "",
+            "wheelbase": "",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          },
+          "engines": {
+            "1.4L": [
+              {
+                "engineCode": [
+                  "TU3JP"
+                ],
+                "hp": "75",
+                "kw": "55",
+                "cc": "1360",
+                "tq": "111",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 2,
+                "valvetrain": "SOHC",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1985",
+                "y1": "1993",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

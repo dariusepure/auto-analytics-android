@@ -1,0 +1,186 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQE",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4864",
+            "width": "1941",
+            "height": "1687",
+            "wheelbase": "3030",
+            "bootSpace": "521"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "350": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "350 215": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "350+": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "500": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

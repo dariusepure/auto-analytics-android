@@ -1,0 +1,91 @@
+{
+  "brand": "bmw",
+  "model": "iX3",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4735",
+            "width": "1890",
+            "height": "1669",
+            "wheelbase": "2865",
+            "bootSpace": "510"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "50",
+                "diameter": "19",
+                "raw": "245/50 R19"
+              }
+            ]
+          },
+          "engines": {
+            "80 KWh": [
+              {
+                "engineCode": [],
+                "hp": "286",
+                "kw": "210",
+                "cc": "",
+                "tq": "400",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "180",
+                "acc": "6.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2260"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

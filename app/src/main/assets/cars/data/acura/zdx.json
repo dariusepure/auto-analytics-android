@@ -1,0 +1,218 @@
+{
+  "brand": "acura",
+  "model": "ZDX",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5022",
+            "width": "1956",
+            "height": "1636",
+            "wheelbase": "3094",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "50",
+                "diameter": "20",
+                "raw": "265/50 R20"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "40",
+                "diameter": "22",
+                "raw": "275/40 R22"
+              }
+            ]
+          },
+          "engines": {
+            "A-Spec 102": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "Type S": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": true,
+        "aeb": true,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2009-2013)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4887",
+            "width": "2174",
+            "height": "1595",
+            "wheelbase": "2751",
+            "bootSpace": "779"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "50",
+                "diameter": "19",
+                "raw": "255/50 R19"
+              }
+            ]
+          },
+          "engines": {
+            "3.7 V6 VTEC": [
+              {
+                "engineCode": [],
+                "hp": "300",
+                "kw": "221",
+                "cc": "3664",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2013",
+                "comb": "12.4",
+                "city": "14.7",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "209",
+                "acc": "6.7",
+                "tank": "79.5",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2019"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

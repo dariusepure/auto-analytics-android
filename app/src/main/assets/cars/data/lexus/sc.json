@@ -1,0 +1,320 @@
+{
+  "brand": "lexus",
+  "model": "SC",
+  "generations": {
+    "Mk3 (2005-2010)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4534",
+            "width": "1829",
+            "height": "1349",
+            "wheelbase": "2619",
+            "bootSpace": "365"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "245/40 R18"
+              }
+            ]
+          },
+          "engines": {
+            "4.3 V8": [
+              {
+                "engineCode": [],
+                "hp": "286",
+                "kw": "210",
+                "cc": "4293",
+                "tq": "419",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2010",
+                "comb": "12.1",
+                "city": "14.7",
+                "hwy": "10.2",
+                "co2": "269",
+                "top": "249",
+                "acc": "6.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1740"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk2 (2001-2005)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4520",
+            "width": "1820",
+            "height": "1370",
+            "wheelbase": "2620",
+            "bootSpace": "133"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "245/40 R18"
+              }
+            ]
+          },
+          "engines": {
+            "430 V8": [
+              {
+                "engineCode": [],
+                "hp": "286",
+                "kw": "210",
+                "cc": "4293",
+                "tq": "419",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2005",
+                "comb": "12",
+                "city": "17.2",
+                "hwy": "9",
+                "co2": "287",
+                "top": "249",
+                "acc": "6.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1740"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (1991-2000)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4854",
+            "width": "1791",
+            "height": "1336",
+            "wheelbase": "2690",
+            "bootSpace": "263"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "300": [
+              {
+                "engineCode": [],
+                "hp": "228",
+                "kw": "168",
+                "cc": "2997",
+                "tq": "285",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "2000",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "235",
+                "acc": "7.4",
+                "tank": "45.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1622"
+              }
+            ],
+            "400 V8": [
+              {
+                "engineCode": [],
+                "hp": "254",
+                "kw": "187",
+                "cc": "3969",
+                "tq": "353",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "2000",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "241",
+                "acc": "6.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1622"
+              },
+              {
+                "engineCode": [],
+                "hp": "264",
+                "kw": "194",
+                "cc": "3969",
+                "tq": "370",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1991",
+                "y1": "2000",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1622"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

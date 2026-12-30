@@ -1,0 +1,370 @@
+{
+  "brand": "peugeot",
+  "model": "408",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "France",
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4686",
+            "width": "1849",
+            "height": "1478",
+            "wheelbase": "2786",
+            "bootSpace": "470"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "65",
+                "diameter": "17",
+                "raw": "215/65 R17"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "19",
+                "raw": "205/55 R19"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "20",
+                "raw": "245/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "180 e-EAT8": [
+              {
+                "engineCode": [
+                  "EP6FDT"
+                ],
+                "hp": "177",
+                "kw": "130",
+                "cc": "1598",
+                "tq": "250",
+                "fuel": "Hybrid",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "40.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "225 e-EAT8": [
+              {
+                "engineCode": [
+                  "EP6FDT"
+                ],
+                "hp": "179",
+                "kw": "132",
+                "cc": "1598",
+                "tq": "250",
+                "fuel": "Hybrid",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "40.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ],
+            "PureTech 130": [
+              {
+                "engineCode": [
+                  "EB2DTS"
+                ],
+                "hp": "131",
+                "kw": "96",
+                "cc": "1199",
+                "tq": "250",
+                "fuel": "Petrol",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "51.9",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2010-2014)": {
+      "manufacturingCountries": [
+        "France",
+        "China"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4679",
+            "width": "1814",
+            "height": "1524",
+            "wheelbase": "2710",
+            "bootSpace": "481"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "215/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "1.6 HDi": [
+              {
+                "engineCode": [],
+                "hp": "145",
+                "kw": "107",
+                "cc": "1560",
+                "tq": "240",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "12",
+                "city": "6.3",
+                "hwy": "11.3",
+                "co2": "190",
+                "top": "188",
+                "acc": "12.4",
+                "tank": "60.2",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1420"
+              }
+            ],
+            "1.6 THP": [
+              {
+                "engineCode": [
+                  "EP6DT"
+                ],
+                "hp": "167",
+                "kw": "123",
+                "cc": "1598",
+                "tq": "240",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "12.5",
+                "city": "6.6",
+                "hwy": "11.7",
+                "co2": "190",
+                "top": "212",
+                "acc": "8.3",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1420"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [
+                  "TU5JP4"
+                ],
+                "hp": "109",
+                "kw": "80",
+                "cc": "1587",
+                "tq": "146",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "12",
+                "city": "6.3",
+                "hwy": "11.3",
+                "co2": "190",
+                "top": "188",
+                "acc": "12",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1420"
+              }
+            ],
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "147",
+                "kw": "108",
+                "cc": "1997",
+                "tq": "199",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "12",
+                "city": "6.3",
+                "hwy": "11.3",
+                "co2": "190",
+                "top": "212",
+                "acc": "12.5",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1420"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

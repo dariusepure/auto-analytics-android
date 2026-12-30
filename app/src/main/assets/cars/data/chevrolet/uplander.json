@@ -1,0 +1,159 @@
+{
+  "brand": "chevrolet",
+  "model": "Uplander",
+  "generations": {
+    "Mk1 (2004-2009)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5192",
+            "width": "1829",
+            "height": "1829",
+            "wheelbase": "3076",
+            "bootSpace": "3831"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "60",
+                "diameter": "17",
+                "raw": "225/60 R17"
+              }
+            ]
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "203",
+                "kw": "149",
+                "cc": "3498",
+                "tq": "298",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2009",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1853"
+              }
+            ],
+            "3.9 FlexFuel V6": [
+              {
+                "engineCode": [],
+                "hp": "243",
+                "kw": "179",
+                "cc": "3880",
+                "tq": "325",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2009",
+                "comb": "11.2",
+                "city": "13.8",
+                "hwy": "9.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1853"
+              }
+            ],
+            "3.9 V6": [
+              {
+                "engineCode": [],
+                "hp": "243",
+                "kw": "179",
+                "cc": "3880",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2009",
+                "comb": "11.2",
+                "city": "13.8",
+                "hwy": "9.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "95.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1853"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

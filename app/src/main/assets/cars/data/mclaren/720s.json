@@ -1,0 +1,116 @@
+{
+  "brand": "mclaren",
+  "model": "720S",
+  "generations": {
+    "Mk1 (2017+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4544",
+            "width": "2162",
+            "height": "1196",
+            "wheelbase": "2670",
+            "bootSpace": "150"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "720",
+                "kw": "530",
+                "cc": "3994",
+                "tq": "770",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "11.6",
+                "city": "16.8",
+                "hwy": "8.6",
+                "co2": "276",
+                "top": "341",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1332"
+              },
+              {
+                "engineCode": [],
+                "hp": "720",
+                "kw": "530",
+                "cc": "3994",
+                "tq": "770",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "10.7",
+                "city": "16.4",
+                "hwy": "7.4",
+                "co2": "249",
+                "top": "341",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1332"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -319,9 +319,11 @@ fun AddInspectionDialog(
             }
         },
         confirmButton = {
+            val parsedKm = km.trim().replace(",", ".").replace(" ", "").toDoubleOrNull()
             Button(
                 onClick = {
-                    val inputVal = km.toDoubleOrNull() ?: 0.0
+                    val inputVal = parsedKm ?: return@Button
+                    if (inputVal <= 0.0) return@Button
                     val canonicalInput = CarFormatters.toCanonicalDistance(inputVal, unit == "mi")
                     
                     val logConflict = existingLogs.find { log ->
@@ -364,7 +366,7 @@ fun AddInspectionDialog(
                         )
                     }
                 },
-                enabled = km.isNotBlank() && durationValue.isNotBlank(),
+                enabled = parsedKm != null && parsedKm > 0.0 && durationValue.isNotBlank(),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = accentColor,
                     contentColor = onAccentColor

@@ -1,0 +1,231 @@
+{
+  "brand": "ford",
+  "model": "Excursion",
+  "generations": {
+    "Mk1 (2000-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5751",
+            "width": "2029",
+            "height": "1966",
+            "wheelbase": "3482",
+            "bootSpace": "4109"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "75",
+                "diameter": "16",
+                "raw": "265/75 R16"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "75",
+                "diameter": "17",
+                "raw": "265/75 R17"
+              }
+            ]
+          },
+          "engines": {
+            "5.4 V8": [
+              {
+                "engineCode": [],
+                "hp": "256",
+                "kw": "188",
+                "cc": "5408",
+                "tq": "475",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2005",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "166.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "3031"
+              }
+            ],
+            "6.0 TD": [
+              {
+                "engineCode": [],
+                "hp": "325",
+                "kw": "239",
+                "cc": "5954",
+                "tq": "759",
+                "fuel": "Diesel",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2005",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "166.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "3031"
+              }
+            ],
+            "6.8L": [
+              {
+                "engineCode": [],
+                "hp": "314",
+                "kw": "231",
+                "cc": "6751",
+                "tq": "576",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "10",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2005",
+                "comb": "",
+                "city": "21.4",
+                "hwy": "18.1",
+                "co2": "",
+                "top": "153",
+                "acc": "11",
+                "tank": "166.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "3031"
+              },
+              {
+                "engineCode": [],
+                "hp": "314",
+                "kw": "231",
+                "cc": "6751",
+                "tq": "576",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "10",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2005",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "153",
+                "acc": "11",
+                "tank": "166.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "3031"
+              }
+            ],
+            "7.3 V8": [
+              {
+                "engineCode": [],
+                "hp": "238",
+                "kw": "175",
+                "cc": "7270",
+                "tq": "712",
+                "fuel": "Diesel",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2005",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "166.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "3031"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

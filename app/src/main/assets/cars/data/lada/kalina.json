@@ -1,0 +1,165 @@
+{
+  "brand": "lada",
+  "model": "Kalina",
+  "generations": {
+    "Mk1 (2006+)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "name": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3851",
+            "width": "1699",
+            "height": "1499",
+            "wheelbase": "2469",
+            "bootSpace": "261"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "175/70 R13"
+              },
+              {
+                "width": "185",
+                "aspectRatio": "60",
+                "diameter": "14",
+                "raw": "185/60 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.4 TDI": [
+              {
+                "engineCode": [],
+                "hp": "70",
+                "kw": "52",
+                "cc": "1596",
+                "tq": "122",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2013",
+                "comb": "7.1",
+                "city": "9.6",
+                "hwy": "5.7",
+                "co2": "177",
+                "top": "165",
+                "acc": "13",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ],
+            "1.6 TDCi": [
+              {
+                "engineCode": [],
+                "hp": "90",
+                "kw": "66",
+                "cc": "1596",
+                "tq": "122",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2013",
+                "comb": "7.1",
+                "city": "9.6",
+                "hwy": "5.7",
+                "co2": "177",
+                "top": "165",
+                "acc": "13",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ],
+            "1.6i": [
+              {
+                "engineCode": [],
+                "hp": "81",
+                "kw": "60",
+                "cc": "1596",
+                "tq": "122",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2013",
+                "comb": "7.1",
+                "city": "9.6",
+                "hwy": "5.7",
+                "co2": "177",
+                "top": "165",
+                "acc": "13",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1050"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

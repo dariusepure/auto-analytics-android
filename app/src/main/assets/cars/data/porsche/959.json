@@ -1,0 +1,84 @@
+{
+  "brand": "porsche",
+  "model": "959",
+  "generations": {
+    "Mk1 (1987-1988)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4260",
+            "width": "1839",
+            "height": "1199",
+            "wheelbase": "2268",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.9L": [
+              {
+                "engineCode": [],
+                "hp": "450",
+                "kw": "331",
+                "cc": "2851",
+                "tq": "500",
+                "fuel": "Petrol",
+                "cylinderLayout": "Boxer",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1987",
+                "y1": "1988",
+                "comb": "12.5",
+                "city": "17.6",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "317",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1450"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -251,19 +251,22 @@ fun LogImportDialog(
         val existingKms = existingMileageLogs.map { it.km.roundToInt() }.toSet()
         
         fuelLogs.forEach { fuel ->
-            if (fuel.km.roundToInt() !in existingKms) {
+            val kmVal = fuel.km.roundToInt()
+            if (kmVal > 0 && kmVal !in existingKms) {
                 list.add(MileageLog(km = fuel.km, date = fuel.date) to "FUEL")
             }
         }
         
         maintenanceLogs.forEach { service ->
-            if (service.km.roundToInt() !in existingKms) {
+            val kmVal = service.km.roundToInt()
+            if (kmVal > 0 && kmVal !in existingKms) {
                 list.add(MileageLog(km = service.km, date = service.date) to "SERVICE")
             }
         }
 
         inspections.forEach { inspection ->
-            if (inspection.mileage.roundToInt() !in existingKms) {
+            val kmVal = inspection.mileage.roundToInt()
+            if (kmVal > 0 && kmVal !in existingKms) {
                 list.add(MileageLog(km = inspection.mileage, date = inspection.date) to "INSPECTION")
             }
         }

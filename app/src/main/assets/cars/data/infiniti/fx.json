@@ -1,0 +1,394 @@
+{
+  "brand": "infiniti",
+  "model": "FX",
+  "generations": {
+    "Mk2 (2008-2013)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4859",
+            "width": "1928",
+            "height": "1679",
+            "wheelbase": "2885",
+            "bootSpace": "702"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "265/60 R18"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "50",
+                "diameter": "20",
+                "raw": "265/50 R20"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "45",
+                "diameter": "21",
+                "raw": "265/45 R21"
+              }
+            ]
+          },
+          "engines": {
+            "30d": [
+              {
+                "engineCode": [],
+                "hp": "238",
+                "kw": "175",
+                "cc": "2993",
+                "tq": "549",
+                "fuel": "Diesel",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "9",
+                "city": "11.2",
+                "hwy": "7.8",
+                "co2": "238",
+                "top": "212",
+                "acc": "8.3",
+                "tank": "90.1",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              }
+            ],
+            "35": [
+              {
+                "engineCode": [],
+                "hp": "303",
+                "kw": "223",
+                "cc": "3498",
+                "tq": "355",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "11.2",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              },
+              {
+                "engineCode": [],
+                "hp": "303",
+                "kw": "223",
+                "cc": "3498",
+                "tq": "355",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              }
+            ],
+            "37": [
+              {
+                "engineCode": [],
+                "hp": "320",
+                "kw": "235",
+                "cc": "3696",
+                "tq": "361",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "12.1",
+                "city": "16.8",
+                "hwy": "9.4",
+                "co2": "282",
+                "top": "233",
+                "acc": "6.8",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              },
+              {
+                "engineCode": [],
+                "hp": "325",
+                "kw": "239",
+                "cc": "3696",
+                "tq": "362",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "",
+                "city": "13.8",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "233",
+                "acc": "6.8",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              }
+            ],
+            "50": [
+              {
+                "engineCode": [],
+                "hp": "390",
+                "kw": "287",
+                "cc": "5026",
+                "tq": "500",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2013",
+                "comb": "",
+                "city": "16.8",
+                "hwy": "11.8",
+                "co2": "307",
+                "top": "249",
+                "acc": "5.8",
+                "tank": "90.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2398"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2002-2008)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4788",
+            "width": "1948",
+            "height": "1651",
+            "wheelbase": "2850",
+            "bootSpace": "767"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "265/60 R18"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "50",
+                "diameter": "20",
+                "raw": "265/50 R20"
+              }
+            ]
+          },
+          "engines": {
+            "FX35 3.5L": [
+              {
+                "engineCode": [],
+                "hp": "281",
+                "kw": "206",
+                "cc": "3498",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2008",
+                "comb": "",
+                "city": "13.8",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "220",
+                "acc": "7.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1840"
+              }
+            ],
+            "FX45 4.5L": [
+              {
+                "engineCode": [],
+                "hp": "315",
+                "kw": "232",
+                "cc": "4494",
+                "tq": "446",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2008",
+                "comb": "",
+                "city": "15.7",
+                "hwy": "12.4",
+                "co2": "",
+                "top": "317",
+                "acc": "6.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1840"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

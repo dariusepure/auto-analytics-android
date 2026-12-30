@@ -1,0 +1,20 @@
+{
+  "brand": "bfgoodrich",
+  "brandName": "BFGoodrich",
+  "country": "United States",
+  "tier": "Mid-Range",
+  "model": "All-Terrain",
+  "season": "All-Season",
+  "categories": [
+    "SUV",
+    "Off-Road"
+  ],
+  "sizes": [
+    "215/65 R16",
+    "225/70 R16",
+    "245/70 R16",
+    "265/65 R17",
+    "265/60 R18",
+    "275/55 R20"
+  ]
+}

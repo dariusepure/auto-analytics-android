@@ -1,0 +1,195 @@
+{
+  "brand": "isuzu",
+  "model": "D-Max",
+  "generations": {
+    "Mk1 (2012+)": {
+      "manufacturingCountries": [
+        "Thailand"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5296",
+            "width": "1880",
+            "height": "1786",
+            "wheelbase": "3096",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "245/70 R16"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "315/70 R17"
+              }
+            ]
+          },
+          "engines": {
+            "2.5L": [
+              {
+                "engineCode": [],
+                "hp": "136",
+                "kw": "100",
+                "cc": "2499",
+                "tq": "",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "8.1",
+                "city": "9.8",
+                "hwy": "7.1",
+                "co2": "213",
+                "top": "171",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2110"
+              },
+              {
+                "engineCode": [],
+                "hp": "163",
+                "kw": "120",
+                "cc": "2499",
+                "tq": "400",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": null,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2110"
+              },
+              {
+                "engineCode": [],
+                "hp": "163",
+                "kw": "120",
+                "cc": "2499",
+                "tq": "400",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2016",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": null,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2110"
+              }
+            ],
+            "3.0L": [
+              {
+                "engineCode": [],
+                "hp": "177",
+                "kw": "130",
+                "cc": "2999",
+                "tq": "380",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "8.1",
+                "city": "9.9",
+                "hwy": "7",
+                "co2": "213",
+                "top": "175",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2110"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

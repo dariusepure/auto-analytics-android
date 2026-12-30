@@ -44,6 +44,13 @@ object CarTranslations {
         else -> layout
     }
 
+    fun getEnginePositionLabel(context: Context, position: String): String = when (position) {
+        "Front" -> context.getString(R.string.engine_position_front)
+        "Middle" -> context.getString(R.string.engine_position_middle)
+        "Rear" -> context.getString(R.string.engine_position_rear)
+        else -> position
+    }
+
     fun getCylinderLayoutLabel(context: Context, layout: String): String = when (layout) {
         "Inline" -> context.getString(R.string.cylinder_layout_inline)
         "V" -> context.getString(R.string.cylinder_layout_v)
@@ -102,6 +109,7 @@ object CarTranslations {
         "Euro 4" -> context.getString(R.string.emission_euro4)
         "Euro 5" -> context.getString(R.string.emission_euro5)
         "Euro 6" -> context.getString(R.string.emission_euro6)
+        "Euro 6d" -> context.getString(R.string.emission_euro6d)
         else -> standard
     }
 
@@ -180,6 +188,11 @@ object CarTranslations {
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ESP -> R.string.equip_esp
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ASR -> R.string.equip_asr
             com.dariusepure.caractivitylog.core.domain.CarEquipment.ISOFIX -> R.string.equip_isofix
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.TPMS -> R.string.equip_tpms
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.LANE_ASSIST -> R.string.equip_lane_assist
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.AEB -> R.string.equip_aeb
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.BLIND_SPOT -> R.string.equip_blind_spot
+            com.dariusepure.caractivitylog.core.domain.CarEquipment.ADAPTIVE_CRUISE -> R.string.equip_adaptive_cruise
             else -> null
         }
         return resId?.let { context.getString(it) } ?: id

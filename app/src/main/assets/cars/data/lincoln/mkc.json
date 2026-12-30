@@ -1,0 +1,314 @@
+{
+  "brand": "lincoln",
+  "model": "MKC",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4552",
+            "width": "1938",
+            "height": "1656",
+            "wheelbase": "2690",
+            "bootSpace": "714"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "18",
+                "raw": "235/50 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "19",
+                "raw": "245/45 R19"
+              }
+            ]
+          },
+          "engines": {
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "245",
+                "kw": "180",
+                "cc": "1999",
+                "tq": "373",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "13.5",
+                "city": "14.9",
+                "hwy": "11.3",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "59.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1800"
+              },
+              {
+                "engineCode": [],
+                "hp": "245",
+                "kw": "180",
+                "cc": "1999",
+                "tq": "373",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "12.3",
+                "city": "14.1",
+                "hwy": "10.5",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "59.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1800"
+              }
+            ],
+            "2.3L": [
+              {
+                "engineCode": [],
+                "hp": "285",
+                "kw": "210",
+                "cc": "2261",
+                "tq": "414",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "14.1",
+                "city": "15.7",
+                "hwy": "11.3",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "59.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1800"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2015-2019)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4552",
+            "width": "1864",
+            "height": "1656",
+            "wheelbase": "2690",
+            "bootSpace": "714"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "18",
+                "raw": "235/50 R18"
+              }
+            ]
+          },
+          "engines": {
+            "2.0 EcoBoost": [
+              {
+                "engineCode": [],
+                "hp": "243",
+                "kw": "179",
+                "cc": "1999",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "10.2",
+                "city": "11.8",
+                "hwy": "8.1",
+                "co2": "",
+                "top": "225",
+                "acc": "7.4",
+                "tank": "57.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1798"
+              },
+              {
+                "engineCode": [],
+                "hp": "243",
+                "kw": "179",
+                "cc": "1999",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "10.7",
+                "city": "12.4",
+                "hwy": "9",
+                "co2": "",
+                "top": "224",
+                "acc": "7.2",
+                "tank": "57.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1798"
+              }
+            ],
+            "2.3 EcoBoost": [
+              {
+                "engineCode": [],
+                "hp": "290",
+                "kw": "213",
+                "cc": "2254",
+                "tq": "414",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "11.2",
+                "city": "13.1",
+                "hwy": "9",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "57.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1798"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

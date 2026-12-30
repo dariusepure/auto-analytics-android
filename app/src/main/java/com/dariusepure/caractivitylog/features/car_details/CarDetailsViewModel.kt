@@ -233,10 +233,13 @@ class CarDetailsViewModel @Inject constructor(
     fun addBatchMileageLogs(carId: String, logs: List<MileageLog>) {
         viewModelScope.launch {
             try {
-                logs.forEach { log ->
+                val validLogs = logs.filter { it.km > 0.0 }
+                validLogs.forEach { log ->
                     carRepository.addMileageLog(carId, log)
                 }
-                _uiEvent.trySend(CarDetailsUiEvent.ShowToast(getLocalizedString(R.string.toast_import_success, logs.size)))
+                if (validLogs.isNotEmpty()) {
+                    _uiEvent.trySend(CarDetailsUiEvent.ShowToast(getLocalizedString(R.string.toast_import_success, validLogs.size)))
+                }
             } catch (e: Exception) {
                 showErrorToast(e)
             }

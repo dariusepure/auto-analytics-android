@@ -1,0 +1,160 @@
+{
+  "brand": "daewoo",
+  "model": "Lanos",
+  "generations": {
+    "T100 (1996-2002)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Poland"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "name": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4074",
+            "width": "1679",
+            "height": "1433",
+            "wheelbase": "2520",
+            "bootSpace": "878"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "175/70 R13"
+              }
+            ]
+          },
+          "engines": {
+            "1.3L": [
+              {
+                "engineCode": [],
+                "hp": "75",
+                "kw": "55",
+                "cc": "1349",
+                "tq": "115",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2002",
+                "comb": "7.2",
+                "city": "10",
+                "hwy": "5.5",
+                "co2": "171",
+                "top": "166",
+                "acc": "15",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1080"
+              }
+            ],
+            "1.5L": [
+              {
+                "engineCode": [],
+                "hp": "86",
+                "kw": "63",
+                "cc": "1498",
+                "tq": "130",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2002",
+                "comb": "7.9",
+                "city": "10.6",
+                "hwy": "5.7",
+                "co2": "188",
+                "top": "172",
+                "acc": "12.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1080"
+              }
+            ],
+            "1.6L": [
+              {
+                "engineCode": [],
+                "hp": "106",
+                "kw": "78",
+                "cc": "1598",
+                "tq": "145",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2002",
+                "comb": "7.9",
+                "city": "11.1",
+                "hwy": "6",
+                "co2": "188",
+                "top": "180",
+                "acc": "11.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1080"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

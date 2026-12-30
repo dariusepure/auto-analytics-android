@@ -1,0 +1,151 @@
+{
+  "brand": "fiat",
+  "model": "126",
+  "generations": {
+    "Mk1 (1972-2000)": {
+      "manufacturingCountries": [
+        "Italy",
+        "Poland"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3053",
+            "width": "1377",
+            "height": "1336",
+            "wheelbase": "1839",
+            "bootSpace": "99"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Drums",
+            "rearBrakes": "Drums",
+            "tires": []
+          },
+          "engines": {
+            "0.6L": [
+              {
+                "engineCode": [],
+                "hp": "23",
+                "kw": "17",
+                "cc": "594",
+                "tq": "39",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "2",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1972",
+                "y1": "2000",
+                "comb": "5.4",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "105",
+                "acc": "41",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "580"
+              }
+            ],
+            "0.7L": [
+              {
+                "engineCode": [],
+                "hp": "24",
+                "kw": "18",
+                "cc": "652",
+                "tq": "41",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "2",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1972",
+                "y1": "2000",
+                "comb": "5.4",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "105",
+                "acc": "46",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "580"
+              },
+              {
+                "engineCode": [],
+                "hp": "26",
+                "kw": "19",
+                "cc": "704",
+                "tq": "49",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "2",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1972",
+                "y1": "2000",
+                "comb": "5.2",
+                "city": "5.8",
+                "hwy": "4.5",
+                "co2": "",
+                "top": "116",
+                "acc": "33",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "580"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "brand": "ferrari",
+  "model": "Enzo",
+  "generations": {
+    "Mk1 (2002-2004)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4699",
+            "width": "2032",
+            "height": "1143",
+            "wheelbase": "2642",
+            "bootSpace": "57"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ceramic Discs",
+            "rearBrakes": "Ceramic Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "345",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "345/35 R19"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "660",
+                "kw": "485",
+                "cc": "5998",
+                "tq": "657",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2004",
+                "comb": "23.1",
+                "city": "36.2",
+                "hwy": "15.2",
+                "co2": "",
+                "top": "349",
+                "acc": "3.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1356"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

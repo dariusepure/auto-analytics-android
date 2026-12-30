@@ -1,0 +1,434 @@
+{
+  "brand": "tvr",
+  "model": "Cerbera",
+  "generations": {
+    "Mk2 (2000-2004)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4280",
+            "width": "1864",
+            "height": "1219",
+            "wheelbase": "2565",
+            "bootSpace": "391"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "225/45 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "225/50 R16"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "245/45 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "225/35 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "255/35 R18"
+              }
+            ]
+          },
+          "engines": {
+            "4.0L": [
+              {
+                "engineCode": [],
+                "hp": "350",
+                "kw": "258",
+                "cc": "3996",
+                "tq": "448",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2004",
+                "comb": "15",
+                "city": "",
+                "hwy": "",
+                "co2": "354.6",
+                "top": "274",
+                "acc": "4.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.2L": [
+              {
+                "engineCode": [],
+                "hp": "360",
+                "kw": "265",
+                "cc": "4185",
+                "tq": "435",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2004",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "290",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.5 Red": [
+              {
+                "engineCode": [],
+                "hp": "440",
+                "kw": "324",
+                "cc": "4475",
+                "tq": "545",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2004",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "311",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.5L": [
+              {
+                "engineCode": [],
+                "hp": "420",
+                "kw": "309",
+                "cc": "4475",
+                "tq": "515",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2004",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "309",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (1996-2000)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4280",
+            "width": "1864",
+            "height": "1219",
+            "wheelbase": "2565",
+            "bootSpace": "391"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "225/45 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "225/50 R16"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "245/45 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "225/35 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "255/35 R18"
+              }
+            ]
+          },
+          "engines": {
+            "4.0L": [
+              {
+                "engineCode": [],
+                "hp": "350",
+                "kw": "258",
+                "cc": "3996",
+                "tq": "448",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2000",
+                "comb": "15",
+                "city": "",
+                "hwy": "",
+                "co2": "357",
+                "top": "274",
+                "acc": "4.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.2L": [
+              {
+                "engineCode": [],
+                "hp": "360",
+                "kw": "265",
+                "cc": "4185",
+                "tq": "435",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2000",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "290",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.5 Red": [
+              {
+                "engineCode": [],
+                "hp": "440",
+                "kw": "324",
+                "cc": "4475",
+                "tq": "545",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2000",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "311",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ],
+            "4.5L": [
+              {
+                "engineCode": [],
+                "hp": "420",
+                "kw": "309",
+                "cc": "4475",
+                "tq": "515",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2000",
+                "comb": "16",
+                "city": "19.9",
+                "hwy": "12",
+                "co2": "380.8",
+                "top": "290",
+                "acc": "4.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1100"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

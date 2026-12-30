@@ -1,0 +1,290 @@
+{
+  "brand": "tvr",
+  "model": "Griffith",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4313",
+            "width": "1849",
+            "height": "1240",
+            "wheelbase": "2601",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "235/35 R19"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "275/30 R20"
+              }
+            ]
+          },
+          "engines": {
+            "5.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "4951",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "322",
+                "acc": "4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1250"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (1992-2002)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3891",
+            "width": "1720",
+            "height": "1204",
+            "wheelbase": "2286",
+            "bootSpace": "309"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "55",
+                "diameter": "15",
+                "raw": "225/55 R15"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "245/45 R16"
+              }
+            ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "241",
+                "kw": "177",
+                "cc": "3948",
+                "tq": "366",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "2002",
+                "comb": "15.5",
+                "city": "19",
+                "hwy": "12",
+                "co2": "369",
+                "top": "254",
+                "acc": "5.2",
+                "tank": "57.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1060"
+              }
+            ],
+            "4.3 V8": [
+              {
+                "engineCode": [],
+                "hp": "280",
+                "kw": "206",
+                "cc": "4280",
+                "tq": "414",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "2002",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "256",
+                "acc": "4.7",
+                "tank": "57.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1060"
+              }
+            ],
+            "5.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "326",
+                "kw": "240",
+                "cc": "4997",
+                "tq": "434",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "2002",
+                "comb": "15.5",
+                "city": "19",
+                "hwy": "12",
+                "co2": "369",
+                "top": "259",
+                "acc": "4.2",
+                "tank": "57.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1060"
+              }
+            ],
+            "500 V8": [
+              {
+                "engineCode": [],
+                "hp": "340",
+                "kw": "250",
+                "cc": "4997",
+                "tq": "475",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "2002",
+                "comb": "15.5",
+                "city": "19",
+                "hwy": "12",
+                "co2": "369",
+                "top": "259",
+                "acc": "4.2",
+                "tank": "57.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1060"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

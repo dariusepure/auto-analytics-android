@@ -1,0 +1,129 @@
+{
+  "brand": "maserati",
+  "model": "3200 GT",
+  "generations": {
+    "Mk1 (1998+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4511",
+            "width": "1821",
+            "height": "1306",
+            "wheelbase": "2659",
+            "bootSpace": "218"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "265/35 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.2 V8": [
+              {
+                "engineCode": [],
+                "hp": "370",
+                "kw": "272",
+                "cc": "3217",
+                "tq": "491",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1998",
+                "y1": "",
+                "comb": "17.3",
+                "city": "26.1",
+                "hwy": "12.2",
+                "co2": "",
+                "top": "270",
+                "acc": "5.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1620"
+              },
+              {
+                "engineCode": [],
+                "hp": "370",
+                "kw": "272",
+                "cc": "3217",
+                "tq": "491",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1998",
+                "y1": "",
+                "comb": "16.2",
+                "city": "24.5",
+                "hwy": "11.3",
+                "co2": "396",
+                "top": "280",
+                "acc": "5.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1620"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

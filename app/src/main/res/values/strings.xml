@@ -85,6 +85,11 @@
     <string name="engine_layout_transverse">Transverse</string>
     <string name="engine_layout_longitudinal">Longitudinal</string>
 
+    <!-- Engine Positions -->
+    <string name="engine_position_front">Front</string>
+    <string name="engine_position_middle">Middle</string>
+    <string name="engine_position_rear">Rear</string>
+
     <!-- Cylinder Layouts -->
     <string name="cylinder_layout_inline">Inline</string>
     <string name="cylinder_layout_v">V</string>
@@ -137,6 +142,7 @@
     <string name="emission_euro4">Euro 4</string>
     <string name="emission_euro5">Euro 5</string>
     <string name="emission_euro6">Euro 6</string>
+    <string name="emission_euro6d">Euro 6d</string>
 
     <!-- Fuel Systems -->
     <string name="fuel_system_carburetor">Carburetor</string>
@@ -281,12 +287,14 @@
     <string name="car_torque_label">Torque</string>
     <string name="car_engine_code_label">Engine Code</string>
     <string name="car_engine_layout_label">Engine Layout</string>
+    <string name="car_engine_position_label">Engine Position</string>
     <string name="car_cylinder_layout_label">Cylinder Layout</string>
     <string name="car_emission_standard_label">Emission Standard</string>
     <string name="car_aspiration_label">Engine Aspiration</string>
     <string name="car_engine_size_label">Engine Size</string>
     <string name="car_cylinders_label">Cylinders</string>
     <string name="car_valves_per_cyl_label">Valves per Cylinder</string>
+    <string name="car_valvetrain_label">Valvetrain</string>
     <string name="car_top_speed_label">Top Speed</string>
     <string name="car_acceleration_label">0-100 km/h</string>
     <string name="car_consumption_label">Combined consumption</string>
@@ -714,4 +722,50 @@
     <string name="toast_error_prefix">Error: %s</string>
     <string name="notification_channel_name">Car Activity Alerts</string>
     <string name="notification_channel_desc">Notifications for car maintenance and events</string>
+    <string name="car_body_style_label">Body Style</string>
+    <string name="car_body_style_name_label">Body Style Name</string>
+    <string name="car_particulate_filter_label">Particulate Filter</string>
+    <string name="car_adblue_label">AdBlue</string>
+    <string name="car_facelift_label">Facelift</string>
+    <string name="car_facelift_name_label">Facelift Name</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="equip_tpms">TPMS</string>
+    <string name="equip_aeb">AEB</string>
+    <string name="car_euroncap_label">Euro NCAP</string>
+    <string name="discard_changes_title">Discard changes?</string>
+    <string name="discard_changes_message">Your changes will not be saved if you go back.</string>
+    <string name="discard_changes_confirm">Discard</string>
+    <string name="car_tab_identity">Identity</string>
+    <string name="car_tab_engine">Engine</string>
+    <string name="car_tab_emissions">Emissions</string>
+    <string name="car_tab_transmission">Transmission</string>
+    <string name="car_tab_dimensions">Dimensions</string>
+    <string name="car_tab_chassis">Chassis</string>
+    <string name="car_tab_safety">Safety</string>
+    <string name="common_previous">Previous</string>
+    <string name="common_next">Next</string>
+    <string name="car_add_tire_size">Add tire size</string>
+    <string name="car_engine_section_general">General</string>
+    <string name="car_engine_section_output">Output</string>
+    <string name="car_engine_section_layout">Layout</string>
+    <string name="car_engine_section_cylinders">Cylinders</string>
+    <string name="car_section_vehicle">Vehicle</string>
+    <string name="car_section_registration">Registration</string>
+    <string name="car_section_body">Body</string>
+    <string name="car_section_consumption">Consumption</string>
+    <string name="car_section_capacity">Capacity</string>
+    <string name="car_section_performance">Performance</string>
+    <string name="car_section_drivetrain">Drivetrain</string>
+    <string name="car_section_exterior">Exterior</string>
+    <string name="car_section_interior">Interior</string>
+    <string name="car_section_weight_space">Weight</string>
+    <string name="car_section_suspension_brakes">Running Gear</string>
+    <string name="car_section_suspensions">Suspensions</string>
+    <string name="car_section_brakes">Brakes</string>
+    <string name="car_tire_width_short">Width</string>
+    <string name="car_tire_ratio_short">Ratio</string>
+    <string name="car_tire_diameter_short">Diameter</string>
+    <string name="car_section_safety_overview">Protection</string>
+    <string name="car_section_safety_systems">Systems</string>
 </resources>

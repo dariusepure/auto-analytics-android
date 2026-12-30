@@ -1,0 +1,165 @@
+{
+  "brand": "chevrolet",
+  "model": "S-10",
+  "generations": {
+    "Mk1 (1997-2004)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5202",
+            "width": "1725",
+            "height": "1593",
+            "wheelbase": "3122",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "75",
+                "diameter": "15",
+                "raw": "205/75 R15"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "70",
+                "diameter": "15",
+                "raw": "235/70 R15"
+              }
+            ]
+          },
+          "engines": {
+            "2.2L": [
+              {
+                "engineCode": [],
+                "hp": "121",
+                "kw": "89",
+                "cc": "2189",
+                "tq": "190",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1997",
+                "y1": "2003",
+                "comb": "9.8",
+                "city": "10.7",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1457"
+              }
+            ],
+            "4.3 V6": [
+              {
+                "engineCode": [],
+                "hp": "193",
+                "kw": "142",
+                "cc": "4293",
+                "tq": "339",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2000",
+                "y1": "2004",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1457"
+              }
+            ],
+            "4.3L": [
+              {
+                "engineCode": [],
+                "hp": "182",
+                "kw": "134",
+                "cc": "4293",
+                "tq": "332",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1997",
+                "y1": "2003",
+                "comb": "12.4",
+                "city": "13.8",
+                "hwy": "10.7",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1457"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

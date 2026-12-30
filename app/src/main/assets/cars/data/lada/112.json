@@ -1,0 +1,199 @@
+{
+  "brand": "lada",
+  "model": "112",
+  "generations": {
+    "Mk1 (1999-2008)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4171",
+            "width": "1679",
+            "height": "1420",
+            "wheelbase": "2489",
+            "bootSpace": "399"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "175/70 R13"
+              },
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "175/70 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.5 16V": [
+              {
+                "engineCode": [],
+                "hp": "94",
+                "kw": "69",
+                "cc": "1499",
+                "tq": "130",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2008",
+                "comb": "7.4",
+                "city": "10",
+                "hwy": "5.7",
+                "co2": "186",
+                "top": "185",
+                "acc": "12",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.5 8V": [
+              {
+                "engineCode": [],
+                "hp": "70",
+                "kw": "52",
+                "cc": "1499",
+                "tq": "115",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2008",
+                "comb": "7.3",
+                "city": "10",
+                "hwy": "5.8",
+                "co2": "180",
+                "top": "167",
+                "acc": "14",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.6 16V": [
+              {
+                "engineCode": [],
+                "hp": "90",
+                "kw": "67",
+                "cc": "1596",
+                "tq": "131",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2008",
+                "comb": "7.7",
+                "city": "10.1",
+                "hwy": "6.3",
+                "co2": "184",
+                "top": "185",
+                "acc": "12.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ],
+            "1.6 8V": [
+              {
+                "engineCode": [],
+                "hp": "81",
+                "kw": "60",
+                "cc": "1596",
+                "tq": "120",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1999",
+                "y1": "2008",
+                "comb": "7.5",
+                "city": "10",
+                "hwy": "6",
+                "co2": "180",
+                "top": "167",
+                "acc": "14",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1015"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

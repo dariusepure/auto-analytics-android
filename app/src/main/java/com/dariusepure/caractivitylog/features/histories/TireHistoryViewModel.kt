@@ -19,7 +19,8 @@ sealed class TireHistoryUiState {
     object Loading : TireHistoryUiState()
     data class Success(
         val tireSets: List<TireSet>,
-        val stats: TireStats
+        val stats: TireStats,
+        val approvedTires: List<String> = emptyList()
     ) : TireHistoryUiState()
     data class Error(val message: String) : TireHistoryUiState()
 }
@@ -49,7 +50,14 @@ class TireHistoryViewModel @Inject constructor(
                     if (car != null) {
                         val active = tireSets.find { it.isActive }
                         val stats = TireStats(tireSets.size, active)
-                        TireHistoryUiState.Success(tireSets, stats)
+                        val primaryTire = if (car.tireWidth > 0 && car.tireAspectRatio > 0 && car.tireDiameter > 0) {
+                            "${car.tireWidth}/${car.tireAspectRatio} R${car.tireDiameter}"
+                        } else null
+                        val carTires = (car.approvedTires + listOfNotNull(primaryTire))
+                            .map { it.trim() }
+                            .filter { it.isNotEmpty() }
+                            .distinct()
+                        TireHistoryUiState.Success(tireSets, stats, carTires)
                     } else {
                         TireHistoryUiState.Error(context.getString(R.string.error_car_not_found))
                     }

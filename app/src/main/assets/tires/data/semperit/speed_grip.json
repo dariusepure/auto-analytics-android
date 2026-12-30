@@ -1,0 +1,28 @@
+{
+  "brand": "semperit",
+  "brandName": "Semperit",
+  "country": "Austria",
+  "tier": "Mid-Range",
+  "model": "Speed-Grip",
+  "season": "Winter",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": [
+    "195/55 R16",
+    "205/50 R16",
+    "205/55 R16",
+    "215/60 R16",
+    "215/65 R16",
+    "225/55 R16",
+    "205/50 R17",
+    "215/45 R17",
+    "215/50 R17",
+    "215/55 R17",
+    "225/45 R17",
+    "225/55 R17",
+    "235/45 R17",
+    "235/55 R18"
+  ]
+}

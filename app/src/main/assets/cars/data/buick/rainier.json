@@ -1,0 +1,157 @@
+{
+  "brand": "buick",
+  "model": "Rainier",
+  "generations": {
+    "Mk1 (2003-2007)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4912",
+            "width": "1915",
+            "height": "1826",
+            "wheelbase": "2870",
+            "bootSpace": "1127"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "65",
+                "diameter": "17",
+                "raw": "245/65 R17"
+              }
+            ]
+          },
+          "engines": {
+            "4.2L": [
+              {
+                "engineCode": [],
+                "hp": "279",
+                "kw": "205",
+                "cc": "4160",
+                "tq": "373",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2007",
+                "comb": "13.1",
+                "city": "14.7",
+                "hwy": "11.2",
+                "co2": "311",
+                "top": "175",
+                "acc": "8.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2015"
+              }
+            ],
+            "5.3L": [
+              {
+                "engineCode": [],
+                "hp": "305",
+                "kw": "224",
+                "cc": "5328",
+                "tq": "447",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2007",
+                "comb": "",
+                "city": "16.8",
+                "hwy": "13.1",
+                "co2": "",
+                "top": "177",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2015"
+              },
+              {
+                "engineCode": [],
+                "hp": "305",
+                "kw": "224",
+                "cc": "5328",
+                "tq": "447",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2007",
+                "comb": "13.8",
+                "city": "15.7",
+                "hwy": "12.4",
+                "co2": "329",
+                "top": "180",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2015"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

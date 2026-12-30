@@ -1,0 +1,97 @@
+{
+  "brand": "peugeot",
+  "model": "iOn",
+  "generations": {
+    "Mk1 (2010-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3474",
+            "width": "1792",
+            "height": "1608",
+            "wheelbase": "2550",
+            "bootSpace": "168"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "145",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "145/65 R15"
+              },
+              {
+                "width": "175",
+                "aspectRatio": "55",
+                "diameter": "15",
+                "raw": "175/55 R15"
+              }
+            ]
+          },
+          "engines": {
+            "16 KWh": [
+              {
+                "engineCode": [],
+                "hp": "67",
+                "kw": "49",
+                "cc": "",
+                "tq": "180",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2010",
+                "y1": "2012",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "130",
+                "acc": "15.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1120"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

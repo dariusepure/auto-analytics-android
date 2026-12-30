@@ -1,0 +1,352 @@
+{
+  "brand": "ssangyong",
+  "model": "Chairman",
+  "generations": {
+    "Mk2 (2008-2017)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5136",
+            "width": "1895",
+            "height": "1506",
+            "wheelbase": "2789",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "235/55 R17"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "45",
+                "diameter": "19",
+                "raw": "245/45 R19"
+              }
+            ]
+          },
+          "engines": {
+            "2.8L": [
+              {
+                "engineCode": [],
+                "hp": "197",
+                "kw": "145",
+                "cc": "2799",
+                "tq": "270",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2017",
+                "comb": "12.2",
+                "city": "17",
+                "hwy": "9.2",
+                "co2": "",
+                "top": "195",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1904"
+              }
+            ],
+            "3.2L": [
+              {
+                "engineCode": [],
+                "hp": "224",
+                "kw": "165",
+                "cc": "3199",
+                "tq": "296",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2017",
+                "comb": "11.8",
+                "city": "14.3",
+                "hwy": "10.1",
+                "co2": "",
+                "top": "204",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1904"
+              }
+            ],
+            "3.6L": [
+              {
+                "engineCode": [],
+                "hp": "250",
+                "kw": "184",
+                "cc": "3598",
+                "tq": "343",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2017",
+                "comb": "11.9",
+                "city": "14.5",
+                "hwy": "10.1",
+                "co2": "",
+                "top": "209",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1904"
+              }
+            ],
+            "5.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "306",
+                "kw": "225",
+                "cc": "4966",
+                "tq": "441",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2017",
+                "comb": "13.3",
+                "city": "15.7",
+                "hwy": "10.4",
+                "co2": "",
+                "top": "245",
+                "acc": "",
+                "tank": "82.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1904"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2004-2007)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5136",
+            "width": "1826",
+            "height": "1466",
+            "wheelbase": "2901",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "215/60 R16"
+              }
+            ]
+          },
+          "engines": {
+            "2.3L": [
+              {
+                "engineCode": [],
+                "hp": "110",
+                "kw": "82",
+                "cc": "2295",
+                "tq": "220",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2007",
+                "comb": "11.4",
+                "city": "15.3",
+                "hwy": "9.1",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1685"
+              }
+            ],
+            "2.8L": [
+              {
+                "engineCode": [],
+                "hp": "201",
+                "kw": "150",
+                "cc": "2799",
+                "tq": "268",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2007",
+                "comb": "12.5",
+                "city": "17.3",
+                "hwy": "9.8",
+                "co2": "297.5",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1685"
+              }
+            ],
+            "3.2L": [
+              {
+                "engineCode": [],
+                "hp": "215",
+                "kw": "158",
+                "cc": "3199",
+                "tq": "309",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2007",
+                "comb": "13.1",
+                "city": "18.1",
+                "hwy": "10.3",
+                "co2": "311.8",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1685"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

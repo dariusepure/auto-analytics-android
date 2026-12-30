@@ -1,0 +1,165 @@
+{
+  "brand": "buick",
+  "model": "Rendezvous",
+  "generations": {
+    "Mk1 (2002-2007)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4737",
+            "width": "1872",
+            "height": "1750",
+            "wheelbase": "2850",
+            "bootSpace": "513"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "215/70 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "60",
+                "diameter": "17",
+                "raw": "225/60 R17"
+              }
+            ]
+          },
+          "engines": {
+            "3.4 V6": [
+              {
+                "engineCode": [],
+                "hp": "188",
+                "kw": "138",
+                "cc": "3350",
+                "tq": "285",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2007",
+                "comb": "10.6",
+                "city": "12.6",
+                "hwy": "8.3",
+                "co2": "252",
+                "top": "180",
+                "acc": "9.9",
+                "tank": "68.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1930"
+              }
+            ],
+            "3.5L": [
+              {
+                "engineCode": [],
+                "hp": "198",
+                "kw": "146",
+                "cc": "3564",
+                "tq": "289",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2007",
+                "comb": "10.7",
+                "city": "12.8",
+                "hwy": "8.1",
+                "co2": "254",
+                "top": "172",
+                "acc": "11.4",
+                "tank": "68.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1930"
+              }
+            ],
+            "3.6L": [
+              {
+                "engineCode": [],
+                "hp": "246",
+                "kw": "181",
+                "cc": "3564",
+                "tq": "315",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "AWD",
+                "euro": "Euro 3",
+                "y0": "2002",
+                "y1": "2007",
+                "comb": "10.7",
+                "city": "12.8",
+                "hwy": "8.1",
+                "co2": "254",
+                "top": "172",
+                "acc": "11.4",
+                "tank": "68.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1930"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "brand": "michelin",
+  "brandName": "Michelin",
+  "country": "France",
+  "tier": "Premium",
+  "model": "Energy Saver",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "165/65 R14",
+    "165/70 R14",
+    "175/65 R14",
+    "185/60 R14",
+    "175/65 R15",
+    "185/55 R15",
+    "185/60 R15",
+    "185/65 R15",
+    "195/55 R15",
+    "195/60 R15",
+    "195/65 R15"
+  ]
+}

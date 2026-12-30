@@ -1,0 +1,274 @@
+{
+  "brand": "bmw",
+  "model": "i3",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4011",
+            "width": "1775",
+            "height": "1598",
+            "wheelbase": "2570",
+            "bootSpace": "261"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "70",
+                "diameter": "19",
+                "raw": "155/70 R19"
+              }
+            ]
+          },
+          "engines": {
+            "27 kWh": [
+              {
+                "engineCode": [],
+                "hp": "38",
+                "kw": "28",
+                "cc": "647",
+                "tq": "56",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "2",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "0.6",
+                "city": "",
+                "hwy": "",
+                "co2": "13",
+                "top": "150",
+                "acc": "8.1",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1365"
+              },
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "",
+                "tq": "250",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2017",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "150",
+                "acc": "7.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1365"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2013-2017)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "enginePosition": "Rear",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3998",
+            "width": "1775",
+            "height": "1577",
+            "wheelbase": "2570",
+            "bootSpace": "261"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "70",
+                "diameter": "19",
+                "raw": "155/70 R19"
+              }
+            ]
+          },
+          "engines": {
+            "22 kWh": [
+              {
+                "engineCode": [],
+                "hp": "102",
+                "kw": "75",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2013",
+                "y1": "2017",
+                "comb": "0.6",
+                "city": "",
+                "hwy": "",
+                "co2": "13",
+                "top": "150",
+                "acc": "7.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1195"
+              },
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2013",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "150",
+                "acc": "7.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1195"
+              }
+            ],
+            "33 kWh": [
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2013",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "150",
+                "acc": "7.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1195"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": 4,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

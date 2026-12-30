@@ -1,5 +1,6 @@
 package com.dariusepure.caractivitylog.features.histories
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -9,7 +10,9 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.automirrored.filled.Assignment
 import androidx.compose.material.icons.filled.ArrowDropDown
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.TireRepair
@@ -39,7 +42,10 @@ import com.dariusepure.caractivitylog.R
 import com.dariusepure.caractivitylog.core.domain.TireSet
 import com.dariusepure.caractivitylog.core.domain.TireSeason
 import com.dariusepure.caractivitylog.core.domain.displayName
-import com.dariusepure.caractivitylog.features.add_edit_car.tireBrands
+import androidx.compose.foundation.Image
+import androidx.compose.ui.layout.ContentScale
+import coil.compose.rememberAsyncImagePainter
+import com.dariusepure.caractivitylog.features.add_edit_car.TireSpecsRepository
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.sp
@@ -69,6 +75,28 @@ fun TireHistoryScreen(
             },
             onDismiss = { tireSetToDelete = null }
         )
+    }
+
+    if (showAddDialog || editingTireSet != null) {
+        val carTireSizes = (state as? TireHistoryUiState.Success)?.approvedTires.orEmpty()
+        AddTireSetDialog(
+            existingTireSet = editingTireSet,
+            suggestedTireSizes = carTireSizes,
+            onDismiss = {
+                showAddDialog = false
+                editingTireSet = null
+            },
+            onConfirm = { tireSet ->
+                if (editingTireSet != null) {
+                    viewModel.updateTireSet(carId, tireSet.copy(id = editingTireSet!!.id))
+                } else {
+                    viewModel.addTireSet(carId, tireSet)
+                }
+                showAddDialog = false
+                editingTireSet = null
+            }
+        )
+        return
     }
 
     Scaffold(
@@ -133,25 +161,6 @@ fun TireHistoryScreen(
                     
                     item(contentType = { "spacer" }) { Spacer(Modifier.height(80.dp)) }
                 }
-
-                if (showAddDialog || editingTireSet != null) {
-                    AddTireSetDialog(
-                        existingTireSet = editingTireSet,
-                        onDismiss = { 
-                            showAddDialog = false
-                            editingTireSet = null
-                        },
-                        onConfirm = { tireSet ->
-                            if (editingTireSet != null) {
-                                viewModel.updateTireSet(carId, tireSet.copy(id = editingTireSet!!.id))
-                            } else {
-                                viewModel.addTireSet(carId, tireSet)
-                            }
-                            showAddDialog = false
-                            editingTireSet = null
-                        }
-                    )
-                }
             }
         }
     }
@@ -161,10 +170,11 @@ fun TireHistoryScreen(
 @Composable
 fun AddTireSetDialog(
     existingTireSet: TireSet? = null,
+    suggestedTireSizes: List<String> = emptyList(),
     onDismiss: () -> Unit,
     onConfirm: (TireSet) -> Unit
 ) {
-    var season by remember { mutableStateOf(existingTireSet?.season ?: TireSeason.SUMMER) }
+    var season by remember { mutableStateOf<TireSeason?>(existingTireSet?.season) }
     var brand by remember { mutableStateOf(existingTireSet?.brand ?: "") }
     var brandExpanded by remember { mutableStateOf(false) }
     var width by remember { mutableStateOf(existingTireSet?.width?.toString() ?: "") }
@@ -180,24 +190,157 @@ fun AddTireSetDialog(
     val density = LocalDensity.current
     
     val context = LocalContext.current
+    val tireBrands = remember(context) { TireSpecsRepository.getAvailableBrands(context) + "Other" }
 
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(if (existingTireSet == null) stringResource(R.string.tire_add_title) else stringResource(R.string.tire_edit_title)) },
-        text = {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
+    var showImportDialog by remember { mutableStateOf(false) }
+
+    val canSave = season != null && brand.isNotBlank() && width.isNotBlank() &&
+        (dotWeek.isBlank() || (dotWeek.toIntOrNull() in 1..53))
+
+    if (showImportDialog) {
+        var selectedSize by remember(suggestedTireSizes) { mutableStateOf(suggestedTireSizes.firstOrNull()) }
+        AlertDialog(
+            onDismissRequest = { showImportDialog = false },
+            title = { Text(stringResource(R.string.tire_management_title)) },
+            text = {
+                LazyColumn(
+                    modifier = Modifier.fillMaxWidth().heightIn(max = 300.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    items(suggestedTireSizes) { size ->
+                        val isSelected = size == selectedSize
+                        Surface(
+                            onClick = { selectedSize = size },
+                            shape = MaterialTheme.shapes.medium,
+                            color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(12.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.TireRepair,
+                                    contentDescription = null,
+                                    tint = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                                Spacer(Modifier.width(12.dp))
+                                Text(
+                                    text = size,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                if (isSelected) {
+                                    Icon(
+                                        imageVector = Icons.Default.Check,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.primary
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        val size = selectedSize
+                        if (size != null) {
+                            val match = Regex("""(\d+)\s*/\s*(\d+)\s*[Rr]?\s*(\d+)""").find(size)
+                            if (match != null) {
+                                width = match.groupValues[1]
+                                ratio = match.groupValues[2]
+                                diameter = match.groupValues[3]
+                            }
+                        }
+                        showImportDialog = false
+                    },
+                    enabled = selectedSize != null
+                ) {
+                    Text(stringResource(R.string.common_apply_selected, if (selectedSize != null) 1 else 0))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showImportDialog = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            }
+        )
+    }
+
+    BackHandler(onBack = onDismiss)
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = {
+                    Text(
+                        if (existingTireSet == null) stringResource(R.string.tire_add_title)
+                        else stringResource(R.string.tire_edit_title)
+                    )
+                },
+                navigationIcon = {
+                    IconButton(onClick = onDismiss) {
+                        Icon(
+                            Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = stringResource(R.string.common_back)
+                        )
+                    }
+                },
+                actions = {
+                    if (suggestedTireSizes.isNotEmpty()) {
+                        IconButton(onClick = { showImportDialog = true }) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.Assignment,
+                                contentDescription = stringResource(R.string.tire_management_title)
+                            )
+                        }
+                    }
+                    TextButton(
+                        onClick = {
+                            onConfirm(
+                                TireSet(
+                                    season = season ?: return@TextButton,
+                                    brand = brand,
+                                    width = width.toIntOrNull() ?: 0,
+                                    ratio = ratio.toIntOrNull() ?: 0,
+                                    diameter = diameter.toIntOrNull() ?: 0,
+                                    dotWeek = dotWeek.toIntOrNull(),
+                                    dotYear = dotYear.toIntOrNull(),
+                                    isActive = isActive
+                                )
+                            )
+                        },
+                        enabled = canSave
+                    ) {
+                        Text(
+                            text = stringResource(R.string.common_save),
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                }
+            )
+        }
+    ) { padding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .imePadding()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
                 ExposedDropdownMenuBox(
                     expanded = seasonExpanded,
                     onExpandedChange = { seasonExpanded = it },
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     OutlinedTextField(
-                        value = stringResource(season.labelRes),
+                        value = season?.let { stringResource(it.labelRes) } ?: "",
                         onValueChange = { },
                         readOnly = true,
                         label = { Text(stringResource(R.string.tire_season_label)) },
@@ -247,6 +390,21 @@ fun AddTireSetDialog(
                             brand = input.lowercase().replaceFirstChar { it.uppercase() }
                         },
                         label = { Text(stringResource(R.string.tire_brand_label)) },
+                        leadingIcon = run {
+                            val selectedLogo = remember(brand, context) {
+                                TireSpecsRepository.getBrandLogoModel(context, brand)
+                            }
+                            if (selectedLogo != null) {
+                                {
+                                    Image(
+                                        painter = rememberAsyncImagePainter(selectedLogo),
+                                        contentDescription = brand,
+                                        contentScale = ContentScale.Fit,
+                                        modifier = Modifier.size(24.dp)
+                                    )
+                                }
+                            } else null
+                        },
                         modifier = Modifier.menuAnchor(MenuAnchorType.PrimaryEditable, true).fillMaxWidth()
                             .onGloballyPositioned { brandMenuWidth = with(density) { it.size.width.toDp() } },
                         trailingIcon = {
@@ -271,10 +429,30 @@ fun AddTireSetDialog(
                             ) {
                                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
                                     tireBrands.forEach { b ->
+                                        val logoModel = remember(b, context) {
+                                            TireSpecsRepository.getBrandLogoModel(context, b)
+                                        }
                                         DropdownMenuItem(
                                             text = { Text(b) },
+                                            leadingIcon = {
+                                                if (logoModel != null) {
+                                                    Image(
+                                                        painter = rememberAsyncImagePainter(logoModel),
+                                                        contentDescription = b,
+                                                        contentScale = ContentScale.Fit,
+                                                        modifier = Modifier.size(24.dp)
+                                                    )
+                                                } else {
+                                                    Icon(
+                                                        imageVector = Icons.Default.TireRepair,
+                                                        contentDescription = null,
+                                                        modifier = Modifier.size(20.dp),
+                                                        tint = MaterialTheme.colorScheme.onSurfaceVariant
+                                                    )
+                                                }
+                                            },
                                             onClick = {
-                                                brand = if (b == "OTHER") "" else b
+                                                brand = if (b == "Other") "" else b
                                                 brandExpanded = false
                                             }
                                         )
@@ -315,7 +493,7 @@ fun AddTireSetDialog(
 
                 val dotWeekInt = dotWeek.toIntOrNull()
                 val isWeekInvalid = dotWeek.isNotBlank() && (dotWeekInt == null || dotWeekInt !in 1..53)
-                
+
                 OutlinedTextField(
                     value = dotWeek,
                     onValueChange = { if (it.length <= 2 && it.all { char -> char.isDigit() }) dotWeek = it },
@@ -339,45 +517,16 @@ fun AddTireSetDialog(
 
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    modifier = Modifier.padding(top = 2.dp)
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { isActive = !isActive }
+                        .padding(vertical = 4.dp)
                 ) {
                     Checkbox(checked = isActive, onCheckedChange = { isActive = it })
                     Text(stringResource(R.string.tire_active_label))
                 }
-            }
-        },
-        confirmButton = {
-            Button(
-                onClick = {
-                    onConfirm(
-                        TireSet(
-                            season = season,
-                            brand = brand,
-                            width = width.toIntOrNull() ?: 0,
-                            ratio = ratio.toIntOrNull() ?: 0,
-                            diameter = diameter.toIntOrNull() ?: 0,
-                            dotWeek = dotWeek.toIntOrNull(),
-                            dotYear = dotYear.toIntOrNull(),
-                            isActive = isActive
-                        )
-                    )
-                },
-                enabled = brand.isNotBlank() && width.isNotBlank() && 
-                        (dotWeek.isBlank() || (dotWeek.toIntOrNull() in 1..53)),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = MaterialTheme.colorScheme.primaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer
-                )
-            ) {
-                Text(stringResource(R.string.common_save))
-            }
-        },
-        dismissButton = {
-            TextButton(onClick = onDismiss) {
-                Text(stringResource(R.string.common_cancel))
-            }
         }
-    )
+    }
 }
 
 @Composable
@@ -394,7 +543,20 @@ fun TireSetLogItem(
             modifier = Modifier.padding(16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Icon(Icons.Default.TireRepair, null, tint = MaterialTheme.colorScheme.primary)
+            val context = LocalContext.current
+            val logoModel = remember(tireSet.brand, context) {
+                TireSpecsRepository.getBrandLogoModel(context, tireSet.brand)
+            }
+            if (logoModel != null) {
+                Image(
+                    painter = rememberAsyncImagePainter(logoModel),
+                    contentDescription = tireSet.brand,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(32.dp)
+                )
+            } else {
+                Icon(Icons.Default.TireRepair, null, tint = MaterialTheme.colorScheme.primary)
+            }
             Spacer(Modifier.width(16.dp))
             Column(Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {

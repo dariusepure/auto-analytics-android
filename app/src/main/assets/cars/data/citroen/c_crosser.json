@@ -1,0 +1,192 @@
+{
+  "brand": "citroen",
+  "model": "C-Crosser",
+  "generations": {
+    "Mk1 (2007-2012)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Netherlands"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4646",
+            "width": "1806",
+            "height": "1669",
+            "wheelbase": "2672",
+            "bootSpace": "1671"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "225/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "2.2 HDi": [
+              {
+                "engineCode": [],
+                "hp": "156",
+                "kw": "115",
+                "cc": "2179",
+                "tq": "380",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "7.2",
+                "city": "9.5",
+                "hwy": "5.9",
+                "co2": "192",
+                "top": "198",
+                "acc": "12.5",
+                "tank": "60.2",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1725"
+              }
+            ],
+            "2.2 HDiF": [
+              {
+                "engineCode": [],
+                "hp": "156",
+                "kw": "115",
+                "cc": "2179",
+                "tq": "380",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Turbocharged",
+                "fsys": "Common Rail",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "7.2",
+                "city": "9.5",
+                "hwy": "5.9",
+                "co2": "185",
+                "top": "200",
+                "acc": "9.9",
+                "tank": "60.2",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1725"
+              }
+            ],
+            "2.4L": [
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "2360",
+                "tq": "315",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "8.8",
+                "city": "11.8",
+                "hwy": "7.1",
+                "co2": "204",
+                "top": "190",
+                "acc": "9.6",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1725"
+              },
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "2360",
+                "tq": "315",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2012",
+                "comb": "8.2",
+                "city": "10.8",
+                "hwy": "6.8",
+                "co2": "191",
+                "top": "190",
+                "acc": "10.8",
+                "tank": "60.2",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1725"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

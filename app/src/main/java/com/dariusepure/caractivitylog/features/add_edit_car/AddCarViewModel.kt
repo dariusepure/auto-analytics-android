@@ -123,6 +123,7 @@ class AddCarViewModel @Inject constructor(
         powerUnit: String,
         torque: String,
         engineCode: String,
+        enginePosition: String = "",
         engineLayout: String,
         cylinderLayout: String,
         emissionStandard: String,
@@ -147,6 +148,7 @@ class AddCarViewModel @Inject constructor(
         numberOfSeats: String,
         numberOfCylinders: String,
         valvesPerCylinder: String,
+        valvetrain: String = "",
         numberOfDoors: String,
         bootSpace: String,
         tireWidth: String,
@@ -159,7 +161,14 @@ class AddCarViewModel @Inject constructor(
         fuelConsumptionExtraUrban: String = "",
         co2Emissions: String = "",
         airbags: String = "",
-        equipments: List<String> = emptyList()
+        euroNcapStars: String = "",
+        equipments: List<String> = emptyList(),
+        bodyStyleName: String = "",
+        particulateFilter: String = "",
+        adBlue: Boolean = false,
+        facelift: Boolean = false,
+        faceliftName: String = "",
+        approvedTires: List<String> = emptyList()
     ) {
         _state.value = AddCarState.Pending
 
@@ -250,6 +259,7 @@ class AddCarViewModel @Inject constructor(
                     powerUnit = powerUnit,
                     torque = parseInt(torque),
                     engineCode = engineCode.trim(),
+                    enginePosition = enginePosition.trim(),
                     engineLayout = engineLayout.trim(),
                     cylinderLayout = cylinderLayout.trim(),
                     emissionStandard = emissionStandard.trim(),
@@ -274,11 +284,13 @@ class AddCarViewModel @Inject constructor(
                     numberOfSeats = parseInt(numberOfSeats),
                     numberOfCylinders = parseInt(numberOfCylinders),
                     valvesPerCylinder = parseInt(valvesPerCylinder),
+                    valvetrain = valvetrain.trim(),
                     numberOfDoors = parseInt(numberOfDoors),
                     bootSpace = parseInt(bootSpace),
                     tireWidth = parseInt(tireWidth),
                     tireAspectRatio = parseInt(tireAspectRatio),
                     tireDiameter = parseInt(tireDiameter),
+                    approvedTires = approvedTires.map { it.trim() }.filter { it.isNotEmpty() }.distinct(),
                     acceleration0to100 = parseDouble(acceleration0to100),
                     fuelConsumptionCombined = CarFormatters.toCanonicalConsumption(parseDouble(fuelConsumptionCombined), usesMiles),
                     fuelConsumptionUrban = CarFormatters.toCanonicalConsumption(parseDouble(fuelConsumptionUrban), usesMiles),
@@ -286,8 +298,18 @@ class AddCarViewModel @Inject constructor(
                     co2Emissions = parseInt(co2Emissions),
                     updatedAt = Date(),
                     airbags = parseInt(airbags),
+                    euroNcapStars = parseInt(euroNcapStars).coerceIn(0, 5),
                     equipments = equipments,
-                    engineVariant = engineVariant.trim()
+                    bodyStyleName = bodyStyleName.trim(),
+                    engineVariant = engineVariant.trim(),
+                    particulateFilter = when (fuelType.trim()) {
+                        "Diesel" -> if (particulateFilter.trim().equals("DPF", ignoreCase = true)) "DPF" else "None"
+                        "Petrol", "LPG" -> if (particulateFilter.trim().equals("GPF", ignoreCase = true)) "GPF" else "None"
+                        else -> ""
+                    },
+                    adBlue = if (fuelType.trim() == "Diesel") adBlue else false,
+                    facelift = facelift,
+                    faceliftName = faceliftName.trim()
                 )
 
                 carRepository.createCar(car)

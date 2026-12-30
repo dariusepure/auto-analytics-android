@@ -1,0 +1,301 @@
+{
+  "brand": "acura",
+  "model": "TSX",
+  "generations": {
+    "Mk2 (2008-2014)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4727",
+            "width": "1839",
+            "height": "1440",
+            "wheelbase": "2703",
+            "bootSpace": "357"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "225/50 R17"
+              }
+            ]
+          },
+          "engines": {
+            "2.4 i-VTEC": [
+              {
+                "engineCode": [],
+                "hp": "204",
+                "kw": "150",
+                "cc": "2354",
+                "tq": "233",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2014",
+                "comb": "9",
+                "city": "10.7",
+                "hwy": "7.6",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "70.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1626"
+              },
+              {
+                "engineCode": [],
+                "hp": "204",
+                "kw": "150",
+                "cc": "2354",
+                "tq": "233",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2014",
+                "comb": "10.2",
+                "city": "11.8",
+                "hwy": "8.4",
+                "co2": "",
+                "top": "227",
+                "acc": "8.1",
+                "tank": "70.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1626"
+              }
+            ],
+            "2.4L": [
+              {
+                "engineCode": [],
+                "hp": "201",
+                "kw": "148",
+                "cc": "2354",
+                "tq": "230",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "2014",
+                "comb": "9.4",
+                "city": "10.7",
+                "hwy": "7.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "70.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1626"
+              }
+            ],
+            "3.5 V6 VTEC": [
+              {
+                "engineCode": [],
+                "hp": "284",
+                "kw": "209",
+                "cc": "3471",
+                "tq": "344",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2014",
+                "comb": "11.2",
+                "city": "13.1",
+                "hwy": "8.7",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "70.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1626"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    },
+    "Mk1 (2003-2008)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "bodyStyles": [
+        {
+          "type": "",
+          "name": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4656",
+            "width": "1763",
+            "height": "1455",
+            "wheelbase": "2670",
+            "bootSpace": "368"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          },
+          "engines": {
+            "2.4 16V": [
+              {
+                "engineCode": [],
+                "hp": "203",
+                "kw": "149",
+                "cc": "2354",
+                "tq": "225",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "216",
+                "acc": "7.5",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              },
+              {
+                "engineCode": [],
+                "hp": "203",
+                "kw": "149",
+                "cc": "2354",
+                "tq": "225",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "",
+                "comb": "10.2",
+                "city": "11.8",
+                "hwy": "8.4",
+                "co2": "243",
+                "top": "227",
+                "acc": "7.9",
+                "tank": "65.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1495"
+              }
+            ]
+          }
+        }
+      ],
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      }
+    }
+  }
+}

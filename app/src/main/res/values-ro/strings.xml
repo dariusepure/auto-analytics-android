@@ -85,6 +85,11 @@
     <string name="engine_layout_transverse">Transversal</string>
     <string name="engine_layout_longitudinal">Longitudinal</string>
 
+    <!-- Engine Positions -->
+    <string name="engine_position_front">Față</string>
+    <string name="engine_position_middle">Central</string>
+    <string name="engine_position_rear">Spate</string>
+
     <!-- Cylinder Layouts -->
     <string name="cylinder_layout_inline">În linie</string>
     <string name="cylinder_layout_v">V</string>
@@ -137,6 +142,7 @@
     <string name="emission_euro4">Euro 4</string>
     <string name="emission_euro5">Euro 5</string>
     <string name="emission_euro6">Euro 6</string>
+    <string name="emission_euro6d">Euro 6d</string>
 
     <!-- Fuel Systems -->
     <string name="fuel_system_carburetor">Carburator</string>
@@ -281,12 +287,14 @@
     <string name="car_torque_label">Cuplu</string>
     <string name="car_engine_code_label">Cod motor</string>
     <string name="car_engine_layout_label">Dispunere motor</string>
+    <string name="car_engine_position_label">Poziție motor</string>
     <string name="car_cylinder_layout_label">Configurație cilindri</string>
     <string name="car_emission_standard_label">Normă de poluare</string>
     <string name="car_aspiration_label">Aspirație motor</string>
     <string name="car_engine_size_label">Capacitate cilindrică</string>
     <string name="car_cylinders_label">Cilindri</string>
     <string name="car_valves_per_cyl_label">Valve pe cilindru</string>
+    <string name="car_valvetrain_label">Distribuție</string>
     <string name="car_top_speed_label">Viteză maximă</string>
     <string name="car_acceleration_label">0-100 km/h</string>
     <string name="car_consumption_label">Consum mixt</string>
@@ -715,4 +723,50 @@
     <string name="toast_error_prefix">Eroare: %s</string>
     <string name="notification_channel_name">Alerte Auto Analytics</string>
     <string name="notification_channel_desc">Notificări pentru întreținerea și evenimentele mașinii</string>
+    <string name="car_body_style_label">Tip caroserie (catalog)</string>
+    <string name="car_body_style_name_label">Nume caroserie</string>
+    <string name="car_particulate_filter_label">Filtru particule</string>
+    <string name="car_adblue_label">AdBlue</string>
+    <string name="car_facelift_label">Facelift</string>
+    <string name="car_facelift_name_label">Nume facelift</string>
+    <string name="common_yes">Da</string>
+    <string name="common_no">Nu</string>
+    <string name="equip_tpms">TPMS</string>
+    <string name="equip_aeb">Frânare automată (AEB)</string>
+    <string name="car_euroncap_label">Euro NCAP</string>
+    <string name="discard_changes_title">Renunți la modificări?</string>
+    <string name="discard_changes_message">Modificările tale nu vor fi salvate dacă te întorci.</string>
+    <string name="discard_changes_confirm">Renunță</string>
+    <string name="car_tab_identity">Identitate</string>
+    <string name="car_tab_engine">Motor</string>
+    <string name="car_tab_emissions">Emisii</string>
+    <string name="car_tab_transmission">Transmisie</string>
+    <string name="car_tab_dimensions">Dimensiuni</string>
+    <string name="car_tab_chassis">Șasiu</string>
+    <string name="car_tab_safety">Siguranță</string>
+    <string name="common_previous">Înapoi</string>
+    <string name="common_next">Înainte</string>
+    <string name="car_add_tire_size">Adaugă dimensiune</string>
+    <string name="car_engine_section_general">General</string>
+    <string name="car_engine_section_output">Putere</string>
+    <string name="car_engine_section_layout">Configurație</string>
+    <string name="car_engine_section_cylinders">Cilindri</string>
+    <string name="car_section_vehicle">Vehicul</string>
+    <string name="car_section_registration">Înmatriculare</string>
+    <string name="car_section_body">Caroserie</string>
+    <string name="car_section_consumption">Consum</string>
+    <string name="car_section_capacity">Capacitate</string>
+    <string name="car_section_performance">Performanță</string>
+    <string name="car_section_drivetrain">Transmisie</string>
+    <string name="car_section_exterior">Exterior</string>
+    <string name="car_section_interior">Interior</string>
+    <string name="car_section_weight_space">Greutate</string>
+    <string name="car_section_suspension_brakes">Tren de rulare</string>
+    <string name="car_section_suspensions">Suspensii</string>
+    <string name="car_section_brakes">Frâne</string>
+    <string name="car_tire_width_short">Lățime</string>
+    <string name="car_tire_ratio_short">Profil</string>
+    <string name="car_tire_diameter_short">Diametru</string>
+    <string name="car_section_safety_overview">Protecție</string>
+    <string name="car_section_safety_systems">Sisteme</string>
 </resources>

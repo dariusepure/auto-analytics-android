@@ -69,7 +69,7 @@ class CarListViewModel @Inject constructor(
             }
 
             val sortedCars = when (order) {
-                CarSortOrder.DATE_ADDED -> filteredCars
+                CarSortOrder.DATE_ADDED -> filteredCars.sortedByDescending { it.updatedAt.time }
                 CarSortOrder.BRAND -> filteredCars.sortedBy { it.make }
                 CarSortOrder.BRAND_DESC -> filteredCars.sortedByDescending { it.make }
                 CarSortOrder.YEAR -> filteredCars.sortedByDescending { it.year }
@@ -91,7 +91,7 @@ class CarListViewModel @Inject constructor(
             initialValue = run {
                 val cached = carRepository.getCarsFromCache()
                 if (cached.isNotEmpty()) {
-                    CarListUiState.Success(cached)
+                    CarListUiState.Success(cached.sortedByDescending { it.updatedAt.time })
                 } else {
                     CarListUiState.Loading
                 }

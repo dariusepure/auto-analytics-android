@@ -216,16 +216,29 @@ class CarRepository @Inject constructor(
     suspend fun createCar(car: Car) {
         val item = if (car.id.isBlank()) car.copy(id = UUID.randomUUID().toString()) else car
         val uid = getUidSafe()
+        val updated = listOf(item) + carsCache.value.filterNot { it.id == item.id }
+        carsCache.value = updated
+
         if (isCloudUser()) {
-            withContext(Dispatchers.IO) {
-                val remoteCar = item.toRemote().copy(userId = uid)
-                firestore.collection("users").document(uid).collection("cars").document(remoteCar.id).set(remoteCar.toFirestoreMap()).await()
+            val remoteCar = item.toRemote().copy(userId = uid)
+            val data = remoteCar.toFirestoreMap()
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    firestore.collection("users").document(uid)
+                        .collection("cars").document(remoteCar.id)
+                        .set(data)
+                        .await()
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error saving car to cloud: ${e.message}")
+                }
             }
         } else {
-            val updated = (carsCache.value.filterNot { it.id == item.id } + item)
-            carsCache.value = updated
-            withContext(Dispatchers.IO) {
-                try { localStorageHelper.saveCars(uid, updated) } catch (e: Exception) {}
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    localStorageHelper.saveCars(uid, updated)
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error saving car locally: ${e.message}")
+                }
             }
         }
     }
@@ -236,15 +249,27 @@ class CarRepository @Inject constructor(
 
     suspend fun deleteCar(carId: String) {
         val uid = getUidSafe()
+        val updated = carsCache.value.filterNot { it.id == carId }
+        carsCache.value = updated
+
         if (isCloudUser()) {
-            withContext(Dispatchers.IO) {
-                firestore.collection("users").document(uid).collection("cars").document(carId).delete().await()
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    firestore.collection("users").document(uid)
+                        .collection("cars").document(carId)
+                        .delete()
+                        .await()
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error deleting car from cloud: ${e.message}")
+                }
             }
         } else {
-            val updated = carsCache.value.filterNot { it.id == carId }
-            carsCache.value = updated
-            withContext(Dispatchers.IO) {
-                try { localStorageHelper.saveCars(uid, updated) } catch (e: Exception) {}
+            repositoryScope.launch(Dispatchers.IO) {
+                try {
+                    localStorageHelper.saveCars(uid, updated)
+                } catch (e: Exception) {
+                    Log.e("CarRepository", "Error deleting car locally: ${e.message}")
+                }
             }
         }
     }
@@ -322,6 +347,7 @@ class CarRepository @Inject constructor(
     }
 
     suspend fun addMileageLog(carId: String, log: MileageLog) {
+        if (log.km <= 0.0) return
         val item = if (log.id.isBlank()) log.copy(id = UUID.randomUUID().toString()) else log
         val uid = getUidSafe()
         if (isCloudUser()) {
@@ -635,19 +661,28 @@ fun DocumentSnapshot.toCar(): Car {
         numberOfSeats = safeInt("numberOfSeats", safeInt("number_of_seats")),
         numberOfCylinders = safeInt("numberOfCylinders", safeInt("number_of_cylinders")),
         valvesPerCylinder = safeInt("valvesPerCylinder", safeInt("valves_per_cylinder")),
+        valvetrain = safeString("valvetrain"),
         numberOfDoors = safeInt("numberOfDoors", safeInt("number_of_doors")),
         bootSpace = safeInt("bootSpace", safeInt("boot_space")),
         tireWidth = safeInt("tireWidth", safeInt("tire_width")),
         tireAspectRatio = safeInt("tireAspectRatio", safeInt("tire_aspect_ratio")),
         tireDiameter = safeInt("tireDiameter", safeInt("tire_diameter")),
+        approvedTires = safeStringList("approved_tires").ifEmpty { safeStringList("approvedTires") },
         equipments = safeStringList("equipments"),
         accentColor = safeLongOrNull("accentColor") ?: safeLongOrNull("accent_color"),
         createdAt = safeDate("createdAt", safeDate("created_at", Date())),
         updatedAt = safeDate("updatedAt", safeDate("updated_at", Date())),
         activityCount = safeInt("activityCount", safeInt("activity_count")),
         airbags = safeInt("airbags"),
+        euroNcapStars = safeInt("euroNcapStars", safeInt("euroncap_stars")),
+        enginePosition = safeString("enginePosition", safeString("engine_position")),
         generation = safeString("generation"),
+        bodyStyleName = safeString("bodyStyleName", safeString("body_style_name")),
         engineVariant = safeString("engineVariant", safeString("engine_variant")),
+        particulateFilter = safeString("particulateFilter", safeString("particulate_filter")),
+        adBlue = getBoolean("adBlue") ?: getBoolean("ad_blue") ?: false,
+        facelift = getBoolean("facelift") ?: false,
+        faceliftName = safeString("faceliftName", safeString("facelift_name")),
         isPendingSync = false
     )
 }
