@@ -3,127 +3,136 @@
   "model": "Solenza",
   "generations": {
     "Mk1 (2003-2005)": {
-      "manufacturingCountries": [
-        "Romania"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Liftback",
-          "name": "",
-          "numberOfDoors": "5",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4082",
-            "width": "1664",
-            "height": "1379",
-            "wheelbase": "2477",
-            "bootSpace": "827"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2003",
+          "y1": "2005",
+          "manufacturingCountries": [
+            "Romania"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": null,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Solid Discs",
-            "rearBrakes": "Drums",
-            "tires": [
-              {
-                "width": "165",
-                "aspectRatio": "70",
-                "diameter": "13",
-                "raw": "165/70 R13"
-              }
-            ]
-          },
-          "engines": {
-            "1.4L": [
-              {
-                "engineCode": [
-                  "E7J"
+          "bodyStyles": [
+            {
+              "type": "Liftback",
+              "name": "",
+              "numberOfDoors": "5",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4082",
+                "width": "1664",
+                "height": "1379",
+                "wheelbase": "2477",
+                "bootSpace": "827"
+              },
+              "tank": "43.9",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Solid Discs",
+                "rearBrakes": "Drums",
+                "tires": [
+                  {
+                    "width": "165",
+                    "aspectRatio": "70",
+                    "diameter": "13",
+                    "raw": "165/70 R13"
+                  }
+                ]
+              },
+              "engines": {
+                "1.4L": [
+                  {
+                    "engineCode": [
+                      "E7J"
+                    ],
+                    "hp": "75",
+                    "kw": "55",
+                    "cc": "1390",
+                    "tq": "114",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 3",
+                    "y0": "2003",
+                    "y1": "2005",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "165",
+                    "acc": "13.1",
+                    "tank": "43.9",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1035"
+                  }
                 ],
-                "hp": "75",
-                "kw": "55",
-                "cc": "1390",
-                "tq": "114",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": 2,
-                "valvetrain": "SOHC",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Euro 3",
-                "y0": "2003",
-                "y1": "2005",
-                "comb": "6.7",
-                "city": "8.3",
-                "hwy": "5.6",
-                "co2": "",
-                "top": "165",
-                "acc": "13.1",
-                "tank": "43.9",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1035"
-              }
-            ],
-            "1.9 D": [
-              {
-                "engineCode": [
-                  "F8Q"
-                ],
-                "hp": "61",
-                "kw": "45",
-                "cc": "1870",
-                "tq": "120",
-                "fuel": "Diesel",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": 2,
-                "valvetrain": "SOHC",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Euro 3",
-                "y0": "2003",
-                "y1": "2005",
-                "comb": "5.6",
-                "city": "7.2",
-                "hwy": "4.7",
-                "co2": "",
-                "top": "155",
-                "acc": "16.9",
-                "tank": "43.9",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1035"
-              }
-            ]
-          }
+                "1.9 D": [
+                  {
+                    "engineCode": [
+                      "F8Q"
+                    ],
+                    "hp": "61",
+                    "kw": "45",
+                    "cc": "1870",
+                    "tq": "120",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Injection Pump",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 3",
+                    "y0": "2003",
+                    "y1": "2005",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "155",
+                    "acc": "16.9",
+                    "tank": "43.9",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1035"
+                  }
+                ]
+              },
+              "y0": "2003",
+              "y1": "2005"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": null,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2003",
+      "y1": "2005"
     }
   }
 }

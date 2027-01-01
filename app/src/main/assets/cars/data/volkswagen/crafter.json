@@ -3,83 +3,94 @@
   "model": "Crafter",
   "generations": {
     "Mk2 (2017+)": {
-      "manufacturingCountries": [
-        "Poland",
-        "Germany"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2017",
+          "y1": "",
+          "manufacturingCountries": [
+            "Poland",
+            "Germany"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.0 TDI": [
-              {
-                "engineCode": [],
-                "hp": "140",
-                "kw": "103",
-                "cc": "1968",
-                "tq": "340",
-                "fuel": "Diesel",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": 4,
-                "valvetrain": "DOHC",
-                "aspiration": "Turbocharged",
-                "fsys": "Common Rail",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 6",
-                "y0": "2017",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "DPF",
-                "adBlue": null,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Van",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.0 TDI": [
+                  {
+                    "engineCode": [],
+                    "hp": "140",
+                    "kw": "103",
+                    "cc": "1968",
+                    "tq": "340",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 6",
+                    "y0": "2017",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "DPF",
+                    "adBlue": null,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2017",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2017",
+      "y1": ""
     }
   }
 }

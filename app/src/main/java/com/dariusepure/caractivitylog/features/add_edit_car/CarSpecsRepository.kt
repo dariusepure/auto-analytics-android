@@ -101,10 +101,21 @@ data class BodyStyleData(
     val engines: Map<String, List<EngineSpec>> = emptyMap(),
 )
 
+data class PhaseData(
+    val name: String = "",
+    val facelift: Boolean = false,
+    val yearStart: String = "",
+    val yearEnd: String = "",
+    val manufacturingCountries: List<String> = emptyList(),
+    val safety: GenerationSafety = GenerationSafety(),
+    val bodyStyles: List<BodyStyleData> = emptyList(),
+)
+
 data class GenerationData(
     val meta: GenerationMeta = GenerationMeta(),
     val engines: Map<String, List<EngineSpec>> = emptyMap(),
     val bodyStyles: List<BodyStyleData> = emptyList(),
+    val phases: List<PhaseData> = emptyList(),
 )
 
 data class EngineSpec(
@@ -178,49 +189,123 @@ object CarSpecsRepository {
         return ascii.replace(Regex("[^a-z0-9]+"), "_").trim('_')
     }
 
+    private fun parseBodyStyles(
+        bodyStylesArr: org.json.JSONArray,
+        genObj: JSONObject,
+        safety: GenerationSafety,
+        phaseObj: JSONObject? = null,
+        defaultFacelift: Boolean = false,
+        defaultFaceliftName: String = "",
+    ): Pair<List<BodyStyleData>, LinkedHashMap<String, MutableList<EngineSpec>>> {
+        val bodyStyles = mutableListOf<BodyStyleData>()
+        val mergedEngines = LinkedHashMap<String, MutableList<EngineSpec>>()
+
+        for (i in 0 until bodyStylesArr.length()) {
+            val bsObj = bodyStylesArr.optJSONObject(i) ?: continue
+            val dimsObj = bsObj.optJSONObject("dimensions")
+            val chassisObj = bsObj.optJSONObject("chassis")
+            val enginesObj = bsObj.optJSONObject("engines")
+            val defaultTank = bsObj.optString("tank", "")
+
+            val parsedDims = CarDimensions.parse(dimsObj, genObj, bsObj)
+            val chassis = CarChassis.parse(chassisObj, genObj, phaseObj)
+            val enginesData = CarEnginesData.parse(
+                enginesObj = enginesObj,
+                defaultFacelift = defaultFacelift,
+                defaultFaceliftName = defaultFaceliftName,
+                defaultTank = defaultTank,
+            )
+
+            val fallbackWeight = parsedDims.weight.ifBlank {
+                enginesData.badgeMap.values.flatten().firstOrNull { it.weight.isNotBlank() }?.weight.orEmpty()
+            }
+            val dimensions = parsedDims.copy(weight = fallbackWeight)
+
+            val bsMeta = GenerationMeta(
+                dimensions = dimensions,
+                chassis = chassis,
+                safety = safety,
+            )
+            bodyStyles.add(
+                BodyStyleData(
+                    type = bsObj.optString("type", ""),
+                    name = bsObj.optString("name", ""),
+                    numberOfDoors = bsObj.optString("numberOfDoors", ""),
+                    numberOfSeats = bsObj.optString("numberOfSeats", ""),
+                    meta = bsMeta,
+                    engines = enginesData.badgeMap,
+                )
+            )
+
+            for ((badge, specs) in enginesData.badgeMap) {
+                mergedEngines.getOrPut(badge) { mutableListOf() }.addAll(specs)
+            }
+        }
+        return bodyStyles to mergedEngines
+    }
+
     private fun parseGeneration(genObj: JSONObject): GenerationData {
-        val safety = GenerationSafety.parse(genObj.optJSONObject("safety"))
-        val bodyStylesArr = genObj.optJSONArray("bodyStyles")
-        if (bodyStylesArr != null && bodyStylesArr.length() > 0) {
-            val bodyStyles = mutableListOf<BodyStyleData>()
+        // New schema: generation -> phases[] -> bodyStyles[] -> engines{}
+        val phasesArr = genObj.optJSONArray("phases")
+        if (phasesArr != null && phasesArr.length() > 0) {
+            val parsedPhases = mutableListOf<PhaseData>()
+            val allBodyStyles = mutableListOf<BodyStyleData>()
             val mergedEngines = LinkedHashMap<String, MutableList<EngineSpec>>()
 
-            for (i in 0 until bodyStylesArr.length()) {
-                val bsObj = bodyStylesArr.optJSONObject(i) ?: continue
-                val dimsObj = bsObj.optJSONObject("dimensions")
-                val chassisObj = bsObj.optJSONObject("chassis")
-                val enginesObj = bsObj.optJSONObject("engines")
-
-                val parsedDims = CarDimensions.parse(dimsObj, genObj, bsObj)
-                val chassis = CarChassis.parse(chassisObj, genObj)
-                val enginesData = CarEnginesData.parse(enginesObj)
-
-                val fallbackWeight = parsedDims.weight.ifBlank {
-                    enginesData.badgeMap.values.flatten().firstOrNull { it.weight.isNotBlank() }?.weight.orEmpty()
-                }
-                val dimensions = parsedDims.copy(weight = fallbackWeight)
-
-                val bsMeta = GenerationMeta(
-                    dimensions = dimensions,
-                    chassis = chassis,
-                    safety = safety,
+            for (p in 0 until phasesArr.length()) {
+                val phaseObj = phasesArr.optJSONObject(p) ?: continue
+                val phaseName = phaseObj.optString("name", "")
+                val phaseFacelift = phaseObj.optBoolean("facelift", false)
+                val phaseSafety = GenerationSafety.parse(
+                    phaseObj.optJSONObject("safety") ?: genObj.optJSONObject("safety")
                 )
-                bodyStyles.add(
-                    BodyStyleData(
-                        type = bsObj.optString("type", ""),
-                        name = bsObj.optString("name", ""),
-                        numberOfDoors = bsObj.optString("numberOfDoors", ""),
-                        numberOfSeats = bsObj.optString("numberOfSeats", ""),
-                        meta = bsMeta,
-                        engines = enginesData.badgeMap,
+                val countriesArr = phaseObj.optJSONArray("manufacturingCountries")
+                val countries = if (countriesArr != null) {
+                    List(countriesArr.length()) { idx -> countriesArr.optString(idx, "") }
+                        .filter { it.isNotBlank() }
+                } else emptyList()
+
+                val bsArr = phaseObj.optJSONArray("bodyStyles") ?: continue
+                val (phaseBodyStyles, phaseEngines) = parseBodyStyles(
+                    bodyStylesArr = bsArr,
+                    genObj = genObj,
+                    safety = phaseSafety,
+                    phaseObj = phaseObj,
+                    defaultFacelift = phaseFacelift,
+                    defaultFaceliftName = if (phaseFacelift) phaseName else "",
+                )
+
+                parsedPhases.add(
+                    PhaseData(
+                        name = phaseName,
+                        facelift = phaseFacelift,
+                        yearStart = phaseObj.optString("y0", ""),
+                        yearEnd = phaseObj.optString("y1", ""),
+                        manufacturingCountries = countries,
+                        safety = phaseSafety,
+                        bodyStyles = phaseBodyStyles,
                     )
                 )
-
-                for ((badge, specs) in enginesData.badgeMap) {
+                allBodyStyles.addAll(phaseBodyStyles)
+                for ((badge, specs) in phaseEngines) {
                     mergedEngines.getOrPut(badge) { mutableListOf() }.addAll(specs)
                 }
             }
 
+            return GenerationData(
+                meta = allBodyStyles.firstOrNull()?.meta
+                    ?: GenerationMeta(safety = parsedPhases.firstOrNull()?.safety ?: GenerationSafety()),
+                engines = mergedEngines,
+                bodyStyles = allBodyStyles,
+                phases = parsedPhases,
+            )
+        }
+
+        // Previous schema fallback: generation -> bodyStyles[] -> engines{}
+        val safety = GenerationSafety.parse(genObj.optJSONObject("safety"))
+        val bodyStylesArr = genObj.optJSONArray("bodyStyles")
+        if (bodyStylesArr != null && bodyStylesArr.length() > 0) {
+            val (bodyStyles, mergedEngines) = parseBodyStyles(bodyStylesArr, genObj, safety)
             return GenerationData(
                 meta = bodyStyles.firstOrNull()?.meta ?: GenerationMeta(safety = safety),
                 engines = mergedEngines,

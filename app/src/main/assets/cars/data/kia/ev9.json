@@ -3,226 +3,244 @@
   "model": "EV9",
   "generations": {
     "Mk1 (2024+)": {
-      "manufacturingCountries": [
-        "South Korea"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2024",
+          "y1": "",
+          "manufacturingCountries": [
+            "South Korea"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": true,
+            "aeb": true,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "99.8 KWh": [
-              {
-                "engineCode": [],
-                "hp": "508",
-                "kw": "374",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2024",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "4.6",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "SUV",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "99.8 KWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "508",
+                    "kw": "374",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2024",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "4.6",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2024",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": true,
-        "aeb": true,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2024",
+      "y1": ""
     },
     "Mk2 (2023+)": {
-      "manufacturingCountries": [
-        "South Korea"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2023",
+          "y1": "",
+          "manufacturingCountries": [
+            "South Korea"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "76.1 kWh": [
-              {
-                "engineCode": [],
-                "hp": "215",
-                "kw": "158",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "2023",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "190",
-                "acc": "7.7",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ],
-            "99.8 kWh": [
-              {
-                "engineCode": [],
-                "hp": "380",
-                "kw": "279",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2023",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "200",
-                "acc": "5",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
+          "bodyStyles": [
+            {
+              "type": "SUV",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
               },
-              {
-                "engineCode": [],
-                "hp": "201",
-                "kw": "148",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "2023",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "185",
-                "acc": "8.7",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "76.1 kWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "215",
+                    "kw": "158",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "2023",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "190",
+                    "acc": "7.7",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ],
+                "99.8 kWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "380",
+                    "kw": "279",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2023",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "200",
+                    "acc": "5",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "201",
+                    "kw": "148",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "2023",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "185",
+                    "acc": "8.7",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2023",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2023",
+      "y1": ""
     }
   }
 }

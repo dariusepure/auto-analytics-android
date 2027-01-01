@@ -3,82 +3,93 @@
   "model": "A310",
   "generations": {
     "Mk1 (1971-1984)": {
-      "manufacturingCountries": [
-        "France"
-      ],
       "enginePosition": "Rear",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "1971",
+          "y1": "1984",
+          "manufacturingCountries": [
+            "France"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": null,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.7 V6": [
-              {
-                "engineCode": [],
-                "hp": "150",
-                "kw": "110",
-                "cc": "2664",
-                "tq": "203",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "1976",
-                "y1": "1984",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.7 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "150",
+                    "kw": "110",
+                    "cc": "2664",
+                    "tq": "203",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Carburetor",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "1976",
+                    "y1": "1984",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "1971",
+              "y1": "1984"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": null,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "1971",
+      "y1": "1984"
     }
   }
 }

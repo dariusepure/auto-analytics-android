@@ -3,127 +3,136 @@
   "model": "MC20",
   "generations": {
     "Mk1 (2021+)": {
-      "manufacturingCountries": [
-        "Italy"
-      ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4669",
-            "width": "1966",
-            "height": "1219",
-            "wheelbase": "2700",
-            "bootSpace": "150"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2021",
+          "y1": "",
+          "manufacturingCountries": [
+            "Italy"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": [
-              {
-                "width": "245",
-                "aspectRatio": "35",
-                "diameter": "20",
-                "raw": "245/35 R20"
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4669",
+                "width": "1966",
+                "height": "1219",
+                "wheelbase": "2700",
+                "bootSpace": "150"
               },
-              {
-                "width": "305",
-                "aspectRatio": "30",
-                "diameter": "20",
-                "raw": "305/30 R20"
-              }
-            ]
-          },
-          "engines": {
-            "3.0 V6": [
-              {
-                "engineCode": [],
-                "hp": "630",
-                "kw": "463",
-                "cc": "2998",
-                "tq": "730",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Direct Injection",
-                "gearboxType": "DCT",
-                "gears": "8",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "320",
-                "acc": "3",
-                "tank": "60.2",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1540"
+              "tank": "60.2",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": [
+                  {
+                    "width": "245",
+                    "aspectRatio": "35",
+                    "diameter": "20",
+                    "raw": "245/35 R20"
+                  },
+                  {
+                    "width": "305",
+                    "aspectRatio": "30",
+                    "diameter": "20",
+                    "raw": "305/30 R20"
+                  }
+                ]
               },
-              {
-                "engineCode": [],
-                "hp": "630",
-                "kw": "463",
-                "cc": "3000",
-                "tq": "730",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Direct Injection",
-                "gearboxType": "DCT",
-                "gears": "8",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2021",
-                "y1": "",
-                "comb": "11.6",
-                "city": "",
-                "hwy": "",
-                "co2": "262",
-                "top": "325",
-                "acc": "2.9",
-                "tank": "60.2",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1540"
-              }
-            ]
-          }
+              "engines": {
+                "3.0 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "630",
+                    "kw": "463",
+                    "cc": "2998",
+                    "tq": "730",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "DCT",
+                    "gears": "8",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "320",
+                    "acc": "3",
+                    "tank": "60.2",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1540"
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "630",
+                    "kw": "463",
+                    "cc": "3000",
+                    "tq": "730",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "DCT",
+                    "gears": "8",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "325",
+                    "acc": "2.9",
+                    "tank": "60.2",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1540"
+                  }
+                ]
+              },
+              "y0": "2021",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2021",
+      "y1": ""
     }
   }
 }

@@ -3,82 +3,93 @@
   "model": "Super 3",
   "generations": {
     "Mk1 (2022+)": {
-      "manufacturingCountries": [
-        "United Kingdom"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2022",
+          "y1": "",
+          "manufacturingCountries": [
+            "United Kingdom"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "1.5L": [
-              {
-                "engineCode": [],
-                "hp": "118",
-                "kw": "87",
-                "cc": "1498",
-                "tq": "150",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "3",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "1.5L": [
+                  {
+                    "engineCode": [],
+                    "hp": "118",
+                    "kw": "87",
+                    "cc": "1498",
+                    "tq": "150",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2022",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2022",
+      "y1": ""
     }
   }
 }

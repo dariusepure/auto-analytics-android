@@ -3,303 +3,317 @@
   "model": "Grand Caravan",
   "generations": {
     "Mk2 (2007-2014)": {
-      "manufacturingCountries": [
-        "Canada"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Estate",
-          "name": "",
-          "numberOfDoors": "5",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "5304",
-            "width": "2228",
-            "height": "1750",
-            "wheelbase": "3078",
-            "bootSpace": "2350"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2007",
+          "y1": "2014",
+          "manufacturingCountries": [
+            "Canada"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Solid Discs",
-            "tires": [
-              {
-                "width": "225",
-                "aspectRatio": "65",
-                "diameter": "16",
-                "raw": "225/65 R16"
-              }
-            ]
-          },
-          "engines": {
-            "3.3 V6": [
-              {
-                "engineCode": [],
-                "hp": "175",
-                "kw": "129",
-                "cc": "3301",
-                "tq": "278",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "4",
-                "drv": "FWD",
-                "euro": "Euro 4",
-                "y0": "2007",
-                "y1": "2014",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2046"
-              }
-            ],
-            "3.6 V6": [
-              {
-                "engineCode": [],
-                "hp": "287",
-                "kw": "211",
-                "cc": "3605",
-                "tq": "353",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 4",
-                "y0": "2007",
-                "y1": "2014",
-                "comb": "",
-                "city": "13.8",
-                "hwy": "9.4",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "76.1",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2046"
-              }
-            ],
-            "3.8 V6": [
-              {
-                "engineCode": [],
-                "hp": "197",
-                "kw": "145",
-                "cc": "3301",
-                "tq": "230",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 4",
-                "y0": "2007",
-                "y1": "2014",
-                "comb": "12.7",
-                "city": "18.8",
-                "hwy": "9.1",
-                "co2": "",
-                "top": "193",
-                "acc": "",
-                "tank": "76.1",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2046"
-              }
-            ],
-            "4.0 V6": [
-              {
-                "engineCode": [],
-                "hp": "252",
-                "kw": "185",
-                "cc": "3301",
-                "tq": "351",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "6",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 4",
-                "y0": "2007",
-                "y1": "2014",
-                "comb": "12.4",
-                "city": "14.7",
-                "hwy": "10.2",
-                "co2": "",
-                "top": "179",
-                "acc": "",
-                "tank": "76.1",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2046"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Estate",
+              "name": "",
+              "numberOfDoors": "5",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "5304",
+                "width": "2228",
+                "height": "1750",
+                "wheelbase": "3078",
+                "bootSpace": "2350"
+              },
+              "tank": "76.1",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": [
+                  {
+                    "width": "225",
+                    "aspectRatio": "65",
+                    "diameter": "16",
+                    "raw": "225/65 R16"
+                  }
+                ]
+              },
+              "engines": {
+                "3.3 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "175",
+                    "kw": "129",
+                    "cc": "3301",
+                    "tq": "278",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2014",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2046"
+                  }
+                ],
+                "3.6 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "287",
+                    "kw": "211",
+                    "cc": "3605",
+                    "tq": "353",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2014",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "76.1",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2046"
+                  }
+                ],
+                "3.8 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "197",
+                    "kw": "145",
+                    "cc": "3778",
+                    "tq": "312",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2014",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "193",
+                    "acc": "",
+                    "tank": "76.1",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2046"
+                  }
+                ],
+                "4.0 V6": [
+                  {
+                    "engineCode": [],
+                    "hp": "252",
+                    "kw": "185",
+                    "cc": "3952",
+                    "tq": "351",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2014",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "179",
+                    "acc": "",
+                    "tank": "76.1",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2046"
+                  }
+                ]
+              },
+              "y0": "2007",
+              "y1": "2014"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2007",
+      "y1": "2014"
     },
     "Mk1 (1987-1990)": {
-      "manufacturingCountries": [
-        "Canada"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Estate",
-          "name": "",
-          "numberOfDoors": "5",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "1987",
+          "y1": "1990",
+          "manufacturingCountries": [
+            "Canada"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": null,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.2L": [
-              {
-                "engineCode": [],
-                "hp": "98",
-                "kw": "72",
-                "cc": "2200",
-                "tq": "161",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Naturally Aspirated",
-                "fsys": "Carburetor",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Non-Euro",
-                "y0": "1987",
-                "y1": "1990",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ],
-            "2.6L": [
-              {
-                "engineCode": [],
-                "hp": "114",
-                "kw": "84",
-                "cc": "2600",
-                "tq": "193",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Naturally Aspirated",
-                "fsys": "Carburetor",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Non-Euro",
-                "y0": "1987",
-                "y1": "1990",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Estate",
+              "name": "",
+              "numberOfDoors": "5",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.2L": [
+                  {
+                    "engineCode": [],
+                    "hp": "98",
+                    "kw": "72",
+                    "cc": "2200",
+                    "tq": "161",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Carburetor",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Non-Euro",
+                    "y0": "1987",
+                    "y1": "1990",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ],
+                "2.6L": [
+                  {
+                    "engineCode": [],
+                    "hp": "114",
+                    "kw": "84",
+                    "cc": "2600",
+                    "tq": "193",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Carburetor",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Non-Euro",
+                    "y0": "1987",
+                    "y1": "1990",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "1987",
+              "y1": "1990"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": null,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "1987",
+      "y1": "1990"
     }
   }
 }

@@ -3,192 +3,212 @@
   "model": "XT4",
   "generations": {
     "Mk2 (2024+)": {
-      "manufacturingCountries": [
-        "United States"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4600",
-            "width": "2121",
-            "height": "1628",
-            "wheelbase": "2779",
-            "bootSpace": "637"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2024",
+          "y1": "",
+          "manufacturingCountries": [
+            "United States"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": true,
+            "aeb": true,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.0 Turbocharged": [
-              {
-                "engineCode": [],
-                "hp": "238",
-                "kw": "175",
-                "cc": "2000",
-                "tq": "350",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "",
-                "euro": "Euro 6",
-                "y0": "2024",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1660"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4600",
+                "width": "2121",
+                "height": "1628",
+                "wheelbase": "2779",
+                "bootSpace": "637"
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.0 Turbocharged": [
+                  {
+                    "engineCode": [],
+                    "hp": "238",
+                    "kw": "175",
+                    "cc": "2000",
+                    "tq": "350",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "",
+                    "euro": "Euro 6",
+                    "y0": "2024",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1660"
+                  }
+                ]
+              },
+              "y0": "2024",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": true,
-        "aeb": true,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2024",
+      "y1": ""
     },
     "Mk1 (2019-2024)": {
-      "manufacturingCountries": [
-        "United States"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4597",
-            "width": "1882",
-            "height": "1628",
-            "wheelbase": "2779",
-            "bootSpace": "637"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2019",
+          "y1": "2024",
+          "manufacturingCountries": [
+            "United States"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Solid Discs",
-            "tires": []
-          },
-          "engines": {
-            "2.0L": [
-              {
-                "engineCode": [],
-                "hp": "241",
-                "kw": "177",
-                "cc": "1998",
-                "tq": "350",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "Direct Injection",
-                "gearboxType": "Automatic",
-                "gears": "9",
-                "drv": "AWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "60.2",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1740"
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4597",
+                "width": "1882",
+                "height": "1628",
+                "wheelbase": "2779",
+                "bootSpace": "637"
               },
-              {
-                "engineCode": [],
-                "hp": "241",
-                "kw": "177",
-                "cc": "1998",
-                "tq": "350",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "Direct Injection",
-                "gearboxType": "Automatic",
-                "gears": "9",
-                "drv": "FWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "8.7",
-                "city": "9.4",
-                "hwy": "7.8",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "60.2",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1740"
-              }
-            ]
-          }
+              "tank": "60.2",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": []
+              },
+              "engines": {
+                "2.0L": [
+                  {
+                    "engineCode": [],
+                    "hp": "240",
+                    "kw": "177",
+                    "cc": "1998",
+                    "tq": "350",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "9",
+                    "drv": "AWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "2024",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "60.2",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1740"
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "240",
+                    "kw": "177",
+                    "cc": "1998",
+                    "tq": "350",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "9",
+                    "drv": "FWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "2024",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "60.2",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1740"
+                  }
+                ]
+              },
+              "y0": "2019",
+              "y1": "2024"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2019",
+      "y1": "2024"
     }
   }
 }

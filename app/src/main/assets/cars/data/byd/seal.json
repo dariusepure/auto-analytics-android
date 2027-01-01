@@ -3,82 +3,93 @@
   "model": "Seal",
   "generations": {
     "Mk1 (2022+)": {
-      "manufacturingCountries": [
-        "China"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2022",
+          "y1": "",
+          "manufacturingCountries": [
+            "China"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "EV": [
-              {
-                "engineCode": [],
-                "hp": "313",
-                "kw": "230",
-                "cc": "",
-                "tq": "360",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Saloon",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "EV": [
+                  {
+                    "engineCode": [],
+                    "hp": "313",
+                    "kw": "230",
+                    "cc": "",
+                    "tq": "360",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2022",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2022",
+      "y1": ""
     }
   }
 }

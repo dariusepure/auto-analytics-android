@@ -3,144 +3,156 @@
   "model": "3",
   "generations": {
     "BP (2019+)": {
-      "manufacturingCountries": [
-        "Japan",
-        "Mexico",
-        "Thailand"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Hatchback",
-          "name": "",
-          "numberOfDoors": "5",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2019",
+          "y1": "",
+          "manufacturingCountries": [
+            "Japan",
+            "Mexico",
+            "Thailand"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.0 Skyactiv-G": [
-              {
-                "engineCode": [
-                  "PE-VPS"
-                ],
-                "hp": "122",
-                "kw": "90",
-                "cc": "1998",
-                "tq": "213",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
-        },
-        {
-          "type": "Saloon",
-          "name": "",
-          "numberOfDoors": "4",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
-          },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "2.0 Skyactiv-G": [
-              {
-                "engineCode": [
-                  "PE-VPS"
-                ],
-                "hp": "122",
-                "kw": "90",
-                "cc": "1998",
-                "tq": "213",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "FWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Hatchback",
+              "name": "",
+              "numberOfDoors": "5",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.0 Skyactiv-G": [
+                  {
+                    "engineCode": [
+                      "PE-VPS"
+                    ],
+                    "hp": "122",
+                    "kw": "90",
+                    "cc": "1998",
+                    "tq": "213",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2019",
+              "y1": ""
+            },
+            {
+              "type": "Saloon",
+              "name": "",
+              "numberOfDoors": "4",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "2.0 Skyactiv-G": [
+                  {
+                    "engineCode": [
+                      "PE-VPS"
+                    ],
+                    "hp": "122",
+                    "kw": "90",
+                    "cc": "1998",
+                    "tq": "213",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2019",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2019",
+      "y1": ""
     }
   }
 }

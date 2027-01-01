@@ -38,7 +38,10 @@ fun DeleteConfirmationDialog(
             Button(
                 onClick = onConfirm,
                 colors = if (isPermanent) {
-                    ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.error)
+                    ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.error,
+                        contentColor = MaterialTheme.colorScheme.onError
+                    )
                 } else {
                     ButtonDefaults.buttonColors()
                 }

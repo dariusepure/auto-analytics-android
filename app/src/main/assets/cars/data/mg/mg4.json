@@ -3,194 +3,214 @@
   "model": "MG4",
   "generations": {
     "Mk1 (2023+)": {
-      "manufacturingCountries": [
-        "China"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2023",
+          "y1": "",
+          "manufacturingCountries": [
+            "China"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "435 HP": [
-              {
-                "engineCode": [],
-                "hp": "435",
-                "kw": "320",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2023",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "3.8",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Hatchback",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "435 HP": [
+                  {
+                    "engineCode": [],
+                    "hp": "435",
+                    "kw": "320",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2023",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "3.8",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2023",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2023",
+      "y1": ""
     },
     "Mk2 (2022+)": {
-      "manufacturingCountries": [
-        "China"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2022",
+          "y1": "",
+          "manufacturingCountries": [
+            "China"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "51 KWh": [
-              {
-                "engineCode": [],
-                "hp": "170",
-                "kw": "125",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "161",
-                "acc": "7.8",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ],
-            "64 KWh": [
-              {
-                "engineCode": [],
-                "hp": "204",
-                "kw": "150",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "RWD",
-                "euro": "Non-Euro",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "161",
-                "acc": "8",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Hatchback",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "51 KWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "170",
+                    "kw": "125",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "161",
+                    "acc": "7.8",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ],
+                "64 KWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "204",
+                    "kw": "150",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "RWD",
+                    "euro": "Non-Euro",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "161",
+                    "acc": "8",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2022",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2022",
+      "y1": ""
     }
   }
 }

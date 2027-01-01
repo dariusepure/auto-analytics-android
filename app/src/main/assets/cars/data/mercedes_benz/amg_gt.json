@@ -3,84 +3,95 @@
   "model": "AMG GT",
   "generations": {
     "C190 (2015-2023)": {
-      "manufacturingCountries": [
-        "Germany"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2015",
+          "y1": "2023",
+          "manufacturingCountries": [
+            "Germany"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "4.0 V8 Biturbo": [
-              {
-                "engineCode": [
-                  "M177"
-                ],
-                "hp": "510",
-                "kw": "375",
-                "cc": "3982",
-                "tq": "650",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "7",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2015",
-                "y1": "2023",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "4.0 V8 Biturbo": [
+                  {
+                    "engineCode": [
+                      "M177"
+                    ],
+                    "hp": "510",
+                    "kw": "375",
+                    "cc": "3982",
+                    "tq": "650",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "7",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2015",
+                    "y1": "2023",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2015",
+              "y1": "2023"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2015",
+      "y1": "2023"
     }
   }
 }

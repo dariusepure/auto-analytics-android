@@ -3,82 +3,93 @@
   "model": "570GT",
   "generations": {
     "Mk1 (2016+)": {
-      "manufacturingCountries": [
-        "United Kingdom"
-      ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4529",
-            "width": "2096",
-            "height": "1201",
-            "wheelbase": "2670",
-            "bootSpace": "371"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2016",
+          "y1": "",
+          "manufacturingCountries": [
+            "United Kingdom"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": []
-          },
-          "engines": {
-            "3.8 V8": [
-              {
-                "engineCode": [],
-                "hp": "570",
-                "kw": "419",
-                "cc": "3799",
-                "tq": "600",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "Direct Injection",
-                "gearboxType": "Automatic",
-                "gears": "7",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2016",
-                "y1": "",
-                "comb": "10.7",
-                "city": "0",
-                "hwy": "0",
-                "co2": "249",
-                "top": "328",
-                "acc": "3.4",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1400"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4529",
+                "width": "2096",
+                "height": "1201",
+                "wheelbase": "2670",
+                "bootSpace": "371"
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": []
+              },
+              "engines": {
+                "3.8 V8": [
+                  {
+                    "engineCode": [],
+                    "hp": "570",
+                    "kw": "419",
+                    "cc": "3799",
+                    "tq": "600",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "7",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2016",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "328",
+                    "acc": "3.4",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1400"
+                  }
+                ]
+              },
+              "y0": "2016",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2016",
+      "y1": ""
     }
   }
 }

@@ -3,89 +3,100 @@
   "model": "CCR",
   "generations": {
     "Mk1 (2004-2006)": {
-      "manufacturingCountries": [
-        "Sweden"
-      ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4191",
-            "width": "1989",
-            "height": "1069",
-            "wheelbase": "2659",
-            "bootSpace": "119"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2004",
+          "y1": "2006",
+          "manufacturingCountries": [
+            "Sweden"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": null,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": [
-              {
-                "width": "245",
-                "aspectRatio": "40",
-                "diameter": "19",
-                "raw": "245/40 R19"
-              }
-            ]
-          },
-          "engines": {
-            "4.7 V8": [
-              {
-                "engineCode": [],
-                "hp": "806",
-                "kw": "593",
-                "cc": "4700",
-                "tq": "921",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Supercharged",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "RWD",
-                "euro": "Euro 3",
-                "y0": "2004",
-                "y1": "2006",
-                "comb": "17",
-                "city": "22",
-                "hwy": "13",
-                "co2": "",
-                "top": "394",
-                "acc": "3.2",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1180"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4191",
+                "width": "1989",
+                "height": "1069",
+                "wheelbase": "2659",
+                "bootSpace": "119"
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": [
+                  {
+                    "width": "245",
+                    "aspectRatio": "40",
+                    "diameter": "19",
+                    "raw": "245/40 R19"
+                  }
+                ]
+              },
+              "engines": {
+                "4.7 V8": [
+                  {
+                    "engineCode": [],
+                    "hp": "806",
+                    "kw": "593",
+                    "cc": "4700",
+                    "tq": "921",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Supercharged",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "RWD",
+                    "euro": "Euro 3",
+                    "y0": "2004",
+                    "y1": "2006",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "394",
+                    "acc": "3.2",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1180"
+                  }
+                ]
+              },
+              "y0": "2004",
+              "y1": "2006"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": null,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2004",
+      "y1": "2006"
     }
   }
 }

@@ -3,197 +3,202 @@
   "model": "iX",
   "generations": {
     "Mk1 (2021+)": {
-      "manufacturingCountries": [
-        "Germany"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4953",
-            "width": "1966",
-            "height": "1694",
-            "wheelbase": "3000",
-            "bootSpace": "501"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2021",
+          "y1": "",
+          "manufacturingCountries": [
+            "Germany"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": [
-              {
-                "width": "235",
-                "aspectRatio": "60",
-                "diameter": "20",
-                "raw": "235/60 R20"
+          "bodyStyles": [
+            {
+              "type": "SUV",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4953",
+                "width": "1966",
+                "height": "1694",
+                "wheelbase": "3000",
+                "bootSpace": "501"
               },
-              {
-                "width": "255",
-                "aspectRatio": "50",
-                "diameter": "21",
-                "raw": "255/50 R21"
-              }
-            ]
-          },
-          "engines": {
-            "111": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "",
-                "euro": "Non-Euro",
-                "y0": "2022",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "3.8",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2584"
-              }
-            ],
-            "M60": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2021",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "3.8",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2584"
-              }
-            ],
-            "xDrive40": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2021",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "6.1",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2584"
-              }
-            ],
-            "xDrive50": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "Automatic",
-                "gears": "1",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2021",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "4.6",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "2584"
-              }
-            ]
-          }
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": [
+                  {
+                    "width": "235",
+                    "aspectRatio": "60",
+                    "diameter": "20",
+                    "raw": "235/60 R20"
+                  },
+                  {
+                    "width": "255",
+                    "aspectRatio": "50",
+                    "diameter": "21",
+                    "raw": "255/50 R21"
+                  }
+                ]
+              },
+              "engines": {
+                "111": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "",
+                    "euro": "Non-Euro",
+                    "y0": "2022",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "3.8",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2584"
+                  }
+                ],
+                "M60": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "3.8",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2584"
+                  }
+                ],
+                "xDrive40": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "6.1",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2584"
+                  }
+                ],
+                "xDrive50": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "Automatic",
+                    "gears": "1",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "4.6",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "2584"
+                  }
+                ]
+              },
+              "y0": "2021",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2021",
+      "y1": ""
     }
   }
 }

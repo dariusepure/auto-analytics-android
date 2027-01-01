@@ -3,131 +3,140 @@
   "model": "Transit",
   "generations": {
     "Mk1 (2018+)": {
-      "manufacturingCountries": [
-        "Turkey",
-        "United Kingdom",
-        "United States"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4971",
-            "width": "2029",
-            "height": "1963",
-            "wheelbase": "2934",
-            "bootSpace": "1702"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2018",
+          "y1": "",
+          "manufacturingCountries": [
+            "Turkey",
+            "United Kingdom",
+            "United States"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Solid Discs",
-            "tires": [
-              {
-                "width": "215",
-                "aspectRatio": "65",
-                "diameter": "15",
-                "raw": "215/65 R15"
+          "bodyStyles": [
+            {
+              "type": "Van",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4971",
+                "width": "2029",
+                "height": "1963",
+                "wheelbase": "2934",
+                "bootSpace": "1702"
               },
-              {
-                "width": "215",
-                "aspectRatio": "55",
-                "diameter": "16",
-                "raw": "215/55 R16"
-              }
-            ]
-          },
-          "engines": {
-            "2.0 EcoBlue": [
-              {
-                "engineCode": [],
-                "hp": "170",
-                "kw": "125",
-                "cc": "1995",
-                "tq": "390",
-                "fuel": "Diesel",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Common Rail",
-                "gearboxType": "Automatic",
-                "gears": "6",
-                "drv": "RWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "7.2",
-                "city": "",
-                "hwy": "",
-                "co2": "186",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "DPF",
-                "adBlue": true,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1800"
-              }
-            ],
-            "2.0 GDI": [
-              {
-                "engineCode": [],
-                "hp": "150",
-                "kw": "110",
-                "cc": "1999",
-                "tq": "195",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Direct Injection",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "",
-                "euro": "Euro 6",
-                "y0": "2018",
-                "y1": "",
-                "comb": "9",
-                "city": "9.8",
-                "hwy": "8.1",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "59.8",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1800"
-              }
-            ]
-          }
+              "tank": "59.8",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": [
+                  {
+                    "width": "215",
+                    "aspectRatio": "65",
+                    "diameter": "15",
+                    "raw": "215/65 R15"
+                  },
+                  {
+                    "width": "215",
+                    "aspectRatio": "55",
+                    "diameter": "16",
+                    "raw": "215/55 R16"
+                  }
+                ]
+              },
+              "engines": {
+                "2.0 EcoBlue": [
+                  {
+                    "engineCode": [],
+                    "hp": "170",
+                    "kw": "125",
+                    "cc": "1995",
+                    "tq": "390",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Automatic",
+                    "gears": "6",
+                    "drv": "RWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "DPF",
+                    "adBlue": true,
+                    "weight": "1800"
+                  }
+                ],
+                "2.0 GDI": [
+                  {
+                    "engineCode": [],
+                    "hp": "150",
+                    "kw": "110",
+                    "cc": "1999",
+                    "tq": "195",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "",
+                    "euro": "Euro 6",
+                    "y0": "2018",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "59.8",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1800"
+                  }
+                ]
+              },
+              "y0": "2018",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2018",
+      "y1": ""
     }
   }
 }

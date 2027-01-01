@@ -3,114 +3,123 @@
   "model": "bZ4X",
   "generations": {
     "Mk1 (2021+)": {
-      "manufacturingCountries": [
-        "Japan"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4689",
-            "width": "1859",
-            "height": "1651",
-            "wheelbase": "2850",
-            "bootSpace": "453"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2021",
+          "y1": "",
+          "manufacturingCountries": [
+            "Japan"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": 5,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": []
-          },
-          "engines": {
-            "71.4 KWh": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "FWD",
-                "euro": "Non-Euro",
-                "y0": "2021",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "8.4",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
+          "bodyStyles": [
+            {
+              "type": "SUV",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4689",
+                "width": "1859",
+                "height": "1651",
+                "wheelbase": "2850",
+                "bootSpace": "453"
               },
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "",
-                "tq": "",
-                "fuel": "Electric",
-                "cylinderLayout": "",
-                "numberOfCylinders": "",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "AWD",
-                "euro": "Non-Euro",
-                "y0": "2021",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "7.7",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
-              }
-            ]
-          }
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": []
+              },
+              "engines": {
+                "71.4 KWh": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "FWD",
+                    "euro": "Non-Euro",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "8.4",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "",
+                    "tq": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
+                    "numberOfCylinders": "",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "AWD",
+                    "euro": "Non-Euro",
+                    "y0": "2021",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "7.7",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
+              },
+              "y0": "2021",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": 5,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2021",
+      "y1": ""
     }
   }
 }

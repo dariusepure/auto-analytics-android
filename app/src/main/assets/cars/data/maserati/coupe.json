@@ -3,159 +3,166 @@
   "model": "Coupe",
   "generations": {
     "Mk1 (2002-2004)": {
-      "manufacturingCountries": [
-        "Italy"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Coupe",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4524",
-            "width": "1821",
-            "height": "1306",
-            "wheelbase": "2659",
-            "bootSpace": "218"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2002",
+          "y1": "2004",
+          "manufacturingCountries": [
+            "Italy"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": [
-              {
-                "width": "235",
-                "aspectRatio": "40",
-                "diameter": "18",
-                "raw": "235/40 R18"
+          "bodyStyles": [
+            {
+              "type": "Coupe",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4524",
+                "width": "1821",
+                "height": "1306",
+                "wheelbase": "2659",
+                "bootSpace": "218"
               },
-              {
-                "width": "265",
-                "aspectRatio": "35",
-                "diameter": "18",
-                "raw": "265/35 R18"
-              }
-            ]
-          },
-          "engines": {
-            "4.2 V8": [
-              {
-                "engineCode": [],
-                "hp": "390",
-                "kw": "287",
-                "cc": "4244",
-                "tq": "451",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "6",
-                "drv": "RWD",
-                "euro": "Euro 3",
-                "y0": "2002",
-                "y1": "2004",
-                "comb": "18.7",
-                "city": "28.3",
-                "hwy": "13",
-                "co2": "430",
-                "top": "285",
-                "acc": "5",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1570"
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": [
+                  {
+                    "width": "235",
+                    "aspectRatio": "40",
+                    "diameter": "18",
+                    "raw": "235/40 R18"
+                  },
+                  {
+                    "width": "265",
+                    "aspectRatio": "35",
+                    "diameter": "18",
+                    "raw": "265/35 R18"
+                  }
+                ]
               },
-              {
-                "engineCode": [],
-                "hp": "390",
-                "kw": "287",
-                "cc": "4244",
-                "tq": "451",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "RWD",
-                "euro": "Euro 3",
-                "y0": "2002",
-                "y1": "2004",
-                "comb": "18.7",
-                "city": "28.3",
-                "hwy": "13",
-                "co2": "430",
-                "top": "285",
-                "acc": "4.9",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1570"
+              "engines": {
+                "4.2 V8": [
+                  {
+                    "engineCode": [],
+                    "hp": "390",
+                    "kw": "287",
+                    "cc": "4244",
+                    "tq": "451",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "6",
+                    "drv": "RWD",
+                    "euro": "Euro 3",
+                    "y0": "2002",
+                    "y1": "2004",
+                    "comb": "18.7",
+                    "city": "28.3",
+                    "hwy": "13",
+                    "co2": "430",
+                    "top": "285",
+                    "acc": "5",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1570"
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "390",
+                    "kw": "287",
+                    "cc": "4244",
+                    "tq": "451",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "RWD",
+                    "euro": "Euro 3",
+                    "y0": "2002",
+                    "y1": "2004",
+                    "comb": "18.7",
+                    "city": "28.3",
+                    "hwy": "13",
+                    "co2": "430",
+                    "top": "285",
+                    "acc": "4.9",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1570"
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "400",
+                    "kw": "294",
+                    "cc": "4244",
+                    "tq": "452",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "8",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "RWD",
+                    "euro": "Euro 3",
+                    "y0": "2002",
+                    "y1": "2004",
+                    "comb": "18.7",
+                    "city": "28.3",
+                    "hwy": "13",
+                    "co2": "430",
+                    "top": "290",
+                    "acc": "4.9",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1570"
+                  }
+                ]
               },
-              {
-                "engineCode": [],
-                "hp": "400",
-                "kw": "294",
-                "cc": "4244",
-                "tq": "452",
-                "fuel": "Petrol",
-                "cylinderLayout": "V",
-                "numberOfCylinders": "8",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "6",
-                "drv": "RWD",
-                "euro": "Euro 3",
-                "y0": "2002",
-                "y1": "2004",
-                "comb": "18.7",
-                "city": "28.3",
-                "hwy": "13",
-                "co2": "430",
-                "top": "290",
-                "acc": "4.9",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1570"
-              }
-            ]
-          }
+              "y0": "2002",
+              "y1": "2004"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2002",
+      "y1": "2004"
     }
   }
 }

@@ -3,121 +3,130 @@
   "model": "Pixo",
   "generations": {
     "Mk1 (2009-2013)": {
-      "manufacturingCountries": [
-        "India"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "3566",
-            "width": "1844",
-            "height": "1471",
-            "wheelbase": "2360",
-            "bootSpace": "130"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2009",
+          "y1": "2013",
+          "manufacturingCountries": [
+            "India"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Drums",
-            "tires": [
-              {
-                "width": "155",
-                "aspectRatio": "65",
-                "diameter": "14",
-                "raw": "155/65 R14"
-              }
-            ]
-          },
-          "engines": {
-            "1.0L": [
-              {
-                "engineCode": [],
-                "hp": "68",
-                "kw": "50",
-                "cc": "996",
-                "tq": "89",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "3",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Automatic",
-                "gears": "4",
-                "drv": "FWD",
-                "euro": "Euro 5",
-                "y0": "2009",
-                "y1": "2013",
-                "comb": "5.1",
-                "city": "6.5",
-                "hwy": "4.3",
-                "co2": "118",
-                "top": "150",
-                "acc": "17",
-                "tank": "34.8",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "910"
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "3566",
+                "width": "1844",
+                "height": "1471",
+                "wheelbase": "2360",
+                "bootSpace": "130"
               },
-              {
-                "engineCode": [],
-                "hp": "68",
-                "kw": "50",
-                "cc": "996",
-                "tq": "89",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "3",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Euro 5",
-                "y0": "2009",
-                "y1": "2013",
-                "comb": "4.3",
-                "city": "5.2",
-                "hwy": "3.8",
-                "co2": "99",
-                "top": "154",
-                "acc": "13.5",
-                "tank": "34.8",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "910"
-              }
-            ]
-          }
+              "tank": "34.8",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Drums",
+                "tires": [
+                  {
+                    "width": "155",
+                    "aspectRatio": "65",
+                    "diameter": "14",
+                    "raw": "155/65 R14"
+                  }
+                ]
+              },
+              "engines": {
+                "1.0L": [
+                  {
+                    "engineCode": [],
+                    "hp": "68",
+                    "kw": "50",
+                    "cc": "996",
+                    "tq": "89",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2013",
+                    "comb": "5.1",
+                    "city": "6.5",
+                    "hwy": "4.3",
+                    "co2": "118",
+                    "top": "150",
+                    "acc": "17",
+                    "tank": "34.8",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "910"
+                  },
+                  {
+                    "engineCode": [],
+                    "hp": "68",
+                    "kw": "50",
+                    "cc": "996",
+                    "tq": "89",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2013",
+                    "comb": "4.3",
+                    "city": "5.2",
+                    "hwy": "3.8",
+                    "co2": "99",
+                    "top": "154",
+                    "acc": "13.5",
+                    "tank": "34.8",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "910"
+                  }
+                ]
+              },
+              "y0": "2009",
+              "y1": "2013"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2009",
+      "y1": "2013"
     }
   }
 }

@@ -3,82 +3,93 @@
   "model": "Gemera",
   "generations": {
     "Mk1 (2020+)": {
-      "manufacturingCountries": [
-        "Sweden"
-      ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4976",
-            "width": "1989",
-            "height": "1295",
-            "wheelbase": "3000",
-            "bootSpace": "201"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2020",
+          "y1": "",
+          "manufacturingCountries": [
+            "Sweden"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Ventilated Discs",
-            "tires": []
-          },
-          "engines": {
-            "2.0L": [
-              {
-                "engineCode": [],
-                "hp": "",
-                "kw": "",
-                "cc": "2000",
-                "tq": "",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "3",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "Turbocharged",
-                "fsys": "Direct Injection",
-                "gearboxType": "",
-                "gears": "",
-                "drv": "AWD",
-                "euro": "Euro 6",
-                "y0": "2020",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "401",
-                "acc": "1.9",
-                "tank": "75.0",
-                "particulateFilter": "GPF",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1715"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4976",
+                "width": "1989",
+                "height": "1295",
+                "wheelbase": "3000",
+                "bootSpace": "201"
+              },
+              "tank": "75.0",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Ventilated Discs",
+                "tires": []
+              },
+              "engines": {
+                "2.0L": [
+                  {
+                    "engineCode": [],
+                    "hp": "",
+                    "kw": "",
+                    "cc": "2000",
+                    "tq": "",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
+                    "gearboxType": "",
+                    "gears": "",
+                    "drv": "AWD",
+                    "euro": "Euro 6",
+                    "y0": "2020",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "401",
+                    "acc": "1.9",
+                    "tank": "75.0",
+                    "particulateFilter": "GPF",
+                    "adBlue": false,
+                    "weight": "1715"
+                  }
+                ]
+              },
+              "y0": "2020",
+              "y1": ""
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "2020",
+      "y1": ""
     }
   }
 }

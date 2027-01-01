@@ -24,8 +24,13 @@ data class CarChassis(
     val tires: List<TireSizeSpec> = emptyList(),
 ) {
     companion object {
-        fun parse(chassisObj: JSONObject?, genObj: JSONObject): CarChassis {
-            val countriesArr = genObj.optJSONArray("manufacturingCountries")
+        fun parse(
+            chassisObj: JSONObject?,
+            genObj: JSONObject,
+            phaseObj: JSONObject? = null,
+        ): CarChassis {
+            val countriesArr = phaseObj?.optJSONArray("manufacturingCountries")
+                ?: genObj.optJSONArray("manufacturingCountries")
             val countries = if (countriesArr != null) {
                 List(countriesArr.length()) { idx -> countriesArr.optString(idx, "") }
                     .filter { it.isNotBlank() }

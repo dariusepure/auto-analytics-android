@@ -519,6 +519,33 @@ fun AddCarScreen(
         faceliftName = ""
     }
 
+    val clearGenerationSpecs: () -> Unit = {
+        bodyStyleName = ""
+        enginePosition = ""
+        engineLayout = ""
+        manufacturingCountry = ""
+        length = ""
+        width = ""
+        height = ""
+        wheelbase = ""
+        weight = ""
+        bootSpace = ""
+        numberOfSeats = ""
+        numberOfDoors = ""
+        vehicleType = ""
+        frontSuspension = ""
+        rearSuspension = ""
+        frontBrakes = ""
+        rearBrakes = ""
+        tireWidth = ""
+        tireAspectRatio = ""
+        tireDiameter = ""
+        tireRows = listOf(Triple("", "", ""))
+        airbags = ""
+        euroNcapStars = ""
+        selectedSafetySystems = emptySet()
+    }
+
     val applyGenerationMeta: (GenerationMeta?) -> Unit = { meta ->
         if (meta != null) {
             if (meta.enginePosition in enginePositions) enginePosition = meta.enginePosition
@@ -1164,6 +1191,7 @@ fun AddCarScreen(
                                             generation = ""
                                             engineVariant = ""
                                             year = ""
+                                            clearGenerationSpecs()
                                             clearEngineSpecs()
                                             showFullBrandList = true
                                             makeExpanded = true
@@ -1231,6 +1259,7 @@ fun AddCarScreen(
                                                     generation = ""
                                                     engineVariant = ""
                                                     year = ""
+                                                    clearGenerationSpecs()
                                                     clearEngineSpecs()
                                                 }
                                                 make = brand
@@ -1280,6 +1309,7 @@ fun AddCarScreen(
                                             generation = ""
                                             engineVariant = ""
                                             year = ""
+                                            clearGenerationSpecs()
                                             clearEngineSpecs()
                                             showFullModelList = true
                                             modelExpanded = true
@@ -1320,6 +1350,7 @@ fun AddCarScreen(
                                                     generation = ""
                                                     engineVariant = ""
                                                     year = ""
+                                                    clearGenerationSpecs()
                                                     clearEngineSpecs()
                                                 }
                                                 model = carModel
@@ -1366,6 +1397,7 @@ fun AddCarScreen(
                                         generation = ""
                                         engineVariant = ""
                                         year = ""
+                                        clearGenerationSpecs()
                                         clearEngineSpecs()
                                         generationExpanded = generationsForModel.isNotEmpty()
                                     }) {
@@ -1399,6 +1431,7 @@ fun AddCarScreen(
                                                 if (generation != genOption) {
                                                     engineVariant = ""
                                                     year = ""
+                                                    clearGenerationSpecs()
                                                     clearEngineSpecs()
                                                 }
                                                 generation = genOption

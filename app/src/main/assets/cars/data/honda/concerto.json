@@ -3,124 +3,133 @@
   "model": "Concerto",
   "generations": {
     "Mk1 (1990-1994)": {
-      "manufacturingCountries": [
-        "United Kingdom",
-        "Japan"
-      ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "Hatchback",
-          "name": "",
-          "numberOfDoors": "5",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "4260",
-            "width": "1689",
-            "height": "1400",
-            "wheelbase": "2550",
-            "bootSpace": "368"
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "1990",
+          "y1": "1994",
+          "manufacturingCountries": [
+            "United Kingdom",
+            "Japan"
+          ],
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": null,
+            "esp": null,
+            "tractionControl": null,
+            "tpms": null,
+            "isofix": null,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "Ventilated Discs",
-            "rearBrakes": "Drums",
-            "tires": [
-              {
-                "width": "175",
-                "aspectRatio": "65",
-                "diameter": "14",
-                "raw": "175/65 R14"
-              }
-            ]
-          },
-          "engines": {
-            "1.5i": [
-              {
-                "engineCode": [],
-                "hp": "90",
-                "kw": "66",
-                "cc": "1493",
-                "tq": "119",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Non-Euro",
-                "y0": "1990",
-                "y1": "1994",
-                "comb": "7.9",
-                "city": "",
-                "hwy": "",
-                "co2": "188",
-                "top": "172",
-                "acc": "12",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1021"
-              }
-            ],
-            "1.6i": [
-              {
-                "engineCode": [],
-                "hp": "112",
-                "kw": "82",
-                "cc": "1590",
-                "tq": "137",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "Multi Point Injection",
-                "gearboxType": "Manual",
-                "gears": "5",
-                "drv": "FWD",
-                "euro": "Non-Euro",
-                "y0": "1990",
-                "y1": "1994",
-                "comb": "8.7",
-                "city": "",
-                "hwy": "",
-                "co2": "214",
-                "top": "185",
-                "acc": "9.5",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": "1021"
-              }
-            ]
-          }
+          "bodyStyles": [
+            {
+              "type": "Hatchback",
+              "name": "",
+              "numberOfDoors": "5",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "4260",
+                "width": "1689",
+                "height": "1400",
+                "wheelbase": "2550",
+                "bootSpace": "368"
+              },
+              "tank": "",
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Drums",
+                "tires": [
+                  {
+                    "width": "175",
+                    "aspectRatio": "65",
+                    "diameter": "14",
+                    "raw": "175/65 R14"
+                  }
+                ]
+              },
+              "engines": {
+                "1.5i": [
+                  {
+                    "engineCode": [],
+                    "hp": "90",
+                    "kw": "66",
+                    "cc": "1493",
+                    "tq": "119",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Non-Euro",
+                    "y0": "1990",
+                    "y1": "1994",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "172",
+                    "acc": "12",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1021"
+                  }
+                ],
+                "1.6i": [
+                  {
+                    "engineCode": [],
+                    "hp": "112",
+                    "kw": "82",
+                    "cc": "1590",
+                    "tq": "137",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Non-Euro",
+                    "y0": "1990",
+                    "y1": "1994",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "185",
+                    "acc": "9.5",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1021"
+                  }
+                ]
+              },
+              "y0": "1990",
+              "y1": "1994"
+            }
+          ]
         }
       ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": null,
-        "esp": null,
-        "tractionControl": null,
-        "tpms": null,
-        "isofix": null,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      "y0": "1990",
+      "y1": "1994"
     }
   }
 }
