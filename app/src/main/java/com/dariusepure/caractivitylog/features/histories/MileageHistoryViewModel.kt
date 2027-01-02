@@ -24,6 +24,7 @@ import javax.inject.Inject
 sealed class MileageHistoryUiState {
     object Loading : MileageHistoryUiState()
     data class Success(
+        val car: Car,
         val mileageLogs: List<MileageLog>,
         val fuelLogs: List<FuelLog>,
         val maintenanceLogs: List<Maintenance>,
@@ -75,7 +76,7 @@ class MileageHistoryViewModel @Inject constructor(
                         val currentKm = sortedLogs.firstOrNull()?.km ?: 0.0
                         val stats = MileageStats(currentKm, sortedLogs.size)
                         MileageHistoryUiState.Success(
-                            sortedLogs, fuel, maintenance, inspections, stats, unitSystem
+                            car, sortedLogs, fuel, maintenance, inspections, stats, unitSystem
                         )
                     } else {
                         MileageHistoryUiState.Error(context.getString(R.string.error_car_not_found))

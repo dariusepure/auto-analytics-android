@@ -540,10 +540,14 @@ object CarSpecsRepository {
             .distinct()
             .sortedWith(compareBy({ it.toDoubleOrNull() ?: Double.MAX_VALUE }, { it }))
 
-    /** Returns the single unambiguous value if all specs agree on it, or null. */
+    /**
+     * Returns the single unambiguous non-empty value ONLY if every spec agrees on it
+     * (including empty/missing values, so one variant's data never leaks into another).
+     */
     fun uniqueValue(specs: List<EngineSpec>, selector: (EngineSpec) -> String): String? {
-        val values = distinctValues(specs, selector)
-        return if (values.size == 1) values.first() else null
+        if (specs.isEmpty()) return null
+        val values = specs.map { selector(it).trim() }.distinct()
+        return if (values.size == 1 && values.first().isNotEmpty()) values.first() else null
     }
 
     /** Expands generation year range into selectable years. */

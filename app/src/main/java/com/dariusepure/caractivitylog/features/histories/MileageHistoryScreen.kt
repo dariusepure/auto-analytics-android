@@ -10,6 +10,7 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.PictureAsPdf
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.outlined.History
 import androidx.compose.material3.*
@@ -39,15 +40,42 @@ fun MileageHistoryScreen(
     viewModel: MileageHistoryViewModel = hiltViewModel()
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val context = androidx.compose.ui.platform.LocalContext.current
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     
     var showAddMileageDialog by remember { mutableStateOf(false) }
     var showLogImportDialog by remember { mutableStateOf(false) }
+    var showPdfDialog by remember { mutableStateOf(false) }
     var editingMileageLog by remember { mutableStateOf<MileageLog?>(null) }
     var logToDelete by remember { mutableStateOf<MileageLog?>(null) }
 
     LaunchedEffect(carId) {
         viewModel.loadData(carId)
+    }
+
+    val savePdfLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+        contract = androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/pdf")
+    ) { uri ->
+        val successState = state as? MileageHistoryUiState.Success
+        if (uri != null && successState != null) {
+            PdfExporter.exportMileageHistory(context, successState.car, successState.mileageLogs, successState.unitSystem, destinationUri = uri)
+        }
+    }
+
+    if (showPdfDialog) {
+        val successState = state as? MileageHistoryUiState.Success
+        if (successState != null) {
+            PdfExportDialog(
+                title = stringResource(R.string.mileage_history_title),
+                onDismiss = { showPdfDialog = false },
+                onSaveLocal = {
+                    savePdfLauncher.launch(PdfExporter.suggestedMileageHistoryFileName(successState.car))
+                },
+                onShare = {
+                    PdfExporter.exportMileageHistory(context, successState.car, successState.mileageLogs, successState.unitSystem, share = true)
+                }
+            )
+        }
     }
 
     if (showLogImportDialog) {
@@ -121,6 +149,15 @@ fun MileageHistoryScreen(
                     }
                 },
                 actions = {
+                    val successState = state as? MileageHistoryUiState.Success
+                    if (successState != null && successState.mileageLogs.isNotEmpty()) {
+                        IconButton(onClick = { showPdfDialog = true }) {
+                            Icon(
+                                imageVector = Icons.Default.PictureAsPdf,
+                                contentDescription = "Export PDF"
+                            )
+                        }
+                    }
                     IconButton(onClick = { showLogImportDialog = true }) {
                         Icon(Icons.Default.History, contentDescription = stringResource(R.string.mileage_import_action))
                     }

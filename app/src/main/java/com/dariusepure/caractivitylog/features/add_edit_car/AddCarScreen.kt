@@ -667,9 +667,12 @@ fun AddCarScreen(
             CarEngines.uniqueValue(specs) { it.particulateFilter }?.let { particulateFilter = it }
                 ?: if (resetAmbiguous) particulateFilter = "" else Unit
 
-            val distinctAdBlue = specs.mapNotNull { it.adBlue }.distinct()
-            if (distinctAdBlue.size == 1) adBlue = distinctAdBlue.first()
-            else if (resetAmbiguous) adBlue = false
+            val distinctAdBlue = specs.map { it.adBlue }.distinct()
+            if (distinctAdBlue.size == 1 && distinctAdBlue.first() != null) {
+                adBlue = distinctAdBlue.first() == true
+            } else if (resetAmbiguous) {
+                adBlue = false
+            }
 
             val distinctFacelift = specs.map { it.facelift }.distinct()
             if (distinctFacelift.size == 1) facelift = distinctFacelift.first()

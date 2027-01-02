@@ -45,6 +45,8 @@ import com.dariusepure.caractivitylog.ui.components.DrivetrainChassisIcon
 import com.dariusepure.caractivitylog.ui.components.CarFormatters
 import com.dariusepure.caractivitylog.ui.components.CarTranslations
 import com.dariusepure.caractivitylog.ui.components.ErrorState
+import com.dariusepure.caractivitylog.ui.components.PdfExportDialog
+import com.dariusepure.caractivitylog.ui.components.PdfExporter
 import com.dariusepure.caractivitylog.ui.components.TechnicalSheetSkeleton
 import com.dariusepure.caractivitylog.ui.components.SpecItem
 import com.dariusepure.caractivitylog.ui.components.SpecificationCard
@@ -62,6 +64,32 @@ fun TechnicalSheetScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val snackbarHostState = remember { SnackbarHostState() }
+    var showPdfDialog by remember { mutableStateOf(false) }
+
+    val savePdfLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/pdf")
+    ) { uri ->
+        val successState = state as? CarDetailsUiState.Success
+        if (uri != null && successState != null) {
+            PdfExporter.exportTechnicalSheet(context, successState.car, successState.unitSystem, destinationUri = uri)
+        }
+    }
+
+    if (showPdfDialog) {
+        val successState = state as? CarDetailsUiState.Success
+        if (successState != null) {
+            PdfExportDialog(
+                title = stringResource(R.string.car_technical_sheet),
+                onDismiss = { showPdfDialog = false },
+                onSaveLocal = {
+                    savePdfLauncher.launch(PdfExporter.suggestedTechnicalSheetFileName(successState.car))
+                },
+                onShare = {
+                    PdfExporter.exportTechnicalSheet(context, successState.car, successState.unitSystem, share = true)
+                }
+            )
+        }
+    }
 
     LaunchedEffect(carId) {
         viewModel.loadCarData(carId)
@@ -76,6 +104,17 @@ fun TechnicalSheetScreen(
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
+                    }
+                },
+                actions = {
+                    val successState = state as? CarDetailsUiState.Success
+                    if (successState != null) {
+                        IconButton(onClick = { showPdfDialog = true }) {
+                            Icon(
+                                imageVector = Icons.Default.PictureAsPdf,
+                                contentDescription = "Export PDF"
+                            )
+                        }
                     }
                 }
             )

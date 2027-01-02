@@ -404,6 +404,13 @@ fun SettingsScreen(
             }
 
             val uriHandler = LocalUriHandler.current
+            val versionName = remember(context) {
+                try {
+                    context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.0.0"
+                } catch (_: Exception) {
+                    "1.0.0"
+                }
+            }
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -420,6 +427,11 @@ fun SettingsScreen(
                     modifier = Modifier.clickable {
                         uriHandler.openUri("https://dariusdevworks.com")
                     }
+                )
+                Text(
+                    text = "v$versionName",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f)
                 )
             }
         }
