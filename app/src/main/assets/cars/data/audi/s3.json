@@ -43,7 +43,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -170,7 +170,7 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -254,7 +254,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -267,7 +267,7 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -533,7 +533,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -546,7 +546,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -660,7 +660,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -673,7 +673,7 @@
               },
               "tank": "62.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",

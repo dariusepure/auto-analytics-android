@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Estate",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -221,7 +221,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Estate",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -505,7 +505,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Estate",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

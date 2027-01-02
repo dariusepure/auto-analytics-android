@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -43,7 +43,7 @@
               },
               "tank": "46.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

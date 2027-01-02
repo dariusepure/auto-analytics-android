@@ -43,7 +43,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -351,7 +351,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -364,7 +364,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

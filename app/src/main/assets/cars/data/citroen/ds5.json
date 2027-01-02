@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -102,7 +102,7 @@
                     "weight": "1495"
                   }
                 ],
-                "115 e-HDI": [
+                "115 e-HDi": [
                   {
                     "engineCode": [
                       "DV6C"

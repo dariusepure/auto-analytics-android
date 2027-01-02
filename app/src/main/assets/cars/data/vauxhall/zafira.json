@@ -31,7 +31,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -44,7 +44,7 @@
               },
               "tank": "57.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -253,7 +253,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -266,7 +266,7 @@
               },
               "tank": "57.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -505,7 +505,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -518,7 +518,7 @@
               },
               "tank": "57.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

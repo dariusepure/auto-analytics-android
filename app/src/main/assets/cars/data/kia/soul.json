@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -42,7 +42,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -118,7 +118,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -131,7 +131,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -303,7 +303,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -316,7 +316,7 @@
               },
               "tank": "54.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -533,7 +533,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -546,7 +546,7 @@
               },
               "tank": "48.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

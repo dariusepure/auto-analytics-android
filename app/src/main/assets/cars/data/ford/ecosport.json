@@ -44,7 +44,7 @@
               },
               "tank": "51.5",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -196,7 +196,7 @@
                     "weight": "1324"
                   }
                 ],
-                "1.5 TDCI": [
+                "1.5 TDCi": [
                   {
                     "engineCode": [],
                     "hp": "100",
@@ -206,8 +206,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -299,7 +299,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -312,7 +312,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -408,8 +408,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -625,7 +625,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -638,7 +638,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",

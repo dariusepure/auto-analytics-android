@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -43,7 +43,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -186,7 +186,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -199,7 +199,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -479,7 +479,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -492,7 +492,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",

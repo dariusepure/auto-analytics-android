@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Estate",
+              "type": "MPV",
               "name": "Variant",
               "numberOfDoors": "5",
               "numberOfSeats": "5",
@@ -42,7 +42,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -242,7 +242,7 @@
               },
               "tank": "75.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

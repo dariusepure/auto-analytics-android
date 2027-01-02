@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Estate",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -42,7 +42,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1467,7 +1467,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Estate",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1480,7 +1480,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

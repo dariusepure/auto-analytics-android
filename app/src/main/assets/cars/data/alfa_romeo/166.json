@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -306,7 +306,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

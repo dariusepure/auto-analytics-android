@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -157,7 +157,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -404,7 +404,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -569,7 +569,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

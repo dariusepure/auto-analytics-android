@@ -44,7 +44,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -233,7 +233,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -679,7 +679,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -966,7 +966,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -979,7 +979,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -1252,7 +1252,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1265,7 +1265,7 @@
               },
               "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",

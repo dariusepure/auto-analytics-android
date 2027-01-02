@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -189,7 +189,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -316,7 +316,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -436,7 +436,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -558,7 +558,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

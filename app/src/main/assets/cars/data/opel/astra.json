@@ -44,7 +44,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -424,7 +424,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -825,7 +825,7 @@
               },
               "tank": "48.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1339,7 +1339,7 @@
               },
               "tank": "48.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -1854,7 +1854,7 @@
               },
               "tank": "48.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -2182,7 +2182,7 @@
               },
               "tank": "48.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -2519,7 +2519,7 @@
               },
               "tank": "56.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -3665,7 +3665,7 @@
               },
               "tank": "56.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -4794,7 +4794,7 @@
               },
               "tank": "56.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -5146,7 +5146,7 @@
               },
               "tank": "56.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -5489,7 +5489,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -7131,7 +7131,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -8771,7 +8771,7 @@
             {
               "type": "Saloon",
               "name": "",
-              "numberOfDoors": "3",
+              "numberOfDoors": "4",
               "numberOfSeats": "5",
               "dimensions": {
                 "length": "4110",
@@ -8782,7 +8782,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -10070,7 +10070,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -11327,7 +11327,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
@@ -12618,7 +12618,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Solid Discs",
                 "rearBrakes": "Drums",
@@ -15284,7 +15284,7 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",

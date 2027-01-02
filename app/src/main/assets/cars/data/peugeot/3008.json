@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -42,7 +42,7 @@
               },
               "tank": "53.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -323,7 +323,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -336,7 +336,7 @@
               },
               "tank": "53.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -627,7 +627,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -640,7 +640,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -770,14 +770,14 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 2,
-                    "valvetrain": "SOHC",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "6",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2009",
                     "y1": "2013",
                     "comb": "4.9",
@@ -802,14 +802,14 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 2,
-                    "valvetrain": "SOHC",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2009",
                     "y1": "2013",
                     "comb": "5.1",
@@ -1081,7 +1081,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1094,7 +1094,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1114,7 +1114,7 @@
                 ]
               },
               "engines": {
-                "1.6 e-HDI": [
+                "1.6 e-HDi": [
                   {
                     "engineCode": [
                       "DV6C"

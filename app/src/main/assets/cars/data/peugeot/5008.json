@@ -42,7 +42,7 @@
               },
               "tank": "56.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -312,7 +312,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -581,7 +581,7 @@
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2009",
                     "y1": "2013",
                     "comb": "5.3",

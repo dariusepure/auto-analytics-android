@@ -44,8 +44,8 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Torsion Beam",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
                 "tires": [
@@ -686,8 +686,8 @@
               },
               "tank": "51.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -1337,8 +1337,8 @@
               },
               "tank": "51.1",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
                 "tires": [
@@ -1911,8 +1911,8 @@
               },
               "tank": "51.1",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -2486,8 +2486,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
                 "tires": [
@@ -2682,8 +2682,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -2712,8 +2712,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -3092,8 +3092,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -3263,8 +3263,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -3293,8 +3293,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -3696,7 +3696,7 @@
             {
               "type": "Estate",
               "name": "Turnier",
-              "numberOfDoors": "3",
+              "numberOfDoors": "5",
               "numberOfSeats": "5",
               "dimensions": {
                 "length": "4473",
@@ -3707,8 +3707,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
                 "tires": [
@@ -3870,7 +3870,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2005",
                     "y1": "2011",
                     "comb": "4.7",
@@ -3902,7 +3902,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2004",
                     "y1": "2011",
                     "comb": "4.7",
@@ -4114,7 +4114,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -4174,7 +4174,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -4261,7 +4261,7 @@
                     "hp": "136",
                     "kw": "100",
                     "cc": "1997",
-                    "tq": "1676",
+                    "tq": "320",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -4581,8 +4581,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -4701,7 +4701,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2005",
                     "y1": "2011",
                     "comb": "4.7",
@@ -4733,7 +4733,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2004",
                     "y1": "2011",
                     "comb": "4.7",
@@ -4945,7 +4945,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -5005,7 +5005,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -5092,7 +5092,7 @@
                     "hp": "136",
                     "kw": "100",
                     "cc": "1997",
-                    "tq": "1676",
+                    "tq": "320",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -5427,7 +5427,7 @@
             {
               "type": "Estate",
               "name": "Turnier",
-              "numberOfDoors": "3",
+              "numberOfDoors": "5",
               "numberOfSeats": "5",
               "dimensions": {
                 "length": "4473",
@@ -5438,8 +5438,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
                 "tires": [
@@ -5880,8 +5880,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -6302,7 +6302,7 @@
             {
               "type": "Saloon",
               "name": "",
-              "numberOfDoors": "3",
+              "numberOfDoors": "4",
               "numberOfSeats": "5",
               "dimensions": {
                 "length": "4171",
@@ -6313,8 +6313,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
                 "tires": [
@@ -6834,7 +6834,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -6864,7 +6864,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -6883,7 +6883,7 @@
                     "weight": "1321"
                   }
                 ],
-                "1.8 TDdi": [
+                "1.8 TDDi": [
                   {
                     "engineCode": [
                       "Endura-DE"
@@ -7495,8 +7495,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -7961,7 +7961,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -7991,7 +7991,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -8010,7 +8010,7 @@
                     "weight": "1321"
                   }
                 ],
-                "1.8 TDdi": [
+                "1.8 TDDi": [
                   {
                     "engineCode": [
                       "Endura-DE"
@@ -8622,8 +8622,8 @@
               },
               "tank": "54.9",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
                 "frontBrakes": "",
                 "rearBrakes": "",
                 "tires": []
@@ -9088,7 +9088,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -9118,7 +9118,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Injection Pump",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -9137,7 +9137,7 @@
                     "weight": "1321"
                   }
                 ],
-                "1.8 TDdi": [
+                "1.8 TDDi": [
                   {
                     "engineCode": [
                       "Endura-DE"

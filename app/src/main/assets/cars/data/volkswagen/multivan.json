@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -221,7 +221,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -753,7 +753,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "MPV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

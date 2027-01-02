@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -247,7 +247,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -413,7 +413,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -729,7 +729,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

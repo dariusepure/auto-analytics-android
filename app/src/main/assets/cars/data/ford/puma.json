@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "MPV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "5",
@@ -42,7 +42,7 @@
               },
               "tank": "42.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -259,38 +259,6 @@
                     "adBlue": false,
                     "weight": "1205"
                   }
-                ],
-                "Powershift 1.0L": [
-                  {
-                    "engineCode": [],
-                    "hp": "170",
-                    "kw": "125",
-                    "cc": "999",
-                    "tq": "200",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "3",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Direct Injection",
-                    "gearboxType": "DCT",
-                    "gears": "7",
-                    "drv": "FWD",
-                    "euro": "Euro 6",
-                    "y0": "2021",
-                    "y1": "",
-                    "comb": "6",
-                    "city": "7.6",
-                    "hwy": "5",
-                    "co2": "134",
-                    "top": "220",
-                    "acc": "6.7",
-                    "tank": "42.0",
-                    "particulateFilter": "GPF",
-                    "adBlue": false,
-                    "weight": "1205"
-                  }
                 ]
               },
               "y0": "2019",
@@ -329,9 +297,9 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Coupe",
               "name": "",
-              "numberOfDoors": "",
+              "numberOfDoors": "3",
               "numberOfSeats": "",
               "dimensions": {
                 "length": "3980",
@@ -342,7 +310,7 @@
               },
               "tank": "42.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",

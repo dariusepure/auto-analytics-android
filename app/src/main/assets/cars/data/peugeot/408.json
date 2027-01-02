@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -43,7 +43,7 @@
               },
               "tank": "40.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Ventilated Discs",
@@ -209,7 +209,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -222,7 +222,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -253,7 +253,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 5",
+                    "euro": "Euro 4",
                     "y0": "2010",
                     "y1": "2014",
                     "comb": "",

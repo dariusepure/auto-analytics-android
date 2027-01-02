@@ -453,7 +453,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "5",
@@ -705,7 +705,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Van",
+              "type": "SUV",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "5",

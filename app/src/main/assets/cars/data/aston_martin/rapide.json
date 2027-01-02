@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Liftback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -165,7 +165,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Liftback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

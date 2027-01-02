@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Pickup",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -118,7 +118,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Pickup",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -421,7 +421,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Pickup",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -664,7 +664,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Pickup",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

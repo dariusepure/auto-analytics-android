@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -68,7 +68,7 @@
                 ]
               },
               "engines": {
-                "1.6 e-HDI": [
+                "1.6 e-HDi": [
                   {
                     "engineCode": [
                       "DV6C"

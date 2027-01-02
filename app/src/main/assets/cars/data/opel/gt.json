@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Convertible",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -127,7 +127,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Convertible",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

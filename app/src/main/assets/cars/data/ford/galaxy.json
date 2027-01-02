@@ -43,7 +43,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -338,7 +338,7 @@
                     "engineCode": [],
                     "hp": "120",
                     "kw": "88",
-                    "cc": "1999",
+                    "cc": "1997",
                     "tq": "310",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
@@ -608,7 +608,7 @@
                     "engineCode": [],
                     "hp": "210",
                     "kw": "155",
-                    "cc": "1999",
+                    "cc": "1997",
                     "tq": "450",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
@@ -686,7 +686,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1165,7 +1165,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1484,7 +1484,7 @@
               },
               "tank": "75.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Solid Discs",
                 "rearBrakes": "Solid Discs",

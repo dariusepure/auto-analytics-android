@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Roadster",
+              "type": "Convertible",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1017,7 +1017,7 @@
           },
           "bodyStyles": [
             {
-              "type": "Roadster",
+              "type": "Convertible",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",

@@ -43,7 +43,7 @@
               },
               "tank": "40.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -332,7 +332,7 @@
               },
               "tank": "45.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -965,7 +965,7 @@
               },
               "tank": "42.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -1307,36 +1307,6 @@
                     "particulateFilter": "DPF",
                     "adBlue": false,
                     "weight": "1030"
-                  },
-                  {
-                    "engineCode": [],
-                    "hp": "75",
-                    "kw": "55",
-                    "cc": "1248",
-                    "tq": "1695",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2010",
-                    "y1": "2014",
-                    "comb": "4.6",
-                    "city": "5.8",
-                    "hwy": "3.9",
-                    "co2": "114",
-                    "top": "163",
-                    "acc": "14.5",
-                    "tank": "",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1030"
                   }
                 ],
                 "1.3L": [
@@ -1672,7 +1642,7 @@
               },
               "tank": "45.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",
@@ -2261,7 +2231,7 @@
               },
               "tank": "46.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Solid Discs",
                 "rearBrakes": "Drums",

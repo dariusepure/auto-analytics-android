@@ -94,38 +94,6 @@
                     "weight": "1050"
                   }
                 ],
-                "1.6 TDCi": [
-                  {
-                    "engineCode": [],
-                    "hp": "90",
-                    "kw": "66",
-                    "cc": "1596",
-                    "tq": "122",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2013",
-                    "comb": "7.1",
-                    "city": "9.6",
-                    "hwy": "5.7",
-                    "co2": "177",
-                    "top": "165",
-                    "acc": "13",
-                    "tank": "",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1050"
-                  }
-                ],
                 "1.6i": [
                   {
                     "engineCode": [],

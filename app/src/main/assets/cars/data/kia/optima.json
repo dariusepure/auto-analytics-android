@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -42,7 +42,7 @@
               },
               "tank": "70.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -765,7 +765,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -778,7 +778,7 @@
               },
               "tank": "62.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1429,7 +1429,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1442,7 +1442,7 @@
               },
               "tank": "65.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",

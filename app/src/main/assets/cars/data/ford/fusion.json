@@ -31,7 +31,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -44,7 +44,7 @@
               },
               "tank": "62.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -549,7 +549,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -562,7 +562,7 @@
               },
               "tank": "",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -873,7 +873,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -886,7 +886,7 @@
               },
               "tank": "65.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1215,7 +1215,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1228,7 +1228,7 @@
               },
               "tank": "45.0",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Drums",

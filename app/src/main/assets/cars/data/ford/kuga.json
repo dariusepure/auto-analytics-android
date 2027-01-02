@@ -30,7 +30,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -43,7 +43,7 @@
               },
               "tank": "54.1",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -217,7 +217,7 @@
                     "weight": "1579"
                   }
                 ],
-                "1.5 TDCi": [
+                "1.5 EcoBlue": [
                   {
                     "engineCode": [],
                     "hp": "120",
@@ -439,7 +439,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -452,7 +452,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -832,7 +832,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -845,7 +845,7 @@
               },
               "tank": "60.2",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
@@ -1173,7 +1173,7 @@
           },
           "bodyStyles": [
             {
-              "type": "SUV",
+              "type": "Crossover",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -1186,7 +1186,7 @@
               },
               "tank": "57.9",
               "chassis": {
-                "frontSuspension": "",
+                "frontSuspension": "MacPherson",
                 "rearSuspension": "",
                 "frontBrakes": "Ventilated Discs",
                 "rearBrakes": "Solid Discs",
